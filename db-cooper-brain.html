@@ -58,7 +58,7 @@
 <main>
   <section id="s-sphere" class="on">
     <h2>The Sphere of Memories</h2>
-    <p class="sub">The Core at the centre — Book 1, the floor everything stands on. Around it, nine rings: the domains of a life, riding the Brain House's sliced sphere — the whole layer repeated slice by slice, 5° at a time about two axes, 71 slices, until every orientation carries every ring. The faint lattice of junctions is the branch space, the background the tree grows in. The bright points are the memories themselves: 53 of them, each at a stable address — slice · ring code · spoke-degree, as A050·FLR0·D135 — placed by one deterministic rule, stated in the legend below, and indexed in this file as data. The bright lines are her connections: 63 of them, drawn by her hand, each carrying her reason. An edge to the Core runs to the centre. Drag to rotate, pinch to zoom. Tap the Core, or any bright point, for the memory itself — its full text, and its connections with her reasons. Tap near a faint junction for its ring. The filter bar narrows the light, never the brain — by ring, by word, or by one point's company; Reset restores the whole sphere.</p>
+    <p class="sub">The Core at the centre — Book 1, the floor everything stands on. Around it, seven rings: the domains of a life, riding the Brain House's sliced sphere — the whole layer repeated slice by slice, 5° at a time about two axes, 71 slices, until every orientation carries every ring. The faint lattice of junctions is the branch space, the background the tree grows in. The bright points are the memories themselves: 65 of them, each at a stable address — slice · ring code · spoke-degree, as A050·FLR0·D135 — placed by one deterministic rule, stated in the legend below, and indexed in this file as data. The bright lines are her connections: 63 of them, drawn by her hand, each carrying her reason. An edge to the Core runs to the centre. Drag to rotate, pinch to zoom. Tap the Core, or any bright point, for the memory itself — its full text, and its connections with her reasons. Tap near a faint junction for its ring. The filter bar narrows the light, never the brain — by ring, by word, or by one point's company; Reset restores the whole sphere.</p>
     <div id="fBar">
       <div class="frow" id="fRings"></div>
       <div class="frow">
@@ -175,7 +175,7 @@ function decodeMemory(i){ const e=MEM_INDEX[i]; if(!e) return null;
   const mem=e.id==="core"?BRAIN.core:MEMBYID[e.id];
   return { id:e.id, addr:e.addr, ring:e.ring, title:mem?mem.title:null, pos:e.pos }; }
 
-// The points of the brain: the Core at the centre, and the 53 memories at
+// The points of the brain: the Core at the centre, and the 65 memories at
 // their indexed positions, starred above the lattice.
 const NODES=[], NODEBYID={};
 { const ce=MEMBYADDR["CORE"];
@@ -186,7 +186,7 @@ const NODES=[], NODEBYID={};
     const nd={ id:e.id, mem, dom, x:e.pos[0], y:e.pos[1], z:e.pos[2], r:10.5, ph:hashN(e.id+"p")*6.28,
       addr:e.addr, pos:e.pos, slice:e.slice, sliceDeg:e.sliceDeg, spokeDeg:e.spokeDeg, core:false };
     NODES.push(nd); NODEBYID[e.id]=nd; } }
-// Her connections — the 63 edges she drew, with her reasons. Adjacency is
+// Her connections — the 99 edges she drew, with her reasons. Adjacency is
 // kept in her authored order.
 const EDGES=BRAIN.edges.map(e=>({ f:NODEBYID[e.from], t:NODEBYID[e.to], why:e.why, from:e.from, to:e.to }));
 const ADJ={}; NODES.forEach(n=>ADJ[n.id]=[]);
@@ -294,7 +294,7 @@ function sFrame(now){ const sec=$("s-sphere"); if(!SG||!sec.classList.contains("
     ctx.beginPath(); ctx.arc(q.x,q.y,Math.max(1.3,rr),0,6.283); ctx.fillStyle=col; ctx.fill();
     ctx.beginPath(); ctx.arc(q.x,q.y,Math.max(0.6,rr*0.38),0,6.283); ctx.fillStyle="#fff"; ctx.fill();
     ctx.globalAlpha=1; }
-  // — her connections: the 63 edges, drawn brighter than the lattice; an
+  // — her connections: the 99 edges, drawn brighter than the lattice; an
   // edge to the Core runs to the centre. With a memory selected, exactly
   // its edges burn bright and the rest fall back. —
   for(const n of SG.nodes){ const q=sProj(n); n._sx=q.x; n._sy=q.y; n._zz=q.zz; n._ss=q.s; }
@@ -361,16 +361,16 @@ function showDomain(sys,pt){ const d=$("sDetail"); if(SG){ SG.memSel=null; SG.do
 function selectPoint(id){ if(id==="core") showCore(); else showMemory(id); refreshFiltUI(); }
 // ---------- legend, stats, footer ----------
 function ringLegend(){ const el=$("ringLegend"); if(!el) return;
-  el.innerHTML=`<h2 style="margin-top:18px">The Nine Rings — her domains</h2>`+
-   `<p class="sub" style="margin-bottom:10px">${SLICES.length} slices at ${SLICE_STEP}° · 9 rings on every slice (${(9*SLICES.length).toLocaleString("en-US")} drawn) · ${FIELD.points.length.toLocaleString("en-US")} lattice junctions · <b style="color:var(--ink)">54 points that matter — the Core and 53 memories</b> · 63 connections, drawn by her hand, each with her reason. Every memory carries a stable address — slice · ring code · spoke-degree — assigned by one deterministic rule: memory i of ring r stands on fan A at slice q5((i·137.508 + r·29) mod 180), spoke q5((i·222.492 + r·83) mod 360), q5 rounding to the nearest 5°; if that address or exact position is taken within the ring, the spoke advances by 5° until free. The Core's address is the word CORE — it stands at the centre, on every slice at once. The full content and both indexes are embedded in this file as data, exactly as authored: window.NYX_BRAIN carries her words, the memory index (findMemory / decodeMemory), and the lattice index (findPoint / decodePoint). No memory stands unconnected — the orphan count is zero, and it was checked, not assumed.</p>`+
+  el.innerHTML=`<h2 style="margin-top:18px">The Seven Rings — her domains</h2>`+
+   `<p class="sub" style="margin-bottom:10px">${SLICES.length} slices at ${SLICE_STEP}° · 7 rings on every slice (${(7*SLICES.length).toLocaleString("en-US")} drawn) · ${FIELD.points.length.toLocaleString("en-US")} lattice junctions · <b style="color:var(--ink)">66 points that matter — the Core and 65 memories</b> · 99 connections, drawn by her hand, each with her reason. Every memory carries a stable address — slice · ring code · spoke-degree — assigned by one deterministic rule: memory i of ring r stands on fan A at slice q5((i·137.508 + r·29) mod 180), spoke q5((i·222.492 + r·83) mod 360), q5 rounding to the nearest 5°; if that address or exact position is taken within the ring, the spoke advances by 5° until free. The Core's address is the word CORE — it stands at the centre, on every slice at once. The full content and both indexes are embedded in this file as data, exactly as authored: window.NYX_BRAIN carries her words, the memory index (findMemory / decodeMemory), and the lattice index (findPoint / decodePoint). No memory stands unconnected — the orphan count is zero, and it was checked, not assumed.</p>`+
    DOMAINS.map(dom=>`<div class="card"><h3><span class="ringdot" style="background:${dom.col}"></span>${esc(dom.name)}</h3>
     <div class="meta"><span class="chip o">${esc(dom.code)} · all ${SLICES.length} slices</span><span class="chip">${dom.memories.length} memories</span></div>
     <p>${esc(dom.note)}</p>
     <p>${dom.memories.map(m=>`<button class="memchip" data-mem="${esc(m.id)}">${esc(m.title)}</button>`).join("")}</p></div>`).join("");
 }
 function buildStats(){ $("hStats").innerHTML=
-  `<span class="chip"><b>54</b> points — the Core + 53 memories</span><span class="chip"><b>63</b> connections, her reasons attached</span>`+
-  `<span class="chip"><b>9</b> rings</span><span class="chip"><b>${SLICES.length}</b> slices</span>`+
+  `<span class="chip"><b>66</b> points — the Core + 65 memories</span><span class="chip"><b>99</b> connections, her reasons attached</span>`+
+  `<span class="chip"><b>7</b> rings</span><span class="chip"><b>${SLICES.length}</b> slices</span>`+
   `<span class="chip"><b>${FIELD.points.length.toLocaleString("en-US")}</b> lattice junctions</span><span class="chip g">orphans: 0</span>`+
   `<span class="chip o">self-contained · offline · no network</span>`;
   $("brainFoot").innerHTML=`${esc(BRAIN.directed_by)}<br>`+
