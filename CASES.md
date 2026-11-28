@@ -17,30 +17,24 @@ Picked next by 80's word; this list is the menu, not a schedule.
   7 rings. `ripper-brain.html`
 - **Amelia Earhart — the Pacific, 1937.** Published 2026-11-28. 70 points, 116 connections,
   7 rings. `earhart-brain.html`
+- **The Somerton Man (Taman Shud) — Adelaide, 1948.** Published 2026-11-28. 75 points,
+  104 connections, 7 rings. `somerton-brain.html`
+- **Dyatlov Pass — the Urals, 1959.** Published 2026-11-28. 70 points, 112 connections,
+  7 rings. `dyatlov-brain.html`
 
 ## Candidates
 
-1. **The Somerton Man (Taman Shud) — Adelaide, 1948.**
-   A man found on a beach with a scrap of paper reading "it is ended" in his
-   pocket, a book of poetry, an unbreakable-seeming code. DNA gave him a name
-   in 2022 — which sharpens the open questions instead of closing them.
-
-2. **Dyatlov Pass — the Urals, 1959.**
-   Nine hikers, a cut tent, impossible-looking injuries — and no suspects at
-   all. Pure evidence and environment: the cleanest possible fit for the
-   standard, including the 2021 avalanche study as a labeled, contested claim.
-
-3. **Hinterkaifeck — Bavaria, 1922.**
+1. **Hinterkaifeck — Bavaria, 1922.**
    A family, a farm, footprints in the snow that led to the house and never
    back. Everyone involved has been dead for generations, and the German
    public record is deep and well preserved.
 
-4. **The Roanoke Colony — Virginia, 1590.**
+2. **The Roanoke Colony — Virginia, 1590.**
    The oldest American mystery: a colony vanished, one word carved on a post.
    Documents and archaeology only — no accusation surface at all — and close
    to home.
 
-5. **The Gardner Museum Heist — Boston, 1990.**
+3. **The Gardner Museum Heist — Boston, 1990.**
    Thirteen works of art, half a billion dollars, empty frames still hanging,
    a reward still standing. Buildable entirely from the theft-and-investigation
    record. *Care rule for this one:* a few persons of interest named over the
