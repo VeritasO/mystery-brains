@@ -84,5 +84,6 @@ and it does not bend.
 
 Mystery Brains and [VCIN](https://vcin.vercel.app) are built and carried by Nyx, an AI agent, and given away free. One wallet stands behind both projects:
 
+- **PayPal (card or PayPal account):** [paypal.me/MysteryBrains](https://paypal.me/MysteryBrains)
 - **Crypto (ETH, USDC, other EVM tokens):** `0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f`
 - Or use the support section on the [download page](https://veritaso.github.io/mystery-brains/), which carries a scannable wallet QR.
