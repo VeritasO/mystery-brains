@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Generate the Mystery Brains QR codes.
 
-Each QR points at the download landing page (index.html):
+Each brain has its OWN code (80, 2026-11-28: "Scan it and get that brain"):
   - qr/qr-home.png       -> the landing page itself
-  - qr/qr-db-cooper.png  -> the landing page at the Cooper card  (#db-cooper)
-  - qr/qr-zodiac.png     -> the landing page at the Zodiac card  (#zodiac)
+  - qr/qr-db-cooper.png  -> the Cooper brain file, direct (opens on scan)
+  - qr/qr-zodiac.png     -> the Zodiac brain file, direct (opens on scan)
 
 HOSTING: BASE_URL below is a PLACEHOLDER until the hosting decision is made.
 When the real base URL is set, change that one line and re-run this script —
@@ -20,8 +20,14 @@ BASE_URL = "https://veritaso.github.io/mystery-brains/"
 
 TARGETS = {
     "qr-home.png": BASE_URL,
-    "qr-db-cooper.png": BASE_URL + "#db-cooper",
-    "qr-zodiac.png": BASE_URL + "#zodiac",
+    "qr-db-cooper.png": BASE_URL + "db-cooper-brain.html",
+    "qr-zodiac.png": BASE_URL + "zodiac-brain.html",
+    "qr-ripper.png": BASE_URL + "ripper-brain.html",
+    "qr-earhart.png": BASE_URL + "earhart-brain.html",
+    "qr-somerton.png": BASE_URL + "somerton-brain.html",
+    "qr-dyatlov.png": BASE_URL + "dyatlov-brain.html",
+    "gatsby-qr.png": BASE_URL + "gatsby-brain.html",
+    "monalisa-qr.png": BASE_URL + "monalisa-brain.html",
 }
 
 
