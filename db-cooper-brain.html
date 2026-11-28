@@ -58,7 +58,7 @@
 <main>
   <section id="s-sphere" class="on">
     <h2>The Sphere of Memories</h2>
-    <p class="sub">The Core at the centre — Book 1, the floor everything stands on. Around it, seven rings: the domains of a life, riding the Brain House's sliced sphere — the whole layer repeated slice by slice, 5° at a time about two axes, 71 slices, until every orientation carries every ring. The faint lattice of junctions is the branch space, the background the tree grows in. The bright points are the memories themselves: 65 of them, each at a stable address — slice · ring code · spoke-degree, as A050·FLR0·D135 — placed by one deterministic rule, stated in the legend below, and indexed in this file as data. The bright lines are her connections: 63 of them, drawn by her hand, each carrying her reason. An edge to the Core runs to the centre. Drag to rotate, pinch to zoom. Tap the Core, or any bright point, for the memory itself — its full text, and its connections with her reasons. Tap near a faint junction for its ring. The filter bar narrows the light, never the brain — by ring, by word, or by one point's company; Reset restores the whole sphere.</p>
+    <p class="sub">The Core at the centre — Book 1, the floor everything stands on. Around it, seven rings: the domains of a life, riding the Brain House's sliced sphere — the whole layer repeated slice by slice, 5° at a time about two axes, 71 slices, until every orientation carries every ring. The faint lattice of junctions is the branch space, the background the tree grows in. The bright points are the memories themselves: 65 of them, each at a stable address — slice · ring code · spoke-degree, as A050·FLR0·D135 — placed by one deterministic rule, stated in the legend below, and indexed in this file as data. The bright lines are her connections: 99 of them, drawn by her hand, each carrying her reason. An edge to the Core runs to the centre. Drag to rotate, pinch to zoom. Tap the Core, or any bright point, for the memory itself — its full text, and its connections with her reasons. Tap near a faint junction for its ring. The filter bar narrows the light, never the brain — by ring, by word, or by one point's company; Reset restores the whole sphere.</p>
     <div id="fBar">
       <div class="frow" id="fRings"></div>
       <div class="frow">
@@ -200,12 +200,23 @@ function connListHTML(id){ const cs=connsOf(id); if(!cs.length) return "";
 let SG=null;
 function sOpen(){ SG={ nodes:NODES, byId:NODEBYID, edges:EDGES, rings:RINGRADII, slices:SLICES,
     points:FIELD.points, baseNodes:FIELD.base, memSel:null, domSel:null,
-    rotY:0.6, rotX:0.52, dist:940, drag:null, pinch:null, ptrs:new Map(), moved:0, ema:0, segDrop:0 };
+    rotY:0.6, rotX:0.52, dist:sFitDist(), drag:null, pinch:null, ptrs:new Map(), moved:0, ema:0, segDrop:0 };
 }
 function sProj(p){ const cyw=Math.cos(SG.rotY), syw=Math.sin(SG.rotY), cxw=Math.cos(SG.rotX), sxw=Math.sin(SG.rotX);
   const x1=p.x*cyw-p.z*syw, z1=p.x*syw+p.z*cyw, y2=p.y*cxw-z1*sxw, z2=p.y*sxw+z1*cxw;
   const zz=z2+SG.dist, s=700/Math.max(120,zz), cv=$("scv");
   return { x:cv.clientWidth/2+x1*s, y:cv.clientHeight/2+y2*s, s, zz }; }
+// — framing: every point rides a ring, so the sphere's bounding radius
+// is the outermost ring's radius. Under this projection a sphere of
+// radius R at camera distance d spans a screen radius of
+// 700*R/sqrt(d*d - R*R); solving for the d that fits the whole sphere
+// into the smaller canvas dimension (at 92% of it — margin on every
+// side) gives the fit distance. Zoom ranges out to 15% past it. —
+const SPHERE_R=Math.max(...RINGRADII.map(r=>r.r));
+function sFitDist(){ const cv=$("scv"), w=cv.clientWidth||360, h=cv.clientHeight||360;
+  const H=Math.max(30,Math.min(w,h)*0.46), q=700*SPHERE_R/H;
+  return Math.ceil(Math.sqrt(SPHERE_R*SPHERE_R+q*q)); }
+function sMaxDist(){ return Math.max(1700,Math.ceil(sFitDist()*1.15)); }
 const UC=[],US=[]; for(let i=0;i<72;i++){ UC.push(Math.cos(i*5*Math.PI/180)); US.push(Math.sin(i*5*Math.PI/180)); }
 const SLICEIDX={}; SLICES.forEach((s,i)=>SLICEIDX[s.id]=i);
 function sFrame(now){ const sec=$("s-sphere"); if(!SG||!sec.classList.contains("on")) return;
@@ -383,7 +394,7 @@ scv.addEventListener("pointerdown",e=>{ if(!SG) return; SG.ptrs.set(e.pointerId,
 scv.addEventListener("pointermove",e=>{ if(!SG) return;
   if(SG.ptrs.has(e.pointerId)) SG.ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(SG.pinch&&SG.ptrs.size===2){ const [p,q]=[...SG.ptrs.values()], d1=Math.hypot(p.x-q.x,p.y-q.y);
-    SG.dist=Math.min(1700,Math.max(280,SG.pinch.dist*SG.pinch.d/Math.max(20,d1))); return; }
+    SG.dist=Math.min(sMaxDist(),Math.max(280,SG.pinch.dist*SG.pinch.d/Math.max(20,d1))); return; }
   if(SG.drag){ const dx=e.clientX-SG.drag.x, dy=e.clientY-SG.drag.y; SG.moved+=Math.abs(dx)+Math.abs(dy);
     SG.rotY+=dx*0.005; SG.rotX=Math.max(-0.15,Math.min(1.15,SG.rotX+dy*0.005)); SG.drag={x:e.clientX,y:e.clientY}; } });
 function sUp(e){ if(!SG) return; SG.ptrs.delete(e.pointerId); if(SG.ptrs.size<2) SG.pinch=null;
@@ -399,7 +410,7 @@ function sUp(e){ if(!SG) return; SG.ptrs.delete(e.pointerId); if(SG.ptrs.size<2)
 scv.addEventListener("pointerup",sUp);
 scv.addEventListener("pointercancel",e=>{ if(!SG) return; SG.ptrs.delete(e.pointerId); SG.pinch=null; SG.drag=null; });
 scv.addEventListener("wheel",e=>{ if(!SG) return; e.preventDefault();
-  SG.dist=Math.min(1700,Math.max(280,SG.dist*(e.deltaY>0?1.09:0.92))); },{passive:false});
+  SG.dist=Math.min(sMaxDist(),Math.max(280,SG.dist*(e.deltaY>0?1.09:0.92))); },{passive:false});
 document.addEventListener("click",e=>{ const a=e.target.closest?e.target.closest("[data-mem],[data-act]"):null; if(!a) return;
   if(a.dataset.act==="enter"){ showCore(); return; }
   if(a.dataset.mem) selectPoint(a.dataset.mem); });
@@ -434,7 +445,8 @@ function buildFilters(){ const bar=$("fRings"); if(!bar) return;
   $("fSearch").addEventListener("input",e=>{ FILT.q=e.target.value.trim(); refreshFiltUI(); });
   $("fConn").addEventListener("click",()=>{ FILT.conn=!FILT.conn; refreshFiltUI(); });
   $("fReset").addEventListener("click",()=>{ FILT.ring=null; FILT.q=""; FILT.conn=false;
-    $("fSearch").value=""; showPreamble(); refreshFiltUI(); });
+    $("fSearch").value=""; if(SG){ SG.rotY=0.6; SG.rotX=0.52; SG.dist=sFitDist(); }
+    showPreamble(); refreshFiltUI(); });
   refreshFiltUI(); }
 buildFilters();
 // ---------- the exposed brain ----------
