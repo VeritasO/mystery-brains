@@ -1,0 +1,179 @@
+{
+ "gardner": {
+  "fcount_03": "72 of 72 points",
+  "fcount_02": "72 of 72 points",
+  "legend_02": "72 points that matter \u2014 the Core and 71 memories",
+  "fcount_ring_the-museum": "10 of 72 points",
+  "fcount_ring_the-night": "12 of 72 points",
+  "fcount_ring_the-thirteen": "12 of 72 points",
+  "fcount_ring_the-hunt": "14 of 72 points",
+  "fcount_ring_theories": "11 of 72 points",
+  "fcount_ring_the-empty-frames": "9 of 72 points",
+  "fcount_ring_the-open-questions": "10 of 72 points",
+  "pos_n-buzzer": [
+   64.4,
+   19.8,
+   92
+  ],
+  "pos_n-cutting": [
+   -75.7,
+   -39,
+   -75.7
+  ],
+  "pos_t-concert": [
+   -69.5,
+   37.3,
+   120.5
+  ],
+  "pos_t-storm": [
+   120.5,
+   72,
+   -32.3
+  ],
+  "pos_h-announcement2013": [
+   28.9,
+   -133.3,
+   108
+  ],
+  "pos_e-frames": [
+   -109.9,
+   191.7,
+   -77
+  ],
+  "conn_count": null
+ },
+ "villisca": {
+  "fcount_03": "71 of 71 points",
+  "fcount_02": "71 of 71 points",
+  "legend_02": "71 points that matter \u2014 the Core and 70 memories",
+  "fcount_ring_the-people": "12 of 71 points",
+  "fcount_ring_the-town": "10 of 71 points",
+  "fcount_ring_the-evening": "10 of 71 points",
+  "fcount_ring_the-night": "11 of 71 points",
+  "fcount_ring_the-discovery": "10 of 71 points",
+  "fcount_ring_the-candidacies": "12 of 71 points",
+  "fcount_ring_the-open-questions": "12 of 71 points",
+  "pos_e-childrens-day": [
+   -69.5,
+   37.3,
+   120.5
+  ],
+  "pos_e-axe": [
+   -69.5,
+   124.7,
+   -18.6
+  ],
+  "pos_n-coverings": [
+   -140.4,
+   99.8,
+   24.8
+  ],
+  "pos_n-bacon": [
+   -150.1,
+   15.2,
+   -86.7
+  ],
+  "pos_d-horton": [
+   101.3,
+   167.1,
+   -58.5
+  ],
+  "pos_c-kelly": [
+   -109.9,
+   191.7,
+   -77
+  ],
+  "conn_count": null
+ },
+ "cooper": {
+  "fcount_03": "71 of 71 points",
+  "fcount_02": "71 of 71 points",
+  "legend_02": "71 points that matter \u2014 the Core and 70 memories",
+  "fcount_ring_timeline": "12 of 71 points",
+  "fcount_ring_the-man": "11 of 71 points",
+  "fcount_ring_evidence": "12 of 71 points",
+  "fcount_ring_the-money": "8 of 71 points",
+  "fcount_ring_suspects": "13 of 71 points",
+  "fcount_ring_theories": "9 of 71 points",
+  "fcount_ring_the-search": "12 of 71 points",
+  "pos_t-jump": [
+   74.2,
+   -28.7,
+   -27
+  ],
+  "pos_m-name": [
+   -22.6,
+   -110.1,
+   19
+  ],
+  "pos_e-tie": [
+   -69.5,
+   37.3,
+   120.5
+  ],
+  "pos_mo-tena": [
+   157.7,
+   -73.5,
+   0
+  ],
+  "pos_s-weber": [
+   101.3,
+   167.1,
+   -58.5
+  ],
+  "pos_th-died": [
+   -109.9,
+   191.7,
+   -77
+  ],
+  "conn_count": null
+ },
+ "zodiac": {
+  "fcount_03": "77 of 77 points",
+  "fcount_02": "77 of 77 points",
+  "legend_02": "77 points that matter \u2014 the Core and 76 memories",
+  "fcount_ring_attacks": "12 of 77 points",
+  "fcount_ring_letters": "20 of 77 points",
+  "fcount_ring_the-man": "9 of 77 points",
+  "fcount_ring_evidence": "11 of 77 points",
+  "fcount_ring_suspects": "12 of 77 points",
+  "fcount_ring_investigation": "10 of 77 points",
+  "fcount_ring_theories": "9 of 77 points",
+  "pos_a-berryessa": [
+   -0.6,
+   83.7,
+   -7.3
+  ],
+  "pos_a-car-door": [
+   27.6,
+   -68.8,
+   -39.5
+  ],
+  "pos_l-z340-solved": [
+   48,
+   103.3,
+   4.2
+  ],
+  "pos_m-sketch": [
+   120.5,
+   72,
+   -32.3
+  ],
+  "pos_e-dna-2002": [
+   -7.6,
+   150.7,
+   -86.7
+  ],
+  "pos_s-allen": [
+   -51,
+   -52.8,
+   190.3
+  ],
+  "pos_l-stine-letter": [
+   17.1,
+   57,
+   -97.2
+  ],
+  "conn_count": null
+ }
+}
