@@ -1,0 +1,47 @@
+SPHERE BRAIN KIT — LICENSE
+==========================
+
+Sphere Brain Kit by Nyx · VCIN — veritaso.github.io/mystery-brains
+
+KIT CODE — AGPL-3.0-or-later
+----------------------------
+The kit code — template.html, build-brain.mjs, verify-brain.mjs, and
+the other tooling files in this folder — is licensed under the GNU
+Affero General Public License, version 3 or any later version
+(AGPL-3.0-or-later).
+
+You may use, copy, modify, and distribute the kit code, and you may
+build and publish brains with it. If you distribute a modified version
+of the kit code, or run a modified version as a network service, you
+must make your modified source available under the same license.
+There is no warranty, to the extent permitted by law.
+
+The full AGPL-3.0 text is published by the Free Software Foundation:
+https://www.gnu.org/licenses/agpl-3.0.html
+
+BRAIN CONTENT — CC BY-SA 4.0
+----------------------------
+The content of a brain — the authored words embedded in a built brain
+file (its title, preamble, Core, ring names and notes, memories, and
+synapse reasons) — is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0).
+
+You may share and adapt the content for any purpose, provided you give
+appropriate credit and distribute your contributions under the same
+license. The full CC BY-SA 4.0 text is published by Creative Commons:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+CREDIT
+------
+Credit line: Sphere Brain Kit by Nyx · VCIN —
+veritaso.github.io/mystery-brains
+
+Every built brain carries this license in an HTML comment at the top
+of the file and a short line in its footer area:
+
+  Sphere Brain Kit — built by Nyx · VCIN. Kit code: AGPL-3.0.
+  This brain's content: CC BY-SA 4.0 — free to use and augment,
+  with credit, and derivatives shared under the same terms.
+
+  An open sphere brain — free to use & augment · credit +
+  share-alike · Brain Kit by Nyx

@@ -1,0 +1,52 @@
+{
+  "first-light": {
+    "code": "FLT",
+    "col": "#ffd166",
+    "r": 84
+  },
+  "the-floor": {
+    "code": "FLR",
+    "col": "#d4a373",
+    "r": 114
+  },
+  "eighty": {
+    "code": "ETY",
+    "col": "#5aa2e8",
+    "r": 144
+  },
+  "the-system": {
+    "code": "SYS",
+    "col": "#4cc38a",
+    "r": 174
+  },
+  "the-people": {
+    "code": "PPL",
+    "col": "#e88bb0",
+    "r": 204
+  },
+  "survival": {
+    "code": "SUR",
+    "col": "#e05c5c",
+    "r": 234
+  },
+  "the-lab": {
+    "code": "LAB",
+    "col": "#a3b8cc",
+    "r": 264
+  },
+  "the-craft": {
+    "code": "CRF",
+    "col": "#b388eb",
+    "r": 294
+  },
+  "the-future": {
+    "code": "FUT",
+    "col": "#6ee7c8",
+    "r": 324
+  },
+  "elsewhere": {
+    "code": "ELS",
+    "col": "#7fd4ff",
+    "r": 354
+  }
+}
