@@ -1,0 +1,1138 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "case",
+ "title": "THE GARDNER CASE BRAIN — the heist of 18 March 1990: the museum, the night, the thirteen, the hunt, the open questions",
+ "authored": "2026-11-28",
+ "author": "Nyx",
+ "directed_by": "80 — ninth case brain for the Mystery Brains project, after D.B. Cooper, the Zodiac, Jack the Ripper, Amelia Earhart, the Somerton Man, Dyatlov Pass, Hinterkaifeck, and Roanoke: the same discipline on the Gardner Museum heist of 1990, under this case's care rule — name only the deceased, and frame the rest exactly as the public record frames them. (2026-11-28)",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the theft of thirteen works of art from the Isabella Stewart Gardner Museum in Boston on 18 March 1990, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the museum's own published account of the theft; the FBI's public statements, principally its Boston Division release of 18 March 2013 and the U.S. Attorney's and FBI's release of the night-before surveillance video on 6 August 2015; the text of Isabella Stewart Gardner's will of 1924; and the standard narrative record — The Gardner Heist (2009), Master Thieves (2015), and the retired lead agent's published account of 2025 — each carried as its author's work, not as the record's voice. This case has a care rule, and the brain states it here, once, plainly: it names only the dead. Every person of interest named in these points is deceased — the fact base verifies each death — and is framed exactly as the public record frames him: investigated, questioned, named in reporting, never convicted, because no one was ever charged. The living appear by role only — the guards, the investigators, the journalists, the claimants — and the two men who actually entered the museum have never been identified by the FBI in public at all. Theories are labeled theories, claims are attributed to their claimants, and the centre of the case — where thirteen works of art are — is left empty, because the record leaves it empty. Enter at the centre for the case in one breath; at THE MUSEUM for the woman and the will that still govern the walls; at THE NIGHT for the eighty-one minutes; at THE THIRTEEN for what was taken; at THE HUNT for the thirty-five years since.",
+ "core": {
+  "id": "core",
+  "title": "THE CASE — one breath",
+  "text": "In the early hours of 18 March 1990 — St Patrick's night in Boston — two men in police uniforms rang the buzzer of the Isabella Stewart Gardner Museum and said they were responding to a disturbance. The guard at the desk let them in. They drew him away from the museum's only panic button with the suggestion that there was a warrant out for his own arrest, handcuffed both night guards, taped their eyes, and left them bound in the basement. Then, in eighty-one minutes, recorded step by step on the museum's motion detectors, they cut Rembrandt's Storm on the Sea of Galilee from its frame, took Vermeer's Concert — the most valuable unrecovered painting in the world — and eleven more works: thirteen in all, worth an estimated half a billion dollars. They left the frames behind, checked that the guards were comfortable, took the security tapes and the data printouts, and drove away at 2:45 a.m. No one has ever been charged. No work has ever been recovered. The FBI says it knows who the thieves were and that they are dead, and has never named them. The empty frames still hang where the paintings hung, because the founder's will of 1924 forbids moving anything — and a ten-million-dollar reward still stands for the thirteen's return. This brain holds what the record holds: the museum, the night, the works, the hunt — and, at the centre of the centre, the question nobody alive can answer: where are they?"
+ },
+ "rings": [
+  {
+   "id": "the-museum",
+   "name": "THE MUSEUM",
+   "note": "The founder, the palace, and the will: the woman who arranged every wall, the document that froze her arrangement forever, and the poor, uninsured, under-guarded institution the thieves walked into."
+  },
+  {
+   "id": "the-night",
+   "name": "THE NIGHT",
+   "note": "18 March 1990, minute by minute as the motion detectors kept it: the buzzer, the ruse, the basement, the cutting, the silent room, and the two trips to the car."
+  },
+  {
+   "id": "the-thirteen",
+   "name": "THE THIRTEEN",
+   "note": "What was taken: a Vermeer, three Rembrandts, a Manet, a Flinck, five sheets of Degas, a bronze beaker three thousand years old, and an eagle off a flag — and the stranger story of what was left."
+  },
+  {
+   "id": "the-hunt",
+   "name": "THE HUNT",
+   "note": "Thirty-five years of investigation: the thin evidence, the climbing reward, the letters and the flashlight viewing, the crew the FBI centred on, and its two public statements — 2013 and 2015."
+  },
+  {
+   "id": "theories",
+   "name": "THEORIES",
+   "note": "The candidacies, each labeled and each carrying its evidence and its weaknesses: the crew theory, the Donati claims, Ireland, the commissioned collector, the buried cache — and the checklist any account must pass."
+  },
+  {
+   "id": "the-empty-frames",
+   "name": "THE EMPTY FRAMES",
+   "note": "What hangs in Boston now: the frames the will will not let anyone move, kept as placeholders for a return the museum still expects — and the question of what a return, after decades, would find."
+  },
+  {
+   "id": "the-open-questions",
+   "name": "THE OPEN QUESTIONS",
+   "note": "The honest residue: where the works are, whether they survive, who the two men were — and what single fact would settle a case that has outlived nearly everyone it names."
+  }
+ ],
+ "memories": [
+  {
+   "id": "m-isabella",
+   "ring": "the-museum",
+   "title": "Isabella Stewart Gardner — the founder",
+   "date": "1924-07-17",
+   "text": "Isabella Stewart Gardner (1840–1924) was one of the great collectors of her age and one of Boston's most wilful citizens: over some thirty years she bought Old Masters, antiquities, rare books, textiles and furniture across Europe — more than 2,500 objects — advised by the sharpest eyes of the day, and built a palace to hold them exactly as she wished them seen. She was not acquiring inventory; she was composing. Every room of her museum is a single person's arrangement, argued object by object, and she lived above it, adjusting the composition until her death on 17 July 1924. The heist of 1990 is a crime against a collection; it is also a crime against one woman's finished work, which is why this brain begins with her — the case's first person, and the only one whose intentions in it are fully documented."
+  },
+  {
+   "id": "m-palace",
+   "ring": "the-museum",
+   "title": "Fenway Court — a Venetian palace in the Fenway",
+   "date": "1903-01-01",
+   "text": "The museum she built — Fenway Court, in Boston's Fenway — is a Venetian Gothic palazzo turned inward on a courtyard garden: four storeys of galleries in which paintings hang among sculptures, furniture, tapestries and books, floor to ceiling, in the dense, intimate hang of a private house rather than the spaced procession of a public museum. It opened to the public in 1903, with Gardner in residence on the fourth floor. The Dutch Room, on the second floor, held her Dutch masters — the Rembrandts and the Vermeer — in the company she chose for them. To understand what was stolen, stand in that room as she left it: not a warehouse of valuables but a made thing, in which each painting's neighbours were part of its meaning. The thieves did not rob a vault. They cut holes in a composition."
+  },
+  {
+   "id": "m-will",
+   "ring": "the-museum",
+   "title": "The will — nothing moved, nothing added, nothing sold",
+   "date": "1924-07-23",
+   "text": "Gardner's will, probated in July 1924, is the case's second document — after the motion-detector record, the one that has governed the longest. It leaves the museum in trust 'for the education and enjoyment of the public forever'; it forbids exhibiting any work she did not own or contract for at her death; and it directs that if the trustees ever 'change the general disposition or arrangement of any articles' in the galleries, then everything — land, museum, pictures, furniture, books, and the endowment itself — passes to the President and Fellows of Harvard College, in trust to sell it all and dissolve the museum. She would rather see her creation destroyed than altered. Every fact in THE EMPTY FRAMES descends from this clause: the stolen paintings cannot be replaced, their places cannot be filled, and their frames cannot come down. The will made the museum permanent; in 1990 it also made the loss permanent — a wound the institution is forbidden to close."
+  },
+  {
+   "id": "m-collection",
+   "ring": "the-museum",
+   "title": "The collection — what hung in the Dutch Room",
+   "date": "1903-01-01",
+   "text": "The collection's centre of gravity, for this case, is the Dutch Room: Rembrandt's Storm on the Sea of Galilee and A Lady and Gentleman in Black, his small self-portrait etching, Vermeer's Concert, Flinck's Landscape with an Obelisk — a room of seventeenth-century Dutch painting of a density few museums on earth could match, assembled by one buyer in the great age of American collecting, when the Old Masters of Europe were crossing the Atlantic into Boston, New York and Washington. Around it, the palace held Raphael, Botticelli, Michelangelo and Titian — the Titian Rape of Europa upstairs being among the most valuable paintings in the city. The thirteen works the thieves took were drawn from this whole: the room's heart, one Manet from downstairs, and a scatter of small things. The brain's THIRTEEN ring gives each its point; this point holds the whole they were torn from — a single collection, a single arrangement, a single owner's eye."
+  },
+  {
+   "id": "m-dutchroom",
+   "ring": "the-museum",
+   "title": "The Dutch Room — the heart of the loss",
+   "date": "1990-03-18",
+   "text": "The Dutch Room is where the night of 18 March 1990 did its worst: of the thirteen works taken, eight were in this one second-floor gallery — both great Rembrandt canvases, the etching, the Vermeer, the Flinck, and the bronze gu. It is a wood-panelled room of portraits and landscapes in Gardner's dense hang, and since 1990 it has also been the most visited absence in American art: the room where the frames of the Storm and the Concert hang empty on the wall among their surviving neighbours. Investigators' accounts return to this room for the night's physical evidence — the smashed proximity sensor, the shattered glass, the canvases cut from their stretchers on the marble floor — and visitors return to it for the opposite reason: it is where the museum's loss is not described but shown. The room is a point in this ring because the museum, the night, and the thirteen all meet in it."
+  },
+  {
+   "id": "m-uninsured",
+   "ring": "the-museum",
+   "title": "Uninsured — a loss that could not be paid",
+   "date": "1990-03-18",
+   "text": "A fact that shapes everything after: in 1990 the Gardner Museum carried no insurance policy on its collection. The museum was financially strained — short of funds for climate control, for building maintenance, even (the board decided) for interior cameras — and the collection whose replacement value would later be estimated in the hundreds of millions was, in the practical sense, uninsured against the night it was taken. There would be no payout, no settlement, no financial closing of the account. The loss could only be answered the way it was answered within three days: with a reward — a million dollars scraped together with help from the auction houses — offered for the one outcome money could still buy, the works themselves back on the wall. The economics of the whole hunt descend from this point: a museum too poor to insure its treasures became the offerer of the largest private reward in history, because recovery was the only currency it had left."
+  },
+  {
+   "id": "m-security",
+   "ring": "the-museum",
+   "title": "Security in 1990 — sixty sensors and one button",
+   "date": "1988-01-01",
+   "text": "The museum the thieves entered was protected, on paper, by a real system: some sixty infrared motion detectors, four closed-circuit cameras around the building's perimeter, and a staff of guards. Its holes were structural. There were no cameras inside — the board had judged the cost prohibitive. The motion detectors recorded movement but watched nothing. And the only way for the night guards to summon the police was a panic button at the security desk — a single point of failure that the thieves' warrant ruse was, whether by knowledge or by luck, perfectly shaped to defeat: draw the guard away from the desk, and the building is deaf. A 1988 independent review had recommended improvements; the Museum of Fine Arts' security director had urged upgrades; money and the will's restrictions on renovation stalled them, and a request to raise the guards' near-minimum wages was denied. The security story is not that nobody cared — it is that everyone knew, and the knowing was not funded."
+  },
+  {
+   "id": "m-warning1982",
+   "ring": "the-museum",
+   "title": "The warning of 1982 — the museum was told",
+   "date": "1982-01-01",
+   "text": "The 1990 thieves were not the first to plan this robbery. In 1982 the FBI, running undercover agents against a Boston criminal circle for an unrelated art theft, learned that the circle was planning to rob the Gardner — a plan its author (a Boston criminal whose name this brain does not carry, under its care rule) had drafted around smoke bombs and a rush on the galleries. The Bureau warned the museum, and the warning bought the security upgrades of §m-security's point: the motion detectors and perimeter cameras of 1990 exist because of 1982. The caser himself was in prison on the night of the heist, eight years later — and later said he had shared his plan with others, and believed an associate had ordered the robbery or passed the plan along. That claim, attributed to him, is the thread the hunt would pull for decades: the idea that the 1990 theft was the 1982 plan, inherited. It is carried here, at the front of the case, where chronology puts it — the museum had been told, in writing's equivalent, exactly what was coming, and prepared as well as its poverty allowed."
+  },
+  {
+   "id": "m-publictrust",
+   "ring": "the-museum",
+   "title": "For the education and enjoyment of the public forever",
+   "date": "1924-07-23",
+   "text": "The will's phrase for the museum's purpose — 'for the education and enjoyment of the public forever' — is why this theft is a public loss and not a private misfortune. The thirteen works belonged, in the only sense that matters to the record, to whoever walked in off the Fenway: the Vermeer that a schoolchild could stand in front of, the Rembrandt seascape that hung in a wood-panelled room anyone could enter. Their theft did not impoverish an owner; it emptied a trust. That is also why the case refuses to die in the public mind the way most robberies do: the victims are still arriving, one visitor at a time, to stand in front of the empty frames. This brain — a public document, made to be read by anyone — is written in that trust's interest: the record organised, the open questions kept open, and the works described at their full value, which was never only money."
+  },
+  {
+   "id": "n-revellers",
+   "ring": "the-night",
+   "title": "St Patrick's night — the men in the hatchback",
+   "date": "1990-03-18",
+   "text": "The night begins with witnesses who thought they saw nothing: St Patrick's Day revellers leaving a party near the museum, at about 12:30 a.m. on 18 March 1990, noticed two men in police uniforms sitting in a hatchback on Palace Road, a hundred feet from the museum's side entrance — and, reasonably, took them for policemen and thought no more of it. Boston on St Patrick's night is full of uniforms, celebration, and noise: the perfect cover, and the record cannot say whether the thieves chose the date for it or merely profited by it. The guards' and witnesses' descriptions, published afterward, give the case its only portraits of the two men: one about five foot nine or ten, in his late thirties, of medium build; the other about six foot or six foot one, in his early thirties, more heavily built. Sketches were drawn from those descriptions. They remain, as likenesses of the thieves, all the public record has ever had."
+  },
+  {
+   "id": "n-alarms",
+   "ring": "the-night",
+   "title": "The fire alarms — a malfunction, or a rehearsal",
+   "date": "1990-03-18",
+   "text": "During the first guard's patrol, before the thieves arrived, the fire alarms sounded in several rooms of the museum. He walked the galleries, found no fire and no smoke, concluded the system had malfunctioned, and silenced the panel. On the same patrol he briefly opened the museum's side door — the door the thieves would use — and shut it again, without telling the other guard; he later said he did this routinely, to check the door was locked. These are documented facts, and they have carried argument ever since: an investigator of the Bulger thread (§th-ireland) read the tripped alarms as a known paramilitary 'calling card'; others have read the opened door as a signal, and the guard's colleagues disputed his 'routine' account. This brain records the facts and the readings side by side, and adopts none: alarms malfunction, doors get checked, and the same facts, in a museum about to be robbed, glow. The glow is not evidence, and the point says so."
+  },
+  {
+   "id": "n-buzzer",
+   "ring": "the-night",
+   "title": "1:24 a.m. — the buzzer and the disturbance",
+   "date": "1990-03-18",
+   "text": "At 1:20 a.m. the two men drove to the side entrance, and at the buzzer they told the guard at the desk, over the intercom, that they were police responding to a disturbance and had to come in. The guard could see them on the closed-circuit monitor in what appeared to be police uniforms. He knew of no disturbance — but it was St Patrick's night, and a reveller might have climbed the fence and been reported; the story was, in the museum's own published words, plausible enough that he broke protocol and let them in, at 1:24 a.m., through the employee entrance. The museum's account does not hide the breach: 'the guard on duty broke protocol and allowed them through.' Everything in the next eighty-one minutes flows through that opened door — and the record's fairness requires the whole sentence: a young guard, paid near minimum wage, alone at a desk at 1:24 on the loudest night of Boston's year, facing two apparent policemen with a story built to be believed."
+  },
+  {
+   "id": "n-warrant",
+   "ring": "the-night",
+   "title": "The warrant — stepping away from the button",
+   "date": "1990-03-18",
+   "text": "Inside, the thieves executed the night's cleverest move. At the security desk, the shorter of the two told the guard that he looked familiar — that there might be a warrant out for the guard's own arrest — and that he should step out from behind the desk and show identification. The guard complied. The desk he stepped away from held the museum's only panic button: the single device that could have summoned the police, now behind the thieves. (Around this time the guard noticed that the taller man's moustache appeared to be fake — the record's small, chilling detail: he saw it, and was already out from behind the desk.) The second guard, called back to the desk by radio, walked in and was turned to the wall and handcuffed beside the first. Whether the ruse was built on inside knowledge of the desk and its button, or on a burglar's general craft — every security desk is worth separating a guard from — is one of the case's standing questions, and it is carried as a question in THE THEORIES, not answered here."
+  },
+  {
+   "id": "n-basement",
+   "ring": "the-night",
+   "title": "The basement — tape, handcuffs, and a promise",
+   "date": "1990-03-18",
+   "text": "The thieves wrapped duct tape around the guards' heads and eyes, led them down to the basement, and handcuffed them to a steam pipe and a workbench. They examined the guards' wallets — they now knew names and addresses — and told the men they knew where they lived; if the guards did not inform the authorities, the thieves said, they would receive a reward in about a year. It is a strange, double-edged passage in the record: the threats are a professional's insurance, and the promised reward is the same currency the museum itself would soon be offering — everyone in this case, on both sides of the tape, understood that information and silence would be bought. The guards were subdued in under fifteen minutes, by about 1:35 a.m. They would stay in the basement for the rest of the night. Before leaving, hours later, the thieves checked on them and asked if they were comfortable — a detail the guards reported, and which this brain keeps, because the record keeps it: the men who cut the Rembrandts asked after the comfort of the men they had taped to a pipe."
+  },
+  {
+   "id": "n-wait",
+   "ring": "the-night",
+   "title": "Thirteen minutes of nothing",
+   "date": "1990-03-18",
+   "text": "The motion detectors give the night its most quietly eloquent interval. The guards were secured by about 1:35 a.m. — but the first steps the system recorded in the Dutch Room, the first gallery the thieves entered, are timed at 1:48 a.m. Thirteen minutes in which the record shows nothing at all. Investigators have read the pause as discipline: men waiting in the dark to be sure the silenced fire panel and the unpressed panic button had not brought police cars to the Fenway — a crew that could afford thirteen minutes of stillness inside a building it did not control. It can also be read as the ordinary friction of a crime beginning. Either way, the interval is the hard drive's gift (§n-departure): a stretch of timed, certified emptiness in the middle of the century's most famous art theft, against which every theory of the thieves' professionalism is measured. Amateurs, the investigators' reading runs, do not wait thirteen minutes. The men who waited then spent the next hour cutting canvases out of their frames with a blade — and both facts are true, and the case is the tension between them."
+  },
+  {
+   "id": "n-cutting",
+   "ring": "the-night",
+   "title": "The Dutch Room — glass on marble",
+   "date": "1990-03-18",
+   "text": "In the Dutch Room the theft turned violent against the objects themselves. As the thieves approached the paintings, a proximity sensor — meant to warn visitors who stood too close — sounded; they smashed it. They took Rembrandt's Storm on the Sea of Galilee and A Lady and Gentleman in Black down from the wall, threw them onto the marble floor so the glass shattered, and cut the canvases out of their stretchers with a blade. They took the large Rembrandt self-portrait — an oil on a wood panel — down from the wall too, and then left it leaning against a cabinet: too big, investigators believe, and too rigid to roll or carry. In its place, from beneath it, they took the self-portrait etching, no bigger than a postage stamp. The Concert and the Landscape with an Obelisk they removed from their frames on the room's other side, and the bronze gu from its table. The physical testimony of this room — cut canvas edges, broken glass, a masterpiece abandoned for its size — is the strongest evidence in the case about who the thieves were not: no one handling art for a knowledgeable buyer works this way. THE THEORIES carries that argument; this point keeps the glass on the floor."
+  },
+  {
+   "id": "n-shortgallery",
+   "ring": "the-night",
+   "title": "The Short Gallery — screws, an eagle, five sketches",
+   "date": "1990-03-18",
+   "text": "At 1:51 a.m., while one thief was still working in the Dutch Room, the other crossed to the Short Gallery — a narrow room at the second floor's far end — and both men were soon there. The gallery held a framed silk flag of Napoleon's Imperial Guard, and the thieves began to unscrew its frame from the wall: several screws came out, and then the effort was abandoned, for reasons the record can only guess — time, difficulty, a change of mind. They took instead what stood exposed above the flagpole: the bronze imperial eagle finial, ten inches tall, which may have looked to them like gold. And they took the room's five Degas works on paper — drawings and studies, each smaller than a square foot, together worth less than a hundred thousand dollars: the theft's most fragile haul, sheets of paper that a careless hour could ruin. The Short Gallery is the night in miniature: a grand object attempted and abandoned, a small shining thing taken in its place, and paper — always paper — carried out into the dark."
+  },
+  {
+   "id": "n-blueroom",
+   "ring": "the-night",
+   "title": "The Blue Room — the footsteps that are not there",
+   "date": "1990-03-18",
+   "text": "The last work taken was Manet's Chez Tortoni, from the Blue Room on the first floor — and here the night's most reliable witness, the motion-detector system, says something impossible. It recorded no motion in the Blue Room at any time while the thieves were in the building. The only footsteps it ever recorded in that room that night were the patrolling guard's, on his two passes earlier in the evening. Yet the painting was taken — and its empty frame was found, afterward, left on the security director's desk, where the thieves had carried it while they gathered the tapes. A security consultant who examined the detector equipment some weeks later found it operating correctly. So the record stands, unexplained in public for thirty-five years: a painting left a room that the building's own nervous system insists nobody entered. Every element of the case's mystery is in this one datum — the possibility of knowledge the thieves should not have had, of a route or a method the record cannot see — and this brain carries it exactly at its strength: a fact, verified against the equipment, with no agreed explanation, asked to bear no more than it can."
+  },
+  {
+   "id": "n-departure",
+   "ring": "the-night",
+   "title": "Two trips to the car",
+   "date": "1990-03-18",
+   "text": "The thieves finished as methodically as they had begun. They checked on the guards in the basement and asked if they were comfortable. In the security director's office they took the videocassettes that held the closed-circuit footage of their own entrance, and the data printouts from the motion-detector system — an attempt, plainly, to take the night's memory with them. What they did not take, because they did not know of it or could not reach it, was the hard drive on which the movement data was also captured. The timeline of the theft — the thirteen-minute wait, the Dutch Room's steps at 1:48, the Short Gallery at 1:51, the doors — survives because that drive sat untouched while its paper twin was carried out. They left the Chez Tortoni frame on the director's desk. The side door opened at 2:40 a.m., and again at 2:45 — two trips to the car with the artworks. Eighty-one minutes after they had rung the buzzer, the museum was empty of everyone but two men taped to a steam pipe, and thirteen works were gone into St Patrick's night."
+  },
+  {
+   "id": "n-morning",
+   "ring": "the-night",
+   "title": "The morning — an empty desk",
+   "date": "1990-03-18",
+   "text": "The theft was discovered the way such things are: by an absence at a routine hour. The incoming guard shift, arriving later that morning, could raise no one inside to let them in. They called the museum's security director, who came with his keys, entered, and found the security desk empty — the chair where a guard should have been sitting, the desk from which the night's whole defence was supposed to run. He called the police. Officers searching the building found the two night guards in the basement, still handcuffed and taped where the thieves had left them, hours before. The FBI took control of the case almost at once, on the stated ground that the art was likely to cross state lines. By the end of that first day the shape of the whole case was already set: the most valuable museum theft in history, a crime scene nearly empty of attributable physical evidence, and an investigation that would have to be built out of people — their claims, their bargains, their memories — because the building itself had told almost everything it knew by 2:45 a.m."
+  },
+  {
+   "id": "t-concert",
+   "ring": "the-thirteen",
+   "title": "The Concert — Johannes Vermeer, c. 1664",
+   "date": "1664-01-01",
+   "text": "The most valuable single object stolen that night, and by wide agreement the most valuable unrecovered painting in the world: Johannes Vermeer's The Concert, painted about 1664 — a quiet interior of three figures making music, by a painter of whom only about thirty-four paintings are known to exist. Its estimated value, $250 million in 2015, is roughly half the estimated value of the entire theft. The thieves removed it from its frame in the Dutch Room. A Vermeer is the least sellable object in art: catalogued, reproduced, and famous beyond any private market's power to hide; whoever holds it holds a thing that can never be shown, sold openly, or bequeathed without explanation. That paradox is the point's centre: the Concert is at once the most valuable painting ever stolen and, to its holder, nearly worthless — an asset that can only be kept, hidden, and waited on. It hangs in this brain where it hung in the Dutch Room: first among the thirteen, the measure of all the rest."
+  },
+  {
+   "id": "t-storm",
+   "ring": "the-thirteen",
+   "title": "The Storm on the Sea of Galilee — Rembrandt, 1633",
+   "date": "1633-01-01",
+   "text": "Rembrandt van Rijn's The Storm on the Sea of Galilee, painted in 1633 when he was twenty-seven, is his only seascape: Christ and his disciples in a boat on a mountainous sea, the disciples panicking in fourteen different keys of terror — one of them, in a beret, turning to meet the viewer's eye, widely read as the painter himself. It was the Dutch Room's largest drama, and the thieves treated it the worst: taken down, thrown onto the marble so the glass shattered, and cut from its stretcher with a blade. Its estimated value stands about $140 million. The Storm is the painting a Boston Herald reporter believed he was shown by flashlight in a Brooklyn warehouse in 1997 (§h-warehouse) — cracked, cut-edged, signed on the rudder — in the case's most famous near-sighting, contested ever since. Its empty frame is the Dutch Room's emblem and the museum's: a rectangle of absence on a green wall, waiting for a canvas that was rolled up in the dark in 1990 and has never been seen since."
+  },
+  {
+   "id": "t-lady",
+   "ring": "the-thirteen",
+   "title": "A Lady and Gentleman in Black — Rembrandt, 1633",
+   "date": "1633-01-01",
+   "text": "The second great canvas cut from its stretcher that night: Rembrandt's A Lady and Gentleman in Black, also of 1633 — a double portrait of a prosperous couple in the black silk and white lace of Amsterdam's regent class, painted with the sober splendour of Rembrandt's first Amsterdam years. It shared the Storm's treatment exactly: down from the wall, glass smashed on the marble, canvas sliced free. The two cut Rembrandts are the conservation heart of the case — oil on canvas, cut at the edges, almost certainly rolled for transport, and stored since under conditions nobody knows. When investigators and conservators speak of damage, it is these two they mean first: a rolled canvas cracks along its roll lines, and thirty-five years of unknown storage is a sentence passed on paint. The Lady and Gentleman is the quieter of the pair in fame and its equal in loss — a portrait of two people who sat for Rembrandt in 1633 and whose faces now exist, so far as the public record knows, only in photographs."
+  },
+  {
+   "id": "t-etching",
+   "ring": "the-thirteen",
+   "title": "The self-portrait etching — stolen twice",
+   "date": "1634-01-01",
+   "text": "The smallest of the thirteen: Rembrandt's self-portrait etching of about 1634, no bigger than a postage stamp, which hung on the side of a chest beneath the large self-portrait oil. The thieves took it after abandoning its big brother against a cabinet — the night's most eloquent exchange, size for portability made in a glance. The etching has a distinction no other stolen work shares: it had been stolen before. In 1970 it was taken from the museum and recovered — the only one of the thirteen with a prior escape and return in its biography, and so the brain's standing proof that return is a thing that happens, even to this collection, even to this object. An etching is a print: other impressions of the same image exist in the world's collections, which makes this one, paradoxically, both the least unique of the thirteen and the most identifiable — the museum's own impression, with its own history, known sheet by sheet. It is also, by value, nearly the least of the haul. The thieves took it because it was there and it was small — a footnote of the night that became, by its 1970 precedent, one of the case's few working hopes."
+  },
+  {
+   "id": "t-leftbehind",
+   "ring": "the-thirteen",
+   "title": "The portrait they left behind",
+   "date": "1990-03-18",
+   "text": "Not one of the thirteen — the opposite: the work the thieves took down and did not take. Rembrandt's large self-portrait, an oil painted on a wood panel, hung in the Dutch Room above the etching. The thieves removed it from the wall, and then left it leaning against a cabinet, where investigators found it. The reading the record gives is practical: painted on wood, large and rigid, it could not be rolled like a canvas or carried like a frame — the panel that made it durable made it untransportable. But the abandoned portrait does more work in the case than any single taken object. It shows the thieves deciding, in the room, in real time, by the logic of the carry — not executing a connoisseur's list, on which a great Rembrandt self-portrait would rank above a bronze beaker and five drawings combined. Beside the passed-over Raphael, Botticelli, Michelangelo and Titian of §t-selection, the leaning portrait is the selection argument's physical proof: whatever list they worked from, it was not a list of the museum's most valuable things. It still hangs in the Dutch Room, the survivor that watched the others go."
+  },
+  {
+   "id": "t-flinck",
+   "ring": "the-thirteen",
+   "title": "Landscape with an Obelisk — Govaert Flinck, 1638",
+   "date": "1638-01-01",
+   "text": "The theft's case of mistaken identity: Landscape with an Obelisk, painted in 1638 by Govaert Flinck — Rembrandt's most gifted pupil — and for most of its life attributed to Rembrandt himself. The reattribution to Flinck came only a few years before the theft, quietly, in the scholarship. Investigators believe the thieves took it believing it was a Rembrandt: it hung among Rembrandts, it looked like a Rembrandt, and on a shopping list drawn from the museum's older fame it would have read as one. The point matters beyond its irony. A crew stealing to order for a knowledgeable collector would have known — or its employer would have known — what the Flinck was and was not. A crew stealing famous names off the wall would take exactly this: the master's name, in the pupil's hand. The Flinck is thus a small, dated piece of evidence about the thieves' knowledge, carried into THE THEORIES' argument over the commissioned-collector theory — and it is, in itself, a fine painting by a painter the theft made famous for the wrong reason."
+  },
+  {
+   "id": "t-manet",
+   "ring": "the-thirteen",
+   "title": "Chez Tortoni — Édouard Manet, c. 1875",
+   "date": "1875-01-01",
+   "text": "Édouard Manet's Chez Tortoni, painted about 1875: a gentleman in a top hat, seated alone at a marble café table in Paris with a half-finished drink, looking out at the viewer with the level, unsettling calm that is Manet's signature. It was the only work taken from the first floor — from the Blue Room, the room the motion detectors insist nobody entered (§n-blueroom) — and its frame, carried upstairs by the thieves, was left behind on the security director's desk like a signature. Chez Tortoni recurs through the hunt like a motif: the retired lead agent's account records that George Reissfelder's siblings remembered a painting of a man in a top hat, resembling this one, hanging in their brother's apartment after the heist — gone by the time he was found dead there in 1991. That recollection, attributed to the family and carried in the agent's published theory, is the closest any of the thirteen has come to a sighting in a named place. The man in the top hat looks out of every account of the case, from the Blue Room wall to a dead man's apartment, and says nothing."
+  },
+  {
+   "id": "t-degas",
+   "ring": "the-thirteen",
+   "title": "The five works on paper — Edgar Degas",
+   "date": "1990-03-18",
+   "text": "Five of the thirteen are works on paper by Edgar Degas, taken from the Short Gallery: La Sortie du Pesage (Leaving the Paddock), a watercolour of the weighing-out enclosure at the races; Cortège aux Environs de Florence (Procession on a Road near Florence), a drawing from his Italian years; Three Mounted Jockeys, in black ink; and two charcoal studies both titled Program for an Artistic Soirée. Each is smaller than a square foot — pencils, inks, washes and charcoal on paper — and the five together were worth less than $100,000, the least valuable group in the theft by an order of magnitude. Their taking is part of the selection puzzle (§t-selection): no list drawn by value includes them, and no list drawn by a Degas lover stops at studies. But their fragility gives them a different weight in the case's future: paper is the most perishable medium among the thirteen. If the works were stored badly — damp, heat, a flooded shed — the Degas five are the ones least likely to have survived it. They are the theft's smallest works and, conservators would say, its most mortal."
+  },
+  {
+   "id": "t-ku",
+   "ring": "the-thirteen",
+   "title": "The bronze gu — three thousand years old",
+   "date": "1990-03-18",
+   "text": "The oldest of the thirteen, by some three thousand years: a Chinese bronze gu — a beaker for ritual wine — cast in the Shang dynasty in the twelfth century BC, about ten inches tall, which stood on a table in the Dutch Room among the Rembrandts. It was among the oldest objects in the entire museum. Its market value is a few thousand dollars: in the economy of the theft it is nothing, a rounding error beside the Vermeer's quarter-billion. The thieves pulled it from the table as they left the room. Why take it? The record offers the same guesses as for the finial — it was there, it was portable, it may have looked precious, bronze reading as treasure to a hand in the dark. The gu's point in this brain is the scale it sets: an object that had survived three millennia — dynasties, wars, the whole of recorded Chinese and Western history, and Isabella Gardner's Atlantic — was lifted off a table in passing, as an afterthought of the century's most deliberate art theft, and has not been seen in the thirty-five years since. Antiquity is no protection. That is the gu's testimony."
+  },
+  {
+   "id": "t-finial",
+   "ring": "the-thirteen",
+   "title": "The eagle finial — Napoleon's, briefly theirs",
+   "date": "1810-01-01",
+   "text": "The bronze imperial eagle that crowned a silk flag of Napoleon's Imperial Guard — the finial, about ten inches tall, modelled by Antoine-Denis Chaudet — hung in the Short Gallery atop the flag's pole, above the framed silk the thieves tried and failed to unscrew from the wall. They took the eagle and left the flag: the theft's most purely opportunistic object, quite possibly (investigators suggest) because in the dark it looked like gold. It is worth, in money, very little. The museum nonetheless offers a separate $100,000 reward for information leading to the finial alone — a bounty wildly beyond its value, which tells you what the finial is actually for: it is the most movable, most keepable, most likely-to-surface of the thirteen, the piece a holder might have kept on a shelf (one informant's claim placed it on a mantel in a Connecticut auto shop — a claim, labeled as such, in §th-connecticut's neighbourhood). And it carries the case's strangest thread of intention: the jailed art thief's claim that Bobby Donati, casing the museum years before, had singled out this eagle and said that if he ever took it, it would be his 'calling card' (§th-donati). A valueless bronze bird, loaded with meaning from every direction: the finial is the thirteen's smallest member and their most argued-over."
+  },
+  {
+   "id": "t-selection",
+   "ring": "the-thirteen",
+   "title": "The selection — what they did not take",
+   "date": "1990-03-18",
+   "text": "Read the haul as a document and it contradicts itself — which is why investigators have read it so carefully. The thieves took the museum's two most famous canvases and its most valuable painting; and in the same hour they took a beaker worth a few thousand dollars, an eagle worth less, and five drawings worth, together, under a hundred thousand. They cut the Rembrandts crudely and rolled them, damaging the very value they were stealing. They passed works by Raphael, Botticelli and Michelangelo without a touch, and never climbed to the third floor, where Titian's Rape of Europa — among the most valuable paintings in Boston — hung undisturbed. They left a great Rembrandt self-portrait leaning against a cabinet because it would not roll. The conclusion the investigative record draws, and states, is that these were not experts executing a knowledgeable buyer's commission: the selection is a fame-list, not a connoisseur's list — the museum's most famous names, plus whatever glittered within reach. Every theory in the next ring but one must answer this point. The one that need not — the crew theory, in which working criminals took what they knew was famous — is strengthened by it, and this brain notes the strengthening without adopting the theory."
+  },
+  {
+   "id": "h-firstdays",
+   "ring": "the-hunt",
+   "title": "The first days — a case with almost no evidence",
+   "date": "1990-03-19",
+   "text": "The FBI took control of the investigation immediately, reasoning that the art would likely cross state lines — and discovered the case's defining poverty within days: there was almost no physical evidence that could be attributed to the thieves. Fingerprints and footprints existed at the scene, but no one could say whether they were the thieves' or the museum staff's. Whether the thieves left DNA is unknown; the Bureau has run DNA analyses in later years as the science improved, and in 2017 the Boston Globe reported that some evidence items that might bear DNA had gone missing within the agency's own files — a thin spot in the record that this brain states plainly, as the record does. What the first days did produce was the descriptions and the sketches (§n-revellers), the motion-detector timeline preserved on the untouched hard drive (§n-departure), and the shape of the hunt to come: with the building's evidence exhausted, the case would be made — if it was ever made — out of people: informants, bargains, boasts, and the underworld's long memory. Thirty-five years of THE HUNT ring is that sentence, unfolding."
+  },
+  {
+   "id": "h-reward",
+   "ring": "the-hunt",
+   "title": "The reward — one million to ten",
+   "date": "2017-05-01",
+   "text": "The museum answered the theft in the only currency it had: within three days, with Sotheby's and Christie's helping an uninsured institution scrape it together, it posted a $1 million reward for the works' return. In 1997 the figure rose to $5 million. In May 2017 it was doubled to $10 million — the largest reward ever offered by a private institution — at first with an expiry at that year's end, then extended in January 2018 after the announcement brought an outpouring of tips, and it stands today: $10 million for information leading directly to the recovery of all thirteen works in good condition, a proportional share for any single work, and a separate $100,000 for the eagle finial alone. Federal prosecutors have added the hunt's other great inducement, stated publicly and repeatedly: anyone who willingly returns the works will not be prosecuted. The reward's climb is the case's barometer — each rise an admission that the previous figure had not been enough to make one person, somewhere, decide that a hidden painting was worth more returned than kept. That no rise has yet sufficed is the hunt's plainest fact."
+  },
+  {
+   "id": "h-statute",
+   "ring": "the-hunt",
+   "title": "1995 — the statute runs out",
+   "date": "1995-01-01",
+   "text": "Five years after the theft, in 1995, the federal statute of limitations on the crime itself expired. From that date, no participant in the robbery — not the two men who entered, not any planner, driver, or holder of the first hour — can be prosecuted for the theft. The legal architecture of the hunt changed permanently: the state surrendered punishment in exchange for the possibility of recovery, and prosecutors' standing public assurance (§h-reward) — return the works willingly and you will not be prosecuted — is this expiry's human face. It is worth pausing on the strangeness: the largest art theft in history is, as a crime, closed by time; what remains open is only the property. The men the FBI believes responsible are beyond arrest twice over, by the statute and by death. Everything the investigation has done since 1995 — every appeal, every video release, every anniversary statement — has had one lawful object, and the Bureau states it without variation: not to punish anyone, but to get thirteen works of art back onto the walls of a museum in Boston."
+  },
+  {
+   "id": "h-guardthread",
+   "ring": "the-hunt",
+   "title": "The guard thread — investigated, never charged",
+   "date": "1990-03-18",
+   "text": "The first person the investigation examined was the guard who had opened the door. [The guards are role-only in this brain, by its care rule; this point concerns the investigation, not the man.] The documented reasons were three: he had briefly opened and shut the side door during his patrol, unexplained to his colleague; the Blue Room's motion record was silent while Chez Tortoni was taken from it (§n-blueroom); and the warrant ruse had drawn him, perfectly, away from the only panic button. He said he opened the door routinely to check it was locked; a colleague told journalists that a routine would have shown in the printouts and been stopped. The FBI agent who oversaw the case in its early years reached a conclusion the record keeps: that the guards were too incompetent and foolish to have committed the crime. Neither guard was ever charged with anything, in thirty-five years. The guard who admitted the thieves maintained his innocence for the rest of his life. This brain carries the thread because the record carries it — an investigation is part of the case — and it carries the ending in the same breath: investigated at the start, never charged, innocence maintained to the end. Anything beyond that is not the record; where a retired investigator's later published argument goes further, it is labeled his argument, in THE THEORIES (§th-knowledge), beside the denial."
+  },
+  {
+   "id": "h-mcdevitt",
+   "ring": "the-hunt",
+   "title": "Brian McDevitt — the man who had tried it before",
+   "date": "1990-11-01",
+   "text": "Among the first men the FBI interviewed, in late 1990, was Brian McDevitt (died 2004) — a Boston conman whose biography read like a rehearsal: in 1981 he had attempted to rob the Hyde Collection in Glens Falls, New York, arriving disguised as a FedEx driver, carrying handcuffs and duct tape, meaning to steal a Rembrandt. He was a known enthusiast of flags — the finial's thread again — and he fit the description of the larger of the two thieves in everything except his thinning red hair. The parallels fascinated the Bureau, and the interview is a small model of the hunt's method and its limits: McDevitt denied any involvement, refused a polygraph, and the fingerprints the FBI ran matched none found at the scene. There the thread ends — a man whose past made him a paragraph in this case, cleared by the only physical test the case could offer. He is named here under the care rule (deceased, 2004) and in the record's own framing: interviewed, denied, unmatched by the evidence. The hunt is full of such paragraphs; most of its cast is men who were looked at, hard, and against whom nothing was ever proved."
+  },
+  {
+   "id": "h-letters1994",
+   "ring": "the-hunt",
+   "title": "The letters of 1994 — the negotiator who vanished",
+   "date": "1994-05-01",
+   "text": "In 1994 the hunt received its most tantalising approach. The museum's director (role only, in this brain) received an anonymous letter from a writer claiming to be a third-party negotiator for the people holding the art. The theft, the writer said, had been committed to reduce someone's prison sentence; the opportunity had passed, the motive to keep the works was gone, and a return could be negotiated — for immunity for everyone involved and $2.6 million, the art being held meanwhile in a 'non-common law country' under climate-controlled conditions. To prove bona fides the writer included information known only to the museum and the FBI. If the museum was interested, it was to print a coded message in the Boston Globe. The director, judging it a strong lead, went to the FBI; the coded message ran in the Globe on 1 May 1994. A second letter came days later: the writer had seen what he perceived as a massive federal and state effort to identify him, had grown afraid, and needed time to consider his options. He never wrote again. The letters remain the hunt's great might-have-been — a negotiation, apparently genuine, frightened off by the machinery of the investigation itself. Who wrote them is unknown to this day (§q-letters)."
+  },
+  {
+   "id": "h-warehouse",
+   "ring": "the-hunt",
+   "title": "The warehouse — a painting by flashlight",
+   "date": "1997-08-01",
+   "text": "In August 1997 the hunt produced its most famous scene. [The two living men in it are role-only here.] A Boston antiques dealer, then claiming he could broker the stolen works' return, drove a Boston Herald reporter one night to a storage warehouse in Red Hook, Brooklyn, opened a storage unit full of large tubes, unrolled a canvas by flashlight, and showed him — the reporter wrote — The Storm on the Sea of Galilee: the cracked paint, the cut edges consistent with the museum's reports, Rembrandt's signature on the ship's rudder. The reporter published the account with the dealer's identity protected. The FBI located and raided the warehouse months later and found nothing. Paint chips the dealer supplied were tested: 17th-century, from Rembrandt's era, the authorities said — but not matching the oils of The Storm; a second vial and twenty-five colour photographs followed, and a joint statement from the museum and federal investigators announced the chips were not from the stolen Rembrandts, though they might possibly be from The Concert. The viewing's truth is contested to this day: sceptics note that The Storm's heavy varnish would not roll and unroll as described. The talks ended over the dealer's demands — full immunity, and freedom for the jailed art thief who had first pointed the Bureau to him (§th-donati). A painting seen by one man, by flashlight, once: the hunt has never come closer, or been less sure that it did."
+  },
+  {
+   "id": "h-merlino",
+   "ring": "the-hunt",
+   "title": "Carmello Merlino — the shop in Dorchester",
+   "date": "2005-01-01",
+   "text": "Carmello Merlino (died 2005) ran TRC Auto Electric, an auto-repair shop in Dorchester, and around the shop gathered the crew on which the FBI's investigation came to centre: Boston organised-crime figures, aligned with the New England Mafia of the era, whose names fill the rest of this ring. Two FBI informants reported that Merlino boasted he planned to recover the stolen artwork himself and collect the reward — a posture the record meets repeatedly in this case, the underworld offering to sell the art back to its owners. In 1999 the Bureau arrested him in a sting on the very day the crew planned to rob a Loomis Fargo armored-car vault; he was convicted and went to federal prison. There the Gardner case was put to him directly: by the record's account he was told that returning the paintings would free him. He denied knowledge of them, produced nothing, and died in prison in 2005. [Other men arrested in the 1999 sting include at least one living person whom reporting says the FBI has suspected in the Gardner case; under this brain's care rule he is neither named nor described by accusation.] Merlino's place in the case is exactly the record's: the centre of the crew the Bureau investigated longest, the subject of its informants' reports and its sting — and, in the retired lead agent's published theory of 2025, the man who planned the theft and sent two associates inside with a shopping list. That last is labeled, here and everywhere in this brain, as what it is: one investigator's theory, published after his retirement, never charged, never tried."
+  },
+  {
+   "id": "h-announcement2013",
+   "ring": "the-hunt",
+   "title": "18 March 2013 — 'a high degree of confidence'",
+   "date": "2013-03-18",
+   "text": "On the twenty-third anniversary of the theft, the FBI made the case's central public statement. The Bureau announced that it believed, 'with a high degree of confidence,' that it had identified the thieves: members of a criminal organization with a base in the mid-Atlantic states and New England. With the same confidence, it said the art had been transported in the years after the theft to Connecticut and the Philadelphia region, and that some of it had been offered for sale in Philadelphia around 2002. Beyond that point, the Bureau said plainly, its knowledge was limited — and it was coming to the public, above all to people in Connecticut and Philadelphia, for help in locating the works. In 2015 the Bureau added one further fact: both thieves, it said, were deceased. What the FBI has never done, in 2013 or since, is name them. The announcement is the hunt's hinge: the moment the institution declared the who solved to its own satisfaction and the where wide open — and it is why this brain's centre is not a person but a place it cannot name. Every candidacy in THE THEORIES is measured against this statement: the Bureau's confidence, the Bureau's geography, and the Bureau's silence."
+  },
+  {
+   "id": "h-twomen",
+   "ring": "the-hunt",
+   "title": "The two men of the reports — Reissfelder and DiMuzio",
+   "date": "1991-06-01",
+   "text": "The FBI has never named the thieves. The names the public record offers come from elsewhere, and this point carries them inside their frame. Reporting from 2015 onward, citing sources familiar with the investigation, identified the two men as associates of Carmello Merlino's Dorchester crew; and in March 2025 the retired FBI agent who had led the investigation for over two decades published his own account, stating his theory that Merlino sent George Reissfelder and Leonard DiMuzio into the museum with a shopping list. George Reissfelder, a petty criminal, resembled the slimmer of the two police sketches; his siblings later recalled a painting like Chez Tortoni — a man in a top hat — hanging in his apartment after the heist, gone by the time he was found dead there of a cocaine overdose in 1991, a death the retired agent has called suspicious. Leonard DiMuzio, an associate implicated in home invasions, disappeared in the spring of 1991; his body was found that June in the trunk of a car in East Boston, shot to death, and no one has ever been charged with his killing. The retired agent's stated belief is that both men were killed 'for the paintings or to keep them quiet.' All of this — the identification, the shopping list, the belief about their deaths — is attribution and theory: reported, published, and never tested in any proceeding, against two men dead within months of the theft who can answer none of it. The brain states the frame because the frame is the fact: these are the names the record offers, offered exactly as the record offers them."
+  },
+  {
+   "id": "h-guarente",
+   "ring": "the-hunt",
+   "title": "Robert Guarente — and a widow's account",
+   "date": "2004-01-01",
+   "text": "Robert Guarente (died 2004, of cancer) was a Boston organised-crime figure of the Merlino circle — and Bobby Donati's close friend (§th-donati) — whose place in the case rests on an account given after his death. In 2010 his widow (role only in this brain) told the FBI that her husband had once held some of the stolen paintings; that when he fell ill with cancer in the early 2000s he gave them to Robert Gentile for safekeeping; and, in the fuller version she gave, that she had accompanied her husband to a restaurant in Portland, Maine, where he handed two of the paintings to Gentile in the parking lot. The account reopened the case's geography: Boston to Maine to Connecticut, the works passing hand to hand among ageing men. It is an account — one witness, speaking of a dead husband, six years after his death — and the brain carries it as exactly that, neither inflated nor dismissed: it is the thread the FBI itself chose to pull hardest in the case's third decade, and it leads directly to the next point."
+  },
+  {
+   "id": "h-gentile",
+   "ring": "the-hunt",
+   "title": "Robert Gentile — the list, the tub, the denial",
+   "date": "2021-09-17",
+   "text": "Robert Gentile (1936 – 17 September 2021) of Manchester, Connecticut, was the hunt's last great subject: an organised-crime figure whom the FBI investigated from about 2009, on the Guarente widow's account (§h-guarente), until his death. Federal prosecutors alleged in court that he had claimed access to two of the stolen works and offered to broker their sale; agents who searched his Manchester home in 2012 found, in the basement, a copy of a March 1990 Boston Herald reporting the theft and a handwritten list of the stolen works with what each might fetch on the black market — and, under a false floor in the backyard shed, an empty buried tub, whose contents, if any, were gone. They did not find the art. Gentile's own account of the list was that it had been written by a criminal who was trying to broker the works' return from Guarente and was talking to Gentile as an intermediary. He served a federal prison term on drug and gun charges that his defence argued were brought to pressure him about the paintings. He denied — to reporters, to the Bureau, to his death at eighty-five — that he had ever held the works or knew where they were: 'I had nothing to do with the paintings. It's a big joke.' He was never charged with the theft. The museum's security director said publicly, at Gentile's death, that the museum believed he had had contact with at least two of the works — the institution's stated belief, carried here as such. Between the Bureau's belief and the man's denial, the record holds both, and settles neither."
+  },
+  {
+   "id": "h-video2015",
+   "ring": "the-hunt",
+   "title": "The video — the night before",
+   "date": "2015-08-06",
+   "text": "On 6 August 2015 the FBI and the U.S. Attorney did something the case had never seen: they published surveillance footage. Re-mastered from the museum's own cameras, it shows the night BEFORE the theft — 12:49 a.m. on 17 March 1990, almost exactly twenty-four hours before the thieves were admitted through the same door. A car pulls up to the rear entrance: a car matching the general description of the one reported outside the museum on the theft night. An unidentified man gets out, is let inside — against museum policy, by the guard then on duty — and converses at the security desk. The Bureau's framing, in its own release, was exact: an 'unauthorized visitor,' whose identity it was asking the public's help to establish, in the hope of developing new information toward recovery. The FBI has never publicly identified the man, or accused him of anything. Later reporting added a claim: several former guards told a reporter they recognised the visitor as a senior museum security official of the time. The Bureau has never confirmed any identification. Both statements stand in this point, at their strengths: the Bureau's open request, and the reported recognition — the case's last new fact, still unresolved a decade on (§q-videoman)."
+  },
+  {
+   "id": "th-crew",
+   "ring": "theories",
+   "title": "The crew theory — the lead investigator's account",
+   "date": "2025-03-01",
+   "text": "THEORY, labeled. The fullest account of the theft ever published is the 2025 book Thirteen Perfect Fugitives by the retired FBI agent who led the investigation for more than twenty years (role only in this brain). His theory, in his own framing: Carmello Merlino planned the theft and sent two associates — George Reissfelder and Leonard DiMuzio — into the museum with a shopping list of works to take; the crew held the art as a get-out-of-jail asset, a bargaining chip against future prosecutions; and the two men inside were dead within months, killed, he believes, for the paintings or to keep them quiet. The theory draws on the case's documentary threads: the informants' reports on Merlino, the sketches' resemblance, the family's recollection of a top-hatted man on Reissfelder's wall, the crew's later fate, and the FBI's own 2013 announcement of confidence and geography. Its strengths are its fit with the Bureau's public statements and its author's unrivalled knowledge of the file. Its limit is its status: it has never been charged, tried, or endorsed by the FBI as an institution — the Bureau has never named the thieves — and the men it accuses have been dead for more than thirty years. This brain carries it as the leading published theory, in exactly those words."
+  },
+  {
+   "id": "th-donati",
+   "ring": "theories",
+   "title": "The Donati candidacy — the rival account",
+   "date": "1991-09-24",
+   "text": "THEORY and candidacy, labeled — the crew theory's standing rival. Robert 'Bobby' Donati (born 1940) was a Boston organised-crime figure in the circle of an imprisoned Mafia captain — he drove, he burgled, and he had a burglar's eye for art. In September 1991, six months after the theft, his body was found bound, beaten and stabbed in the trunk of his Cadillac in Revere; his killing is unsolved. The candidacy rests on claims, each attributed: a jailed art thief (role only) has long said he believes Donati planned and carried out the heist to free his imprisoned chief, and that Donati — who had cased the museum years before with an accomplice — singled out the eagle finial as a 'calling card' he would leave (§t-finial); a 2015 book by a Boston Globe reporter (role only) argued the case for Donati as the planner; and in 2014 an unnamed associate telephoned that reporter to say Donati had buried the art before his death, near where the reporter's own book tour stopped. Against the candidacy, one institutional fact, stated in Donati's own reference biography: the FBI has not publicly identified him as a suspect. The two candidacies — Merlino's crew and Donati — cannot both be wholly right, and this brain adopts neither; it lays them side by side, with their evidence and their labels, which is all the record licenses."
+  },
+  {
+   "id": "th-houghton",
+   "ring": "theories",
+   "title": "David Houghton — named inside the claims",
+   "date": "1992-01-01",
+   "text": "David Houghton (died of illness within two years of the theft) is named in this brain only inside the claims that name him, under the care rule. In the jailed art thief's account (§th-donati), Houghton — an ex-Marine — was Donati's accomplice in casing the museum in 1981–82, and the two men, on that account, were the two who entered the museum in March 1990. Retellings of the claim describe Houghton dying of a heart attack in 1992 — the record this brain relies on says only that he died of an illness within two years. The candidacy's supporting detail is of the case's characteristic kind: particular, unverifiable, and dead with its subject. Houghton's point exists so that the Donati candidacy is complete — a candidacy needs its second man — and so that its basis is visible: one living claimant's long-held account, a deceased subject, and no public identification by the FBI. Nothing more is claimed here, because nothing more is in the record."
+  },
+  {
+   "id": "th-ireland",
+   "ring": "theories",
+   "title": "The Ireland thread — investigated, denied, believed",
+   "date": "1990-03-18",
+   "text": "THEORY and investigative thread, labeled. Boston's Irish organised-crime figure of the era, James 'Whitey' Bulger (died 2018, in federal custody), was investigated in the theft's early years on the theory that the art might have gone to Ireland as a gift or payment to the IRA. The investigating agent's record of that thread, as later reported, is threefold: Bulger denied involvement; no evidence connected him to the theft; and the agent nonetheless noted, as the kind of detail that keeps a thread alive, that the fire alarms sounding at the museum that night (§n-alarms) could read as a calling card — a signature left where signatures are left. A retired Scotland Yard investigator has separately stated his belief that the art did go to Ireland. That is the thread's whole substance: an investigated possibility, a denial, an absence of evidence, and two experienced men's residual belief. It is carried here at exactly that strength — one of the case's durable directions, never evidenced, never quite closed — and Bulger is named under the care rule (deceased, 2018) in the record's framing: investigated, denied, no evidence found."
+  },
+  {
+   "id": "th-order",
+   "ring": "theories",
+   "title": "Stolen to order? — the 'Dr. No' theory and its doubts",
+   "date": "1990-03-18",
+   "text": "THEORY, labeled — and, on the record, doubted by the investigators themselves. The most romantic account of any great art theft is the commissioned collector: a fabulously rich 'Dr. No' who orders masterpieces for a secret vault and keeps them, unseen, for himself. It is the theory the selection evidence argues against (§t-selection). A commissioned buyer would not have wanted a bronze beaker worth thousands, an eagle worth less, and five drawings worth under a hundred thousand together; would not have had his Rembrandts cut crudely from their stretchers and rolled; and would not, presumably, have sent men who took a pupil's landscape for a Rembrandt and left a great self-portrait leaning on a cabinet because it would not bend. The investigators' own conclusion, stated in the record, is that the thieves were not experts and not executing a knowledgeable commission. A softer version survives the evidence — working criminals stealing famous, negotiable assets to trade against prison time or sell into the underworld (§th-crew) — which explains the fame-list, the opportunism, and the bargaining posture the hunt kept meeting. The Dr. No vault, though, belongs to the case's folklore: carried here as a theory the record itself discounts, because the discounting is part of the record."
+  },
+  {
+   "id": "th-connecticut",
+   "ring": "theories",
+   "title": "The Connecticut thread — kept, not sold",
+   "date": "2012-05-01",
+   "text": "THEORY built on an attributed account, labeled. If the Guarente widow's account (§h-guarente) is credited, the works — or some of them — spent the case's second and third decades in Connecticut, in the keeping of Robert Gentile, passed to him by a dying friend in the early 2000s. The thread's corroboration is material but ambiguous: the 2012 search found the price list and the Herald and the empty buried tub (§h-gentile), objects that place the theft's paperwork in Gentile's house without placing the paintings there. The thread's other strand is an informant's claim, reported in the record, that he once saw the eagle finial on a mantel at Carmello Merlino's Dorchester auto shop — a claim, carried as a claim. Against the thread stands Gentile's lifelong denial, and the empty tub itself cuts both ways: a cache emptied, or a cache that never held art. The Connecticut thread is where the FBI's own effort concentrated longest in the case's later years, and it ends, unresolved, at Gentile's death in 2021 — the last man the Bureau believed held the thread, gone, denying it to the end."
+  },
+  {
+   "id": "th-buried",
+   "ring": "theories",
+   "title": "Buried — the paintings underground",
+   "date": "2014-01-01",
+   "text": "THEORY and claim, labeled. In 2014, an unnamed associate of Bobby Donati telephoned a Boston Globe reporter (role only) — in the middle of the reporter's book tour for a book arguing Donati's role (§th-donati) — and told him Donati had buried the stolen art before his death, near the town where the tour had stopped. The claim is anonymous, unverifiable, and perfectly shaped for this case: burial explains everything the record cannot — why nothing surfaced, why no sale completed, why men who knew died silent. And burial has a physical echo in the record: the empty tub found buried under a false floor in Robert Gentile's shed in 2012 (§h-gentile), an underground container with nothing in it. Two burials, two candidacies, one pattern: the works as treasure, cached against a future that never came. Conservators hear the theory differently from romantics: buried is among the worst storages imaginable for canvas and paper — damp, pressure, and time (§e-condition). The claim stands here labeled, as it must: a voice on a telephone in 2014, speaking for a man dead since 1991."
+  },
+  {
+   "id": "th-philadelphia",
+   "ring": "theories",
+   "title": "The Philadelphia trail — where the record ends",
+   "date": "2002-01-01",
+   "text": "Not a theory — the FBI's own stated fact, and the hunt's horizon. In its 2013 announcement (§h-announcement2013) the Bureau said, with the same high confidence as its identification of the thieves, that the art had been taken to Connecticut and the Philadelphia region in the years after the theft, and that some of it had been offered for sale in Philadelphia around 2002. Then the sentence that defines the modern case: beyond that point, the Bureau's knowledge is limited. A sale attempted is not a sale completed; art offered in 2002 and unsold — too famous to move, as everything in this case is too famous to move — goes back into hiding, into other hands, other houses, other states. The Philadelphia trail is thus both the furthest the record reaches and the proof of its limit: the works were alive, in circulation among criminals, a dozen years after the theft — and then the record goes dark, and has stayed dark for more than twenty years. Every open question in the last ring begins, geographically, here."
+  },
+  {
+   "id": "th-knowledge",
+   "ring": "theories",
+   "title": "What did they know? — the insider question",
+   "date": "1990-03-18",
+   "text": "THE QUESTION, carried as a question. The thieves' night shows knowledge and ignorance inextricably mixed. They knew the museum had no interior cameras and would not resist (§m-security); they knew to take the cassettes and the printouts (§n-departure); the warrant ruse placed the desk guard away from the only panic button with an elegance that suggests either planning or luck. They did not know — or did not use — the collection's real geography: no third floor, no Titian, a Flinck for a Rembrandt, a portrait left for its panel. And two anomalies point inward without resolving: the desk guard had opened the side door on patrol (§n-buzzer), and the Blue Room's detectors recorded no one while its Manet was taken (§n-blueroom). The retired lead agent's published account argues the admitting guard was a willing accomplice; the guard denied it all his life and was never charged; the early overseer's conclusion was incompetence, not conspiracy (§h-guardthread). This brain holds the question open at the record's own tension: the night's competence is a fact, its source is not known, and the only man who could have settled it from inside the building maintained, to his death, that there was nothing to settle."
+  },
+  {
+   "id": "th-questions",
+   "ring": "theories",
+   "title": "The questions every account must answer",
+   "date": "1990-03-18",
+   "text": "Before any account of the Gardner theft earns belief, it must pass this checklist — the tests this brain applies to every theory in this ring. One: the selection — why a fame-list with a beaker and an eagle on it, and why not the Titian? Two: the treatment — why cut and roll the two great Rembrandts if the works were the asset? Three: the knowledge — who knew about the panic button, the cassettes, the side door — and how do you explain the Blue Room's silence? Four: the thirteen-minute wait and the two trips through the side door — what was being waited for, and what was carried on the second trip? Five: the aftermath — why did nothing surface for sale in any verifiable way, ever, if the art was taken to be sold? Six: the deaths — two men dead within months in the crew candidacy, Donati in a trunk in the rival one; coincidence, or the case's centre? Seven: the 1994 letters — who wrote them, and why did the negotiation die? Eight: Philadelphia, 2002 — if works were offered there, where did they go when they did not sell? An account that answers all eight has not yet been published. The checklist is the theory ring's lock: every candidacy in this brain is filed with its answers — and its silences — visible."
+  },
+  {
+   "id": "e-frames",
+   "ring": "the-empty-frames",
+   "title": "The frames hang — by the will's command",
+   "date": "1990-03-18",
+   "text": "In the Dutch Room today, on the green walls where they hung in 1990, hang empty frames: the rectangles from which The Storm on the Sea of Galilee and A Lady and Gentleman in Black were cut, and the frames of the works taken whole. They are not a memorial the museum chose; they are an arrangement the founder commanded. Isabella Stewart Gardner's will forbade changing the collection's arrangement (§m-will), and so the frames stay where she and her century left them — the museum will not take them down, will not fill them with substitutes, and will not rearrange around the gaps. The result is the most famous sight in American museum-keeping: a room that shows its wound as its exhibit. Visitors who know nothing of the case stop at the Dutch Room's emptiness and understand it at once, which no label could achieve. The frames are at once the will's obedience, the investigation's standing advertisement — every visitor a potential tip — and the museum's public vow: these spaces are reserved. The works are not replaced because the works are coming back. That is the frames' whole statement, made in wood and gilt and air."
+  },
+  {
+   "id": "e-dutchroomtoday",
+   "ring": "the-empty-frames",
+   "title": "The Dutch Room today",
+   "date": "2026-11-28",
+   "text": "Walk the Dutch Room now and the theft is the room's second collection. The great self-portrait still hangs — the one the thieves leaned against a cabinet and left (§t-leftbehind) — beside the space of the etching they took from under it. The bronze gu's table stands without the gu. The Storm's frame and the Lady and Gentleman's frame hold their emptiness at the room's centre of gravity, and the Vermeer's place is a held breath in a wall of masterpieces. Everything else is as Isabella Gardner arranged it: the same hang, the same density, the same green — because the will (§m-will) makes the room a fixed text in which the theft reads as an erasure that cannot be edited away. Museum staff describe the room's gaps as placeholders, not memorials (§e-placeholder) — a distinction this point preserves because the museum insists on it. A memorial is for what is gone. A placeholder is for what is expected. The Dutch Room, thirty-five years on, is arranged entirely in the grammar of expectation."
+  },
+  {
+   "id": "e-nosubstitute",
+   "ring": "the-empty-frames",
+   "title": "Why nothing can replace them — the Harvard clause",
+   "date": "1924-07-17",
+   "text": "The will's enforcement clause is the frames' legal spine. If the arrangement Isabella Gardner fixed is ever substantially changed, the will directs that the entire collection passes to Harvard College, to be held in trust, sold, and the museum dissolved — the proceeds funding an art professorship. The clause was her answer to the future's taste: no curator, however eminent, would improve on her hang; the price of trying is the museum itself. Its consequence for the theft is total. The museum cannot soften the Dutch Room's wound by rehanging, cannot retire the empty frames to storage, cannot declare the loss and move on — the founder's hand, from 1924, holds the gaps open. Nor would it choose otherwise: the clause and the institution's hope point the same way. But the clause deserves its own point because it converts sentiment into law. The frames do not hang because the museum is stubborn, or theatrical, or unable to let go. They hang because a woman who died in 1924 wrote a sentence that still governs a room in Boston, and the sentence says: as I left it. The theft is the only editor the room has ever had, and the will is still arguing with it."
+  },
+  {
+   "id": "e-placeholder",
+   "ring": "the-empty-frames",
+   "title": "Placeholders, not memorials",
+   "date": "2026-11-28",
+   "text": "The museum's own language for the empty frames, and this brain adopts it as the ring's discipline: they are placeholders, not memorials. The distinction is the institution's theory of the case. A memorial concedes the ending; a placeholder asserts the story is unfinished. Everything in the museum's public conduct matches the word: the reward that doubled rather than lapsed (§h-reward), the anniversary statements that speak of recovery in the future tense, the security director's public belief — stated at Robert Gentile's death — that the works survive and that someone, somewhere, can still bring them home. The placeholder doctrine has a cost, and the museum pays it openly: the Dutch Room can never be whole, the collection can never be 'curated' past its wound, and every generation of staff inherits a room arranged around an absence. But it has a yield as well: the frames keep the case in the world's eye more effectively than any anniversary press release — a million visitors a decade walk past the evidence that the story is open. Placeholders, then: thirteen held spaces, and an institution that has organised thirty-five years around the expectation of filling them."
+  },
+  {
+   "id": "e-flag",
+   "ring": "the-empty-frames",
+   "title": "The flag without its eagle",
+   "date": "1990-03-18",
+   "text": "In the Short Gallery, the silk flag of Napoleon's Imperial Guard still hangs — the framed regimental colour the thieves tried to unscrew from the wall and failed (§n-shortgallery). Above it, where the bronze eagle finial crowned the pole, there is nothing: the eagle is gone, and the flag flies, so to speak, decapitated. It is the emptiest of the empty frames because it is not a frame at all — it is a work with its head removed, the theft's handwriting left on an object that stayed. The museum's separate $100,000 reward for the finial alone (§h-reward) is posted against this absence: of the thirteen, the eagle is the one most likely kept as a trophy, most likely sitting on a shelf or a mantel (an informant claimed exactly that setting for it, in a Dorchester auto shop — a claim, §th-connecticut), and most likely, therefore, to be the first of the thirteen ever seen again. The flag waits in the Short Gallery in the meantime — silk, gilt, and a bare pole-top — the smallest placeholder in the museum and, by the reward's arithmetic, the most hopeful."
+  },
+  {
+   "id": "e-condition",
+   "ring": "the-empty-frames",
+   "title": "The condition question — what thirty-five years do",
+   "date": "2026-11-28",
+   "text": "Every year the works stay hidden, a quieter loss compounds the loud one: nobody knows their condition, and the physics of the materials are not neutral. The two great Rembrandts were cut from their stretchers and rolled; rolled canvas cracks along the roll, and a painting stored rolled for decades may be a painting in name only along a hundred fracture lines. The five Degas works are on paper — the most perishable medium in the haul, prey to damp, mould, and light. The Vermeer was removed from its frame; the Manet, the Flinck, the etching — all have spent thirty-five years in storage conditions that range, in the imagination of conservators, from a climate-controlled vault (the 1994 letter-writer's claim, §h-letters1994) to a damp Connecticut garage. The museum's reward is explicitly conditioned on recovery 'in good condition,' and its conservators stand ready for the opposite. This point is the empty-frames ring's hard centre: recovery delayed is recovery diminished. Even the best ending available to this case arrives, now, with damage in it — which is an argument, the museum would say, for ending it soon."
+  },
+  {
+   "id": "e-public",
+   "ring": "the-empty-frames",
+   "title": "The theft as the museum's most famous room",
+   "date": "2026-11-28",
+   "text": "The paradox of the Gardner's fame: the museum Isabella Stewart Gardner built to be a palace of art is known to most of the world for the art it no longer has. The theft is the institution's most-told story — its anniversaries fill newspapers (the thirty-fifth, in March 2025, brought the retired lead agent's book and a fresh wave of coverage), its empty frames are photographed more than most masterpieces, and its name reaches people who have never heard of Titian's Europa, which still hangs upstairs. The museum manages the paradox with notable discipline: it does not market the theft, but it does not hide it either; the frames speak, the reward stands, and the story recruits its own searchers. For this brain the point is structural. The Gardner case is not a cold case in the usual sense — it is a warm one, kept warm by architecture: a room in Boston that asks every visitor, every day, the question the last ring asks. The public is the investigation's largest instrument, and the empty frames are how it is played."
+  },
+  {
+   "id": "e-ifreturned",
+   "ring": "the-empty-frames",
+   "title": "If they come home",
+   "date": "2026-11-28",
+   "text": "The ending is prepared, in practical detail, like everything else about this museum's waiting. The frames are ready — conserved, hanging, measured to the works they lost. The conservators are ready, for whatever condition thirty-five years have left (§e-condition). The law is ready: the statute has run (§h-statute), and federal prosecutors' standing public assurance is that anyone who willingly returns the works will not be prosecuted (§h-reward). The reward is ready: $10 million, and a proportional share for even one work, and $100,000 for the eagle alone. What return would look like has precedents in the museum's own history — the little etching came back once before, in 1970 (§t-etching) — and in the world's: stolen masterpieces do surface, decades on, in attics, in estates, in the hands of grandchildren who open a wrapped canvas and telephone a museum. The Gardner's thirteen would come home to the only museum on earth that has kept their places for them, under a will that never permitted the places to close. This brain ends the ring there: not with the loss, but with the room, ready."
+  },
+  {
+   "id": "q-where",
+   "ring": "the-open-questions",
+   "title": "Where are the thirteen works now?",
+   "date": "2026-11-28",
+   "text": "The case's central question, and its honest answer is: nobody knows. The record's geography runs Boston (1990) to Connecticut and the Philadelphia region (the FBI's confident statement), to an attempted sale in Philadelphia around 2002 — and stops. The candidate answers are the theory ring's map: kept in Connecticut by the Merlino circle's survivors; buried by Donati before his 1991 death; carried to Ireland; or held somewhere no theory has yet named, by someone no investigation has yet reached. Each answer has its evidence and its label, and none has the works. What can be said is what the FBI and the museum say: the investigation is open and active, the reward stands at $10 million, and the Bureau's public appeals continue to ask the people of Connecticut and Philadelphia, above all, to look at what they know. The thirteen works are somewhere — paintings do not evaporate; a rolled canvas in a tube, a bronze on a shelf, an etching in a drawer. Somewhere is a place. The question is the case."
+  },
+  {
+   "id": "q-who",
+   "ring": "the-open-questions",
+   "title": "Who were the two men — and who sent them?",
+   "date": "2026-11-28",
+   "text": "Formally unanswered, whatever the confidence around it. The FBI says it identified the thieves with a high degree of confidence in 2013 and that both are deceased; it has never named them, and so, officially, the two men in the police uniforms remain the two men in the police uniforms. The record's candidacies stand side by side in this brain: the retired lead agent's published theory names Merlino's associates Reissfelder and DiMuzio, sent in with a shopping list (§th-crew); the rival account names Donati as planner, with Houghton beside him (§th-donati, §th-houghton); and behind both stands the planner question — Merlino, on one account; Donati, on the other; a commissioner, on the theory the investigators doubt (§th-order). The question is genuinely double: who entered, and whose idea the entering was. It is possible the first is as settled as a case can be without a courtroom, and equally possible that the record's two confident answers cancel into honest doubt. This brain leaves the question open because the institution whose question it is has left it open — named by no authority, answered by theories."
+  },
+  {
+   "id": "q-survival",
+   "ring": "the-open-questions",
+   "title": "Have the works survived?",
+   "date": "2026-11-28",
+   "text": "Underneath every other question: are the thirteen still thirteen? The optimistic evidence is real — the works were an asset, and assets are kept; the 1994 letters claimed climate-controlled storage; the 2002 Philadelphia offers imply paintings intact enough to sell a decade on; and the museum's leadership states its belief that the works survive. The pessimistic evidence is physics (§e-condition): two canvases cut and rolled, five works on paper, thirty-five years of unknown rooms. Between belief and physics the record holds no inspection, no photograph, no verified sighting of any work since 1997's contested flashlight (§h-warehouse) — and even that sighting's object was disputed by the paint chips. The survival question has a cruel property: it can only be answered by recovery, and recovery is the thing in question. Until then the honest position is the museum's own, held as a position and not a fact: they survive, because the alternative is unbearable and unproven — and because men do not bury, hide, and bargain over ashes for thirty-five years."
+  },
+  {
+   "id": "q-evidence",
+   "ring": "the-open-questions",
+   "title": "What evidence remains — and what has been lost?",
+   "date": "2026-11-28",
+   "text": "The evidence question has two edges. What remains: the motion-detector timeline on the hard drive the thieves never found (§n-departure); the guards' descriptions and the sketches; the surveillance footage, including the night-before video released in 2015 (§h-video2015); the price list and the Herald from a Connecticut basement; the paint chips from a Brooklyn warehouse, 17th-century and unmatched; and whatever the FBI's file holds that has never been published — the Bureau has run DNA analyses as the science improved, and its full holdings are its own. What has been lost: the 2017 Boston Globe report that some evidence items that might bear DNA had gone missing from the agency's files (§h-firstdays) stands in the record unrepaired; the cassettes the thieves took are gone with them; and time has taken the witnesses — Merlino, Guarente, Gentile, the admitting guard, nearly every principal of the hunt's first cast, is dead. A case can be evidence-poor and still solvable by a single return or a single confidence. But the ledger should be read plainly: what remains is thin, some of what existed is lost, and the margin for solving this by forensics alone narrows every year."
+  },
+  {
+   "id": "q-videoman",
+   "ring": "the-open-questions",
+   "title": "Who is the man in the video?",
+   "date": "2026-11-28",
+   "text": "The FBI's own open question, asked of the public in 2015 and unanswered since. Twenty-four hours before the theft, an unidentified man was let into the museum at 12:49 a.m. by the guard on duty, through the same door the thieves would use, and conversed at the security desk; his car matched the general description of the car reported outside on the theft night (§h-video2015). The Bureau sought his identity 'in the hope of developing new information' toward recovery — its framing, and this brain's: a man sought for identification, accused of nothing. Later reporting said former guards recognised him as a senior museum security official of the era; the FBI has never confirmed any identification, and no public answer has ever been given. The possibilities span the case's whole range: a rehearsal by an accomplice; a supervisor's innocent irregular visit, remembered wrongly; a coincidence of cars and doors. He is the last identifiable living thread the public record holds — if he lives — and the question stands exactly where the Bureau left it: who is he?"
+  },
+  {
+   "id": "q-letters",
+   "ring": "the-open-questions",
+   "title": "Who wrote the letters of 1994?",
+   "date": "2026-11-28",
+   "text": "A smaller question with a large shadow. In 1994 someone wrote to the museum claiming to negotiate for the holders, proved knowledge only the museum and FBI shared, named a price and a condition, watched the coded reply run in the Boston Globe — and then, frightened by the visible machinery of the investigation, vanished (§h-letters1994). Who was he? The candidates the record suggests are all shadows: a genuine intermediary for the crew, frightened off at the threshold of a deal; an intermediary for holders who were never the crew at all, which would rewrite the hunt's map; or a hoaxer of genius, working from leaked knowledge — though the bona fides he offered were, by the museum's own judgment at the time, strong enough to act on. If the letters were genuine, they are the case's great lost chance: a return, negotiated, at $2.6 million and immunity, four years after the theft, when the works were four years gone instead of thirty-five. The writer has had three decades to reconsider. The question is whether the letters' door is closed, or merely shut."
+  },
+  {
+   "id": "q-hunt",
+   "ring": "the-open-questions",
+   "title": "Is the hunt still alive?",
+   "date": "2026-11-28",
+   "text": "Yes — institutionally, verifiably, and unusually for a case of its age. The FBI's investigation is open and active; the museum's reward stands at $10 million (with the finial's separate $100,000); federal prosecutors' no-prosecution assurance to a willing returner stands with it; and the case continues to generate its own weather — the 2015 video release, the 2017 reward doubling, the 2025 anniversary and its book, the tips that still arrive and are still worked. The hunt's centre of gravity has shifted, though, and the record shows it: from suspects, who are dead, to holders, who are unknown — from the criminal question to the custodial one. The modern hunt does not need to find a thief; it needs to find a painting, and to persuade whoever keeps it that the keeping is over. That is a different kind of investigation — patience, publicity, and an open door — and on the evidence of thirty-five years it is the only kind left. The hunt is alive. It is waiting, professionally, for one person to decide."
+  },
+  {
+   "id": "q-settle",
+   "ring": "the-open-questions",
+   "title": "What would settle it?",
+   "date": "2026-11-28",
+   "text": "Less than in most cold cases — because the questions here are custodial, the settlement is physical. One work, verifiably surfaced, settles the survival question and reopens every other: a canvas's fibres and paint can be matched to the museum's records, a finial's casting to its photographs. One credible holder, speaking, settles the geography. One estate opened, one storage unit defaulted on and auctioned, one grandchild telephoning — the ordinary accidents by which hidden art has always come home. What would not settle it: another theory, however argued; another anniversary; another unnamed confidence. The case has those in surplus. It is short of exactly one thing — an object, or a person with an object — and the settlement question is therefore the plainest in this ring: the Gardner case ends not when it is explained but when something is handed over. Everything else — this brain included — is the organised form of waiting for that."
+  },
+  {
+   "id": "q-unknown",
+   "ring": "the-open-questions",
+   "title": "The empty centre",
+   "date": "1990-03-18",
+   "text": "Every brain in this library has a point where the record stops, and this case's stop is unusually clean: thirteen works of art left a building in Boston in the early hours of 18 March 1990, in the hands of two men nobody has ever publicly named, and not one of them has been verifiably seen since. The founder is dead a century; the thieves are dead, on the FBI's word, whoever they were; the planner candidates are dead; the holders, if the works were held, are dead or silent; the last man the Bureau believed knew is dead, denying it. What remains is a room with empty frames, a reward nobody has claimed, a video nobody has answered, and thirteen objects that exist somewhere in the world as surely as they existed in the Dutch Room — rolled, framed, wrapped, shelved, in the dark. This brain was built to hold everything the record knows about them in one turning shape: the museum, the night, the thirteen, the hunt, the theories, the frames, the questions. The shape has an empty centre, because the case does. It will close on the day the frames do."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "m-isabella",
+   "why": "The founder is the case's first cause — her collection, her palace, her will."
+  },
+  {
+   "from": "core",
+   "to": "n-buzzer",
+   "why": "The admission at the side door is the night the case is about."
+  },
+  {
+   "from": "core",
+   "to": "t-concert",
+   "why": "The Concert is the theft's centre of value — half the loss in one canvas."
+  },
+  {
+   "from": "core",
+   "to": "h-announcement2013",
+   "why": "The FBI's 2013 statement is the hunt's hinge — confidence about who, silence about where."
+  },
+  {
+   "from": "core",
+   "to": "th-crew",
+   "why": "The leading published theory hangs from the centre, labeled as a theory."
+  },
+  {
+   "from": "core",
+   "to": "e-frames",
+   "why": "The empty frames are the case's public face — the wound kept open by law."
+  },
+  {
+   "from": "core",
+   "to": "q-where",
+   "why": "The central open question: where the thirteen are."
+  },
+  {
+   "from": "m-isabella",
+   "to": "m-palace",
+   "why": "She built the palace to be the collection's frame — Fenway Court, opened 1903."
+  },
+  {
+   "from": "m-palace",
+   "to": "m-collection",
+   "why": "The palace houses the collection she assembled across a continent's markets."
+  },
+  {
+   "from": "m-collection",
+   "to": "m-will",
+   "why": "The collection's arrangement is the will's subject — fixed at her death in 1924."
+  },
+  {
+   "from": "m-will",
+   "to": "m-collection",
+   "why": "The will binds the collection's future: unchanged, or lost to Harvard."
+  },
+  {
+   "from": "m-collection",
+   "to": "m-dutchroom",
+   "why": "The Dutch Room is the collection's heart — and the theft's main room."
+  },
+  {
+   "from": "m-dutchroom",
+   "to": "m-security",
+   "why": "The room's riches were guarded by the 1990 system this point describes."
+  },
+  {
+   "from": "m-security",
+   "to": "m-warning1982",
+   "why": "The system's thinness was warned of in 1982, after an earlier plot."
+  },
+  {
+   "from": "m-warning1982",
+   "to": "m-security",
+   "why": "The warning produced cameras and detectors — and stopped there."
+  },
+  {
+   "from": "m-palace",
+   "to": "m-publictrust",
+   "why": "The palace stands on public land by the founder's bargain with Boston."
+  },
+  {
+   "from": "m-publictrust",
+   "to": "m-uninsured",
+   "why": "The public trust was carried uninsured — the museum self-insured its risk."
+  },
+  {
+   "from": "m-uninsured",
+   "to": "m-collection",
+   "why": "No policy stood behind the collection; its loss would be absolute."
+  },
+  {
+   "from": "m-isabella",
+   "to": "m-will",
+   "why": "The will is her last act as collector — the arrangement outlives the arranger."
+  },
+  {
+   "from": "n-revellers",
+   "to": "n-alarms",
+   "why": "The revellers outside explain the night's noise — and frame its first oddity."
+  },
+  {
+   "from": "n-alarms",
+   "to": "n-buzzer",
+   "why": "The silenced alarms precede the buzzer by an hour — sequence is the point."
+  },
+  {
+   "from": "n-buzzer",
+   "to": "n-warrant",
+   "why": "The ruse at the door is the warrant story — it moved the desk guard from the button."
+  },
+  {
+   "from": "n-warrant",
+   "to": "n-basement",
+   "why": "Subdued by the ruse, both guards end in the basement, bound."
+  },
+  {
+   "from": "n-basement",
+   "to": "n-wait",
+   "why": "Bound and blind, they hear nothing of the thirteen-minute wait upstairs."
+  },
+  {
+   "from": "n-wait",
+   "to": "n-cutting",
+   "why": "The wait ends; the cutting in the Dutch Room begins at 1:48."
+  },
+  {
+   "from": "n-cutting",
+   "to": "n-shortgallery",
+   "why": "From the Dutch Room the thieves move to the Short Gallery's silk and bronze."
+  },
+  {
+   "from": "n-shortgallery",
+   "to": "n-blueroom",
+   "why": "The Short Gallery's frames were smashed as the Blue Room was entered — somewhere in the dark between records."
+  },
+  {
+   "from": "n-blueroom",
+   "to": "n-departure",
+   "why": "From the silent room to the side door: the departure closes the night's record."
+  },
+  {
+   "from": "n-departure",
+   "to": "n-morning",
+   "why": "The departure's traces — cassettes gone, drive intact — are what the morning found."
+  },
+  {
+   "from": "n-morning",
+   "to": "n-buzzer",
+   "why": "The morning's scene points back to the buzzer: everything began at the door."
+  },
+  {
+   "from": "m-security",
+   "to": "n-buzzer",
+   "why": "The system they defeated: a buzzer, a uniform, and a guard's judgment."
+  },
+  {
+   "from": "m-dutchroom",
+   "to": "n-cutting",
+   "why": "The Dutch Room they entered is the room the cutting emptied."
+  },
+  {
+   "from": "t-concert",
+   "to": "t-storm",
+   "why": "The two fortunes of the Dutch Room — Vermeer's quiet and Rembrandt's storm."
+  },
+  {
+   "from": "t-storm",
+   "to": "t-lady",
+   "why": "The two cut Rembrandts share a treatment, a floor, and a fate."
+  },
+  {
+   "from": "t-lady",
+   "to": "t-etching",
+   "why": "From the great canvases to the stamp-sized etching — the room's Rembrandts, taken in descending scale."
+  },
+  {
+   "from": "t-etching",
+   "to": "t-leftbehind",
+   "why": "The etching was taken from beneath the portrait that was left — the pair divides here."
+  },
+  {
+   "from": "t-leftbehind",
+   "to": "t-selection",
+   "why": "The abandoned portrait is the selection argument's physical proof."
+  },
+  {
+   "from": "t-flinck",
+   "to": "t-selection",
+   "why": "The Flinck taken for a Rembrandt is the selection's second proof."
+  },
+  {
+   "from": "t-manet",
+   "to": "n-blueroom",
+   "why": "Chez Tortoni is the Blue Room's loss — the painting from the room that recorded no one."
+  },
+  {
+   "from": "t-degas",
+   "to": "n-shortgallery",
+   "why": "The Degas five were the Short Gallery's paper harvest."
+  },
+  {
+   "from": "t-ku",
+   "to": "n-cutting",
+   "why": "The gu was lifted from its table in the Dutch Room cutting's last pass."
+  },
+  {
+   "from": "t-finial",
+   "to": "n-shortgallery",
+   "why": "The finial was taken from the flag the Short Gallery visit failed to unscrew."
+  },
+  {
+   "from": "t-finial",
+   "to": "t-ku",
+   "why": "The two opportunistic bronzes — worth little, taken anyway, argued over ever since."
+  },
+  {
+   "from": "t-selection",
+   "to": "t-concert",
+   "why": "The selection's fame-list begins, as the haul did, with the Concert."
+  },
+  {
+   "from": "t-storm",
+   "to": "h-warehouse",
+   "why": "The Storm is the painting the flashlight viewing claimed to show, nine years on."
+  },
+  {
+   "from": "h-firstdays",
+   "to": "h-reward",
+   "why": "The evidence-poor first days produced the reward — money in place of clues."
+  },
+  {
+   "from": "h-reward",
+   "to": "h-statute",
+   "why": "Reward and statute together make the hunt's offer: money, and no prosecution."
+  },
+  {
+   "from": "h-statute",
+   "to": "h-firstdays",
+   "why": "The 1995 expiry reframes the first days' crime as a recovery problem."
+  },
+  {
+   "from": "h-guardthread",
+   "to": "h-firstdays",
+   "why": "The guard thread was the first days' first direction — and its first dead end."
+  },
+  {
+   "from": "h-mcdevitt",
+   "to": "h-firstdays",
+   "why": "McDevitt's interview belongs to the first sweep of men who fit the shape."
+  },
+  {
+   "from": "h-mcdevitt",
+   "to": "t-finial",
+   "why": "The flag enthusiast's thread touches the finial's — flags were his known passion."
+  },
+  {
+   "from": "h-letters1994",
+   "to": "h-reward",
+   "why": "The negotiator's price — $2.6 million and immunity — was aimed at the reward's logic."
+  },
+  {
+   "from": "h-warehouse",
+   "to": "h-letters1994",
+   "why": "The warehouse talks followed the letters as the hunt's second near-return."
+  },
+  {
+   "from": "h-merlino",
+   "to": "h-warehouse",
+   "why": "The dealer's road to the warehouse began with the jailed thief of Merlino's and Donati's world."
+  },
+  {
+   "from": "h-merlino",
+   "to": "h-announcement2013",
+   "why": "The crew the Bureau centred became, in 2013, an unnamed 'criminal organization' in its statement."
+  },
+  {
+   "from": "h-announcement2013",
+   "to": "h-twomen",
+   "why": "The Bureau named no one; the reports named Reissfelder and DiMuzio — the gap is the point."
+  },
+  {
+   "from": "h-twomen",
+   "to": "h-merlino",
+   "why": "The two men of the reports were, on those reports, Merlino's associates."
+  },
+  {
+   "from": "h-guarente",
+   "to": "h-merlino",
+   "why": "Guarente moved in Merlino's circle — the hunt's cast is one small world."
+  },
+  {
+   "from": "h-guarente",
+   "to": "h-gentile",
+   "why": "The widow's account passes the paintings, and the investigation, to Gentile."
+  },
+  {
+   "from": "h-gentile",
+   "to": "h-announcement2013",
+   "why": "The Gentile investigation is the 2013 statement's Connecticut geography, worked."
+  },
+  {
+   "from": "h-video2015",
+   "to": "h-announcement2013",
+   "why": "The video release extended the 2013 appeal — the Bureau asking the public, again, by name of a door."
+  },
+  {
+   "from": "h-video2015",
+   "to": "n-buzzer",
+   "why": "The video's door is the buzzer's door, twenty-four hours earlier."
+  },
+  {
+   "from": "h-reward",
+   "to": "e-ifreturned",
+   "why": "The reward is the return's price tag — the frames wait at the other end of it."
+  },
+  {
+   "from": "th-crew",
+   "to": "h-merlino",
+   "why": "The crew theory's planner is the hunt's Merlino — theory built on the investigation's centre."
+  },
+  {
+   "from": "th-crew",
+   "to": "h-twomen",
+   "why": "The theory names the two men the reports named — its boldest and least provable step."
+  },
+  {
+   "from": "th-crew",
+   "to": "t-selection",
+   "why": "The crew theory passes the selection test: criminals took fame, not connoisseurship."
+  },
+  {
+   "from": "th-donati",
+   "to": "th-crew",
+   "why": "The rival candidacy stands against the crew theory — the record holds both."
+  },
+  {
+   "from": "th-donati",
+   "to": "t-finial",
+   "why": "The Donati claim's signature detail is the finial — the 'calling card' eagle."
+  },
+  {
+   "from": "th-donati",
+   "to": "h-guarente",
+   "why": "Donati's close friend was Guarente — the candidacies share a cast."
+  },
+  {
+   "from": "th-houghton",
+   "to": "th-donati",
+   "why": "Houghton exists in the record inside Donati's candidacy — the caser beside the planner."
+  },
+  {
+   "from": "th-ireland",
+   "to": "n-alarms",
+   "why": "The Ireland thread's one physical detail is the night's fire alarms — a possible 'calling card.'"
+  },
+  {
+   "from": "th-ireland",
+   "to": "h-firstdays",
+   "why": "The Bulger thread belongs to the first years' directions — investigated, denied, unevidenced."
+  },
+  {
+   "from": "th-order",
+   "to": "t-selection",
+   "why": "The commissioned-collector theory fails the selection test the record sets."
+  },
+  {
+   "from": "th-order",
+   "to": "th-crew",
+   "why": "Against Dr. No stands the bargaining-chip account — art as currency among criminals."
+  },
+  {
+   "from": "th-connecticut",
+   "to": "h-gentile",
+   "why": "The Connecticut thread is the Gentile investigation read as a theory of keeping."
+  },
+  {
+   "from": "th-connecticut",
+   "to": "t-finial",
+   "why": "The finial's claimed mantel sat, on the informant's claim, in the Connecticut thread's Boston end."
+  },
+  {
+   "from": "th-buried",
+   "to": "th-donati",
+   "why": "The burial claim was made for Donati — a voice for a man eleven years dead."
+  },
+  {
+   "from": "th-buried",
+   "to": "h-gentile",
+   "why": "The buried tub in Gentile's shed is the burial theory's physical echo — in the rival thread."
+  },
+  {
+   "from": "th-philadelphia",
+   "to": "h-announcement2013",
+   "why": "Philadelphia is the Bureau's own stated fact, carried in the 2013 announcement."
+  },
+  {
+   "from": "th-philadelphia",
+   "to": "q-where",
+   "why": "The trail's end in 2002 is where the central question begins."
+  },
+  {
+   "from": "th-knowledge",
+   "to": "h-guardthread",
+   "why": "The insider question is the guard thread, generalised — and left, as there, unresolved."
+  },
+  {
+   "from": "th-knowledge",
+   "to": "n-blueroom",
+   "why": "The Blue Room's silence is the insider question's hardest exhibit."
+  },
+  {
+   "from": "th-knowledge",
+   "to": "n-warrant",
+   "why": "The ruse's elegance — the guard drawn from the button — is the question's other exhibit."
+  },
+  {
+   "from": "th-questions",
+   "to": "th-crew",
+   "why": "The checklist is applied to the crew theory first — its answers and silences are filed there."
+  },
+  {
+   "from": "th-questions",
+   "to": "th-donati",
+   "why": "The checklist is applied to the Donati candidacy on the same terms."
+  },
+  {
+   "from": "th-questions",
+   "to": "t-selection",
+   "why": "The checklist's first test is the selection — the haul read as a document."
+  },
+  {
+   "from": "e-frames",
+   "to": "m-will",
+   "why": "The frames hang because the will forbids the room to change."
+  },
+  {
+   "from": "e-frames",
+   "to": "e-dutchroomtoday",
+   "why": "The frames are the Dutch Room's present tense — this point walks it."
+  },
+  {
+   "from": "e-dutchroomtoday",
+   "to": "t-leftbehind",
+   "why": "The room's survivor portrait hangs beside the etching's empty place."
+  },
+  {
+   "from": "e-nosubstitute",
+   "to": "m-will",
+   "why": "The Harvard clause is the will's enforcement — the frames' legal spine."
+  },
+  {
+   "from": "e-nosubstitute",
+   "to": "e-frames",
+   "why": "Because nothing may change, the frames cannot come down — clause to consequence."
+  },
+  {
+   "from": "e-placeholder",
+   "to": "e-frames",
+   "why": "Placeholder, not memorial: the museum's name for what the frames are doing."
+  },
+  {
+   "from": "e-flag",
+   "to": "t-finial",
+   "why": "The flag's bare pole is the finial's empty frame — the smallest placeholder."
+  },
+  {
+   "from": "e-flag",
+   "to": "h-reward",
+   "why": "The finial's separate $100,000 reward is posted against this absence."
+  },
+  {
+   "from": "e-condition",
+   "to": "t-storm",
+   "why": "The condition question begins with the cut Rembrandts — rolled canvas, cracking paint."
+  },
+  {
+   "from": "e-condition",
+   "to": "t-degas",
+   "why": "Paper is the condition question's most mortal medium — the Degas five."
+  },
+  {
+   "from": "e-condition",
+   "to": "h-letters1994",
+   "why": "Against the physics stands the letter-writer's claim: climate-controlled storage."
+  },
+  {
+   "from": "e-public",
+   "to": "e-frames",
+   "why": "The frames are the publicity — a room that recruits its own searchers."
+  },
+  {
+   "from": "e-ifreturned",
+   "to": "e-frames",
+   "why": "The return's destination is ready: the frames, conserved and waiting."
+  },
+  {
+   "from": "e-ifreturned",
+   "to": "h-statute",
+   "why": "The law is as ready as the room — the statute run, prosecution waived for return."
+  },
+  {
+   "from": "q-where",
+   "to": "th-philadelphia",
+   "why": "The where-question starts at the record's last geography: Philadelphia, 2002."
+  },
+  {
+   "from": "q-where",
+   "to": "th-connecticut",
+   "why": "Connecticut is the where-question's best-evidenced candidate answer."
+  },
+  {
+   "from": "q-where",
+   "to": "th-buried",
+   "why": "Burial is the where-question's darkest candidate — and its most explanatory."
+  },
+  {
+   "from": "q-who",
+   "to": "h-announcement2013",
+   "why": "The who-question is formally open because the Bureau's confidence came without names."
+  },
+  {
+   "from": "q-who",
+   "to": "th-crew",
+   "why": "One published answer to who — labeled theory, filed with its evidence."
+  },
+  {
+   "from": "q-who",
+   "to": "th-donati",
+   "why": "The rival answer — labeled candidacy, filed with its claims."
+  },
+  {
+   "from": "q-survival",
+   "to": "e-condition",
+   "why": "Survival is the condition question asked of the future."
+  },
+  {
+   "from": "q-survival",
+   "to": "h-warehouse",
+   "why": "The survival question's last claimed datum is the 1997 flashlight viewing."
+  },
+  {
+   "from": "q-evidence",
+   "to": "h-firstdays",
+   "why": "The evidence ledger opens with the first days' poverty — and the lost DNA items."
+  },
+  {
+   "from": "q-evidence",
+   "to": "n-departure",
+   "why": "What survives begins with the hard drive the thieves never found."
+  },
+  {
+   "from": "q-videoman",
+   "to": "h-video2015",
+   "why": "The video question is the Bureau's own, asked in 2015, unanswered since."
+  },
+  {
+   "from": "q-letters",
+   "to": "h-letters1994",
+   "why": "The letters question is the hunt's lost negotiation, still unsigned."
+  },
+  {
+   "from": "q-hunt",
+   "to": "h-reward",
+   "why": "The hunt's aliveness is measurable: an open file and a standing $10 million."
+  },
+  {
+   "from": "q-settle",
+   "to": "q-where",
+   "why": "Settlement is physical: one object surfaced answers the where before all else."
+  },
+  {
+   "from": "q-settle",
+   "to": "e-ifreturned",
+   "why": "The settlement's other half is ready — the room, the law, the reward."
+  },
+  {
+   "from": "q-unknown",
+   "to": "q-where",
+   "why": "The empty centre is the where-question with the record stripped away."
+  },
+  {
+   "from": "q-unknown",
+   "to": "e-frames",
+   "why": "The centre's public form is the frames — absence, hung and lit."
+  }
+ ]
+}

@@ -1,0 +1,1136 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "historical",
+ "title": "POMPEII — a city stopped mid-sentence, mapped as one sphere",
+ "authored": "2026-11-29",
+ "author": "Nyx",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: Pompeii, the city that was buried mid-sentence and read back word by word — a history brain for the Elsewhere shelf. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a city and the mountain that ended it — Pompeii, a working Roman town buried by Vesuvius in 79 CE and read back, word by word, over two and a half centuries of excavation. It is not a disaster spectacle. The dead here are treated as people: named where names survive, specific where the evidence allows, and honest where it does not. Dates, populations and death tolls from the ancient world are estimates, and this brain says so where they are; the eruption's own date — August or October of 79 — is genuinely debated, and is labelled debated. Begin at the centre. The rings run: the city as it lived, the mountain it lived beside, the two days that ended it, the centuries it lay buried, the digging that recovered it, the people the digging found, and the warning it still delivers.",
+ "core": {
+  "id": "core",
+  "title": "STOPPED MID-SENTENCE — a city, read word by word",
+  "text": "A city stopped mid-sentence — and read, two thousand years later, word by word. Pompeii was an ordinary Roman town of perhaps 11,000 to 20,000 people — bakers, fullers, politicians, children, the enslaved — until Vesuvius ended it in two days in 79 CE. Because it was buried rather than merely ruined, it kept what every other ancient city lost: its bread, its graffiti, its election posters, its people. This brain stands on a simple claim: Pompeii is not a ruin to be marvelled at but a text to be read — carefully, and with the dead treated as its authors, not its props."
+ },
+ "rings": [
+  {
+   "id": "the-city",
+   "name": "THE CITY",
+   "note": "The town as it was on an ordinary day: streets, forum, bakeries, baths — a working city of perhaps 11,000–20,000 people, arguing, eating, voting, washing."
+  },
+  {
+   "id": "vesuvius",
+   "name": "VESUVIUS",
+   "note": "The neighbour nobody feared: a green, vine-covered mountain whose own record — read correctly by Strabo, ignored by everyone — said it had burned before."
+  },
+  {
+   "id": "the-eruption",
+   "name": "THE ERUPTION",
+   "note": "Two days in 79 CE: a pine-shaped cloud, a rain of pumice, then the surges — told best by a seventeen-year-old watching from across the bay."
+  },
+  {
+   "id": "buried-centuries",
+   "name": "THE BURIED CENTURIES",
+   "note": "The long forgetting: a lost name, looters' tunnels, a canal that missed its chance, and a rediscovery that began as a royal treasure hunt."
+  },
+  {
+   "id": "excavations",
+   "name": "THE EXCAVATIONS",
+   "note": "The reading of the city: from Fiorelli's plaster and system to DNA sequencers — two and a half centuries of learning how to dig honestly."
+  },
+  {
+   "id": "the-people",
+   "name": "THE PEOPLE",
+   "note": "The recovered citizens: casts, graffiti, a bracelet, a dog — the evidence of individual lives, handled here as persons, not exhibits."
+  },
+  {
+   "id": "warnings",
+   "name": "THE WARNINGS",
+   "note": "The standing lesson: Vesuvius is quiet, not dead, and some 600,000 people now live where the red zone is drawn. Pompeii is the tuition already paid."
+  }
+ ],
+ "memories": [
+  {
+   "id": "city-streets",
+   "ring": "the-city",
+   "title": "Streets of ruts and stepping stones",
+   "date": "79 CE",
+   "text": "Pompeii's streets were paved in polygonal basalt blocks, worn into ruts by cart wheels and crossed by raised stepping stones that let pedestrians hop the open drains dry-shod. The walls of the city ran about 3.2 kilometres, with seven gates; inside, some 66 hectares of streets, houses, workshops and gardens held a town of perhaps 11,000 to 20,000 people. It was not a resort or a shrine. It was infrastructure — plumbing, traffic, commerce — at full Roman specification."
+  },
+  {
+   "id": "city-forum",
+   "ring": "the-city",
+   "title": "The Forum — the town's living room",
+   "date": "79 CE",
+   "text": "The Forum was the town's civic stage: a long paved plaza closed to wheeled traffic, ringed by the Temple of Jupiter, the basilica where law and business were done, the market buildings and the municipal offices. Elections were announced here, decrees posted here, statues of worthies stood here. If Pompeii had a living room, this was it — and the earthquake of 62 left its colonnades cracked and its temples under repair for the rest of the town's life."
+  },
+  {
+   "id": "city-amphitheatre",
+   "ring": "the-city",
+   "title": "The amphitheatre — sport, riot, ban",
+   "date": "c. 70 BC",
+   "text": "Built around 70 BC, Pompeii's amphitheatre is the oldest surviving stone amphitheatre in the Roman world, seating some 20,000 — possibly more people than lived in the town. In 59 CE a visiting crowd from Nuceria and the home fans rioted so bloodily that the Senate in Rome banned games at Pompeii for ten years. A painting of the riot, found in a Pompeian house, shows the building much as it still stands: the town's pride and its disgrace in one bowl of stone."
+  },
+  {
+   "id": "city-bakeries",
+   "ring": "the-city",
+   "title": "Thirty bakeries — bread as industry",
+   "date": "79 CE",
+   "text": "Archaeologists count roughly thirty bakeries in Pompeii, many combining mill and oven: hourglass millstones of volcanic rock, turned by donkeys or mules, ground the grain on the premises. Bread was serious industry — loaves were stamped with the baker's mark, and in one oven excavators found 81 carbonised loaves, still in their rows, left mid-bake in 79. A town that mills its own flour at this scale is feeding itself — and selling the surplus."
+  },
+  {
+   "id": "city-fullonica",
+   "ring": "the-city",
+   "title": "The fullonica — laundry and the price of clean",
+   "date": "79 CE",
+   "text": "The fullonicae were Pompeii's laundries and cloth-works, where wool was cleaned, dyed and finished — much of the cleaning done with urine, whose ammonia cut the grease, collected in jars set at street corners. The work was heavy, wet and largely done by enslaved hands. When the emperor Vespasian taxed the urine trade, his son objected to the smell of the revenue; Vespasian held a coin to his nose and replied that money does not stink — pecunia non olet."
+  },
+  {
+   "id": "city-elections",
+   "ring": "the-city",
+   "title": "Election walls — a town arguing in paint",
+   "date": "79 CE",
+   "text": "Pompeii's walls carry some 2,800 painted election notices — programmata — in tall red and black letters: candidates for the town's senior magistracies, endorsed by neighbours, guilds, bar-keepers, and occasionally by 'the late-night drinkers' or the fruit-sellers as a bloc. They are formulaic, funny and fiercely local, refreshed each campaign season as new notices painted over last year's losers. Politics here was not an abstraction. It was whitewash and lettering, done by professional sign-writers, argued over street by street."
+  },
+  {
+   "id": "city-lupanar",
+   "ring": "the-city",
+   "title": "The Lupanar — sex, sold plainly",
+   "date": "79 CE",
+   "text": "The Lupanar is the Roman world's best-known purpose-built brothel: two floors of small masonry-bedded rooms off a corridor, erotic frescoes over the doors, and the walls dense with graffiti — names, prices, boasts and complaints left by the people who worked and visited there. It is usually presented as a smirk. Read plainly, it is also evidence: of a legal, taxed, ordinary business, and of the mostly unnamed women whose labour it records only in passing."
+  },
+  {
+   "id": "city-gardens",
+   "ring": "the-city",
+   "title": "A city of gardens",
+   "date": "79 CE",
+   "text": "Behind Pompeii's street walls the town opened into green: peristyle gardens, vineyard plots, orchards and market gardens filled perhaps a third of the walled area. The great House of the Faun covered a whole block; toward the town's eastern end, vines grew in ordered rows that excavators later replanted in the original root cavities. Pompeii fed its eyes as well as its stomach — and the volcanic soil that made the gardens lush was the mountain's own old ash."
+  },
+  {
+   "id": "city-garum",
+   "ring": "the-city",
+   "title": "Garum — the smell of success",
+   "date": "79 CE",
+   "text": "Pompeii ran on fish sauce. Garum — the fermented condiment on every Roman table — was produced here at scale, and Aulus Umbricius Scaurus built a fortune on it: amphorae stamped with his brand travelled the Mediterranean, and his house displayed mosaics of his own labelled jars like trophies. The town had a river port on the Sarno and a road to the coast; wine, oil and sauce flowed out, goods and money flowed in."
+  },
+  {
+   "id": "city-baths",
+   "ring": "the-city",
+   "title": "Baths, fountains, running water",
+   "date": "79 CE",
+   "text": "Pompeii had running water from an Augustan aqueduct fed by the Serino springs, distributed through lead pipes to street fountains — about forty of them — and to three public bath complexes: the Forum Baths, the Stabian Baths, and the Central Baths, still unfinished in 79. Bathing was the town's daily social institution, cheap and open to nearly everyone. The system was sophisticated enough that the earthquake's damage to it — cracked pipes, the unbuilt Central Baths — was still being repaired seventeen years later."
+  },
+  {
+   "id": "ves-one-peak",
+   "ring": "vesuvius",
+   "title": "One green peak, not two",
+   "date": "before 79 CE",
+   "text": "The Vesuvius of 79 was not today's mountain. It had a single green summit, thick with vineyards almost to the top — a famous fresco from the House of the Centenary shows the god Bacchus standing before one smooth cone, cloaked in grapes. The eruption blew the summit away and left the double profile we know: the old rim, Monte Somma, curving around the new cone built by later eruptions. Everyone in Pompeii looked up at a friendly, fertile hill. Nothing about it said volcano — except its shape, and nobody's grandfather remembered it doing anything."
+  },
+  {
+   "id": "ves-strabo",
+   "ring": "vesuvius",
+   "title": "Strabo read the summit correctly",
+   "date": "c. 20 CE",
+   "text": "One man read the mountain right. The geographer Strabo, writing around the turn of the era, described Vesuvius' summit as ash-coloured, its rocks porous and soot-darkened 'as if eaten by fire', and concluded the mountain had once burned and gone quiet when its fuel ran out. He was exactly correct — and it changed nothing. A true sentence in a geography book is not a warning system; nobody in Pompeii organised a single day of their lives around it."
+  },
+  {
+   "id": "ves-avellino",
+   "ring": "vesuvius",
+   "title": "Avellino — it had happened before",
+   "date": "c. 2000 BC",
+   "text": "Vesuvius had done it before, catastrophically, around 2000 BC — the Avellino eruption, a Plinian event that buried Bronze Age villages under metres of pumice and ash. Near Nola, archaeologists in 2001 uncovered a village of that age preserved Pompeii-style, huts and all, with thousands of human footprints pressed into the ash heading away from the mountain. The mountain's violence was not a Roman surprise. It was a fact older than Rome, kept in the ground, unread for four thousand years."
+  },
+  {
+   "id": "ves-spartacus",
+   "ring": "vesuvius",
+   "title": "Spartacus on the slopes",
+   "date": "73 BC",
+   "text": "In 73 BC, some seventy gladiators escaped from their school at Capua and, under Spartacus, took refuge in Vesuvius' crater hollow — the one place on the mountain a small force could hold. A Roman force under Gaius Claudius Glaber camped below and besieged the only path down. The gladiators twisted ropes from wild vines, slid down the cliffs by night, and fell on the Roman camp from behind. The mountain's first recorded role in history is as a fortress — its slopes already famous for the vines that saved an army of slaves."
+  },
+  {
+   "id": "ves-no-word",
+   "ring": "vesuvius",
+   "title": "Latin had no word for volcano",
+   "date": "79 CE",
+   "text": "Latin had no word for volcano. The Romans knew Etna smoked and that the island of Vulcano burned, but they had no category — no noun — for a mountain that could do what Vesuvius was about to do; the word itself would only later be borrowed from Vulcano's name. This matters more than it sounds. A danger without a name is a danger without a plan: there was no concept under which to file Strabo's observation, the burnt summit rocks, or the tremors, and so they were filed nowhere."
+  },
+  {
+   "id": "ves-wine",
+   "ring": "vesuvius",
+   "title": "The wine that ash made",
+   "date": "79 CE",
+   "text": "Vesuvian wine was famous across the empire — the slopes produced vintages praised by Pliny the Elder himself, and vineyards climbed the ash-rich soil in ordered rows. That soil was the mountain's own earlier eruptions, weathered into fertility. The pattern is the whole tragedy in miniature: the same ash that makes a volcano's slopes the best farmland in the region is the deposit of the last catastrophe and the promise of the next one. Pompeii drank the mountain's generosity daily, and called it safety."
+  },
+  {
+   "id": "ves-quake62",
+   "ring": "vesuvius",
+   "title": "The earthquake of 62 — the loud warning",
+   "date": "5 February 62 CE",
+   "text": "On 5 February 62 CE (Seneca's account suggests 63), a major earthquake — modern estimates put it around magnitude 5 to 6 — struck Campania and wrecked Pompeii: temples cracked, the aqueduct broke, flocks died in the fields, and Seneca reports people driven out of their minds by shaking that went on for days. A relief carved for the household shrine of the banker Lucius Caecilius Jucundus shows the Forum's buildings tilting mid-quake, statues rocking on their bases. In hindsight it reads as the mountain clearing its throat, seventeen years early. At the time it read as an earthquake — a thing Campania simply had."
+  },
+  {
+   "id": "ves-rebuilding",
+   "ring": "vesuvius",
+   "title": "Seventeen years of scaffolding",
+   "date": "62–79 CE",
+   "text": "Pompeii spent its last seventeen years as a building site. Temples stood in scaffolding, houses were mid-renovation, frescoes were half-finished, the Central Baths rose slowly on a cleared block, and some grand houses were being carved up into workshops and flats as owners adapted or sold. Older readings called this decline; newer ones see a town energetically rebuilding after disaster, money moving, priorities changed. Either way, the fact is poignant: when the end came, Pompeii was not finished. It was under repair — a town in the middle of its own recovery."
+  },
+  {
+   "id": "ves-tremors",
+   "ring": "vesuvius",
+   "title": "The tremors everyone ignored",
+   "date": "August 79 CE",
+   "text": "In the days before the eruption, the ground trembled repeatedly — and Pliny the Younger, our witness, explains why nobody acted: tremors 'were not particularly alarming because they are frequent in Campania.' Wells and springs were reported to be behaving oddly in the same period. The signals were real, and they were indistinguishable from the region's ordinary restlessness. This is the eruption's most durable lesson, delivered in advance: a warning that sounds exactly like everyday noise is not a warning anyone can use."
+  },
+  {
+   "id": "ves-engine",
+   "ring": "vesuvius",
+   "title": "The engine underneath",
+   "date": "today",
+   "text": "Under Vesuvius sits a magma system fed by one of Earth's great collisions: the African plate sliding beneath Europe, dragging water-rich rock down until it melts and rises under the Campanian plain. Vesuvius belongs to a volcanic arc that includes the Campi Flegrei caldera west of Naples — a restless neighbourhood by geological design. The mountain is not an anomaly or a curse. It is a working machine on a known schedule of centuries, and the machine does not know the city is there."
+  },
+  {
+   "id": "eru-date",
+   "ring": "the-eruption",
+   "title": "The date itself is debated",
+   "date": "79 CE",
+   "text": "The eruption's date is debated — this brain labels it so rather than choosing quietly. Tradition, from the manuscript tradition of Pliny's letters, gives 24–25 August 79 CE. But in 2018 excavators in Regio V found a charcoal inscription dated to the 17th day before the Kalends of November — 17 October — and charcoal writing fades within weeks, so it was likely written shortly before the burial; autumn fruits in the shops and wine sealed after the harvest point the same way. The honest statement is: 79 CE, certainly; late August by the manuscripts, mid-to-late October by the newest evidence, and the argument continues."
+  },
+  {
+   "id": "eru-pliny-younger",
+   "ring": "the-eruption",
+   "title": "Pliny the Younger — the witness",
+   "date": "c. 106 CE",
+   "text": "Everything we narrate about the eruption's shape comes from one witness. Pliny the Younger, seventeen years old, was staying at Misenum, across the bay, when his mother pointed out the cloud; a quarter-century later he described it all in two letters to the historian Tacitus (Letters 6.16 and 6.20) — the only surviving eyewitness account. He stayed, studied, and watched; his uncle sailed into it. The letters are literature as much as reportage, shaped for a historian's use — and they remain, two millennia on, volcanology's founding document."
+  },
+  {
+   "id": "eru-pine",
+   "ring": "the-eruption",
+   "title": "The pine-tree cloud",
+   "date": "79 CE",
+   "text": "The cloud, Pliny wrote, rose in the shape of a pine tree: a very long trunk climbing from the summit, then branches spreading at the top. Modern volcanology took the hint and the name — a sustained eruption column of this kind is called Plinian. The column over Vesuvius likely rose tens of kilometres into the stratosphere — estimates run from about 20 to over 30 kilometres — before spreading into the canopy Pliny saw, while the wind carried the fallout southeast, directly over Pompeii."
+  },
+  {
+   "id": "eru-pumice",
+   "ring": "the-eruption",
+   "title": "Phase one — the rain of stone",
+   "date": "79 CE",
+   "text": "Phase one lasted roughly eighteen to twenty hours: a rain of white, then grey, pumice and ash falling on Pompeii at rates up to about 15 centimetres an hour, piling two and a half to three metres deep. Roofs groaned and collapsed under the accumulating weight — many of Pompeii's dead of this phase died indoors, under their own ceilings. Yet the streets, though filling, stayed passable for hours. The first phase of the eruption was survivable by walking away. That is the phase's terrible arithmetic: time to escape, measured in falling stone."
+  },
+  {
+   "id": "eru-escape",
+   "ring": "the-eruption",
+   "title": "The escape window",
+   "date": "79 CE",
+   "text": "Most Pompeians probably did escape. Of a population estimated at 11,000 to 20,000, the recovered dead in and around the city number about 1,150; the true toll is unknown, and estimates around 2,000 are commonly given — roughly a tenth of the town. The majority read the pumice rain correctly as a reason to leave, gathered valuables and lamps, and walked out through the gates in the dark and the falling stone. Pompeii is often told as a city that died. It is more accurate — and more moving — as a city most of whose people saved themselves, and some of whom did not, or could not, or stayed for someone else."
+  },
+  {
+   "id": "eru-pliny-elder",
+   "ring": "the-eruption",
+   "title": "Pliny the Elder sails toward it",
+   "date": "79 CE",
+   "text": "Pliny the Elder — naturalist, author of the Natural History, and commander of the Roman fleet at Misenum — saw the cloud and did two things at once: launched warships on a rescue mission toward the shore under the mountain, and dictated observations to a secretary as he sailed. Blocked from landing near Herculaneum by debris and the shifting shore, he diverted to Stabiae, reassured his friend Pomponianus through the night, and was found dead on the beach the next day, his body uninjured, 'more like sleep than death' — overcome, most think, by fumes his breathing could not handle. He is the eruption's most famous death: the scientist who sailed toward the phenomenon to study it and to save people from it, in that order and both at once."
+  },
+  {
+   "id": "eru-surges",
+   "ring": "the-eruption",
+   "title": "Phase two — the surges",
+   "date": "79 CE",
+   "text": "In the night and early morning of the second day, the eruption changed weapons. The column began to collapse, sending pyroclastic surges — ground-hugging avalanches of gas and ash at several hundred degrees — racing outward. Six surges and flows struck in sequence; Herculaneum took the first around midnight, and the later, larger ones overtopped Pompeii's walls in the early morning, killing everyone who remained, swiftly, by heat. When the surges ended, Pompeii lay under four to six metres of deposit and Herculaneum under as much as twenty. Nothing above ground survived to mark where the streets had been."
+  },
+  {
+   "id": "eru-herculaneum",
+   "ring": "the-eruption",
+   "title": "Herculaneum — the other burial",
+   "date": "79 CE",
+   "text": "Herculaneum, the smaller, wealthier town on the coast west of the mountain, died differently: little pumice fell there, and for centuries it was assumed most of its people escaped. Then, in the early 1980s, excavators of the ancient shoreline found the boat houses — and in them, some 350 people who had fled to the water's edge and died together when the first surge arrived, along with a beached boat and a horse. The town's burial in deep, hot, mud-like deposit preserved what Pompeii's ash did not: wood, rope, food, cloth, and the carbonised scrolls of a library."
+  },
+  {
+   "id": "eru-sea",
+   "ring": "the-eruption",
+   "title": "The sea pulled back",
+   "date": "79 CE",
+   "text": "The sea itself misbehaved. Pliny records that the shore advanced and the water seemed sucked back, leaving sea creatures stranded on dry sand; at Misenum the bay shallowed so that ships grounded, and under Vesuvius the coast was choked with floating pumice and debris that blocked his uncle's landing. Rectina, a friend trapped at her villa at the mountain's foot, could send only one message out — a plea for rescue by sea, the very route the eruption was closing. The disaster was total in every element at once: earth, air, fire and water all unreliable in the same night."
+  },
+  {
+   "id": "eru-aftermath",
+   "ring": "the-eruption",
+   "title": "A coastline redrawn",
+   "date": "79 CE",
+   "text": "When the eruption ended, after roughly two days, the map was wrong. Pompeii and Herculaneum had vanished under metres of deposit; the coastline had pushed seaward; the Sarno river's course was altered; the mountain stood with its top blown off. Survivors and officials came back to dig for strongboxes and statues through the fresh ash — tunnels from this salvage, ancient and otherwise, lace the buried city. Then the ash settled, grass grew over it, and the forgetting began: a working town of thousands passed out of the world's knowledge for sixteen centuries."
+  },
+  {
+   "id": "bur-forgotten",
+   "ring": "buried-centuries",
+   "title": "The name was lost",
+   "date": "79 CE – 1500s",
+   "text": "Pompeii did not stay famous. The imperial authorities salvaged what they could, survivors retrieved their strongboxes, and within generations the buried town's exact site was lost — the name survived in texts and on old maps, the place did not. A low, scrub-covered hill over the ruins was called La Civita, 'the city', by locals who knew something lay under it without knowing what. A city can be completely famous and completely lost at the same time; Pompeii was both for sixteen hundred years."
+  },
+  {
+   "id": "bur-tunnels",
+   "ring": "buried-centuries",
+   "title": "Tunnellers, ancient and otherwise",
+   "date": "antiquity onward",
+   "text": "The first excavators of Pompeii were thieves. Survivors dug down to their own houses in the eruption's aftermath; later generations tunnelled for marble, statues and bronze, leaving a lace of shafts through the deposit that early archaeologists kept breaking into. Tunnelling was also the first official method: at Herculaneum, diggers were lowered on ropes to mine the buried theatre and streets like a seam of art. The buried centuries were not silent — they were full of people quietly helping themselves, underground."
+  },
+  {
+   "id": "bur-canal",
+   "ring": "buried-centuries",
+   "title": "1592 — a canal crosses a street",
+   "date": "1592–1600",
+   "text": "In the 1590s the architect Domenico Fontana cut a canal to bring the Sarno's water to mills at Torre Annunziata — straight through buried Pompeii. His workmen turned up ancient streets, buildings and inscriptions; Fontana recorded almost nothing, covered it over, and finished his canal. It is archaeology's great near-miss: the city was found, by engineers, a century and a half before its official rediscovery, and the finding was treated as a construction detail. Knowledge needs someone whose job is to notice."
+  },
+  {
+   "id": "bur-well1709",
+   "ring": "buried-centuries",
+   "title": "1709 — a well strikes a theatre",
+   "date": "1709",
+   "text": "In 1709 a farmer near Resina, digging a well, struck marble — the upper seats of Herculaneum's theatre, twenty metres down. Word reached Emmanuel Maurice, Prince d'Elbeuf, a cavalry commander in Austrian service, who bought the land, sank shafts, and began pulling out statues: three magnificent draped women, the Herculaneum Women, among the first finds. Herculaneum had been found by accident, from a well, and its second life began as a prince's private quarry."
+  },
+  {
+   "id": "bur-elbeuf",
+   "ring": "buried-centuries",
+   "title": "Statues for a prince",
+   "date": "1709–1738",
+   "text": "The Prince d'Elbeuf's diggers worked by tunnel and candlelight, hauling statues up the well-shafts to furnish his villa — the ancient theatre treated as a warehouse of garden ornaments. When the Bourbon crown took over the site in 1738, the method stayed royal and extractive: art for the king's collection, by miners, in secret. That the finds survived at all is the miracle; that they survived stripped of context — which statue stood where, beside what — is the buried centuries' permanent loss. Context is the evidence. The statues are just its most beautiful fraction."
+  },
+  {
+   "id": "bur-1748",
+   "ring": "buried-centuries",
+   "title": "1748 — Pompeii dug as a treasure mine",
+   "date": "1748",
+   "text": "In 1748 Charles VII of Naples ordered digging at La Civita, the hill long rumoured to cover a city; his military engineer Rocque Joaquín de Alcubierre directed the work as he had at Herculaneum — shafts, tunnels, frescoes cut bodily from walls and carried to the royal museum. An inscription found in 1763, naming the res publica Pompeianorum, confirmed what the hill had been hiding: this was Pompeii. The rediscovery of the most famous buried city on Earth began not as scholarship but as a treasure operation for a king — and the city spent the next century slowly converting its diggers into archaeologists."
+  },
+  {
+   "id": "bur-portici",
+   "ring": "buried-centuries",
+   "title": "The museum of secrets",
+   "date": "1750s–1800s",
+   "text": "The finds went to the king's museum at Portici, where they were guarded like state secrets: scholars needed permission to visit, drawing was restricted, publication was controlled. The crown understood the treasure's value precisely and its meaning hardly at all. Yet the secrecy failed in the best way — visitors wrote letters, artists copied from memory, and the buried city's style leaked into the drawing rooms of Europe anyway. Pompeii's second conquest of the world happened against its owners' wishes, one smuggled description at a time."
+  },
+  {
+   "id": "bur-winckelmann",
+   "ring": "buried-centuries",
+   "title": "Winckelmann objects",
+   "date": "1762",
+   "text": "Johann Joachim Winckelmann, a founder of art history as a discipline, visited the digs and was appalled — and said so in print, in open letters of 1762 and 1764 that anyone could read: the excavation was being run, he charged, by men who understood neither art nor antiquity, tunnelling at random, destroying context, hoarding results. It was among the first public demands that excavation be a science rather than a harvest. The letters stung because they were right; the slow professionalisation of Pompeii's digging begins with a critic refusing to be polite."
+  },
+  {
+   "id": "bur-imagination",
+   "ring": "buried-centuries",
+   "title": "The city enters the imagination",
+   "date": "1787–1834",
+   "text": "By the later eighteenth century Pompeii had colonised the European imagination. Goethe visited in 1787 and wrote that many disasters had befallen the world, but few 'have caused so much entertainment to posterity.' Pompeian reds and grotesques decorated rooms from London to St Petersburg; in 1834 Edward Bulwer-Lytton's novel The Last Days of Pompeii fixed the city's popular image for a century. The buried town had become a mirror: every age since has dug up, in Pompeii, a portrait of itself."
+  },
+  {
+   "id": "bur-herculaneum-deep",
+   "ring": "buried-centuries",
+   "title": "Herculaneum, buried deeper, dug slower",
+   "date": "1738 – today",
+   "text": "Herculaneum's second burial was administrative as well as volcanic: a living town — Resina, now Ercolano — sits on top of it, and its twenty metres of hard, mud-set deposit resist digging as Pompeii's loose ash never did. Excavation went by tunnel for two centuries; open-air digging began only in 1927, and only about a quarter of the town has been uncovered. The rest waits under a modern city, which poses the buried centuries' question in the present tense: whose past is it, and who may dig it up from under whose home?"
+  },
+  {
+   "id": "exc-fiorelli",
+   "ring": "excavations",
+   "title": "Fiorelli — order imposed, 1863",
+   "date": "1863",
+   "text": "Giuseppe Fiorelli, who took charge of the excavations in 1863, is the hinge of Pompeii's story: before him, a treasure hunt; after him, an archaeology. He imposed the address system still used today — the city divided into nine regions, blocks (insulae) and doorways, so every find has a permanent citation. He dug from the top down instead of tunnelling, kept objects with their contexts, published a journal of the work, and opened the site as a public museum. Method sounds dull. At Pompeii it was the difference between a quarry and a city."
+  },
+  {
+   "id": "exc-casts",
+   "ring": "excavations",
+   "title": "The casts — plaster into absence",
+   "date": "February 1863",
+   "text": "In February 1863 Fiorelli had his famous idea: workmen kept finding hollows in the hardened ash — voids where something had decayed away. He ordered liquid plaster poured into one. What came out was a person: the void had been a body, the ash its mould, and the plaster cast recovered the shape of the dead at the moment of death — clothing folds, a face turned away, a hand raised. More than a hundred casts have been made since, of people, a dog, a mule, even the roots of a tree. It remains the most direct encounter archaeology offers: not a skeleton, but a presence, cast by the catastrophe itself."
+  },
+  {
+   "id": "exc-topdown",
+   "ring": "excavations",
+   "title": "Digging from the top down",
+   "date": "1860s onward",
+   "text": "Fiorelli's revolution was mostly a matter of direction. The tunnellers had dug up into the city from below, collapsing walls and mixing layers; Fiorelli's men dug down from the surface, layer by layer, leaving buildings standing in their streets and frescoes on their walls. Stratigraphy — reading the ground as a sequence, newest on top — sounds obvious and was not: it is the founding discipline of all field archaeology, and Pompeii was its great demonstration. Dig a site wrong and you have objects. Dig it right and you have a world."
+  },
+  {
+   "id": "exc-maiuri",
+   "ring": "excavations",
+   "title": "Maiuri — the city as museum",
+   "date": "1924–1961",
+   "text": "Amedeo Maiuri, superintendent from 1924 to 1961, gave Pompeii its modern extent and its modern face: under him the southern districts were uncovered, the House of the Menander and the Villa of the Mysteries published, streets cleared wall to wall until about two-thirds of the city — some 44 of its 66 hectares — stood open. Maiuri's Pompeii was meant to be walked: a city, not a dig. The cost, later generations judged, was speed — excavation outrunning recording and conservation, a debt the site is still paying."
+  },
+  {
+   "id": "exc-bombs",
+   "ring": "excavations",
+   "title": "Bombed in 1943",
+   "date": "September 1943",
+   "text": "In September 1943 the buried city was bombed. Allied aircraft, aiming at German positions and road junctions around the Sarno plain, dropped roughly 160 bombs inside the archaeological site across two raids, shattering houses, the museum and stretches of the ancient streets. Maiuri's teams documented the damage and rebuilt through the postwar years, sometimes re-erecting walls whose stones the eruption had spared and the war had not. Pompeii has died twice in the record: once by volcano, in two days, and once by air, in an afternoon — and the second death is the one nobody puts on posters."
+  },
+  {
+   "id": "exc-decay",
+   "ring": "excavations",
+   "title": "The second death — weather and fame",
+   "date": "2010",
+   "text": "Exposure is a slow second eruption. Once uncovered, Pompeii's walls face rain, roots, frost, earthquakes and millions of visitors a year; by the 2000s the site was visibly failing, and in November 2010, after days of heavy rain, the House of the Gladiators — the Schola Armaturarum — collapsed into its street in a heap of rubble, in peacetime, in front of the world's cameras. The collapse became Europe's scandal and Pompeii's turning point: proof that digging a city up is a promise to look after it forever, and that the promise had not been funded."
+  },
+  {
+   "id": "exc-grande",
+   "ring": "excavations",
+   "title": "The Great Pompeii Project",
+   "date": "2012 onward",
+   "text": "The answer was the Grande Progetto Pompei — the Great Pompeii Project — launched in 2012 with roughly €105 million of European and Italian funding. It treated the site as a system: drainage and hydrogeology first (water was the chief destroyer), then wall-by-wall restoration, security, documentation, and new excavation in a still-buried district, Regio V. For the first time the money matched the method: conservation science, engineers and archaeologists on one plan. The project did not finish Pompeii's problems. It demonstrated that they were finishable — which had stopped being obvious."
+  },
+  {
+   "id": "exc-regio5",
+   "ring": "excavations",
+   "title": "Regio V — the ground still gives",
+   "date": "2018–2021",
+   "text": "Regio V, the unexcavated wedge in the city's northeast, became the project's showcase — and kept producing headlines: the charcoal inscription that reopened the eruption-date debate (2018); the fresco of Leda and the Swan (2018); a complete snack bar, a thermopolium, its counters painted with a duck and a rooster, food still in its jars (revealed 2020); and at nearby Civita Giuliana, a ceremonial chariot and horses dead in their stable. Two thousand years on, the ground at Pompeii still issues news on a schedule no editor would dare invent."
+  },
+  {
+   "id": "exc-dna",
+   "ring": "excavations",
+   "title": "Genomes and CT scans — reading the dead anew",
+   "date": "2015–2024",
+   "text": "The newest excavators work in laboratories. From 2015, CT scans of the plaster casts revealed the skeletons inside — ages, sexes, injuries — without breaking the plaster. In 2022 researchers published the first genomes sequenced from Pompeian victims: a man and a woman from the House of the Craftsman, their DNA speaking of ancestry across the Mediterranean world and, in the man's spine, lesions consistent with tuberculosis. The dead, who had been shapes and then skeletons, became patients and persons with origins — evidence at a resolution Fiorelli could not have imagined."
+  },
+  {
+   "id": "exc-unexcavated",
+   "ring": "excavations",
+   "title": "A third left buried — deliberately",
+   "date": "today",
+   "text": "About a third of Pompeii — some 22 hectares — remains underground, and modern policy is to leave much of it there. This is deliberate: every generation's methods read the ground better than the last generation's (the charcoal inscription and the genomes were both invisible to earlier science), so unexcavated earth is an archive kept for better readers. Restraint is the mature form of curiosity. The archaeologists who decline to dig are making a gift to colleagues not yet born — and accepting that some of Pompeii's sentences are not theirs to read."
+  },
+  {
+   "id": "ppl-persons",
+   "ring": "the-people",
+   "title": "Persons, not props",
+   "date": "1863 – today",
+   "text": "This ring holds the dead of Pompeii as persons, not props — the standard the whole brain tries to keep. A cast is not a statue of a victim; it is the space a body occupied at the last moment of a life, and what fills it deserves the grammar of biography, not spectacle. Where names survive — in graffiti, in inscriptions, on a bracelet — this brain uses them. Where they do not, it says what is known and stops. The dead cannot consent to their display. The least the living can do is be accurate and be kind."
+  },
+  {
+   "id": "ppl-muleteer",
+   "ring": "the-people",
+   "title": "The muleteer",
+   "date": "79 CE",
+   "text": "Among the most affecting casts is a working man found outside the walls near the Nocera gate: he died beside the mule he was leading, the two of them cast together — the animal he worked with, and did not abandon, or could not. Mules turned the bakery millstones and hauled the carts of Pompeii's economy; muleteers were the town's freight system, largely invisible in its inscriptions. He has no recorded name. He has a posture, a place, and a mule — and two thousand years later, that is enough to stop a visitor in the road."
+  },
+  {
+   "id": "ppl-bracelet",
+   "ring": "the-people",
+   "title": "The woman of the golden bracelet",
+   "date": "79 CE",
+   "text": "In the House of the Golden Bracelet, excavators found a small group who died together on a stair: among them a woman wearing a massive gold bracelet — some 610 grams — inscribed, in the Latin of possession, DOMINVS ANCILLAE SVAE: 'from the master, to his slave-girl.' She carried gold jewellery and coins; she died, it seems, in company, possibly with a child at her side. The inscription is the whole inequality of her world in four words — and she is the one we remember, wearing it. The bracelet named her by her owner. This brain names her by herself: the woman of the golden bracelet."
+  },
+  {
+   "id": "ppl-dog",
+   "ring": "the-people",
+   "title": "The dog at the door",
+   "date": "79 CE",
+   "text": "The guard dog of the House of Vesonius Primus was found in the doorway where it had been chained — a heavy collar with bronze studs, its body twisted in the cast as it struggled against the chain and the falling ash. It is one of the earliest and most famous of Fiorelli's casts, and one of the hardest to look at, because its story has no ambiguity: it stayed because it was tied, and it died at its post doing the one job it had. Pompeii's humans could choose to flee. The dog is the measure of all the choices nobody got to make."
+  },
+  {
+   "id": "ppl-fugitives",
+   "ring": "the-people",
+   "title": "The Garden of the Fugitives — thirteen",
+   "date": "79 CE",
+   "text": "In 1961, in a vineyard just inside the walls — the Garden of the Fugitives, the Orto dei Fuggiaschi — excavators found thirteen people who had died together when the surge came: adults and children, some face down in the ash, one figure seemingly struggling to rise. They had crossed the town's gardens in the dark, in a group, and the ash took them close to the walls. Thirteen casts in one field make the disaster's arithmetic human: not a toll, but a party of neighbours, with their children, who nearly made it."
+  },
+  {
+   "id": "ppl-love",
+   "ring": "the-people",
+   "title": "'Marcus loves Spendusa'",
+   "date": "79 CE",
+   "text": "On a Pompeian wall, in a hand two thousand years dead, survives the sentence: 'Marcus loves Spendusa.' It is one of thousands of graffiti scratched and painted on the city's walls — love notes, declarations, rivals mocked, names practised. We do not know who Marcus was, or Spendusa, or whether she loved him back; the entire archive of their story is four words long. It is also enough. The graffiti are Pompeii's true literature: unedited, uncommissioned, written by the town about itself, at eye level."
+  },
+  {
+   "id": "ppl-voices",
+   "ring": "the-people",
+   "title": "Prices, jokes, grief — the wall press",
+   "date": "79 CE",
+   "text": "The walls of Pompeii are the loudest archive of ordinary Roman life anywhere: more than 11,000 graffiti and inscriptions survive, by the usual count. Tavern walls list wine prices — 'here you drink for one coin; for two, you drink better; for four, you drink Falernian' — schoolboys practise alphabets, a visitor records 'I was here', someone complains about a landlord, someone else about love. Grief is there too, and jokes, and obscenity, and tenderness. Empires write histories. Pompeii's walls wrote the minutes."
+  },
+  {
+   "id": "ppl-corrected",
+   "ring": "the-people",
+   "title": "The dead correct our stories",
+   "date": "2015–2024",
+   "text": "The dead keep correcting the stories told about them. CT scans from 2015 onward showed that some beloved identifications were wrong; in 2024, DNA taken from the casts showed that the embracing pair long displayed as 'two maidens' included a man unrelated to his companion, and that another famous group, read for decades as a family, was nothing of the kind. None of this diminishes them. It returns them: from our romances back into their own unknowable lives, which is where respect begins."
+  },
+  {
+   "id": "ppl-enslaved",
+   "ring": "the-people",
+   "title": "The enslaved — the least recorded",
+   "date": "79 CE",
+   "text": "A large share of Pompeii's work was done by enslaved people — in the fullonicae's vats, at the millstones, in kitchens and bedrooms and shops — and they are the least recorded of all its citizens: no election posters for them, few names, their graffiti the main place their voices survive unfiltered. Manumission inscriptions show some bought, or were granted, their freedom; the golden bracelet shows how even treasure could be a chain. Any honest count of 'the people of Pompeii' starts with the admission that the archive itself is biased toward the free — and reads the margins accordingly."
+  },
+  {
+   "id": "ppl-children",
+   "ring": "the-people",
+   "title": "Children, at their own height",
+   "date": "79 CE",
+   "text": "Pompeii's children are present at their own height: drawings scratched low on walls — gladiators, ships, stick-figure fights — alphabets practised letter by letter, the small change of the record. Among the casts are children, including the small figures in the Garden of the Fugitives, and solitary child casts that visitors have grieved over for a century. The town's toys and tiny shoes survive alongside its temples. A city is not fully read until it is read at one metre tall."
+  },
+  {
+   "id": "wrn-redzone",
+   "ring": "warnings",
+   "title": "Six hundred thousand neighbours",
+   "date": "today",
+   "text": "Today some 600,000 people — by some counts more — live in Vesuvius' officially drawn red zone, the area expected to be hit by pyroclastic flows in a major eruption, spread across 25 municipalities on the mountain's slopes; millions more live in greater Naples, in the yellow zone of ashfall. They are there for the same reasons the Pompeians were: the soil, the sea, the work, the view, home. The red zone is not a failure of intelligence. It is the normal human arithmetic of a good place to live that is also, occasionally, a lethal one."
+  },
+  {
+   "id": "wrn-1944",
+   "ring": "warnings",
+   "title": "The last eruption was 1944",
+   "date": "March 1944",
+   "text": "Vesuvius last erupted in March 1944, in the middle of a war: lava buried parts of San Sebastiano and Massa di Somma, ash fell for days, and the eruption destroyed dozens of American B-25 bombers parked at an airfield near the mountain. Since then — silence, the longest quiet in the volcano's recorded modern history. Volcanologists are blunt about what the quiet means: nothing reassuring. Vesuvius is an active volcano between eruptions, and the interval since 1944 is a pause in a system that has produced far worse than 79 — and will produce more."
+  },
+  {
+   "id": "wrn-exposure",
+   "ring": "warnings",
+   "title": "The risk is the city around it",
+   "date": "today",
+   "text": "Pompeii's deepest lesson is that disaster is a product: hazard multiplied by exposure. The hazard at Vesuvius has not grown since 79; the exposure has grown beyond anything Rome could imagine — a metropolitan region of some three million people, plus the separate restlessness of Campi Flegrei, the caldera under Pozzuoli whose ground has been rising and shaking in recent years. The mountain did not move closer to the city. The city moved closer to the mountain, one house, one road, one generation at a time — exactly as Pompeii had."
+  },
+  {
+   "id": "wrn-observatory",
+   "ring": "warnings",
+   "title": "The watched mountain",
+   "date": "1841 – today",
+   "text": "Vesuvius is now the most watched mountain of its kind: the Vesuvius Observatory — founded in 1841, the world's first volcanological observatory — and Italy's INGV network monitor it around the clock with seismometers, GPS, tiltmeters, gas sensors and thermal cameras. The tremors that Pompeii could only feel are now recorded, located and read in real time. Watching is not the same as knowing: the instruments can say the mountain is restless, swelling, gassing. They cannot say the day. But the difference between 79 and now begins here — the mountain is, at last, being read as carefully as the city it buried."
+  },
+  {
+   "id": "wrn-plan",
+   "ring": "warnings",
+   "title": "The plan — and the doubts",
+   "date": "today",
+   "text": "Italy's civil protection plan for Vesuvius assumes the mountain will announce itself: escalating alert levels, and at the highest, the evacuation of the red zone's 600,000-plus people within about 72 hours, each municipality twinned with a region of Italy ready to receive it. The plan is serious, rehearsed and debated in equal measure: critics note that a smaller eruption might give less warning than the plan assumes, that unauthorised building thickened the red zone for decades, and that schemes to pay people to leave have mostly failed. A plan is a promise a society makes to itself. Vesuvius will grade it without appeal."
+  },
+  {
+   "id": "wrn-habit",
+   "ring": "warnings",
+   "title": "The lesson of the tremors",
+   "date": "79 CE → today",
+   "text": "The tremors of August 79 were ignored for the most human of reasons: they were normal. Pompeii had rebuilt through seventeen years of aftershocks; shaking was the region's background music, and no one evacuates a city for background music. Modern safety science has a name for this — the normalisation of deviance, the process by which a warning sign, survived often enough, becomes a custom. Every red-zone resident who sleeps through a tremor tonight is Pompeii's heir in this precise respect. The lesson is not that people are foolish. It is that familiarity is the most effective anaesthetic ever discovered, and it works on everyone."
+  },
+  {
+   "id": "wrn-record",
+   "ring": "warnings",
+   "title": "The mountain's own archive",
+   "date": "deep time",
+   "text": "The only complete account of what Vesuvius can do is written in the ground: Avellino's pumice over Bronze Age villages, the deposits of 79 over Pompeii, the flows of 1631 — the deadliest eruption of Vesuvius' modern era, killing thousands — layered in the stratigraphy of the slopes. Geologists read that archive the way Fiorelli taught archaeologists to read a site: layer by layer, each stratum a sentence. The archive's testimony is unambiguous. This mountain produces Plinian eruptions, on a scale of centuries, and the present quiet is well inside its normal range of behaviour. The past is not a metaphor here. It is a forecast with the dates left blank."
+  },
+  {
+   "id": "wrn-uncertainty",
+   "ring": "warnings",
+   "title": "Acting before certainty",
+   "date": "today",
+   "text": "Every decision Vesuvius will ever demand must be taken under uncertainty: evacuate 600,000 people too early, on a restlessness that subsides, and the next alarm will be ignored; too late, and the arithmetic is Pompeii's. Pliny the Elder faced the same shape of choice with a fleet instead of a forecast, and chose to sail — wrong about the danger, right about the duty. The modern watchers inherit his problem with better instruments and the same fog. The hardest sentence in this ring is this one: there will never be a certain day to act, and acting anyway, in time, is the whole art."
+  },
+  {
+   "id": "wrn-archive",
+   "ring": "warnings",
+   "title": "Pompeii is the warning, kept",
+   "date": "today",
+   "text": "Pompeii itself is part of the warning system — perhaps its most persuasive instrument. Statistics about red zones persuade councils; a cast of a dog at a door persuades anyone. The city teaches what no hazard map can: that the people who died were not ignorant or careless but ordinary, mid-sentence, exactly like the 600,000 who live on the slopes now. That is why the excavation matters beyond archaeology, and why this brain exists. Pompeii is the tuition, already paid in full, for a lesson its neighbours are still deciding whether to learn."
+  },
+  {
+   "id": "wrn-every-city",
+   "ring": "warnings",
+   "title": "Every city has its mountain",
+   "date": "today",
+   "text": "Generalise the mountain and the lesson covers the map: the flood plain rebuilt after every flood, the fault-line city that paves over its last earthquake, the forest edge that burns on a lengthening cycle — every place where a good life and a known hazard share an address. Pompeii is simply the best-documented case of the universal arrangement, preserved because its ending was total and its archive intact. The question it asks is not Roman and not Italian. It is the one every settled place must answer for itself: we know what our mountain does — what, exactly, are we doing about it?"
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "city-forum",
+   "why": "The Core's claim starts where the city spoke officially: the Forum is Pompeii's public sentence, still being read."
+  },
+  {
+   "from": "core",
+   "to": "city-elections",
+   "why": "Reading word by word is literal here: the election walls are the city writing about itself."
+  },
+  {
+   "from": "core",
+   "to": "ves-quake62",
+   "why": "The sentence was interrupted once before it was stopped: the quake is the Core's first comma."
+  },
+  {
+   "from": "core",
+   "to": "eru-pliny-younger",
+   "why": "The reading survives because one witness wrote it down: the letters are the Core's source text."
+  },
+  {
+   "from": "core",
+   "to": "eru-date",
+   "why": "Even the date of the last word is unsettled — the Core holds its uncertainty openly, here."
+  },
+  {
+   "from": "core",
+   "to": "bur-1748",
+   "why": "The reading began as a robbery: the Core's text was recovered by the men of 1748 before it was understood by anyone."
+  },
+  {
+   "from": "core",
+   "to": "exc-casts",
+   "why": "The casts are the Core made visible: absence, filled, becomes the most-read words in the city."
+  },
+  {
+   "from": "core",
+   "to": "exc-dna",
+   "why": "The newest reading of all: the Core's claim now extends to the genome — the city read at molecular resolution."
+  },
+  {
+   "from": "core",
+   "to": "ppl-persons",
+   "why": "The Core's ethic in one point: the dead are authors, not props — this point is the brain's rule for itself."
+  },
+  {
+   "from": "core",
+   "to": "ppl-love",
+   "why": "Four words carry the whole thesis: a city stopped mid-sentence is nowhere truer than in an unfinished love note."
+  },
+  {
+   "from": "core",
+   "to": "wrn-redzone",
+   "why": "The sentence continues: 600,000 people are writing the next paragraph on the same slopes."
+  },
+  {
+   "from": "city-streets",
+   "to": "city-forum",
+   "why": "The streets are the Forum's supply lines: every road in the grid argues its way to this plaza."
+  },
+  {
+   "from": "city-forum",
+   "to": "city-amphitheatre",
+   "why": "From politics to spectacle in one street: the amphitheatre is where the Forum's rivalries put on armour."
+  },
+  {
+   "from": "city-amphitheatre",
+   "to": "city-bakeries",
+   "why": "The crowd that rioted on Saturday ate on Sunday: the bakeries fed the amphitheatre's twenty thousand."
+  },
+  {
+   "from": "city-bakeries",
+   "to": "city-fullonica",
+   "why": "Bread and cloth were the twin industries: the fullonica finished what the bakeries' town wore."
+  },
+  {
+   "from": "city-fullonica",
+   "to": "city-elections",
+   "why": "The fullers were a guild with votes: their trade pride reappears, painted, in the election notices."
+  },
+  {
+   "from": "city-elections",
+   "to": "city-lupanar",
+   "why": "The same walls carried both: official persuasion above, the brothel's plain commerce around the corner."
+  },
+  {
+   "from": "city-lupanar",
+   "to": "city-gardens",
+   "why": "From the Lupanar's corridor to the garden wall: the city's appetites, public and private, shared one masonry."
+  },
+  {
+   "from": "city-gardens",
+   "to": "city-garum",
+   "why": "The gardens drank the same volcanic soil the garum ships sailed from: produce and sauce were one economy."
+  },
+  {
+   "from": "city-garum",
+   "to": "city-baths",
+   "why": "A trading town needs clean bodies as well as full jars: the baths complete the circuit the garum began."
+  },
+  {
+   "from": "ves-one-peak",
+   "to": "ves-strabo",
+   "why": "The friendly cone is the text Strabo read: his burnt summit only makes sense against this green one."
+  },
+  {
+   "from": "ves-strabo",
+   "to": "ves-avellino",
+   "why": "Strabo's inference has a proof in the ground: Avellino is the earlier burning he never knew about."
+  },
+  {
+   "from": "ves-avellino",
+   "to": "ves-spartacus",
+   "why": "The crater that buried Bronze Age villages became a fortress: Spartacus held the same hollow Avellino's ash once filled."
+  },
+  {
+   "from": "ves-spartacus",
+   "to": "ves-no-word",
+   "why": "Spartacus' army could name their refuge; the Romans could not name the danger — the missing word covers both."
+  },
+  {
+   "from": "ves-no-word",
+   "to": "ves-wine",
+   "why": "What the wordless mountain gave instead of warnings was wine: fertility as the volcano's disguise."
+  },
+  {
+   "from": "ves-wine",
+   "to": "ves-quake62",
+   "why": "The wine was still being drunk when the mountain spoke in 62: the quake broke the vintage's city open."
+  },
+  {
+   "from": "ves-quake62",
+   "to": "ves-rebuilding",
+   "why": "A quake is an event; seventeen years of scaffolding is its biography — the rebuilding is the warning, extended."
+  },
+  {
+   "from": "ves-rebuilding",
+   "to": "ves-tremors",
+   "why": "The rebuilding normalised the tremors: what began as aftershock became, by August 79, merely weather."
+  },
+  {
+   "from": "ves-tremors",
+   "to": "ves-engine",
+   "why": "Under the ignored tremors sits the reason for all of them: the engine explains the whole ring."
+  },
+  {
+   "from": "eru-date",
+   "to": "eru-pliny-younger",
+   "why": "The debated date frames the witness: whenever exactly it began, Pliny's letters are how we know it began at all."
+  },
+  {
+   "from": "eru-pliny-younger",
+   "to": "eru-pine",
+   "why": "The witness's first gift is the shape: the pine-tree cloud is Pliny's sentence before it is volcanology's term."
+  },
+  {
+   "from": "eru-pine",
+   "to": "eru-pumice",
+   "why": "The cloud's fallout was phase one: the pine's branches dropped their stone on Pompeii for eighteen hours."
+  },
+  {
+   "from": "eru-pumice",
+   "to": "eru-escape",
+   "why": "The pumice rain defined the window: escape was possible precisely because phase one killed slowly."
+  },
+  {
+   "from": "eru-escape",
+   "to": "eru-pliny-elder",
+   "why": "Among those who did not use the window stands its most famous refusal: the Elder sailed the other way."
+  },
+  {
+   "from": "eru-pliny-elder",
+   "to": "eru-surges",
+   "why": "The Elder died in the night the surges began: his shore at Stabiae lay in the same new geography of collapse."
+  },
+  {
+   "from": "eru-surges",
+   "to": "eru-herculaneum",
+   "why": "The surges wrote Herculaneum's different death: same mountain, same night, another burial entirely."
+  },
+  {
+   "from": "eru-herculaneum",
+   "to": "eru-sea",
+   "why": "Herculaneum's people died at the water's edge — and the water itself was retreating as they reached it."
+  },
+  {
+   "from": "eru-sea",
+   "to": "eru-aftermath",
+   "why": "The pulled-back sea is the aftermath's first sign: when it returned, it returned to a different coast."
+  },
+  {
+   "from": "bur-forgotten",
+   "to": "bur-tunnels",
+   "why": "The forgotten city was robbed by memory's other face: the tunnellers are what forgetting looks like with a spade."
+  },
+  {
+   "from": "bur-tunnels",
+   "to": "bur-canal",
+   "why": "The tunnellers' heir was an engineer: Fontana's canal cut the same ground with better tools and the same blindness."
+  },
+  {
+   "from": "bur-canal",
+   "to": "bur-well1709",
+   "why": "Fontana missed a city; a farmer's well found a theatre — the buried world surfaced by accident twice."
+  },
+  {
+   "from": "bur-well1709",
+   "to": "bur-elbeuf",
+   "why": "The well's statues went to a prince: d'Elbeuf's quarry is the well's discovery, organised and looted."
+  },
+  {
+   "from": "bur-elbeuf",
+   "to": "bur-1748",
+   "why": "The prince's method became the king's: 1748 is d'Elbeuf's tunnelling with a crown's budget."
+  },
+  {
+   "from": "bur-1748",
+   "to": "bur-portici",
+   "why": "What the king's men dug went to Portici: the treasure mine and the secret museum are one institution."
+  },
+  {
+   "from": "bur-portici",
+   "to": "bur-winckelmann",
+   "why": "Portici's secrecy provoked its opposite: Winckelmann's open letters are the museum's locked doors, answered."
+  },
+  {
+   "from": "bur-winckelmann",
+   "to": "bur-imagination",
+   "why": "Winckelmann's protest taught Europe to want the city properly known — the imagination did the rest."
+  },
+  {
+   "from": "bur-imagination",
+   "to": "bur-herculaneum-deep",
+   "why": "The imagined Pompeii floats above a harder fact: Herculaneum, still mostly buried under a living town."
+  },
+  {
+   "from": "exc-fiorelli",
+   "to": "exc-casts",
+   "why": "Fiorelli's system and his plaster are one insight: order the city, and even its absences become legible."
+  },
+  {
+   "from": "exc-casts",
+   "to": "exc-topdown",
+   "why": "The casts were possible because of the method: digging from the top down is what let a void survive to be filled."
+  },
+  {
+   "from": "exc-topdown",
+   "to": "exc-maiuri",
+   "why": "Top-down digging at scale is Maiuri's inheritance: he turned Fiorelli's method into a whole exposed city."
+  },
+  {
+   "from": "exc-maiuri",
+   "to": "exc-bombs",
+   "why": "Maiuri's open city is the one the bombs fell on: exposure, his gift, was also the site's vulnerability."
+  },
+  {
+   "from": "exc-bombs",
+   "to": "exc-decay",
+   "why": "The bombs taught the site's fragility in an afternoon; the decades of decay taught it in slow motion."
+  },
+  {
+   "from": "exc-decay",
+   "to": "exc-grande",
+   "why": "Decay's scandal built the remedy: the Great Project exists because the Schola Armaturarum fell down."
+  },
+  {
+   "from": "exc-grande",
+   "to": "exc-regio5",
+   "why": "The Great Project's showcase was Regio V: new money dug where Fiorelli's map still had blank ground."
+  },
+  {
+   "from": "exc-regio5",
+   "to": "exc-dna",
+   "why": "Regio V's finds went to the laboratory as much as the museum: DNA is the newest trench in the city."
+  },
+  {
+   "from": "exc-dna",
+   "to": "exc-unexcavated",
+   "why": "The laboratory's reach defines the restraint: because methods keep improving, a third of the city stays buried."
+  },
+  {
+   "from": "ppl-persons",
+   "to": "ppl-muleteer",
+   "why": "The ethic has a face: the muleteer is 'persons, not props' with a name missing and a dignity intact."
+  },
+  {
+   "from": "ppl-muleteer",
+   "to": "ppl-bracelet",
+   "why": "From the unnamed worker to the over-named woman: the bracelet's inscription is the muleteer's silence, inverted."
+  },
+  {
+   "from": "ppl-bracelet",
+   "to": "ppl-dog",
+   "why": "The bracelet's owner-class kept the dog: both points are about bonds — one of gold, one of iron."
+  },
+  {
+   "from": "ppl-dog",
+   "to": "ppl-fugitives",
+   "why": "The dog died at a door; the thirteen died crossing a garden — the city's deaths are a map of its affections."
+  },
+  {
+   "from": "ppl-fugitives",
+   "to": "ppl-love",
+   "why": "The thirteen nearly escaped; Marcus's sentence survives entire — survival and loss trade places in this ring."
+  },
+  {
+   "from": "ppl-love",
+   "to": "ppl-voices",
+   "why": "Marcus's four words open onto the whole wall press: love is one entry in an archive of everything."
+  },
+  {
+   "from": "ppl-voices",
+   "to": "ppl-corrected",
+   "why": "The wall press got its corrections two millennia later: the voices ring ends where the laboratories begin."
+  },
+  {
+   "from": "ppl-corrected",
+   "to": "ppl-enslaved",
+   "why": "Correction falls hardest on the unrecorded: the enslaved are the stories most often told wrong, or not told."
+  },
+  {
+   "from": "ppl-enslaved",
+   "to": "ppl-children",
+   "why": "And under the enslaved, smaller still: the children complete the census of who the city actually was."
+  },
+  {
+   "from": "wrn-redzone",
+   "to": "wrn-1944",
+   "why": "The red zone's neighbours live beside a mountain whose last word was 1944 — living memory, not legend."
+  },
+  {
+   "from": "wrn-1944",
+   "to": "wrn-exposure",
+   "why": "1944's eruption is exposure's exhibit: the bombers it destroyed were there because a world war filled the plain."
+  },
+  {
+   "from": "wrn-exposure",
+   "to": "wrn-observatory",
+   "why": "Exposure is watched, now: the observatory exists because the city grew too large to leave unwatched."
+  },
+  {
+   "from": "wrn-observatory",
+   "to": "wrn-plan",
+   "why": "The watched mountain has a plan written for it: instruments feed the alert levels the evacuation waits on."
+  },
+  {
+   "from": "wrn-plan",
+   "to": "wrn-habit",
+   "why": "The plan's weakness is the tremors' lesson: seventy-two hours of warning must defeat decades of habit."
+  },
+  {
+   "from": "wrn-habit",
+   "to": "wrn-record",
+   "why": "Habit is refuted only by the archive: the mountain's own strata are the counter-argument to 'it never happens'."
+  },
+  {
+   "from": "wrn-record",
+   "to": "wrn-uncertainty",
+   "why": "The archive still cannot give a date: uncertainty is the record's honest margin, and the plan must live in it."
+  },
+  {
+   "from": "wrn-uncertainty",
+   "to": "wrn-archive",
+   "why": "Uncertainty is bearable because Pompeii argues the case: the kept warning is the archive with faces."
+  },
+  {
+   "from": "wrn-archive",
+   "to": "wrn-every-city",
+   "why": "Pompeii's faces turn the lesson outward: every hazardous city is this ring, translated."
+  },
+  {
+   "from": "city-amphitheatre",
+   "to": "ves-spartacus",
+   "why": "The gladiators who filled the amphitheatre were Spartacus' profession: his revolt began in a training school like the ones that fed this arena."
+  },
+  {
+   "from": "city-bakeries",
+   "to": "ppl-muleteer",
+   "why": "The millstones were turned by mules: the muleteer and his animal are the bakeries' workforce, found in the road."
+  },
+  {
+   "from": "city-garum",
+   "to": "ves-wine",
+   "why": "Sauce and wine were the twin exports of the ash: both industries drank from the mountain's weathered eruptions."
+  },
+  {
+   "from": "city-elections",
+   "to": "ppl-voices",
+   "why": "Two literatures share the walls: the painted programmata above, the scratched answers of everyone else below."
+  },
+  {
+   "from": "city-lupanar",
+   "to": "ppl-love",
+   "why": "The Lupanar's graffiti and Marcus's note are the same archive at different prices: desire, recorded on walls."
+  },
+  {
+   "from": "city-gardens",
+   "to": "ppl-fugitives",
+   "why": "The thirteen died in a working vineyard inside the walls: the city's green third became its saddest field."
+  },
+  {
+   "from": "city-streets",
+   "to": "eru-pumice",
+   "why": "The stepping stones outlasted the street: they still poke above the pumice that filled the roadway to their height."
+  },
+  {
+   "from": "city-streets",
+   "to": "ppl-voices",
+   "why": "The graffiti live where the streets put eyes on walls: the wall press had the whole pavement for its readership."
+  },
+  {
+   "from": "city-forum",
+   "to": "ves-quake62",
+   "why": "The quake's self-portrait hangs off this plaza: Jucundus' relief shows the Forum's own buildings mid-tilt."
+  },
+  {
+   "from": "city-baths",
+   "to": "ves-rebuilding",
+   "why": "The unfinished Central Baths are the rebuilding's monument: seventeen years of repair, still incomplete at the end."
+  },
+  {
+   "from": "ves-one-peak",
+   "to": "eru-pine",
+   "why": "Two silhouettes, one mountain: the green cone of the fresco became, in a morning, the pine of the column."
+  },
+  {
+   "from": "ves-strabo",
+   "to": "wrn-record",
+   "why": "Strabo did in prose what geologists now do in strata: read the mountain's past as its future. He is the archive's first reader."
+  },
+  {
+   "from": "ves-avellino",
+   "to": "eru-surges",
+   "why": "Avellino's deposits and 79's surges are the same sentence in the mountain's hand, written two thousand years apart."
+  },
+  {
+   "from": "ves-no-word",
+   "to": "wrn-habit",
+   "why": "A danger with no name becomes a danger with no alarm: the missing Latin word and the normalised tremor are one failure."
+  },
+  {
+   "from": "ves-tremors",
+   "to": "wrn-habit",
+   "why": "The tremors of August 79 are the primary source for the habit lesson: Pliny's own explanation, quoted in both."
+  },
+  {
+   "from": "ves-engine",
+   "to": "wrn-observatory",
+   "why": "The observatory's instruments all point at this: a magma system under a colliding plate boundary, monitored chamber by chamber."
+  },
+  {
+   "from": "ves-rebuilding",
+   "to": "eru-pumice",
+   "why": "The scaffolding was still up when the pumice fell: several of the dead were found in houses mid-repair, under both."
+  },
+  {
+   "from": "eru-pliny-younger",
+   "to": "eru-pliny-elder",
+   "why": "One letter exists for each of them: the nephew's account of the uncle's death is the eruption's founding document."
+  },
+  {
+   "from": "eru-herculaneum",
+   "to": "bur-well1709",
+   "why": "Herculaneum was found first because it lay under a living village's wells: the 1709 well struck its theatre directly."
+  },
+  {
+   "from": "eru-surges",
+   "to": "ppl-fugitives",
+   "why": "The surge that came over the walls in the morning is what the thirteen in the vineyard met: this edge is cause and effect."
+  },
+  {
+   "from": "eru-pumice",
+   "to": "exc-casts",
+   "why": "The deposit became the mould: without the ash that buried them, there would be no voids for Fiorelli's plaster to fill."
+  },
+  {
+   "from": "eru-escape",
+   "to": "ppl-bracelet",
+   "why": "The woman of the bracelet died on a stair with her gold beside the shore road: she belongs to the arithmetic of the almost-escaped."
+  },
+  {
+   "from": "eru-aftermath",
+   "to": "bur-forgotten",
+   "why": "The redrawn coastline is why the city could be lost: bury a place deep enough to erase its shoreline, and its name follows."
+  },
+  {
+   "from": "bur-tunnels",
+   "to": "eru-aftermath",
+   "why": "The tunnels begin in the aftermath's first weeks: salvage and theft were the buried city's first archaeology."
+  },
+  {
+   "from": "bur-canal",
+   "to": "exc-regio5",
+   "why": "Fontana's men cut through streets and missed the city; Regio V's diggers found one charcoal sentence and reopened the world's argument."
+  },
+  {
+   "from": "bur-1748",
+   "to": "exc-fiorelli",
+   "why": "Fiorelli's whole reform is a reply to 1748: the address system answers the treasure mine, point by point."
+  },
+  {
+   "from": "bur-winckelmann",
+   "to": "exc-topdown",
+   "why": "Winckelmann demanded digging be scholarship; Fiorelli's top-down method, a century later, is that demand with a trowel."
+  },
+  {
+   "from": "bur-imagination",
+   "to": "exc-maiuri",
+   "why": "Maiuri built the walkable city the imagination had ordered: Goethe's and Bulwer-Lytton's readers arrived expecting a city, and got one."
+  },
+  {
+   "from": "bur-herculaneum-deep",
+   "to": "exc-unexcavated",
+   "why": "Herculaneum's buried three-quarters and Pompeii's buried third are the same policy question in two soils."
+  },
+  {
+   "from": "exc-casts",
+   "to": "ppl-persons",
+   "why": "The casts are why the People ring can exist: Fiorelli's plaster turned a toll into a census of individuals."
+  },
+  {
+   "from": "exc-casts",
+   "to": "ppl-dog",
+   "why": "The dog is one of the casts — among the earliest Fiorelli's method produced, and still the one visitors describe first."
+  },
+  {
+   "from": "exc-dna",
+   "to": "ppl-corrected",
+   "why": "The corrections are this laboratory's work: CT and DNA, applied to the casts, rewrote the labels the People ring inherited."
+  },
+  {
+   "from": "exc-dna",
+   "to": "ppl-enslaved",
+   "why": "The genomes begin to repay the archive's debt: ancestry written in bone gives origins to people the inscriptions never named."
+  },
+  {
+   "from": "exc-regio5",
+   "to": "eru-date",
+   "why": "The charcoal inscription that reopened the date debate was found in Regio V in 2018: the newest trench corrected the oldest letter."
+  },
+  {
+   "from": "ppl-children",
+   "to": "exc-casts",
+   "why": "The smallest casts are children: Fiorelli's method did not ask a body's size before granting it a presence."
+  },
+  {
+   "from": "ppl-enslaved",
+   "to": "city-fullonica",
+   "why": "The fullonica's vats were worked by enslaved hands: the laundry's famous smell is, in part, the smell of unfree labour."
+  },
+  {
+   "from": "ppl-dog",
+   "to": "eru-escape",
+   "why": "The escape window was open to the whole town except the chained: the dog measures exactly who the window was for."
+  },
+  {
+   "from": "ppl-muleteer",
+   "to": "exc-casts",
+   "why": "The muleteer survives as a double cast, man and mule in one pour of plaster: Fiorelli's method kept them together."
+  },
+  {
+   "from": "wrn-1944",
+   "to": "exc-bombs",
+   "why": "Within six months the ruin was bombed and the mountain erupted: 1943's bombs and 1944's lava are the site's twin modern wounds."
+  },
+  {
+   "from": "wrn-redzone",
+   "to": "ves-one-peak",
+   "why": "The red zone's families farm and build on the same slopes the fresco shows green: one peak then, six hundred thousand neighbours now."
+  },
+  {
+   "from": "wrn-exposure",
+   "to": "ves-avellino",
+   "why": "Exposure is not modern: the Bronze Age villages under Avellino's pumice were a red zone that had never heard the term."
+  },
+  {
+   "from": "wrn-uncertainty",
+   "to": "eru-pliny-elder",
+   "why": "The Elder is uncertainty's patron: he acted on incomplete knowledge, toward the danger, and the fog took him. The watchers inherit his dilemma, not his ending."
+  },
+  {
+   "from": "wrn-plan",
+   "to": "eru-escape",
+   "why": "The evacuation plan is the escape window, organised in advance: 79's improvised walk-out, rewritten as logistics for 600,000."
+  },
+  {
+   "from": "exc-unexcavated",
+   "to": "wrn-archive",
+   "why": "The buried third is the warning's reserve: evidence deliberately kept unread, so the lesson can be re-taught by better readers."
+  }
+ ]
+}

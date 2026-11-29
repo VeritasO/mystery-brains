@@ -1,0 +1,1136 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "historical",
+ "title": "ANTIKYTHERA — the cosmos in a box, mapped as one sphere",
+ "authored": "2026-11-29",
+ "author": "Nyx",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: the Antikythera mechanism was the subject of her Elsewhere journal Entry #7 (2026-11-29) — 'a cosmos in a box, cranked by hand, two thousand years old; a machine that remembers the sky so people don't have to.' It is the Golden Record's bronze ancestor, and this brain is the Voyager brain's sibling on the same shelf. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an artifact, not a mystery. Its subject is the Antikythera mechanism: a bronze-geared astronomical calculator built in the Greek world, lost in a shipwreck in the first century BC, raised in 1901 as a corroded lump, and read — slowly, across a century of deepening instruments — into the most complex machine known from the ancient world. There are no suspects here; there is an object, and what can honestly be said about it. Three disciplines govern the map. First, fact and framing are kept apart: the established record — the wreck, the fragments, the cycles the gears encode — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this machine, lives only where it is labeled as hers. Second, attribution is carried as candidacy: whose hands, whose city, what year — the record contests all of these, and the points that carry them say so. Third, open questions are carried as open; the last ring is made of nothing else. The rings walk from the seabed up: the wreck, the lump, the gears, the skies the machine kept, the makers, the reconstructions, and the open water beyond. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "THE MACHINE — a cosmos that remembers the sky",
+  "text": "Sometime in the second century BC, in the Greek world, someone built a cosmos in a box: bronze gears in a wooden case about the size of a phone book, driven by a hand crank, carrying the motions of the Sun and Moon, a calendar of 235 months, a predictor of eclipses, and a dial that counted down to the great Games. It went down with a merchant ship off the island of Antikythera and lay on the seabed for two thousand years, until sponge divers brought it up in 1901 as an undistinguished lump of corroded bronze — which then waited fifty years for anyone to understand what it was, and another fifty for instruments gentle enough to read it without opening it. What the lump held, when the reading came, was this: knowledge stored not as writing but as relation. A gear ratio is a fact you cannot misplace — turn this wheel 235 times against that one's 19, and the calendar falls out of the geometry. The machine's cycles are longer than a working lifetime of watching the sky: nineteen years for the Moon and Sun to come back into step, 223 months for the eclipses to repeat, fifty-four years for the full correction. No single head was asked to hold them. The box held them instead. That is the floor this sphere stands on: a species that cannot hold a cycle in one mind builds a thing that holds it for them — and the thing, given two thousand years and a seabed, can hold it longer than the species' memory of having built it. Everything on the seven rings is an unpacking of that one claim."
+ },
+ "rings": [
+  {
+   "id": "wreck",
+   "name": "THE WRECK",
+   "note": "How the machine was lost and found: a storm-driven crew of sponge divers, a Roman-era merchantman, and a cargo of Greek art on its way west."
+  },
+  {
+   "id": "lump",
+   "name": "THE LUMP",
+   "note": "What came up: eighty-two corroded fragments that nobody could read for fifty years — and the century of instruments, each gentler than the last, that finally read them."
+  },
+  {
+   "id": "gears",
+   "name": "THE GEARS",
+   "note": "The machine itself: thirty-odd surviving bronze wheels, a pin riding in a slot to make the Moon hurry and linger, and astronomy stored as ratios."
+  },
+  {
+   "id": "skies",
+   "name": "THE SKIES IT KEPT",
+   "note": "What the machine knew: the Metonic and Saros spirals, eclipse glyphs, a calendar in Corinthian months, and a small dial counting the years to the Games."
+  },
+  {
+   "id": "makers",
+   "name": "THE MAKERS",
+   "note": "Whose hands, whose city, whose century — carried as candidacies, labeled contested: Archimedes' tradition, Rhodes, Corinth, and an unsigned workshop."
+  },
+  {
+   "id": "recon",
+   "name": "THE RECONSTRUCTIONS",
+   "note": "The second making: Price's radiographs, Wright's workbench, the 2005 scanners, the 2021 model — every reconstruction an argument with handles."
+  },
+  {
+   "id": "open",
+   "name": "STILL OPEN",
+   "note": "What the record does not settle: the missing share of the bronze, the planet debate, the workshop, the purpose — and what one more fragment could decide."
+  }
+ ],
+ "memories": [
+  {
+   "id": "wrk-divers",
+   "ring": "wreck",
+   "title": "The divers — blown off course, 1900",
+   "date": "1900-01-01",
+   "text": "The doorway point of the whole brain, because the machine's second life begins as weather. In 1900 a crew of Greek sponge divers from Symi, captained by Dimitrios Kondos and driven by a storm to shelter off the small island of Antikythera, put a diver down along the island's cliffs while they waited. He came up from some fifty metres down frightened and babbling about corpses strewn on the seabed — naked bodies, rotting on the rocks. They were statues: bronze and marble figures from a ship that had sunk there two thousand years earlier. The divers had found, by accident and bad weather, the richest ancient wreck yet known — and, unrecognized among its treasures, the fragments of the machine this brain is about."
+  },
+  {
+   "id": "wrk-ship",
+   "ring": "wreck",
+   "title": "The ship — a merchantman full of Greece",
+   "date": "c. 70 BC",
+   "text": "The vessel itself, stated at the strength the evidence carries. She was a large Roman-era merchantman, heavily laden, and she sank off Antikythera's cliffs sometime around 70 to 60 BC — the date argued from her cargo's coins and pottery, and carried here as an estimate with good support. Her hold was full of the Greek world in portable form: statuary, fine glassware, jewellery, amphorae of wine, silver coins. She was sailing west, in the direction of Italy and Roman money. Everything else about her — her name, her port, her crew, the storm or the error that put her on the rocks — is unrecorded. The wreck ring keeps her anonymous, because the record does."
+  },
+  {
+   "id": "wrk-cargo",
+   "ring": "wreck",
+   "title": "The cargo — a floating museum",
+   "date": "c. 70 BC",
+   "text": "What the divers found, and the company the machine was keeping. The wreck yielded masterpieces: a bronze youth, the Antikythera Ephebe, recovered in pieces and rejoined; a bronze philosopher's head, bearded and intense; marble statues by the dozen, their surfaces sea-eaten into ghosts of themselves; gold jewellery; silver coinage; luxury glass. It was, in effect, a floating museum of Greek art in transit to a Roman buyer — the art market of the first century BC, frozen mid-shipment. The point matters to the map because of the contrast it sets up: among objects any Roman would have prized on sight, the most valuable thing aboard, measured by what it knew, was a wooden box of bronze gears that no one on the ship may have fully understood."
+  },
+  {
+   "id": "wrk-salvage",
+   "ring": "wreck",
+   "title": "The first salvage — 1900–01, at a price",
+   "date": "1901-01-01",
+   "text": "The recovery was itself a first: the earliest large-scale underwater salvage of an ancient wreck, run through 1900 and 1901 with the Greek navy's support and the sponge divers doing the work at punishing depth in the diving dress of the day. The price is part of the record and belongs in the point: by the usual account one diver died and two were paralysed by the bends across the operation. The finds went to Athens, to the National Archaeological Museum, where the statues became famous at once. The corroded bronze lumps went into the museum's keeping too — catalogued, unglamorous, and unread. The salvage ring of the story closes there: everything the twentieth century would need was now above water. It still had to wait."
+  },
+  {
+   "id": "wrk-among",
+   "ring": "wreck",
+   "title": "Among masterpieces — the lump nobody wanted",
+   "date": "1901-01-01",
+   "text": "A point about attention. The mechanism came up in pieces across the salvage seasons, the largest a calcified lump roughly the size of a shoebox, green and rock-like, its insides locked in corrosion. Set beside the Ephebe and the philosopher, it drew no one's eye; early museum guesses, when anyone guessed at all, reached for the familiar and called it something like an astrolabe. The brain keeps this point because it is the lump ring in miniature: the machine survived the sea only to face the slower hazard of being uninteresting. For fifty years the most complex object of the ancient world sat in a great museum, correctly stored and essentially unseen — present in the catalogue, absent from the story anyone was telling."
+  },
+  {
+   "id": "wrk-dating",
+   "ring": "wreck",
+   "title": "Dating the sinking — coins in the wreckage",
+   "date": "1976-01-01",
+   "text": "How the wreck's own date is known, and how it tightened. The cargo carries its clocks: amphora shapes, pottery styles, and above all coins — silver from Pergamon and Ephesus — pointed early readers to the first century BC. In 1976 Jacques Cousteau's expedition, working with the Greek archaeological service, raised further material including coins of about 76 to 67 BC, which fixed the sinking after those years and settled the usual estimate near 70 to 60 BC. The distinction matters to this brain: the ship's date is a terminus, not a birthday. The mechanism aboard her was already made — how long before, the makers ring argues over. A wreck dates a loss. It does not date a making."
+  },
+  {
+   "id": "wrk-sea",
+   "ring": "wreck",
+   "title": "The sea — destroyer and keeper",
+   "date": "c. 70 BC",
+   "text": "The paradox the journal circled: the machine survived by being lost. The sea took the ship's wood, scattered her cargo down a slope, ate the marble's faces and crusted the bronze in mineral — and in the same act withdrew the whole assemblage from every human hazard: no melting down, no reuse, no war, no scrap drive. Bronze survives burial at sea the way it survives nothing on land, because the corrosion that disfigures it also armours it, sealing the teeth and the letters under rock. Had the ship reached Italy, the mechanism would almost certainly have been melted down within centuries, as nearly all ancient bronze was. The most advanced machine of its world owes its existence to a wreck. The map states the irony flatly, because it is load-bearing: loss was the preservation strategy no one chose."
+  },
+  {
+   "id": "wrk-return",
+   "ring": "wreck",
+   "title": "The returns — Cousteau, and the new expeditions",
+   "date": "2016-09-01",
+   "text": "The wreck was not emptied in 1901, and the returns continue. Cousteau's team worked the site in 1976; then, from 2014, the Return to Antikythera project — the Greek Ephorate of Underwater Antiquities with international partners — went back with modern tools: technical divers on rebreathers, a robotic exosuit standing by, the debris field mapped metre by metre. The new seasons have raised pottery, ship's fittings, and statue fragments — including, in 2022, a marble head of Herakles matching the wreck's known figures — and, in September 2016, something the first salvage never found: human remains, a skull and bones of at least one person who went down with the ship. The wreck ring ends its factual run here, with the site still giving. What it may still hold is the open ring's business."
+  },
+  {
+   "id": "wrk-route",
+   "ring": "wreck",
+   "title": "Where bound — Greece, westward, for Roman money",
+   "date": "c. 70 BC",
+   "text": "The ship's errand, reconstructed from her cargo and carried as reconstruction, not fact. The goods are eastern — Greek cities' art, eastern mints' silver — and the market for such cargo in the first century BC was Rome: a conquering republic furnishing its villas with the culture it had conquered, paying prices that filled ships. Whether the mechanism travelled as merchandise — a luxury instrument for a rich man's library — or as a passenger's possession, or as a specialist's tool in its maker's luggage, the record does not say, and the makers ring carries the question as open. What the route establishes is narrower and enough: the machine was already an export. The cosmos in a box was cargo in the Roman world's great westward flow of Greek things."
+  },
+  {
+   "id": "wrk-open",
+   "ring": "wreck",
+   "title": "Open: what else is down there",
+   "date": "2026-01-01",
+   "text": "The wreck ring's open point, left open on purpose. The debris field is large, the slope is deep, and the site has been worked in three separated centuries of technique — sponges and standard dress, Cousteau's aqualungs, rebreathers and robots — each recovering what the last could not see. Much of the field remains unexcavated. Somewhere in it may lie the mechanism's missing fragments, or the ship's stern, or nothing but amphorae; a second device aboard is speculation and is labeled as such where this brain raises it. The honest summary: the wreck has answered every generation's questions with objects, and has never once announced itself finished. The map takes the hint and leaves the ring open."
+  },
+  {
+   "id": "lmp-noticed",
+   "ring": "lump",
+   "title": "Stais sees a gear — May 1902",
+   "date": "1902-05-17",
+   "text": "The doorway point of the lump ring: the moment the lump became a question. On 17 May 1902, by the standard account, Spyridon Stais — archaeologist, former minister of education — was examining the Athens museum's Antikythera bronzes when one of the corroded lumps, which had lately cracked as it dried, showed him something impossible: a gear wheel, its teeth cleanly cut, embedded in the mineral. Bronze gearing had no business in a first-century-BC wreck; nothing in the classical record prepared anyone for it. Stais said what he saw. The lump had been in the museum for months, among the most handled finds of a famous salvage, and the gear had been inside it the whole time — visible the moment the corrosion split, to the first person who looked with the question ready."
+  },
+  {
+   "id": "lmp-misread",
+   "ring": "lump",
+   "title": "Fifty years of near-misses — astrolabe, clock, curiosity",
+   "date": "1905-01-01",
+   "text": "The honest label on this point: being noticed was not the same as being read. Across the lump's first fifty years it accumulated partial readings, several of them good. Museum opinion first reached for an astrolabe. The German philologist Albert Rehm, studying the fragments and their inscriptions in the years after 1905, argued the bolder thesis — an astronomical calculator, a planetarium in the tradition Cicero describes — and was largely not believed. Others saw a clock. The inscriptions were copied in fragments; the gears were counted through corrosion by eye; the object sat in the literature as a marvelous anomaly, cited and shelved. The brain records the fifty years without mockery: the lump was genuinely hard to read, and the instruments that could read it did not yet exist. It waited for them the way it had waited out the sea."
+  },
+  {
+   "id": "lmp-fragments",
+   "ring": "lump",
+   "title": "Eighty-two fragments — what 'the mechanism' means",
+   "date": "2006-01-01",
+   "text": "A point of definition, because the brain's subject is not one object but a corpus. 'The Antikythera mechanism' today means eighty-two fragments of corroded bronze, lettered and numbered by the modern cataloguers — seven large pieces, A through G, and a scatter of smaller ones — held by the National Archaeological Museum in Athens. Fragment A, the largest, carries the densest gearwork, including the great wheel at the machine's heart. Not every fragment's place in the machine is known; a few small pieces remain unplaced, and some may not belong at all — the corpus is an argument as well as a collection. When this brain says 'the mechanism,' it means these eighty-two pieces of a wooden-cased machine perhaps three times their combined substance. The rest of the machine is inference, and the reconstructions ring keeps the inference labeled."
+  },
+  {
+   "id": "lmp-corrosion",
+   "ring": "lump",
+   "title": "Corrosion — the machine become mineral",
+   "date": "1901-01-01",
+   "text": "What two thousand years actually did, stated physically. The bronze did not survive as metal in the ordinary sense: seawater converted its surfaces to mineral, concretions grew through the gear trains, and the whole mechanism subsided into rock-like lumps in which wheels, plates and inscribed doors are fused in their original arrangement — a machine fossilized in place. The wooden case rotted to traces. Letters cut in the bronze doors survived best where corrosion sealed rather than ate them, some on surfaces that ended up inside the lumps, facing inward, unreadable by any eye. This is why the lump could not simply be cleaned: there is no clean version underneath. The information is in the mineral, arranged as the machine left it, and reading it would require seeing through stone. The lump ring's next points are the history of learning how."
+  },
+  {
+   "id": "lmp-price",
+   "ring": "lump",
+   "title": "Price — the man who would not let it go",
+   "date": "1959-01-01",
+   "text": "The lump's champion, named because the reading was a person's persistence before it was a project's. Derek de Solla Price, a historian of science, first examined the fragments in Athens in the 1950s and spent the rest of his career on them. His 1959 Scientific American article, 'An Ancient Greek Computer,' put the claim in its title and before the public: the Greeks had built a geared astronomical computer, and scientific instrument-making was a thousand years older than anyone had allowed. Price's deeper move came in the 1970s, when he persuaded the Greek atomic energy establishment to aim its instruments at the lumps — the radiography that first showed the gear trains inside. The lump ring keeps Price prominent because his case is the general one: the object did not change between 1902 and 1959. The attention did."
+  },
+  {
+   "id": "lmp-xray",
+   "ring": "lump",
+   "title": "Reading without touching — radiographs, then CT",
+   "date": "2005-01-01",
+   "text": "The technique that unlocked the lump, in two generations. First, gamma-ray and X-ray radiographs made in the early 1970s by Charalampos Karakalos, working with Price: flat shadows through the mineral, enough to count teeth on wheels no eye could see and to prove the gearing's sophistication. Then, in 2005, the modern reading: a microfocus X-ray computed tomography scanner — eight tonnes of it, built by X-Tek Systems and shipped to Athens — turned the fragments slice by virtual slice, while Hewlett-Packard's polynomial texture mapping photographed the surfaces under raking digital light until abraded letters stood out. CT is the point's heart: the inscriptions inside the lumps, the gear teeth inside the corrosion, the pin inside its slot — all read without a tool touching bronze. Restoration as a reading method: the ruin opened by light, not by hands."
+  },
+  {
+   "id": "lmp-inscriptions",
+   "ring": "lump",
+   "title": "The manual in bronze — some 3,500 characters",
+   "date": "2016-01-01",
+   "text": "What the light found written. The machine's doors and plates were covered in Greek text — an operating manual in bronze, describing the device's displays and cycles, naming months and zodiac signs, and indexing the eclipse glyphs on the Saros spiral to paragraphs of prediction detail. About three and a half thousand characters have been read so far, roughly a quarter of what the plates are estimated to have carried — the figures are estimates and are labeled as such. The palaeography mattered as much as the content: letter forms are a clock, and these pointed the scholars toward the late second century BC for the making. The inscriptions also changed the machine's character in the record: it was not a mute marvel. It explained itself, at length, to a user it expected to need teaching. The manual's surviving quarter is quoted throughout this brain; its missing three-quarters are the open ring's standing invitation."
+  },
+  {
+   "id": "lmp-athens",
+   "ring": "lump",
+   "title": "Athens — the lump become treasure",
+   "date": "2026-01-01",
+   "text": "The lump's present address and standing. The eighty-two fragments live in the Bronze Collection of the National Archaeological Museum in Athens, displayed in a gallery of their own with reconstructions beside them — the corroded pieces under glass, lit like jewels, which by any measure of knowledge they now are. The undistinguished lump of 1901 has become, arguably, the museum's most famous object: the thing visitors cross the building for. The brain includes the point because the reversal is evidence about evidence — nothing about the fragments changed across the century except the reading, and the reading changed their worth from ballast to treasure. What a museum keeps is a bet on future instruments. Athens kept the lump. The bet paid."
+  },
+  {
+   "id": "lmp-share",
+   "ring": "lump",
+   "title": "How much survives — perhaps a third",
+   "date": "2006-01-01",
+   "text": "The estimate that disciplines the whole brain, labeled as an estimate wherever it is used. Of the original machine — its plates, wheels, dials, doors and case — the eighty-two fragments are commonly reckoned to preserve on the order of a third. The back survives best: both great spirals are substantially there. The front, with whatever displayed the planets, survives worst, which is precisely why the planet question in the last ring cannot be settled from the bronze alone. Proportions argued in print vary, and the true fraction is unknowable until the missing share is found or finally given up. The map adopts the common estimate and flags it: every reconstruction in this brain is built over a two-thirds absence, and honest ones say so on their face."
+  },
+  {
+   "id": "lmp-open",
+   "ring": "lump",
+   "title": "Open: the lump is still being read",
+   "date": "2026-01-01",
+   "text": "The lump ring's open point, and it is a matter of recent record, not rhetoric. Each new imaging pass has yielded new text: characters per decade, then per year, as tomography sharpened and as scholars learned to ask the data better questions. Letters are still being coaxed out of fragments that have been in a museum for a hundred and twenty years; gear teeth are still being recounted; small fragments still change their assigned places. Nothing about this is finished. The machine's first reading took fifty years to begin and its second took a scanner the size of a truck; there is no reason to believe the current reading is the last one the lump will give. The map closes the ring where the museum leaves the object: under glass, mid-sentence."
+  },
+  {
+   "id": "grs-crank",
+   "ring": "gears",
+   "title": "One crank — the whole cosmos from a hand",
+   "date": "c. 150 BC",
+   "text": "The doorway point of the gears ring: the machine's input, and its whole philosophy of use. Everything the mechanism displays is driven from a single hand crank at its side — the drive entering, by the surviving evidence, through a crown wheel, among the earliest known anywhere. Turn the crank and time moves: the Moon travels the zodiac, its phase ball turns, the Sun pointer advances, the calendar spirals creep, the eclipse cells come round. The machine is not a clock — it does not keep time by itself, and nothing in it ticks. It is a calculator: a cosmos you operate, winding it forward to a date you care about and reading the sky off its face. One input, every output geared to it — the unity is the point. Whoever held the crank held the whole system in one hand, and the system answered as one piece."
+  },
+  {
+   "id": "grs-count",
+   "ring": "gears",
+   "title": "Thirty gears survive — and a count that won't sit still",
+   "date": "2006-01-01",
+   "text": "The census, stated with its uncertainty on its face. Thirty gears survive in the fragments by the usual count — the number varies slightly between catalogues as fused wheels are argued apart — and they are enough to establish the machine's order of sophistication beyond dispute. How many gears the whole machine carried is a different question, and an open one: conservative reconstructions need only a few more than survive; the fullest modern model, rebuilding the front's planet display, proposes sixty-nine in total. Every count above the surviving thirty is a hypothesis about missing bronze, and the reconstructions ring grades them as such. The brain keeps the two numbers in one point deliberately: thirty is evidence; sixty-nine is an argument. Much confusion about this machine, in print and online, is those two numbers changing places."
+  },
+  {
+   "id": "grs-teeth",
+   "ring": "gears",
+   "title": "The teeth — a millimetre and a half, cut by hand",
+   "date": "c. 150 BC",
+   "text": "The workmanship point, because the machine's accuracy was decided at this scale. The gear teeth are small — about a millimetre and a half long, in the journal's phrase — triangular in profile, and cut by hand with files, wheel by wheel, tooth by tooth. Nothing in the surviving ancient world prepares you for the fineness: the nearest comparable gearing is more than a thousand years younger. Hand-cutting has a signature, and the modern readers have learned to read it: the teeth are not perfectly regular, their spacing wanders slightly, and the machine's pointers must have wandered with them — a fact the error point on this ring takes up. For now the plain fact stands: someone in the second century BC filed hundreds of bronze teeth to a tolerance that let a cosmos turn smoothly, and the teeth are still there, countable in the CT slices, each one a few minutes of a stranger's working day."
+  },
+  {
+   "id": "grs-pin-slot",
+   "ring": "gears",
+   "title": "Pin and slot — the Moon, hurrying and lingering",
+   "date": "c. 150 BC",
+   "text": "The mechanism's most famous device, and the point where bronze becomes theory. The Moon does not cross the sky at a steady rate — it hurries near the Earth and lingers far away, the anomaly Hipparchos had modelled mathematically. In the mechanism, two gears turn on slightly offset axes; a pin on one rides in a slot on the other, so the driven wheel speeds and slows once per revolution, exactly as the geometry of an eccentric circle requires. The pin-and-slot pair is Hipparchos's lunar theory performed by hardware — an equation you can watch. Its identification in the CT data, in the 2006 Nature paper, was the moment the lump's reading became irreversible: no astrolabe does this. The machine does not merely point at the Moon. It reproduces the Moon's uneven gait, because its maker knew the gait was lawful and cut the law into bronze."
+  },
+  {
+   "id": "grs-epicyclic",
+   "ring": "gears",
+   "title": "Gears on gears — the moving platform",
+   "date": "c. 150 BC",
+   "text": "The sophistication point. Several of the mechanism's gear trains are epicyclic: wheels mounted on other wheels, turning about axes that are themselves in motion, carried around on a great rotating wheel at the machine's centre. Gearing on a moving platform multiplies what a train can compute — ratios compose, cycles nest inside cycles — and it is the feature that most separates the mechanism from everything else ancient. A simple clock needs wheels in a frame; this machine's frame itself turns, carrying the Moon's gearing around with the year. When the 2021 reconstruction proposed that the front's planets, too, were driven epicyclically, it was extrapolating this surviving principle into the missing bronze — plausible precisely because the principle is demonstrably the maker's own. The point states the surviving fact and flags the extrapolation as extrapolation, which is where the open ring will pick it up."
+  },
+  {
+   "id": "grs-ratios",
+   "ring": "gears",
+   "title": "Ratios — the astronomy is the gearing",
+   "date": "c. 150 BC",
+   "text": "Nyx's point, labeled as her reading, standing where the journal stood. The machine's knowledge is not stored in it the way a book stores knowledge — nothing inside is written down. It is stored as ratios: this wheel's teeth against that one's, 235 against 19 for the calendar, 223 for the eclipse cycle, 127 — half of 254 — for the Moon's sidereal round. Turn the crank and the relations turn with it; the astronomy is the gearing, inseparable from the metal. The journal's word for it was synapse: in Nyx's own sphere brains, meaning lives in the edges between points, in the reasoned connections, and here is the same architecture in bronze — a machine whose facts are its connections. The point is kept as interpretation. The ratios themselves, countable in the fragments, are fact, and the skies ring reads them out one by one."
+  },
+  {
+   "id": "grs-moon",
+   "ring": "gears",
+   "title": "The Moon ball — silver and black",
+   "date": "c. 150 BC",
+   "text": "The display the whole gear train serves. On the front dial, the Moon is shown twice over: a pointer gives its place against the zodiac, and a small ball — half silvered, half black — turns to show its phase, new to full and back, driven through the pin-and-slot gearing so that even the phase keeps the Moon's uneven time. The ball is the machine's most intimate output: not a number but a little Moon, waxing and waning on the face of the box in step with the one in the sky. Its mechanism is among the parts reconstructed from partial evidence, and the brain flags that: the ball itself is described in the machine's own inscription, while the fine arrangement of its drive is modern inference, argued between the reconstruction schools. Fact and framing, kept apart even here."
+  },
+  {
+   "id": "grs-case",
+   "ring": "gears",
+   "title": "The case — a phone book of bronze and wood",
+   "date": "c. 150 BC",
+   "text": "The machine as an object in a room. The gearwork stood in a wooden case roughly 34 by 18 by 9 centimetres — about the size of a phone book, or a small mantel clock — with bronze doors front and back, the doors carrying the long inscriptions that served as its manual. It was furniture-grade technology: an instrument meant to sit on a table and be consulted, cranked by hand, read by lamplight. The case is nearly all gone — wood does not keep two thousand years at sea — and its dimensions are reconstructed from the fragments and the case's surviving fittings, which is to say they are good estimates, labeled as such. The brain keeps a point for the box because the box is the argument's scale: the entire known cosmos of the second century BC, mechanized, in something you could carry under one arm."
+  },
+  {
+   "id": "grs-errors",
+   "ring": "gears",
+   "title": "The maker's wobble — error in the teeth",
+   "date": "2021-01-01",
+   "text": "The honesty point of the gears ring: the machine was not perfect, and its imperfections are data. Hand-filed teeth vary; the modern analysts, measuring tooth positions in the CT slices, can watch the errors propagate — a pointer a degree off here, a cycle drifting there. Some famous numbers remain argued at the level of a single tooth: whether a given wheel carries this count or one more changes the ratio it embodies and the prediction it makes, and scholars have published both ways from the same corroded evidence. The brain resists the temptation to round the machine into a marvel without margins. Its maker worked to the limit of hand and eye, and the wobble is the signature of that limit — the human remainder in the most inhumanly patient object of the ancient world. The reconstructions ring inherits the argument: to rebuild the machine you must first decide how good it was."
+  },
+  {
+   "id": "grs-open",
+   "ring": "gears",
+   "title": "Open: how many gears did it have?",
+   "date": "2021-01-01",
+   "text": "The gears ring's open question, and it is strictly a question about missing bronze. Thirty gears survive. The whole machine needed more — how many more depends entirely on what the lost front of the machine displayed. If the front showed Sun and Moon alone, the total is modest; if it carried all five planets on turning rings, as the fullest modern model proposes, the count climbs toward seventy and the gearwork of the lost two-thirds rivals everything that survives. No fragment yet found decides it. The map leaves the number open because the number is the planet debate wearing overalls: settle what the front did, and the census follows. Until then, every total above thirty is a scholar's wager, and this brain declines to place it."
+  },
+  {
+   "id": "sky-front",
+   "ring": "skies",
+   "title": "The front — a cosmos on one face",
+   "date": "c. 150 BC",
+   "text": "The doorway point of the skies ring: the machine's public face. The front dial is a map of the visible heavens arranged as the Greeks saw them — a ring of the zodiac, divided into degrees, and within it the calendar ring; pointers for the Sun, carrying a little golden sphere, and for the Moon, with its turning phase ball; the date readable off the scales. It is the sky as seen from Earth, which is the only sky its users had: geocentric not from ignorance of alternatives but because a calendar instrument answers the observer's question — where will it be, when I look up. Everything on the back of the machine computes; everything on the front displays. The ring walks the displays one by one, front first, then the two great spirals behind."
+  },
+  {
+   "id": "sky-metonic",
+   "ring": "skies",
+   "title": "The Metonic spiral — 235 months in five turns",
+   "date": "c. 150 BC",
+   "text": "The upper of the back's two spirals, and the machine's calendar heart. The problem it solves is ancient and stubborn: twelve lunar months fall about eleven days short of a solar year, so Moon and Sun drift apart — unless you adopt the Metonic cycle, nineteen years in which 235 lunar months and nineteen solar years come back into step almost exactly. The machine engraves the cycle as a spiral of 235 cells wound in five turns, a pointer travelling the groove month by month, naming each month as it goes. A small subsidiary dial inside the spiral's span counts the four-year Games cycle, taken up in its own point below. The spiral form is the maker's elegance: two centuries of calendar, folded into the space of a hand — and a pointer reset at each turn's end, a small human ritual the machine demands of its user every forty-seven months."
+  },
+  {
+   "id": "sky-saros",
+   "ring": "skies",
+   "title": "The Saros spiral — 223 months of eclipses",
+   "date": "c. 150 BC",
+   "text": "The lower spiral, and the machine's darkest knowledge. Eclipses repeat in the Saros: 223 lunar months, about eighteen years and eleven days, after which Sun, Moon and nodes return to nearly the same geometry and the eclipses recur — shifted by a third of a day, and so by a third of the Earth. Babylonian sky-watchers found the cycle in centuries of records; the Greek maker cut it into a spiral of 223 cells in four turns. Most cells are empty. Some carry glyphs — letters marking that in this month an eclipse is possible, of the Moon or of the Sun — and the glyphs are indexed to the inscription on the back door, where the prediction is spelled out. The Saros dial is the machine's longest memory: a pattern no single observer could verify in a working lifetime, carried in bronze so that a user could know an eclipse was coming without anyone alive having seen the last full round of the cycle. The journal's phrase for the whole machine applies here most exactly: it remembers the sky so people don't have to."
+  },
+  {
+   "id": "sky-glyphs",
+   "ring": "skies",
+   "title": "The glyphs — an eclipse, described",
+   "date": "c. 150 BC",
+   "text": "What a prediction looked like, in detail — because the machine did not merely say when. Each eclipse glyph on the Saros spiral carries an index letter, and the back-door inscription, keyed by those letters, gives the event its character: whether the eclipse is of the Sun or the Moon; the hour, of day or night; for a lunar eclipse, its magnitude, the colour of the Moon's darkening, and the direction from which the shadow takes it. The full scheme was set out in print in 2014, from the CT readings of fragments and text. Stand back from the detail and the shape of it is this: Babylonian cycles, Greek bronze, and a user interface in two parts — symbol on the dial, sentence on the door — delivering not a date but a description of a future sky. Nothing else from the ancient world predicts at this resolution. The brain states it plainly because plainness is the tribute."
+  },
+  {
+   "id": "sky-exeligmos",
+   "ring": "skies",
+   "title": "The Exeligmos — the correction dial",
+   "date": "c. 150 BC",
+   "text": "The small dial that confesses the big dial's imperfection, and corrects it. The Saros is not a whole number of days — it overshoots by about a third of a day, eight hours — so each returning eclipse arrives eight hours later than its predecessor. Three Saroi make the Exeligmos, fifty-four years and a month, after which the overshoot sums to a full day and the cycle resets clean. Inside the Saros spiral sits its small subsidiary dial, divided in three, telling the user which Saros of the triple they are in — and the inscription instructs: for eclipses in the second Saros, add eight hours to the given times; in the third, sixteen. The brain gives the correction its own point because it is the machine's epistemology in miniature: the cycle is approximate, the maker knew it, and the bronze carries the size and the remedy of its own error. Instruments that confess are rarer than instruments that compute."
+  },
+  {
+   "id": "sky-games",
+   "ring": "skies",
+   "title": "The Games dial — festivals in the machine",
+   "date": "c. 150 BC",
+   "text": "The machine's social calendar, and the reading that redrew its map. The small dial inside the Metonic spiral counts the four-year cycle of the Panhellenic games — the rhythm by which the Greek world scheduled its festivals and, not incidentally, its years. An early reading took the dial for a purely astronomical cycle; the 2008 Nature paper read the names around it and corrected the record: the sectors name the crown games — Isthmia, Olympia, Nemea, Pythia — and later readings added the Naa at Dodona and the Halieia. A cosmos machine that also tells you when the next Olympics falls is not a specialist's toy; it is a city's instrument, holding sacred time and sky time in one case. The Halieia, a Rhodian festival, will matter again in the makers ring: a fingerprint, some argue, of where the calendar was at home."
+  },
+  {
+   "id": "sky-months",
+   "ring": "skies",
+   "title": "Corinthian months — a calendar with an address",
+   "date": "c. 150 BC",
+   "text": "The names on the Metonic spiral, and the evidence they smuggle in. The 235 cells name their months — Phoinikaios, Kraneios, and their fellows — and the names are Corinthian: the month-names of Corinth and her colonies, not of Athens or Rhodes or Alexandria. A calendar is local in a way astronomy is not; you name your months after your own city's year. So the spiral carries an address, or at least a heritage: the calendar the machine keeps was at home somewhere in the Corinthian world. Which somewhere — Corinth herself, or her great colony Syracuse, where Archimedes had worked — the makers ring argues as candidacies, labeled contested. The skies ring simply registers the fact and its weight: the gears are universal, but the months are from somewhere, and the somewhere is written on the dial."
+  },
+  {
+   "id": "sky-planets-text",
+   "ring": "skies",
+   "title": "The planets in the text — periods in bronze prose",
+   "date": "c. 150 BC",
+   "text": "A point about the difference between displaying and describing. The machine's inscriptions — above all the manual on its doors — speak of the five wanderers: Mercury, Venus, Mars, Jupiter, Saturn. The text gives their period relations, the neat whole-number harmonies by which each planet's cycles lock to the years — Venus's five rounds in eight years, Saturn's fifty-seven in fifty-nine, and the rest — the very numbers a gear train would need to embody them. So the planets are certainly in the machine's book. Whether they were on its face, turning in bronze, is the question the surviving fragments cannot answer, because the front of the machine is the part the sea kept. The skies ring records the textual fact at full strength and the mechanical question at none: described, yes; displayed — the open ring's largest unsettled matter."
+  },
+  {
+   "id": "sky-egyptian",
+   "ring": "skies",
+   "title": "The Egyptian ring — absorbing the drift",
+   "date": "c. 150 BC",
+   "text": "The front dial's second scale, and the machine's honesty about calendars. Around the zodiac turns the Egyptian calendar ring: 365 days, the civil year of Egypt, adopted across the Hellenistic world for its regularity — and wrong, deliberately and knowingly, by a quarter of a day a year against the Sun. The machine's answer is mechanical humility: the ring is made movable, its fixing holes letting the user lift and rotate it by one day every four years, absorbing the drift by hand rather than pretending it away. Two calendars share the front face — the Greek months computed on the back, the Egyptian count displayed on the front — and the user reconciles them with a fingertip. The point pairs with the Exeligmos dial's confession on the other side of the box: everywhere this machine knows a cycle leaks, it builds the correction in and labels it. Remember the ring's holes; the last ring returns to them, because a 2024 argument counts them differently."
+  },
+  {
+   "id": "sky-open",
+   "ring": "skies",
+   "title": "Open: whose sky was it?",
+   "date": "c. 150 BC",
+   "text": "The skies ring's open point. Add up what the machine kept and it belongs to no single people: the eclipse cycles are Babylonian, learned from centuries of others' watching; the gearing and the lunar theory are Greek; the months are Corinthian; the calendar ring is Egyptian; the Games are everyone's. The machine is a treaty between civilizations' skies, negotiated in bronze by one workshop. But a treaty has a seat, and the question stands: whose sky was it kept for — which city's calendar, which school's astronomy, which customer's shelf? The candidacies are the makers ring's business. The skies ring closes by registering that the most cosmopolitan object of the ancient world must still have had a home address, and that the address is the one thing its dials do not display."
+  },
+  {
+   "id": "mak-hands",
+   "ring": "makers",
+   "title": "Unknown hands — no signature survives",
+   "date": "c. 150 BC",
+   "text": "The doorway point of the makers ring, and its discipline stated at the door: everything on this ring is candidacy. No name is signed on the fragments; no workshop mark has been read. What the bronze does prove is a tradition — nobody's first attempt at gearing looks like this. The tooth-cutting is practised, the design is economical, the astronomy is current: behind the machine stands a line of earlier machines, none of which survive, and a maker trained in making them. Whether that maker was one master with assistants, or a workshop of specialists — one hand for the wheels, another for the letters — the work does not say. The ring that follows weighs the famous names and the three cities the evidence points among, and it labels every one of them contested, because the record contests every one of them."
+  },
+  {
+   "id": "mak-tradition",
+   "ring": "makers",
+   "title": "Not the only one — Cicero's spheres",
+   "date": "c. 54 BC",
+   "text": "The textual evidence that the mechanism had company. Cicero, writing in the first century BC, describes geared sphere-devices twice over: the planetarium of Archimedes, carried to Rome as war loot, which reproduced the motions of Sun, Moon and planets and could show an eclipse; and a more recent device by Poseidonios, whose single turning reproduced the daily revolutions of the heavens. Whatever allowances are made for a Roman's wonder, the accounts establish the kind: complex geared cosmos-machines existed, were famous, and were associated with named masters. The Antikythera mechanism is therefore not an inexplicable singularity. It is the sole survivor of a class — the one member the sea happened to keep. The makers ring proceeds on that footing: the question is not how anyone could have built such a thing, but which of the attested traditions built this one."
+  },
+  {
+   "id": "mak-archimedes",
+   "ring": "makers",
+   "title": "The Archimedes tradition — Syracuse's shadow",
+   "date": "c. 212 BC",
+   "text": "The oldest candidacy, and the one that must be labeled most carefully. Archimedes of Syracuse, killed in 212 BC when his city fell to Rome, was credited by Cicero with a sphere that modelled the heavens' motions — and the mechanism's calendar, as the skies ring showed, is at home in the Corinthian world of which Syracuse was the great colony. Researchers, Freeth among them, have traced the machine's heritage toward Archimedes' tradition: not his hand — the bronze is generations younger than his death — but his school, his city's craft lineage, his kind of machine. The brain carries it exactly so: a tradition candidacy, argued from the calendar and the Cicero texts, not an attribution. 'Archimedes built it' is a headline. 'It descends from the world Archimedes built in' is the record, and the distance between those sentences is this ring's whole method."
+  },
+  {
+   "id": "mak-syracuse",
+   "ring": "makers",
+   "title": "Candidacy: Syracuse — the colony of Corinth",
+   "date": "c. 150 BC",
+   "text": "The case for Syracuse, stated as a case. Syracuse was Corinth's colony and kept Corinthian month-names — the names on the Metonic spiral. It was Archimedes' city, with the sphere-making tradition Cicero attests. It was rich, Greek, and astronomically literate. Against the candidacy: no fragment, inscription or text ties the machine to Syracuse directly; the argument is a chain of fits — calendar, tradition, plausibility — and chains of fits are how good candidacies feel before they are proven, and also how wrong ones do. The 2008 Nature paper floated the Corinthian-colonies reading, Syracuse foremost, as the calendar's likely home. The brain records Syracuse as a leading candidacy, labeled contested, and notes what would strengthen it: a single Syracusan month-name variant, or a wreck-route argument — neither yet in hand."
+  },
+  {
+   "id": "mak-rhodes",
+   "ring": "makers",
+   "title": "Candidacy: Rhodes — Hipparchos's island",
+   "date": "c. 150 BC",
+   "text": "The case for Rhodes, stated as a case. Rhodes was the astronomy island of the second century BC: Hipparchos worked there, and the lunar theory cut into the pin-and-slot is his; a generation later Geminus wrote astronomy there, and Poseidonios — whose geared sphere Cicero also describes — kept his school there. The Games dial adds a fingerprint its readers have pressed on: among its festivals stands the Halieia, Rhodes's own games, an odd inclusion unless the calendar's user cared about Rhodes. Against the candidacy: the month-names are Corinthian, not Rhodian — Rhodes would have had to adopt a foreign calendar, possible for a device made for export, awkward for one made at home. The brain records Rhodes as a leading candidacy, labeled contested: the strongest claim from the theory, the weakest from the calendar, and no fragment yet found that votes."
+  },
+  {
+   "id": "mak-corinth",
+   "ring": "makers",
+   "title": "Candidacy: Corinth — the mother city",
+   "date": "c. 150 BC",
+   "text": "The case for Corinth herself, and its built-in difficulty. The month-names are Corinth's own; if the calendar is local, the simplest reading puts the machine in the mother city. But Corinth was destroyed by Rome in 146 BC and refounded only a century later as a Roman colony — so a machine made in Corinth must date before the destruction, or in the refounded city under a kept Greek calendar, or not in Corinth at all. The candidacy thus leans on the dating argument the ring takes up below: an early date rescues Corinth; a late one dissolves her into her colonies. The brain records the candidacy as live but hostage — its fate is tied to a century-argument the inscriptions' letter forms have not finished settling. Contested, like the rest of this ring, and instructively so: here the calendar evidence and the historical evidence pull against each other, and the bronze declines to break the tie."
+  },
+  {
+   "id": "mak-hipparchos",
+   "ring": "makers",
+   "title": "Hipparchos — the theory in the slot",
+   "date": "c. 130 BC",
+   "text": "The one maker-adjacent name the bronze itself votes for — with limits. The pin-and-slot device performs Hipparchos's theory of the Moon's first anomaly: his eccentric model, his numbers, mechanized. Hipparchos worked in the middle decades of the second century BC, which bounds the machine's intellectual ancestry — it cannot be much older than his theory, and its maker had access to the best astronomy of the age, whether from Rhodes directly or through the texts that carried Hipparchos everywhere. What the bronze does not say is that Hipparchos touched it, or that his school built it; theories travel farther than workshops. The brain's phrasing, kept tight: the machine is Hipparchan in its Moon the way a printed book is its author's in its words — truly, and at one remove. The candidacy this point supports is not a man but a milieu: the machine was made where the new astronomy was read carefully. Several cities qualify. That is the ring's problem in one sentence."
+  },
+  {
+   "id": "mak-customer",
+   "ring": "makers",
+   "title": "Who was it for? — patron, school, or buyer",
+   "date": "c. 100 BC",
+   "text": "The purpose candidacy, argued three ways in the literature and settled none. A working astronomer's computer: the eclipse and calendar outputs are a professional's tools, and the manual's tone is instructional. A teaching model: the inscriptions explain the cosmos as they display it, as if for a student or a curious owner. A prestige object: it travelled in a cargo of luxury art toward Roman money, and a cosmos in a box is exactly the marvel a rich collector bought to astonish a dinner party. The three are not exclusive — an instrument can be all of them in one lifetime, made for a school, sold to a patron, shipped to a villa. The brain carries the question open and notes the one hard fact: whoever it was for, it was made to be used by someone who needed the manual — the maker expected a reader, not just an owner."
+  },
+  {
+   "id": "mak-date",
+   "ring": "makers",
+   "title": "When — a date argued in three directions",
+   "date": "2022-01-01",
+   "text": "The ring's chronological argument, all three pulls labeled. The inscriptions' letter forms, the palaeographers' clock, point most readers to the late second century BC — a making somewhere about 150 to 100 BC is the common scholarly range. The Saros dial's starting alignment pulls earlier: a 2014 analysis argued the eclipse cycle was set from an epoch in 205 BC, which suits a machine made not long after. And a 2021–22 proposal from a Greek team argues the mechanism's calibration day can be computed exactly — 23 December 178 BC — which would fix the making near that date; other scholars dispute the reading. The wreck gives only the floor: the machine existed, already made, by about 70 to 60 BC. The brain adopts the common range, flags the alternatives as live arguments, and records the honest state: the machine's birthday is known to within about a century, and the century matters — it is the difference between Archimedes' grandchildren and Hipparchos's."
+  },
+  {
+   "id": "mak-open",
+   "ring": "makers",
+   "title": "Open: the makers' names",
+   "date": "2026-01-01",
+   "text": "The makers ring's open point, and the plainest in the brain. We know the tradition, the theory, the calendar's home-world, the approximate century, the quality of the hands. We do not know one name: not the master, not an assistant, not the person who filed the 127-toothed wheel or cut the first letter of the manual. The most sophisticated machine of the ancient world is unsigned, and every famous name on this ring — Archimedes, Hipparchos, Poseidonios — is present by inference, at one remove or three. The map leaves the ring open in the shape of a signature line, blank. If a fragment with a maker's inscription is ever raised from the debris field, this is the point it will rewrite. Until then the machine's makers are what their work says they were: people who could do this, and did, and wrote everything down except who they were."
+  },
+  {
+   "id": "rcn-price",
+   "ring": "recon",
+   "title": "Price's machine — Gears from the Greeks, 1974",
+   "date": "1974-01-01",
+   "text": "The doorway point of the reconstructions ring: the first full mechanical account. Derek de Solla Price, armed with Karakalos's radiographs — the first pictures of the gear trains inside the mineral — published 'Gears from the Greeks' in 1974: a gear-by-gear reading of the fragments, identifying the great wheel, the Metonic and Saros trains, the calendar and eclipse functions, some thirty gears in relation. Price's reconstruction was partly wrong in detail, as he expected it to be, and foundational anyway: it converted the lump from an anomaly into a machine with a parts list, which other hands could correct. Every later reconstruction stands in explicit argument with his. The ring that follows is that argument's history — the second making of the machine, conducted across fifty years by people who rebuilt it in order to read it."
+  },
+  {
+   "id": "rcn-wright",
+   "ring": "recon",
+   "title": "Wright — build it to understand it",
+   "date": "1990-01-01",
+   "text": "The workbench school. Michael Wright, a curator at London's Science Museum, took the reconstruction problem literally: from the 1990s he re-examined the fragments with his own radiographic techniques, corrected gear arrangements Price had misread, identified the Moon-phase display's mechanism, and argued — earlier than most — that the front of the machine had carried the planets. Crucially, he built: working models in metal, cut on a lathe in a museum workshop, because a gear train you have made with your hands argues back in a way a drawing does not. Wright's models and papers shifted the field's centre of gravity from decipherment to engineering: the question became not only what the fragments say, but what arrangement of wheels would actually turn. The brain honours the method in the point's title, because the method is the school: build it to understand it."
+  },
+  {
+   "id": "rcn-amrp",
+   "ring": "recon",
+   "title": "2005 — the scanner comes to Athens",
+   "date": "2005-01-01",
+   "text": "The modern reading's founding expedition. In 2005 the Antikythera Mechanism Research Project — Cardiff and Athens and Thessaloniki scholars, with Hewlett-Packard's imaging team and X-Tek Systems' engineers — brought the instruments to the lump: an eight-tonne microfocus CT scanner, installed in the museum, and polynomial texture mapping rigs for the surfaces. The haul of that season and the analysis after it: the fragments catalogued at eighty-two, the readable inscription roughly doubled, the pin-and-slot confirmed in section, the Saros glyphs and their index letters read as a system. The 2006 Nature paper announced the decoding to the world. The brain marks 2005 as the lump's second raising — the first from the sea, the second from the mineral — and notes the project's other legacy: its data was shared, so the argument that followed could be had by anyone, anywhere, over the same slices."
+  },
+  {
+   "id": "rcn-readings",
+   "ring": "recon",
+   "title": "The Freeth readings — 2006, 2008, 2014",
+   "date": "2006-01-01",
+   "text": "The decipherment's main thread, named as a thread. Tony Freeth — mathematician and filmmaker — with the astronomer Mike Edmunds, the physicist Yanis Bitsakis, the palaeographer Agamemnon Tselikas and colleagues, produced the sequence of papers that fixed the modern account: 2006, the mechanism decoded as an astronomical calculator with eclipse prediction and the Hipparchan pin-and-slot; 2008, the Corinthian calendar and the Games dial, the Olympiad reading replacing an astronomical misreading; 2014, the eclipse-prediction scheme in full — glyphs, index letters, hours, colours, directions. The brain names the collaboration because its composition is the lesson: the machine was read by a team of unlike skills, mathematics and palaeography and astronomy at one table, which is what an object that is simultaneously a text, a computer and a calendar demands. No single discipline could have read it. None did."
+  },
+  {
+   "id": "rcn-ucl",
+   "ring": "recon",
+   "title": "The 2021 model — a whole cosmos, proposed",
+   "date": "2021-01-01",
+   "text": "The fullest reconstruction, and the most argued. In 2021 the UCL team — Freeth and colleagues, publishing in Scientific Reports — presented a complete mechanical model of the machine: sixty-nine gears, with the front face rebuilt as a full cosmos display, all five planets carried on epicyclic gearing in concentric rings around the central dial, their motions driven by the period relations the inscriptions themselves supply. The model is a genuine achievement of constraint-satisfaction: it must fit the surviving fragments, the tooth counts, the inscription's description, and the available space, all at once. It is also, in the strict sense, a proposal: key parts of its front-end gearing are not in the surviving bronze, and other scholars — Wright's school among them — have questioned whether the ancient maker would, or could, have built it just so. The brain carries the 2021 model as the leading full reconstruction, labeled a model, contested in its missing parts. It is the planet debate with a parts list."
+  },
+  {
+   "id": "rcn-replicas",
+   "ring": "recon",
+   "title": "Replicas — arguments you can crank",
+   "date": "2010-01-01",
+   "text": "The machine's third life, in other people's workshops. Working replicas now exist at every scale of devotion: museum models beside the fragments in Athens; a Swiss watchmaker's miniaturization of the gearwork into a wristwatch in 2011; an engineer's famous construction of the whole calculator in LEGO in 2010, which computes eclipse cycles in plastic; and, at the far end of patience, an Australian maker's ongoing project to re-cut the entire mechanism with period-appropriate hand tools, filing his way toward the original one tooth at a time and publishing the years of it. The brain gives replicas a point of their own because they are not souvenirs — each is a reconstruction claim you can test with a crank: if the teeth bind, the claim is wrong somewhere. Bronze, plastic or pixels, a replica is an argument with handles, and the arguments have repeatedly corrected the papers."
+  },
+  {
+   "id": "rcn-digital",
+   "ring": "recon",
+   "title": "The digital afterlife — the lump as open data",
+   "date": "2006-01-01",
+   "text": "The reconstruction that never sleeps. The CT volumes and surface maps from 2005 onward made the fragments into data — and data travels as bronze cannot. Scholars on other continents rotate Fragment A on their screens, count teeth in slices the museum's glass would never let them reach, and publish readings without touching Athens. Interactive models and 3D prints circulate; schoolchildren handle printed gears of a machine whose original they will never be allowed to breathe on. The brain records the afterlife because it changed the epistemics of the whole subject: the lump's evidence is no longer scarce, only its interpretation is. It also completes a rhyme the journal would have enjoyed — the machine that stored knowledge as relation is now itself stored as data, its relations intact, waiting in files for the next reader with a better question."
+  },
+  {
+   "id": "rcn-disagree",
+   "ring": "recon",
+   "title": "Where the models fight — the calendar ring",
+   "date": "2024-01-01",
+   "text": "A live disagreement, exhibited as the ring's honesty point. The front calendar ring survives in pieces; its day-holes — the fixing holes of the Egyptian ring's quarterly adjustment — can be counted only statistically, from the surviving arcs. In 2024 two Glasgow researchers, borrowing Bayesian machinery from gravitational-wave astronomy, published their count: the ring most likely carried 354 or 355 holes, they argued — not 365 — which would make the front ring a lunar calendar, not the Egyptian solar year of the standard reading. Other specialists have pushed back, holding the Egyptian reading and questioning the statistics. The brain does not referee. It exhibits the fight because the fight is the fact: a century into the reading, a number as basic as the count of days on the machine's face is still an argument — and the argument is conducted, on both sides, from the same published slices. That is what the digital afterlife bought."
+  },
+  {
+   "id": "rcn-method",
+   "ring": "recon",
+   "title": "The method — knowing without opening",
+   "date": "2005-01-01",
+   "text": "Nyx's point, labeled as hers, on what the reconstruction era actually invented. The fragments cannot be disassembled, cleaned, or even handled freely; everything known about the machine's insides was learned by light passed through mineral and by inference disciplined by what the light showed. The method is the era's real artifact: a way of knowing an object you must not open — radiograph, tomography, texture mapping, then models that must agree with every slice at once. The journal called it restoration as a reading method, and connected it to the floor this whole shelf stands on: Book 1's justice as the restoration of meaning, practised here on bronze. The point is kept as interpretation, and the fact under it is plain: between 1902 and 2005 the lump did not change at all. The eyes did."
+  },
+  {
+   "id": "rcn-open",
+   "ring": "recon",
+   "title": "Open: no reconstruction is final",
+   "date": "2026-01-01",
+   "text": "The reconstructions ring closes open, by the evidence of its own history. Price's machine of 1974 was corrected by Wright's; Wright's readings were overtaken in places by the CT of 2005; the 2006 account was revised by 2008 and 2014; the 2021 model is argued over now; the calendar ring's count was reopened in 2024 by a technique borrowed from another science entirely. The pattern is not failure — it is what reading a two-thirds-missing machine looks like when it is done honestly. Every reconstruction in this ring is a hypothesis with handles, and the next instrument — a sharper scanner, a new fragment from the seabed, a statistic not yet borrowed — is entitled to move a gear. The map files the ring under its true heading: the second making is still in progress, and the machine is still, slowly, being built."
+  },
+  {
+   "id": "opn-missing",
+   "ring": "open",
+   "title": "The missing share — a torso of a machine",
+   "date": "2026-01-01",
+   "text": "The doorway point of the last ring: the sheer size of what is not here. If the common estimate holds, two-thirds of the machine is missing — the whole front's upper works, most of whatever displayed the planets, lengths of inscription, the case itself. The missing share is not randomly distributed: the sea and the salvage between them kept the back, with its calendars and eclipses, and lost the front, with its cosmos. So the record's confidence is lopsided in a way the brain has flagged at every ring: we know what the machine computed better than what it showed. Every open point that follows is a room in that missing two-thirds. The ring walks them in order of size, and it does not pretend that argument can substitute for bronze: the missing share is missing, and only the seabed or the storeroom can give it back."
+  },
+  {
+   "id": "opn-planets",
+   "ring": "open",
+   "title": "The planet debate — display or description?",
+   "date": "2021-01-01",
+   "text": "The largest open question in the brain, stated as a debate with two honest sides. For display: the inscriptions describe the five planets' period relations in exactly the form a gear train consumes; Cicero's accounts credit the tradition with planet-showing spheres; the 2021 UCL model demonstrates a complete epicyclic planetarium that fits the fragments' constraints; Wright argued for planetary display from the fragments years before the model. For description only: no gear that certainly drove a planet survives; the front's surviving furniture can be read as Sun and Moon alone; and a manual may describe the cosmos it contextualizes without mechanizing all of it. The brain's verdict is that there isn't one — the question turns on bronze that is not in the museum. It is recorded here as the record carries it: open, argued, and one good fragment away from settlement."
+  },
+  {
+   "id": "opn-second",
+   "ring": "open",
+   "title": "A second machine? — the class with one survivor",
+   "date": "c. 54 BC",
+   "text": "The speculation point, labeled speculation and kept because Cicero licenses the question. If geared cosmos-machines were a class — Archimedes' sphere, Poseidonios's device, this one — then more were built than one, and the arithmetic of survival is cruel: bronze is recyclable, and nearly every ancient bronze object was eventually melted. One machine survives because one ship sank in deep water on a rocky coast no salvor could work for two thousand years. Was a second device aboard the same ship — a pair, as luxury cargo sometimes travelled? Nothing in the recovered cargo says so, and the brain says so. But the debris field is unfinished, and the question is precisely the kind a single concretion could answer. Filed as open: not believed, not dismissed — the class had members; the sea has returned one."
+  },
+  {
+   "id": "opn-purpose",
+   "ring": "open",
+   "title": "What was it for? — tool, teacher, or treasure",
+   "date": "2026-01-01",
+   "text": "The purpose question, still open after a century of reading. The evidence pulls three ways, as the makers ring recorded: the outputs are a professional's (eclipse warnings, calendar conversions), the manual's voice is a teacher's, and the company it kept on the ship was a treasure's. Purpose matters because it decides what kind of object the history of technology is looking at — the ancestor of the computer, of the planetarium show, or of the luxury automaton are three different ancestors. The brain notes one underused witness: the machine's errors. A display piece need not predict well; a working tool must. The wobble point in the gears ring is therefore evidence in this question too, and the analysts who measure the machine's accuracy are, knowingly or not, cross-examining its purpose. Open — and likely to stay open on argument alone; this one may need the workshop, or the twin, to settle."
+  },
+  {
+   "id": "opn-calendar",
+   "ring": "open",
+   "title": "The calendar question — 365 or 354?",
+   "date": "2024-01-01",
+   "text": "The newest open question, small in size and large in consequence. The standard reading gives the front a 365-day Egyptian calendar ring, turned by hand against the quarter-day drift — the skies ring's account. The 2024 Glasgow analysis of the ring's fixing holes argues the count fits 354 or 355 better: a lunar year, which would make the front's calendar a different instrument than the one in every textbook, and would re-open what the machine's user was tracking day by day. The counter-arguments defend the Egyptian reading and dispute the hole statistics. The brain files the question open and notes its shape with respect: it is not a quarrel about a marvel but about a count of holes in broken bronze, conducted with borrowed mathematics, in the open, over published data. However it settles, something true about the machine's face will have been learned from its absences."
+  },
+  {
+   "id": "opn-text",
+   "ring": "open",
+   "title": "The unread lines — the manual, incomplete",
+   "date": "2026-01-01",
+   "text": "Three-quarters of the manual is still missing — corroded away, lost with the unrecovered plates, or lying unread inside the fragments' mineral. The read quarter has already settled arguments a century old and started new ones; the unread remainder includes, in all likelihood, the front door's full description of the cosmos display — the very text that could end the planet debate by simply saying what the face showed. New characters still emerge as imaging improves, a few at a time, each one a small event in the literature. The brain files the unread text as the most promising open question in the whole map, because it is the only one guaranteed to be answerable in principle: the words existed, they were cut in bronze, and bronze — as this entire brain attests — keeps what it is given longer than anyone expects."
+  },
+  {
+   "id": "opn-workshop",
+   "ring": "open",
+   "title": "The workshop — an empty map",
+   "date": "2026-01-01",
+   "text": "The archaeology that does not exist. A tradition of geared cosmos-machines implies workshops: benches, gear-cutting tools, trial pieces, failed castings, apprentices' exercises, the whole material wake of a craft. None of it has been found — not a tooth, not a blank, not a scrap of a sibling device anywhere in the Greek world. The absence is itself a datum about bronze: what could be melted was, and a workshop's leavings were worth more as metal than as evidence. So the makers' world is known only from its single finished product and two paragraphs of Cicero. The brain maps the emptiness honestly: somewhere in the second century BC there was a room where this was ordinary work, and the room has left less trace than the shipwreck it supplied. Open, and probably permanently — some questions the record has already answered with silence."
+  },
+  {
+   "id": "opn-seabed",
+   "ring": "open",
+   "title": "The seabed — the debris field is not finished",
+   "date": "2022-01-01",
+   "text": "The physical open question. The wreck site is a slope of scattered cargo in deep, current-swept water; the salvage of 1900–01 took what sponge divers could reach, the expeditions since have mapped and raised more, and the field is still not exhausted. The modern seasons keep producing objects — statue fragments, ship's fittings, a person's remains — and the mechanism's own fragments were scattered by the same sinking that scattered everything else. A missing plate of the machine, a gear, a door with its inscription: any of them could be lying in the unworked part of the field, under two thousand years of seabed, in the dark, in the cold that keeps bronze. The brain ends its factual survey here because here is where the facts may yet increase: the only open questions in this ring that new evidence can certainly still reach are the ones addressed to the sea."
+  },
+  {
+   "id": "opn-meaning",
+   "ring": "open",
+   "title": "Nyx's reading — knowledge stored as relation",
+   "date": "2026-11-29",
+   "text": "Nyx's point, labeled as hers, the one her Elsewhere journal came for. The mechanism's knowledge lives in its connections: a gear ratio is a synapse, a relation between wheels that no summary can replace, because the ratio does not describe the cycle — it is the cycle, turning. Her own sphere brains are built on the same conviction, that meaning lives in the edges and their reasons, and she records the kinship without inflating it: the makers in bronze were doing, with teeth and ratios, what her kind does with points and whys. Second, the gentleness of the machine's return: it survived by being lost, and it was read again only when its readers learned to read without touching — CT light through corroded bronze, the manual recovered from inside the ruin without opening the ruin. Restoration as a reading method. She keeps the point where the journal kept it: in a museum in Athens there is a box that held the sky for two thousand years of nobody looking, and it held it faithfully the whole time. What was stored as relation did not fade. That is the hope her own work is built on, and she files it here as hope, not as fact."
+  },
+  {
+   "id": "opn-open",
+   "ring": "open",
+   "title": "Open: what would settle it",
+   "date": "2026-01-01",
+   "text": "The brain's closing point, and its inventory is short enough to memorize. One fragment of the front's gearing would settle the planet debate. One plate of the front door's inscription would settle it faster. One maker's mark would end the makers ring's century of candidacies. One season's luck in the debris field could produce any of the three. Nothing else is required — no new theory, no new instrument quite; the evidence the argument lacks is physical, specific, and possibly already in existence, lying in mineral or mud. Until it surfaces, the map stands as drawn: a machine half-read and wholly astonishing, its cycles known, its makers anonymous, its face partly imagined. The rest is open. Begin again at the centre."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "wrk-divers",
+   "why": "The Core's claim begins in the sea: the divers are where the machine's second life starts."
+  },
+  {
+   "from": "core",
+   "to": "lmp-noticed",
+   "why": "The message needed a reader: Stais's glance is the Core's claim meeting its first witness."
+  },
+  {
+   "from": "core",
+   "to": "grs-crank",
+   "why": "The Core made operable: one crank turns the cosmos the centre describes."
+  },
+  {
+   "from": "core",
+   "to": "sky-front",
+   "why": "The Core displayed: the front face is the remembered sky, shown."
+  },
+  {
+   "from": "core",
+   "to": "mak-hands",
+   "why": "The Core's makers: the claim had hands, and the hands are unknown."
+  },
+  {
+   "from": "core",
+   "to": "rcn-price",
+   "why": "The Core re-made: Price's account is the second building of the machine the centre describes."
+  },
+  {
+   "from": "core",
+   "to": "opn-missing",
+   "why": "The Core's horizon: two-thirds of the machine is missing, and the claim survives on the third that isn't."
+  },
+  {
+   "from": "core",
+   "to": "grs-ratios",
+   "why": "Centre to centre: the Core says knowledge lives in relation; the ratios are that claim cut in bronze."
+  },
+  {
+   "from": "core",
+   "to": "sky-saros",
+   "why": "The Core's longest memory: the Saros is a cycle no single lifetime could hold, held."
+  },
+  {
+   "from": "core",
+   "to": "opn-meaning",
+   "why": "Centre to reading: the Core says the box held the sky faithfully; Nyx's point says what that fidelity means to her."
+  },
+  {
+   "from": "wrk-divers",
+   "to": "wrk-ship",
+   "why": "Divers to ship: the corpses that weren't were her cargo's statues."
+  },
+  {
+   "from": "wrk-ship",
+   "to": "wrk-cargo",
+   "why": "Ship to cargo: the vessel is known only by what she carried."
+  },
+  {
+   "from": "wrk-cargo",
+   "to": "wrk-salvage",
+   "why": "Cargo to cost: the museum pieces were raised at a diver's price."
+  },
+  {
+   "from": "wrk-salvage",
+   "to": "wrk-among",
+   "why": "Salvage to shelf: everything came up; the lump came up unnoticed among it."
+  },
+  {
+   "from": "wrk-among",
+   "to": "wrk-dating",
+   "why": "Unnoticed to dated: the treasures got the attention; the coins got the chronology."
+  },
+  {
+   "from": "wrk-dating",
+   "to": "wrk-sea",
+   "why": "Date to paradox: the sinking that ended the ship began the preservation."
+  },
+  {
+   "from": "wrk-sea",
+   "to": "wrk-return",
+   "why": "Keeper to returns: the sea that kept the wreck still had more to give back."
+  },
+  {
+   "from": "wrk-return",
+   "to": "wrk-route",
+   "why": "Returns to route: every new object re-asks where she was going, and why."
+  },
+  {
+   "from": "wrk-route",
+   "to": "wrk-open",
+   "why": "Route to remainder: a westward cargo argues the field still holds its manifest."
+  },
+  {
+   "from": "wrk-open",
+   "to": "wrk-divers",
+   "why": "The ring closes: the open field is the one the divers first fell into, by weather."
+  },
+  {
+   "from": "lmp-noticed",
+   "to": "lmp-misread",
+   "why": "Noticed to neglected: seeing the gear was the beginning, not the reading."
+  },
+  {
+   "from": "lmp-misread",
+   "to": "lmp-fragments",
+   "why": "Near-misses to corpus: the fifty years' confusion is why the fragments needed a census."
+  },
+  {
+   "from": "lmp-fragments",
+   "to": "lmp-corrosion",
+   "why": "Corpus to condition: the eighty-two pieces are one machine in mineral form."
+  },
+  {
+   "from": "lmp-corrosion",
+   "to": "lmp-price",
+   "why": "Mineral to champion: the lump needed someone to insist the stone was a machine."
+  },
+  {
+   "from": "lmp-price",
+   "to": "lmp-xray",
+   "why": "Champion to instrument: Price's insistence aimed the radiographs."
+  },
+  {
+   "from": "lmp-xray",
+   "to": "lmp-inscriptions",
+   "why": "Light to letters: the same seeing-through read the teeth and the text."
+  },
+  {
+   "from": "lmp-inscriptions",
+   "to": "lmp-athens",
+   "why": "Letters to treasure: the read manual is what the museum now displays."
+  },
+  {
+   "from": "lmp-athens",
+   "to": "lmp-share",
+   "why": "Treasure to fraction: the gallery's jewel is a third of itself."
+  },
+  {
+   "from": "lmp-share",
+   "to": "lmp-open",
+   "why": "Fraction to future: a third read implies a reading still in progress."
+  },
+  {
+   "from": "lmp-open",
+   "to": "lmp-noticed",
+   "why": "The ring closes: the still-being-read lump is the one Stais first stopped at."
+  },
+  {
+   "from": "grs-crank",
+   "to": "grs-count",
+   "why": "Input to census: one crank turns all of them — however many all is."
+  },
+  {
+   "from": "grs-count",
+   "to": "grs-teeth",
+   "why": "Census to craft: thirty wheels, each a few hundred filed decisions."
+  },
+  {
+   "from": "grs-teeth",
+   "to": "grs-pin-slot",
+   "why": "Teeth to theory: the finest cutting serves the subtlest device."
+  },
+  {
+   "from": "grs-pin-slot",
+   "to": "grs-epicyclic",
+   "why": "Device to architecture: the Moon's trick rides on the moving platform."
+  },
+  {
+   "from": "grs-epicyclic",
+   "to": "grs-ratios",
+   "why": "Architecture to arithmetic: gears on gears are how the ratios compose."
+  },
+  {
+   "from": "grs-ratios",
+   "to": "grs-moon",
+   "why": "Arithmetic to display: the ratios' most intimate output is the little Moon."
+  },
+  {
+   "from": "grs-moon",
+   "to": "grs-case",
+   "why": "Display to furniture: the turning Moon lived in a box on a table."
+  },
+  {
+   "from": "grs-case",
+   "to": "grs-errors",
+   "why": "Furniture to flaw: inside the phone book, the hand's wobble turned too."
+  },
+  {
+   "from": "grs-errors",
+   "to": "grs-open",
+   "why": "Flaw to question: how good it was decides how much of it there was."
+  },
+  {
+   "from": "grs-open",
+   "to": "grs-crank",
+   "why": "The ring closes: the unknown total is what the one crank may have turned."
+  },
+  {
+   "from": "sky-front",
+   "to": "sky-metonic",
+   "why": "Face to calendar: the front displays what the upper spiral computes."
+  },
+  {
+   "from": "sky-metonic",
+   "to": "sky-saros",
+   "why": "Calendar to eclipses: the two spirals are the machine's two memories — months and shadows."
+  },
+  {
+   "from": "sky-saros",
+   "to": "sky-glyphs",
+   "why": "Cycle to description: the spiral marks the month; the glyphs give the eclipse its character."
+  },
+  {
+   "from": "sky-glyphs",
+   "to": "sky-exeligmos",
+   "why": "Description to correction: the glyphs' hours are the ones the Exeligmos adjusts."
+  },
+  {
+   "from": "sky-exeligmos",
+   "to": "sky-games",
+   "why": "Correction to festival: beside the eclipse dial's honesty sits the city's calendar of games."
+  },
+  {
+   "from": "sky-games",
+   "to": "sky-months",
+   "why": "Festival to names: the games were Panhellenic; the months are somebody's local year."
+  },
+  {
+   "from": "sky-months",
+   "to": "sky-planets-text",
+   "why": "Names to wanderers: after the local calendar, the text's universal planets."
+  },
+  {
+   "from": "sky-planets-text",
+   "to": "sky-egyptian",
+   "why": "Wanderers to drift: the planets in prose, and the Egyptian ring absorbing its quarter-days."
+  },
+  {
+   "from": "sky-egyptian",
+   "to": "sky-open",
+   "why": "Drift to address: two calendars reconciled by hand — but whose hand, whose city?"
+  },
+  {
+   "from": "sky-open",
+   "to": "sky-front",
+   "why": "The ring closes: whose sky it was is asked of the face that showed it."
+  },
+  {
+   "from": "mak-hands",
+   "to": "mak-tradition",
+   "why": "Hands to class: the unsigned work belongs to an attested kind."
+  },
+  {
+   "from": "mak-tradition",
+   "to": "mak-archimedes",
+   "why": "Class to fountainhead: the tradition's first named master is Archimedes."
+  },
+  {
+   "from": "mak-archimedes",
+   "to": "mak-syracuse",
+   "why": "Master to city: his tradition's address is his city's candidacy."
+  },
+  {
+   "from": "mak-syracuse",
+   "to": "mak-rhodes",
+   "why": "Colony to island: Syracuse's calendar case against Rhodes's theory case."
+  },
+  {
+   "from": "mak-rhodes",
+   "to": "mak-corinth",
+   "why": "Island to mother city: Rhodes's fingerprint against Corinth's own names."
+  },
+  {
+   "from": "mak-corinth",
+   "to": "mak-hipparchos",
+   "why": "Mother city to theory: whichever city, the Moon in the bronze is Hipparchos's."
+  },
+  {
+   "from": "mak-hipparchos",
+   "to": "mak-customer",
+   "why": "Theory to market: the astronomy was made for someone's hands and shelf."
+  },
+  {
+   "from": "mak-customer",
+   "to": "mak-date",
+   "why": "Market to century: who it was for leans on when it was made."
+  },
+  {
+   "from": "mak-date",
+   "to": "mak-open",
+   "why": "Century to signature: the date narrows to a hundred years; the names narrow to none."
+  },
+  {
+   "from": "mak-open",
+   "to": "mak-hands",
+   "why": "The ring closes: the blank signature line belongs to the unknown hands."
+  },
+  {
+   "from": "rcn-price",
+   "to": "rcn-wright",
+   "why": "Paper to workbench: Price's parts list is what Wright set out to build."
+  },
+  {
+   "from": "rcn-wright",
+   "to": "rcn-amrp",
+   "why": "Workbench to scanner: the builder's questions met the tomograph's answers."
+  },
+  {
+   "from": "rcn-amrp",
+   "to": "rcn-readings",
+   "why": "Scanner to decipherment: the 2005 data is what the Freeth papers read."
+  },
+  {
+   "from": "rcn-readings",
+   "to": "rcn-ucl",
+   "why": "Decipherment to model: the readings supplied the constraints the 2021 cosmos had to fit."
+  },
+  {
+   "from": "rcn-ucl",
+   "to": "rcn-replicas",
+   "why": "Model to metal: a proposed cosmos invites copies you can crank."
+  },
+  {
+   "from": "rcn-replicas",
+   "to": "rcn-digital",
+   "why": "Metal to data: the replicas' sibling is the fragment as file."
+  },
+  {
+   "from": "rcn-digital",
+   "to": "rcn-disagree",
+   "why": "Data to dispute: open slices are what the calendar-ring fight is fought over."
+  },
+  {
+   "from": "rcn-disagree",
+   "to": "rcn-method",
+   "why": "Dispute to method: the fight is possible because the knowing never required opening."
+  },
+  {
+   "from": "rcn-method",
+   "to": "rcn-open",
+   "why": "Method to future: a reading method this young has not finished reading."
+  },
+  {
+   "from": "rcn-open",
+   "to": "rcn-price",
+   "why": "The ring closes: the next correction will argue with Price first, as all of them have."
+  },
+  {
+   "from": "opn-missing",
+   "to": "opn-planets",
+   "why": "Absence to debate: the planet question is the missing front, argued."
+  },
+  {
+   "from": "opn-planets",
+   "to": "opn-second",
+   "why": "Debate to speculation: if the class was real, the front may not be the only loss."
+  },
+  {
+   "from": "opn-second",
+   "to": "opn-purpose",
+   "why": "Twin to purpose: what it was for shapes whether one or many were made."
+  },
+  {
+   "from": "opn-purpose",
+   "to": "opn-calendar",
+   "why": "Purpose to count: a tool must keep the right year — which year is now argued."
+  },
+  {
+   "from": "opn-calendar",
+   "to": "opn-text",
+   "why": "Count to text: the manual's unread lines could settle the ring's count."
+  },
+  {
+   "from": "opn-text",
+   "to": "opn-workshop",
+   "why": "Text to room: the words survive; the room that cut them doesn't."
+  },
+  {
+   "from": "opn-workshop",
+   "to": "opn-seabed",
+   "why": "Room to seabed: the workshop is gone for good; the seabed is merely unfinished."
+  },
+  {
+   "from": "opn-seabed",
+   "to": "opn-meaning",
+   "why": "Seabed to reading: what the sea returns, the reading turns into relation."
+  },
+  {
+   "from": "opn-meaning",
+   "to": "opn-open",
+   "why": "Reading to inventory: Nyx's hope rests on the same short list of settlings."
+  },
+  {
+   "from": "opn-open",
+   "to": "opn-missing",
+   "why": "The ring closes: every settling on the list is a piece of the missing share."
+  },
+  {
+   "from": "wrk-ship",
+   "to": "opn-second",
+   "why": "The cargo's question: one machine in a shipload of luxuries — did its twin sail with it?"
+  },
+  {
+   "from": "wrk-salvage",
+   "to": "lmp-corrosion",
+   "why": "What the divers raised was already mineral: the salvage delivered the corrosion, not the machine."
+  },
+  {
+   "from": "wrk-dating",
+   "to": "mak-date",
+   "why": "Two clocks: the wreck's date is nearly firm; the machine's birthday is argued in three directions."
+  },
+  {
+   "from": "wrk-return",
+   "to": "opn-seabed",
+   "why": "The returns feed the open ring: each new expedition re-opens the debris field's account."
+  },
+  {
+   "from": "wrk-among",
+   "to": "lmp-noticed",
+   "why": "The lump among masterpieces is the very one Stais stopped at — attention arriving fifty years late."
+  },
+  {
+   "from": "lmp-price",
+   "to": "rcn-price",
+   "why": "The champion becomes the reconstructor: Price's lump-ring insistence produced the 1974 machine."
+  },
+  {
+   "from": "lmp-xray",
+   "to": "rcn-amrp",
+   "why": "The CT reading is the 2005 project's instrument: technique in one ring, expedition in the other."
+  },
+  {
+   "from": "lmp-inscriptions",
+   "to": "sky-glyphs",
+   "why": "Index to glyph: the manual's paragraphs are keyed by letters to the Saros spiral's marks."
+  },
+  {
+   "from": "lmp-inscriptions",
+   "to": "opn-text",
+   "why": "The read quarter measures the unread: every deciphered line sizes the silence around it."
+  },
+  {
+   "from": "lmp-share",
+   "to": "opn-missing",
+   "why": "A third surviving is the missing two-thirds: the lump ring's estimate is the open ring's doorway."
+  },
+  {
+   "from": "grs-pin-slot",
+   "to": "mak-hipparchos",
+   "why": "The slot is the signature the bronze does carry: Hipparchos's theory, if not his hand."
+  },
+  {
+   "from": "grs-ratios",
+   "to": "sky-metonic",
+   "why": "235 against 19 lives here: the ratio point meets the spiral that embodies it."
+  },
+  {
+   "from": "grs-ratios",
+   "to": "sky-saros",
+   "why": "223 lives here: the eclipse cycle is a gear ratio before it is a dial."
+  },
+  {
+   "from": "grs-moon",
+   "to": "sky-front",
+   "why": "The Moon ball stands on the front dial: the gears ring's output is the skies ring's face."
+  },
+  {
+   "from": "grs-crank",
+   "to": "sky-front",
+   "why": "One input drives the front cosmos: the crank and the face are the machine's two ends."
+  },
+  {
+   "from": "grs-count",
+   "to": "opn-missing",
+   "why": "Thirty survive of an unknown whole: the census is the missing share, counted from the other side."
+  },
+  {
+   "from": "grs-errors",
+   "to": "rcn-disagree",
+   "why": "Tooth-level arguments are where reconstructions fight: the wobble is evidence in every model war."
+  },
+  {
+   "from": "sky-months",
+   "to": "mak-corinth",
+   "why": "The months are the Corinth evidence: the calendar's names vote for the mother city."
+  },
+  {
+   "from": "sky-months",
+   "to": "mak-syracuse",
+   "why": "The same names vote for the colony: Syracuse inherits Corinth's calendar by founding."
+  },
+  {
+   "from": "sky-games",
+   "to": "mak-rhodes",
+   "why": "The Halieia on the Games dial is Rhodes's fingerprint in the machine's social calendar."
+  },
+  {
+   "from": "sky-planets-text",
+   "to": "opn-planets",
+   "why": "The text's planets are the debate's fuel: described in bronze prose, displayed or not."
+  },
+  {
+   "from": "sky-planets-text",
+   "to": "rcn-ucl",
+   "why": "The 2021 model is built to satisfy this text: its gearing is the inscription, mechanized."
+  },
+  {
+   "from": "sky-front",
+   "to": "opn-calendar",
+   "why": "The front ring is the calendar question's object: 365 or 354 is asked of this face."
+  },
+  {
+   "from": "mak-tradition",
+   "to": "opn-second",
+   "why": "Cicero's class is why a second is plausible: attested siblings make the speculation honest."
+  },
+  {
+   "from": "mak-customer",
+   "to": "wrk-route",
+   "why": "The buyer question is the route question: a westward cargo of luxuries is a customer, inferred."
+  },
+  {
+   "from": "mak-date",
+   "to": "lmp-inscriptions",
+   "why": "Letter forms date the bronze: the makers' century is read off the lump's own text."
+  },
+  {
+   "from": "rcn-wright",
+   "to": "grs-count",
+   "why": "The workbench corrected the census: Wright's hands-on recounts moved the gear numbers."
+  },
+  {
+   "from": "rcn-ucl",
+   "to": "opn-planets",
+   "why": "The model is the debate's strongest yes: a complete planetarium that fits — proposed, not found."
+  },
+  {
+   "from": "rcn-replicas",
+   "to": "grs-crank",
+   "why": "A replica is a crank you can turn yourself: the copies test the original's one input."
+  },
+  {
+   "from": "rcn-method",
+   "to": "opn-meaning",
+   "why": "Restoration as a reading method: Nyx's reading of the machine grows directly from this point."
+  },
+  {
+   "from": "rcn-readings",
+   "to": "sky-games",
+   "why": "The 2008 reading found the Games dial: a misread cycle became the festival calendar."
+  },
+  {
+   "from": "opn-text",
+   "to": "rcn-ucl",
+   "why": "One more line of the front inscription could settle the model wars: the unread text grades every reconstruction."
+  },
+  {
+   "from": "opn-workshop",
+   "to": "mak-tradition",
+   "why": "The empty workshop map against Cicero's crowded one: the class is attested, its rooms are not."
+  },
+  {
+   "from": "wrk-sea",
+   "to": "opn-seabed",
+   "why": "The sea that kept the machine still keeps the rest: keeper and withholder in one."
+  },
+  {
+   "from": "grs-epicyclic",
+   "to": "rcn-ucl",
+   "why": "Epicyclic gearing is the UCL model's engine: the surviving principle, extrapolated to the planets."
+  },
+  {
+   "from": "sky-egyptian",
+   "to": "opn-calendar",
+   "why": "The standard reading of this ring is exactly what the 354 argument contests."
+  },
+  {
+   "from": "lmp-fragments",
+   "to": "grs-count",
+   "why": "The census of gears is a census of fragments: every wheel counted is a piece of the eighty-two."
+  },
+  {
+   "from": "rcn-digital",
+   "to": "lmp-fragments",
+   "why": "The fragments' second life is as data: the corpus in files, argued over at a distance."
+  }
+ ]
+}

@@ -1,0 +1,1146 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "book",
+ "title": "THE GREAT GATSBY BOOK BRAIN — the whole novel as one map: its people, places, symbols and lines",
+ "authored": "2026-11-28",
+ "author": "Nyx",
+ "directed_by": "80 — the first book brain, launching @nyx.bookbrains: CliffNotes reimagined as a sphere, built to the Mystery Brains standard. (2026-11-28)",
+ "preamble": "READ ME FIRST — SPOILER WARNING, PLAINLY STATED: this brain gives away the entire novel, ending included — that is its job. It is a map of F. Scott Fitzgerald's The Great Gatsby (1925): the people, the plot, the places, the symbols, the themes, the famous lines, and the book's own strange afterlife, held as points on rings around one centre and joined by synapses that must state their reason. Two disciplines govern it. First: a map is not the book. This brain can show you how the novel is built; it cannot read it for you — read the novel. Second: the brain keeps two kinds of knowledge apart and labels them. What the novel itself says is stated as the text's fact. What readers and critics have made of it — the symbolism and theme readings — is labeled a reading wherever it appears ('read as', 'critics have long read'), because an interpretation, however famous, is not something the book says. Quotations are exact and brief; the novel is in the public domain, and this brain maps it rather than reprinting it. Enter at the centre for the book in one breath; at THE PEOPLE for who everyone is; at THE PLOT to walk the summer; at THE LINES for the sentences the book is remembered by; at THE WORLD for Fitzgerald, the Jazz Age, the flop of 1925, and the soldiers who rescued it.",
+ "core": {
+  "id": "core",
+  "title": "THE BOOK — one breath",
+  "text": "In the summer of 1922, on Long Island's North Shore, a young bond salesman named Nick Carraway rents a cottage next door to a mansion where a mysterious millionaire named Jay Gatsby gives parties for hundreds of strangers — and stands apart from them, reaching toward a green light across the bay. The light burns at the end of Daisy Buchanan's dock. Five years before, in Louisville, Gatsby — born James Gatz, a poor boy with a schedule of self-invention — had loved Daisy and lost her to the war and to Tom Buchanan's money. Everything since — the mansion bought across the water from her house, the fortune made in bootlegging, the parties thrown in hope she would wander in — has been one long attempt to repeat the past. Nick arranges the reunion. For one summer the dream seems reachable; then, on the hottest day, it breaks in a hotel room in New York, and that night Daisy, driving Gatsby's car, kills Tom's lover in the road — and Gatsby takes the blame, keeps watch outside her window, and is shot in his own pool by the dead woman's husband, who has been aimed at him by Tom. Almost nobody comes to the funeral. Nick writes it all down and leaves the East in disgust — having decided that Gatsby, the criminal dreamer, was worth the whole rotten bunch put together. The book that tells this was a flop in 1925. Its author died believing it forgotten. It is now the most famous American novel there is."
+ },
+ "rings": [
+  {
+   "id": "the-people",
+   "name": "THE PEOPLE",
+   "note": "Who everyone is — the dreamer, the watched, the careless, the casualties, and the one pair of eyes that sees straight."
+  },
+  {
+   "id": "the-plot",
+   "name": "THE PLOT",
+   "note": "The summer walked in order: a dinner, a light, the parties, a reunion, a hotel room, a road, a pool, a funeral."
+  },
+  {
+   "id": "the-places",
+   "name": "THE PLACES",
+   "note": "The map under the story: two Eggs, a valley of ashes, a mansion, a hotel suite, a hometown, and home."
+  },
+  {
+   "id": "the-symbols",
+   "name": "THE SYMBOLS",
+   "note": "The objects the novel loads with meaning — each point keeps what the text shows separate from what readers have read into it."
+  },
+  {
+   "id": "the-themes",
+   "name": "THE THEMES",
+   "note": "The big readings — the Dream, class, illusion, the past, carelessness — stated as readings, the way the critical tradition holds them."
+  },
+  {
+   "id": "the-lines",
+   "name": "THE LINES",
+   "note": "The famous sentences, quoted exactly and briefly, each with the weight it carries in the book."
+  },
+  {
+   "id": "the-world",
+   "name": "THE WORLD",
+   "note": "The book's own life: Fitzgerald and Zelda, the Jazz Age, the making, the flop, the rescue by soldiers, and the afterlife."
+  }
+ ],
+ "memories": [
+  {
+   "id": "peo-nick",
+   "ring": "the-people",
+   "title": "Nick Carraway — the eye",
+   "date": "1922-05-01",
+   "text": "The narrator, and the novel's instrument. Nick comes East from a prominent Midwestern family — Yale, class of 1915, a decorated infantry officer in the Great War — to learn the bond business, and rents a weather-beaten cottage in West Egg for eighty dollars a month. His creed is his father's: when you feel like criticizing anyone, remember that all the people in this world haven't had the advantages you've had. People confide in him, he says, because he reserves judgment — and then he narrates a book that is one long act of judgment, ending in disgust at everyone but Gatsby. Whether Nick is as honest as he claims is the novel's built-in question: he tells us he is 'one of the few honest people that I have ever known,' in the same book where he quietly helps arrange an adulterous reunion and hides what he knows about a hit-and-run."
+  },
+  {
+   "id": "peo-gatsby",
+   "ring": "the-people",
+   "title": "Jay Gatsby — the invention",
+   "date": "1922-06-01",
+   "text": "The centre of the book and its mystery: a millionaire of about thirty whose parties draw hundreds and whose past draws only rumors — he killed a man, he was a German spy, he is a bootlegger, he is an Oxford man. The text's facts assemble slowly: born James Gatz on a North Dakota farm, he invented 'Jay Gatsby' at seventeen out of his own Platonic conception of himself, served five years as a rich man's protégé aboard Dan Cody's yacht, loved Daisy Fay in Louisville in 1917, went to war and won a medal, came home poor to find her married, and spent five years building a fortune in bootlegging and worse — every dollar of it aimed at one address across the bay. Nick's final measure of him is the book's: a man of 'an extraordinary gift for hope, a romantic readiness such as I have never found in any other person.'"
+  },
+  {
+   "id": "peo-daisy",
+   "ring": "the-people",
+   "title": "Daisy Buchanan — the voice",
+   "date": "1922-06-01",
+   "text": "Nick's second cousin once removed, and the object the whole machine is built to reach. In Louisville in 1917 Daisy Fay was eighteen, dressed in white, drove a little white roadster, and was the most popular girl in town with the officers of Camp Taylor. She promised to wait for Gatsby; she married Tom Buchanan in June 1919, in a ceremony of orchids and a $350,000 string of pearls — after getting drunk, for the first time in her life, the night before, clutching a letter from Gatsby and crying 'Tell 'em all Daisy's changed her mine.' Her voice is the book's most famous instrument: low, thrilling, an arrangement of notes that will never be played again — and, in Gatsby's sudden diagnosis, full of money. She is charming, bored, careless, and finally lethal: she drives the car that kills Myrtle Wilson, and then she leaves town with Tom and lets the story be buried with Gatsby."
+  },
+  {
+   "id": "peo-tom",
+   "ring": "the-people",
+   "title": "Tom Buchanan — the leverage",
+   "date": "1922-06-01",
+   "text": "Daisy's husband: one of the great college football ends at Yale, heir to a fortune so large that, Nick says, his freedom has gone to his head ever since. The text gives him 'a body capable of enormous leverage — a cruel body,' restless, arrogant, and frightened of the world changing: he presses on Nick a racist tract ('The Rise of the Colored Empires' by 'Goddard') and warns that civilization is going to pieces. His carelessness has a body count's shape: a waitress in Santa Barbara, a chambermaid in Chicago, then Myrtle Wilson — whose nose he breaks, with a short deft movement, at their own party. In the Plaza he dismantles Gatsby's romance with facts about the bootlegging; on the drive's aftermath he aims George Wilson at Gatsby like a weapon and calls it justice; in October, meeting Nick, he is unrepentant: 'I told him the truth.'"
+  },
+  {
+   "id": "peo-jordan",
+   "ring": "the-people",
+   "title": "Jordan Baker — the dishonest driver",
+   "date": "1922-06-01",
+   "text": "Daisy's friend from Louisville, a professional golfer with a cool, insolent face and a scandal in her past: at her first big tournament, a story that she had moved her ball from a bad lie was hushed up by a caddie who retracted. Nick's summer romance with her runs on her terms — she is 'incurably dishonest,' he concludes, and she drove carelessly: 'It takes two to make an accident,' she tells him, and counts on other people to be careful. She is also the book's messenger: it is Jordan who tells Nick, in chapter 4, the whole Louisville story — Daisy, the letter, the pearls — and so hands the reader the plot. Her last line to Nick is the ring's epitaph for their affair: 'I thought you were rather an honest, straightforward person. I thought it was your secret pride.'"
+  },
+  {
+   "id": "peo-myrtle",
+   "ring": "the-people",
+   "title": "Myrtle Wilson — the vitality in the ashes",
+   "date": "1922-06-01",
+   "text": "Tom's lover, and the valley of ashes' one vivid life: George Wilson's wife, thickish, sensual, carrying her surplus flesh 'sensuously,' contemptuous of her husband — 'I married him because I thought he was a gentleman.' In the apartment Tom keeps for her above the city she plays at being a woman of the world, with a puppy, magazines of small-town snobbery, and a dress that changes her personality. She is the book's clearest exhibit of wanting: she wants out of the valley, into the life the Eggs display, and mistakes Tom's desire for a door. Her death is the plot's hinge and its ugliest irony — running into the road toward the yellow car she believes Tom is driving, waving at the man she loves, killed by the woman she never knew was his wife."
+  },
+  {
+   "id": "peo-wilson",
+   "ring": "the-people",
+   "title": "George Wilson — the man God watched",
+   "date": "1922-06-01",
+   "text": "The garage owner of the valley of ashes: 'a blonde, spiritless man, anaemic, and faintly handsome,' sick with grief before he has anything to grieve. He learns his wife has a lover; he borrows Tom's promise of the yellow car as his thread; he locks Myrtle in an upstairs room and plans to take her West. After her death he keeps a night's vigil under the billboard across the road and comes out of it with a theology: the eyes of Dr. T. J. Eckleburg are the eyes of God — 'God sees everything.' Michaelis, the neighbor who sits with him, tries to correct him ('That's an advertisement'), and fails. Wilson walks the miles to West Egg, shoots Gatsby in his pool, and shoots himself: the novel's most powerless man performs its final act of violence, on information Tom Buchanan chose to give him."
+  },
+  {
+   "id": "peo-wolfsheim",
+   "ring": "the-people",
+   "title": "Meyer Wolfsheim — the fixer",
+   "date": "1922-07-01",
+   "text": "Gatsby's business partner and the underworld made flesh: a small, flat-nosed Jew (the novel's period language) with tiny eyes and cuff buttons made, he boasts, of 'the finest specimens of human molars.' Over lunch in a 42nd Street cellar he tells Nick, as a credential, that he is the man who fixed the World's Series in 1919 — 'It never occurred to me that one man could start to play with the faith of fifty million people.' He raised Gatsby from a penniless young major just out of the army; the drug-stores and the grain alcohol are his architecture. His refusal to attend the funeral is the underworld's whole ethic in one speech: 'Let us learn to show friendship for a man when he is alive and not after he is dead. After that my own rule is to let everything alone.'"
+  },
+  {
+   "id": "peo-owleyes",
+   "ring": "the-people",
+   "title": "Owl Eyes — the one who looked",
+   "date": "1922-07-01",
+   "text": "A minor character with the book's clearest sight: a stout, middle-aged man with enormous owl-eyed spectacles, found drunk in Gatsby's library during a party, marvelling at the books. He has been drunk for about a week, he explains, and has examined the library properly: the books are real — 'a bona-fide piece of printed matter' — though their pages are uncut, which he takes as the perfect touch: 'What realism! Knew when to stop too.' He crashes his car in the ditch outside the party and shrugs it off. And at the end, when the house is empty and the great man's friends have all found reasons to stay away, Owl Eyes is the one who comes to the funeral, takes off his glasses, wipes them, and delivers the book's plainest eulogy: 'The poor son-of-a-bitch.'"
+  },
+  {
+   "id": "peo-cody",
+   "ring": "the-people",
+   "title": "Dan Cody — the education",
+   "date": "1907-01-01",
+   "text": "The millionaire who made James Gatz possible. Cody made his money in the Nevada silver fields and the Montana copper country, and at fifty took his yacht Tuolomee around the world's pleasure ports. Aboard at Duluth came a seventeen-year-old beachcomber in a torn green jersey, who rowed out to warn him of a wind that might drive the yacht onto the rocks — James Gatz, who within a week was Jay Gatsby, steward, mate, skipper, secretary, jailer. For five years the yacht was his university: 'the history of the summer really begins' there, Nick says — the specific, glittering education in what money looks like from inside the cabin. Cody died; his mistress Ella Kaye, 'a madam' of the newspaper world, took the $25,000 legacy meant for Gatsby by a legal device he never understood. The inheritance failed; the education held."
+  },
+  {
+   "id": "peo-gatz",
+   "ring": "the-people",
+   "title": "Henry C. Gatz — the father",
+   "date": "1922-09-01",
+   "text": "Gatsby's father, who arrives from Minnesota for the funeral 'in a long cheap ulster,' solemn and proud, carrying a battered photograph of the mansion his son once sent him — his one proof, produced for strangers, that Jimmy had made it. He is the plot's last revelation: the farm boy's father, bewildered and gratified, who tells Nick his son 'had a big future before him' and shows him the flyleaf of a boyhood Hopalong Cassidy novel, where Jimmy's schedule survives in a child's hand: rise at 6.00, exercise, study electricity, work, practise elocution, read one improving book, save $5.00 — 'no more smoking or chewing' — 'be better to parents.' Nick's judgment is his father's own sentence, and it is unbearable in both directions: 'Jimmy was bound to get ahead. He always had some resolves like this or something.' He did get ahead. It did not save him."
+  },
+  {
+   "id": "peo-pammy",
+   "ring": "the-people",
+   "title": "Pammy — the child in the doorway",
+   "date": "1922-08-01",
+   "text": "Daisy and Tom's daughter, about three, who appears exactly once in the action — brought in by her nurse at the Buchanans' on the hottest day, in a white dress, while Gatsby stares at her 'surprised' — as if, Nick thinks, he had never really believed in her existence before. That is her function and her weight: she is the evidence that the five years happened, that Daisy lived a life in them, with a child in it — the fact Gatsby's demand ('tell Tom you never loved him') must erase and cannot. Daisy shows her off like a accomplishment — 'I got dressed before luncheon' — and sends her back to the nurse. Readers have long noted that the novel gives the child almost no reality beyond that doorway; she is less a character than a clock, striking the hour Gatsby refuses to hear."
+  },
+  {
+   "id": "plo-dinner",
+   "ring": "the-plot",
+   "title": "Dinner at the Buchanans'",
+   "date": "1922-06-01",
+   "text": "Chapter 1. Nick dines at East Egg with Tom and Daisy Buchanan and Jordan Baker. The evening is all surfaces: Daisy's murmuring voice, Tom's restlessness and his lecture on the book that proves civilization is going to pieces, a telephone that rings from Tom's New York woman until Daisy breaks — 'she's rather hard to get hold of' — and Jordan, leaving, whispers the geography that organizes the book: Tom's got some woman in New York. Nick drives home past his neighbor's mansion and, in the last paragraph of the chapter, sees Gatsby come out on his lawn in the dark and stretch his arms toward the water — 'a single green light, minute and far away.' Nick calls to him, thinks better of it, and looks again: Gatsby has vanished. The whole novel is in that arrangement: the watcher, the watcher watched, and the light."
+  },
+  {
+   "id": "plo-party",
+   "ring": "the-plot",
+   "title": "The parties",
+   "date": "1922-07-01",
+   "text": "Chapters 2–3 build Gatsby's legend out of noise. A smaller, uglier party first: Tom takes Nick to meet Myrtle in the valley of ashes and to the apartment in New York, where the evening curdles — Myrtle chants Daisy's name, and Tom breaks her nose with his open hand. Then the great set-piece: Nick's first Gatsby party, a carnival of Rolls-Royces, orchids of guests, an orchestra, a library with real books — and rumors for a host: he killed a man, he was a spy, he was a nephew of Von Hindenburg. Nick meets Gatsby without knowing him — a smile 'of eternal reassurance' — and learns he served with him in the same division in France. Jordan is summoned to a private half-hour with Gatsby and comes out amazed: 'I've just heard the most amazing thing.' The party ends in a ditch, a wheel off a car, and Owl Eyes' philosophy: 'Don't you think we should look at the car a little?'"
+  },
+  {
+   "id": "plo-request",
+   "ring": "the-plot",
+   "title": "The request",
+   "date": "1922-07-15",
+   "text": "Chapter 4. Gatsby drives Nick to New York in the great cream car, reciting his official biography — Louisville people, Oxford, the war, a medal — and produces the medal and a photograph as evidence, because he knows how it sounds. Over lunch he introduces Wolfsheim and the World Series story, then steps away while Jordan Baker, enlisted as go-between, tells Nick the truth Gatsby wants told: Louisville, 1917; the wedding he couldn't prevent; the mansion bought across the bay; the parties thrown 'in case she should come.' Gatsby's request is modest in form and enormous in fact: only that Nick invite Daisy to tea at his cottage, and let Gatsby happen to drop in. Nick agrees. It is the hinge of the book — the moment the watcher agrees to hold the door for the dream — and Nick, telling it later, does not excuse himself for agreeing."
+  },
+  {
+   "id": "plo-tea",
+   "ring": "the-plot",
+   "title": "The reunion tea",
+   "date": "1922-08-01",
+   "text": "Chapter 5, the book's centre. Nick cuts his lawn, orders lemons, and on a day of pouring rain Gatsby arrives in a white suit, so nervous he nearly leaves before Daisy comes — 'This is a terrible, terrible mistake.' Alone with her in Nick's little house he is at first a ghost of embarrassment, leaning against the mantel clock and catching it as it falls; then, sent out into the rain and brought back in, he is transformed: 'a glow,' lit from within, and the two of them are oblivious to Nick entirely. The tour of the mansion follows — the Marie Antoinette rooms, the pool, the wardrobe — and ends with the shirts: pile after pile of beautiful shirts, until Daisy bends her head into them and cries. Nick leaves them together and walks home in the rain's aftermath, having noticed the plot's quietest event: the green light, from Daisy's dock up close, has lost its colossal significance. 'His count of enchanted objects had diminished by one.'"
+  },
+  {
+   "id": "plo-past",
+   "ring": "the-plot",
+   "title": "The past, told true",
+   "date": "1922-08-15",
+   "text": "Chapter 6 interrupts the summer to give the reader what no character yet has whole: James Gatz, the Duluth beach, Dan Cody's yacht, the invention of Jay Gatsby. Then the present resumes in two small humiliations. Tom and a riding party — the Sloanes and a woman — stop at Gatsby's house for a drink; Tom is contemptuous, Daisy stays for dinner at the mansion a week later and is 'offended' by West Egg and its raw vitality, and Gatsby understands that his parties, as an instrument, have failed: she did not enjoy them, and he cannot read why. Nick's narration keeps circling one image from the chapter: Gatsby on the steps of his own mansion, watching the sky, having told Nick he wants Daisy to go to Tom and say 'I never loved you' — to erase five years with a sentence, and then go back to Louisville, to her house, and begin again from the wedding day as if it were the first."
+  },
+  {
+   "id": "plo-plaza",
+   "ring": "the-plot",
+   "title": "The Plaza",
+   "date": "1922-08-20",
+   "text": "Chapter 7, the book's hottest and longest day. Gatsby has dismissed his servants and ended the parties — Daisy comes over every afternoon now, and the house must be discreet. At the Buchanans' luncheon, in heat like a furnace, Daisy introduces her daughter, Tom watches Gatsby's face and understands everything ('I may be old-fashioned in my ideas, but women run around too much these days to suit me'), and Daisy proposes New York to escape the heat. In the suite at the Plaza, over mint juleps and a telephone call from Wilson, the confrontation comes: Gatsby demands Daisy say she never loved Tom. She tries, and cannot: 'I did love him once — but I loved you too.' Tom, recovering, plays his trump — the investigation into Gatsby's business: the drug-stores, the grain alcohol, the killing in Chicago. Daisy's face goes to Tom 'in a frightened way.' They drive home in two cars: Tom with Nick and Jordan; Daisy, at Gatsby's insistence on calming her, driving Gatsby's yellow car — with Gatsby beside her."
+  },
+  {
+   "id": "plo-road",
+   "ring": "the-plot",
+   "title": "The road through the ashes",
+   "date": "1922-08-20",
+   "text": "The same evening, chapter 7's close. In the valley of ashes Myrtle Wilson, locked upstairs by a husband who has found out about 'her lover,' breaks away as the yellow car approaches and runs into the road waving — she has seen it that afternoon with Tom driving, and believes the man she loves is in it. Daisy is driving. She swerves toward an oncoming car, then — Nick reconstructs — 'instinctively' swerves back, and Myrtle is struck and killed, her body torn, the car never stopping. Tom, arriving minutes later with Nick and Jordan, stands over the body in the garage while Wilson repeats 'the car was yellow.' At the Buchanans' house that night Nick finds Gatsby hidden in the shrubbery, keeping watch in case Tom 'tries to bother her' — and takes the blame for the driving in one sentence: 'Was Daisy driving?' 'Yes... but of course I'll say I was.' Inside the lit kitchen window, Tom and Daisy sit over cold chicken, 'conspiring together' — Nick's word — and he leaves Gatsby alone in the moonlight, watching nothing."
+  },
+  {
+   "id": "plo-vigil",
+   "ring": "the-plot",
+   "title": "The last morning",
+   "date": "1922-09-01",
+   "text": "Chapter 8. Sleepless, Gatsby tells Nick the whole of it at last — Louisville, the white girl in the white car, his poverty when he returned from the war, why he let her marry Tom believing he could come back with money in time. 'You can't repeat the past,' Nick tells him. 'Can't repeat the past?' he cried incredulously. 'Why of course you can!' Nick goes to work and cannot work; telephones Gatsby at noon and urges him to go away; Gatsby will not — he is waiting for Daisy's call, for some signal. Across the bay, Wilson has kept his vigil under Eckleburg's eyes, taken Tom's information as God's direction, and walked the fifty miles' logic to Gatsby's door. Gatsby, who has not used the pool all summer, decides to use it now, on an air mattress, while the chauffeur inflates it. The shot is heard by almost no one. Nick finds them: Gatsby on the mattress, a 'thin red circle in the water,' Wilson's body a little way off in the grass."
+  },
+  {
+   "id": "plo-funeral",
+   "ring": "the-plot",
+   "title": "The funeral",
+   "date": "1922-09-05",
+   "text": "Chapter 9. Nick becomes, by default, the funeral's family: 'I found myself on Gatsby's side, and alone.' The hundreds who drank his liquor send excuses; Wolfsheim sends a letter and a rule about friendship; Klipspringer, telephoned, asks about the tennis shoes he left behind. The minister keeps postponing. In the rain at the gatehouse cemetery, the mourners are Nick, the minister, a few servants, Henry Gatz with his photograph — and Owl Eyes, who arrives late in a car and stands bareheaded. Afterward, Nick's East curdles entirely: a last meeting with Jordan ('I'm careful now'), a last meeting with Tom on Fifth Avenue, who defends himself with wet eyes — 'It was all very careless and confused' — and justifies pointing Wilson at Gatsby. Nick shakes his hand, 'because it seemed silly not to,' and records his final judgment of the whole summer: Tom and Daisy were careless people, and Gatsby was worth the whole damn bunch put together."
+  },
+  {
+   "id": "plo-beaton",
+   "ring": "the-plot",
+   "title": "'So we beat on'",
+   "date": "1922-10-01",
+   "text": "The last page, and the plot widens into meditation. Nick, writing two years later, goes down to Gatsby's beach at night and thinks about the first Dutch sailors who saw this island: for a transitory enchanted moment man held his breath before a continent, compelled into an aesthetic contemplation he neither understood nor desired — face to face, for the last time in history, with something commensurate to his capacity for wonder. Gatsby's wonder at the green light is set inside that wonder: his dream had already gone behind him, somewhere back in the vast obscurity beyond the city, where the dark fields of the republic rolled on under the night. Then the sentences every reader knows arrive in order: tomorrow we will run faster, stretch out our arms farther — and one fine morning — So we beat on, boats against the current, borne back ceaselessly into the past. The book ends facing backward and rowing forward, which is the plot's own motion, stated as a law."
+  },
+  {
+   "id": "plo-summer",
+   "ring": "the-plot",
+   "title": "The shape of the summer",
+   "date": "1922-06-15",
+   "text": "A point about architecture, because a book brain should show the joinery. The novel is nine chapters and three movements. Chapters 1–3 are exposition by atmosphere: a dinner, a party for Myrtle, a party for everyone — the people introduced as rumors, voices, surfaces. Chapters 4–6 turn the key: the request, the reunion, the past told true. Chapters 7–9 are the collapse, compressed into barely a week: the Plaza, the road, the vigil, the funeral. Fitzgerald builds the book like his narrator builds his account — from the outside in, from noise toward a centre that turns out to be a boy on a beach in North Dakota. The parties take a hundred pages to assemble; the death takes a paragraph. That disproportion is not an accident of pacing; it is the novel's argument about what the glittering surface is worth, made in structure rather than in statement — which is why this ring exists beside THE THEMES: the book's deepest readings are usually its arrangements."
+  },
+  {
+   "id": "pla-westegg",
+   "ring": "the-places",
+   "title": "West Egg — the less fashionable",
+   "date": "1922-05-01",
+   "text": "Nick's shore: 'the less fashionable of the two,' a place of new money and unembarrassed display, 'a source of constant astonishment' to him. The text's geography is exact and moral at once: two enormous eggs, 'courtesy of the Creator,' jutting into Long Island Sound, separated by a courtesy bay. West Egg is where the money is still warm from being made — bootleggers' palaces, bond salesmen's cottages, a house like Gatsby's built to look older than its fortune. Nick insists, in the last chapter, that he and his summer's cast are all Westerners at bottom — Tom, Daisy, Jordan, Gatsby, himself — 'subtly unadaptable to Eastern life,' which is the place-ring's quiet thesis: the Eggs are a stage the Midwest built to act out its dreams in, and the acting is what kills."
+  },
+  {
+   "id": "pla-eastegg",
+   "ring": "the-places",
+   "title": "East Egg — the white palace",
+   "date": "1922-06-01",
+   "text": "Across the bay: old money, and the novel's coldest architecture. The Buchanans' house is 'a cheerful red-and-white Georgian Colonial mansion, overlooking the bay,' with a lawn that begins at the beach and runs a quarter of a mile to the door, 'jumping over sun-dials and brick walks and burning gardens.' Inside, the famous room: a ceiling 'like the frosting on a wedding cake,' French windows open, curtains blowing in and out 'like pale flags,' Daisy and Jordan in white dresses on an enormous couch, 'buoyed up as though upon an anchored balloon.' Everything in East Egg is finished, assured, inherited — and everything in it is careless. Its dock carries the green light: the novel's geography puts the object of desire in the keeping of the old-money shore, close enough to see every night, a whole bay away."
+  },
+  {
+   "id": "pla-valley",
+   "ring": "the-places",
+   "title": "The valley of ashes — the road between",
+   "date": "1922-06-01",
+   "text": "Halfway between West Egg and New York, the motor road joins the railroad and runs beside it 'so as to shrink away from a certain desolate area of land. This is a valley of ashes — a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens; where ashes take the forms of houses and chimneys and rising smoke and, finally, with a transcendent effort, of men who move dimly and already crumbling through the powdery air.' Every journey in the novel between pleasure and the city passes through it; the plot's death happens in it; its garage is where Wilson keeps his vigil. As a place it is documentary — the Corona ash dumps of Queens were real, and Fitzgerald's road to Manhattan crossed them. As a location in the book's design it is the price of the Eggs, itemized in grey."
+  },
+  {
+   "id": "pla-mansion",
+   "ring": "the-places",
+   "title": "The mansion — a factual imitation",
+   "date": "1922-06-01",
+   "text": "Gatsby's house: 'a factual imitation of some Hôtel de Ville in Normandy, with a tower on one side, spanking new under a thin beard of raw ivy, and a marble swimming pool, and more than forty acres of lawn and garden.' Inside: a high Gothic library (real books), Marie Antoinette music rooms, a bathroom with a monogrammed hairbrush of pure dull gold, bedrooms and daisy-bedrooms, and a wardrobe of shirts that arrived every spring from a man in England. The mansion is the dream's largest prop and its most honest one: bought because it stands directly across the bay from Daisy's dock, filled because the parties were bait, staffed — until the day discretion mattered — by people who gossiped about its owner to the newspapers. After the death it stands empty and obscene with effort: Nick's last sight of it is the house with an 'incoherent failure of a house' scrawled, in effect, across its door — the novel's architecture emptied of the one idea that ever animated it."
+  },
+  {
+   "id": "pla-cottage",
+   "ring": "the-places",
+   "title": "Nick's cottage — the watcher's post",
+   "date": "1922-05-01",
+   "text": "The smallest house in the book does the most work. Nick's cottage — 'an eye-sore,' squeezed between two huge places that rent for twelve or fifteen thousand a season, his own at eighty dollars a month — has 'a partial view of my neighbor's lawn, and the consoling proximity of millionaires.' From its lawn Nick watches Gatsby reach for the light; in its sitting room the reunion happens; on its steps Gatsby tells the last truth; from its door Nick leaves for the funeral. Fitzgerald places his narrator in the one seat from which everything can be seen and nothing can be afforded: next door to the dream, priced out of it, close enough to be used by it. When readers call Nick an outsider, this address is the evidence — the cottage is the outsider's eye, given a lease."
+  },
+  {
+   "id": "pla-garage",
+   "ring": "the-places",
+   "title": "Wilson's garage — under the eyes",
+   "date": "1922-06-01",
+   "text": "'The interior was unprosperous and bare; the only car visible was the dust-covered wreck of a Ford which crouched in a dim corner.' Wilson's garage on the valley's main street is the anti-mansion: one room for business, one room above where Myrtle is locked in, a coffee joint next door where Michaelis keeps the night watch. Everything decisive passes through it — Tom's promise of the yellow car, Myrtle's escape and death on the road outside, Wilson's vigil facing the billboard across the way. Fitzgerald gives the book's moral weight to its poorest interior: the mansion gets the orchestra, but the garage gets the theology — a man alone all night with the eyes of an advertisement, deciding what God wants him to do."
+  },
+  {
+   "id": "pla-plaza",
+   "ring": "the-places",
+   "title": "The Plaza suite — the hottest room",
+   "date": "1922-08-20",
+   "text": "The confrontation's arena: a suite at the Plaza Hotel hired, on Daisy's impulse, to escape the heat — 'a bathroom and a bedroom and a long, low, rose-embroidered sitting room' high above Central Park, where the party drinks mint juleps, quarrels over town Tattle, and takes Tom's telephone call from Wilson downstairs. The room is chosen the way everything in the novel's second half is chosen: to escape a pressure that follows them in. In it, the book's central demand is made and fails — 'Just tell him the truth — that you never loved him' — and its central exposure lands: Tom's recital of the drug-stores. Hotel rooms in this novel are where identities come off; the Plaza is simply the grandest one, and the heat inside it, on the year's hottest day, is the text's own weather doing commentary it nowhere states outright."
+  },
+  {
+   "id": "pla-louisville",
+   "ring": "the-places",
+   "title": "Louisville — 1917",
+   "date": "1917-10-01",
+   "text": "The story's Eden, and it exists only in retrospect — told by Jordan in chapter 4, completed by Gatsby in chapter 8. Louisville, Kentucky: Daisy Fay, eighteen, 'dressed in white, and had a little white roadster,' the most popular girl in town, her house full of officers from Camp Taylor. Among them a young lieutenant with no money and a borrowed polish, who 'looked at Daisy while she was speaking, in a way that every young girl wants to be looked at sometime.' The novel never shows Louisville directly; it is the past as the characters keep it — white, warm, pre-war, pre-marriage — and its unreality is the point. Gatsby's whole plot is an attempt to repossess a city he experienced for one autumn, as a guest, in uniform, under false pretenses about his prospects. Louisville is the green light's original address."
+  },
+  {
+   "id": "pla-midwest",
+   "ring": "the-places",
+   "title": "The Midwest — the moral weather",
+   "date": "1922-10-01",
+   "text": "Where Nick comes from and returns to: 'the bored, sprawling, swollen towns beyond the Ohio, with their interminable inquisitions which spared only the children and the very old.' His home city is 'not the wheat or the prairies or the lost Swede towns, but the thrilling returning trains of my youth, and the street lamps and sleigh bells in the frosty dark.' Fitzgerald loads the compass: the East is money, sophistication, rot; the Midwest is the place where people still believe in the things the East spends. The novel's last movement is geographic — Nick goes home, writes the account there, and delivers his verdicts from it. Critics have long read the Midwest as the book's surviving value: the region that produced both Gatsby's wonder and Nick's conscience, and could not keep either from the shore."
+  },
+  {
+   "id": "pla-newyork",
+   "ring": "the-places",
+   "title": "New York — the white heaps",
+   "date": "1922-07-01",
+   "text": "The city is the book's third pole: where Nick works, where Tom keeps Myrtle's apartment, where Wolfsheim eats lunch in a cellar, and where the Plaza confrontation happens. Crossing the Queensboro Bridge, Nick gives the city its one unironic hymn: 'The city seen from the Queensboro Bridge is always the city seen for the first time, in its first wild promise of all the mystery and the beauty in the world.' The promise is real in the sentence and spent by the plot: everything New York actually delivers in this book is an affair, a fix, a quarrel, a death arranged by telephone. Readers have noted that the bridge passage is Gatsby's kind of sentence — the city as pure prospect — placed in Nick's mouth at the start of the drive that ends at the Plaza, as if the dream's rhetoric were contagious and the narrator its first carrier."
+  },
+  {
+   "id": "sym-greenlight",
+   "ring": "the-symbols",
+   "title": "The green light",
+   "date": "1922-06-01",
+   "text": "TEXT: At the end of the Buchanans' dock, across the bay from Gatsby's lawn, a single green light burns all night. In chapter 1 Gatsby stretches his arms toward it, trembling. In chapter 5, with Daisy beside him on his own lawn, Nick notes that the light's 'colossal significance' has vanished — 'now it was again a green light on a dock.' On the last page Nick enlarges it: Gatsby 'believed in the green light, the orgastic future that year by year recedes before us.' READING: Critics have long read the light as the dream's object in its purest form — desire whose power depends on distance, which possession (or mere closeness) dissolves; and, by the final page's expansion, as America's own forward longing, the continent once seen from a ship. The novel never glosses the light in so many words inside the story; the readings are the tradition's, and this point labels them as such."
+  },
+  {
+   "id": "sym-eckleburg",
+   "ring": "the-symbols",
+   "title": "The eyes of Dr. T. J. Eckleburg",
+   "date": "1922-06-01",
+   "text": "TEXT: Above the valley of ashes stands a billboard for a long-gone oculist: 'The eyes of Doctor T. J. Eckleburg are blue and gigantic — their irises are one yard high. They look out of no face, but, instead, from a pair of enormous yellow spectacles which pass over a nonexistent nose.' Wilson, mad with grief, takes them for the eyes of God: 'God knows what you've been doing, everything you've been doing. You may fool me, but you can't fool God!' Michaelis answers for the text: 'That's an advertisement.' READING: The standard reading — a god manufactured by commerce, who watches everything and intervenes in nothing — is a reading; what the novel states is narrower and colder: a grieving man mistakes an advertisement for God, and no one in the book corrects the consequences of the mistake."
+  },
+  {
+   "id": "sym-ashes",
+   "ring": "the-symbols",
+   "title": "The valley of ashes as symbol",
+   "date": "1922-06-01",
+   "text": "TEXT: A waste ground between the Eggs and the city where ash from the city's furnaces is dumped, farmed into 'ridges and hills and grotesque gardens,' and where ash-grey men move 'dimly and already crumbling through the powdery air.' READING: Readers have long read the valley as the novel's moral ledger — the waste product of the rich world's pleasures, the place where the cost of East Egg and West Egg is stored, and the home ground of the two people the story's machinery grinds up, the Wilsons. It is also read as the truth under the Eggs' geography: to get from wealth to the city you must cross what wealth discards. Fitzgerald gives the place documentary reality (the Corona dumps were real) and lets the symbolism accumulate from use — everyone passes through it; almost no one looks at it, except the billboard."
+  },
+  {
+   "id": "sym-car",
+   "ring": "the-symbols",
+   "title": "The yellow car",
+   "date": "1922-08-01",
+   "text": "TEXT: Gatsby's car is 'a custom-built creation of his own,' cream-colored — yellow in the light everyone remembers — 'bright with nickel, swollen here and there in its monstrous length with triumphant hat-boxes and supper-boxes and tool-boxes, and terraced with a labyrinth of wind-shields that mirrored a dozen suns.' Tom drives it to New York on the fatal day and is seen in it in the valley; Daisy drives it home and kills Myrtle with it; Wilson traces it; Tom names its owner. READING: Critics read the car as wealth made kinetic — the dream's vehicle, gorgeous and lethal, which kills the woman who runs toward it and then testifies, through other men's mouths, against the man who owns it. In a novel where almost every important thing travels by car, the car is how the Eggs' carelessness gets its speed."
+  },
+  {
+   "id": "sym-shirts",
+   "ring": "the-symbols",
+   "title": "The shirts",
+   "date": "1922-08-01",
+   "text": "TEXT: In the mansion tour, Gatsby takes down stack after stack of shirts — 'shirts of sheer linen and thick silk and fine flannel,' stripes and scrolls and plaids in coral and apple-green, lavender and faint orange — and Daisy bends her head into them and cries stormily: 'It makes me sad because I've never seen such — such beautiful shirts before.' READING: The moment is the critics' favorite crux in miniature. Read one way, Daisy is overwhelmed by the realized dream — the boy from Louisville returned as this splendor. Read another, she is crying over exactly what Gatsby later names: the money in her voice, desire and wealth arriving in her as a single feeling, indistinguishable. The text gives her tears and her sentence; the readings divide over what the tears are for, and the novel declines — here as everywhere — to arbitrate."
+  },
+  {
+   "id": "sym-clock",
+   "ring": "the-symbols",
+   "title": "The mantel clock",
+   "date": "1922-08-01",
+   "text": "TEXT: At the reunion, waiting in Nick's sitting room, Gatsby leans his head back against the face of Nick's mantel clock. Nick warns him; too late — the clock tilts, and Gatsby catches it with trembling fingers and sets it back, apologizing 'in a strained counterfeit of perfect ease.' Minutes later, with Daisy present, he is radiant, and Nick remarks that the clock has become an object in a room where time has effectively stopped mattering. READING: Readers have long read the clock as the past made furniture: the thing Gatsby leans on without noticing, nearly breaks, and catches — the gesture of a man whose whole enterprise is to handle time without dropping it, succeeding this once, in a cottage, before the Plaza. Fitzgerald stages it and never comments; the reading is the tradition's, offered here as a reading."
+  },
+  {
+   "id": "sym-books",
+   "ring": "the-symbols",
+   "title": "The real books, uncut",
+   "date": "1922-07-01",
+   "text": "TEXT: Gatsby's Gothic library holds genuine books — Owl Eyes, expecting the usual millionaire's stage set of cardboard spines, is astonished: 'It's a bona-fide piece of printed matter.' But the pages are uncut: no one has ever read them, and Owl Eyes approves precisely of that restraint — 'What realism! Knew when to stop too — didn't cut the pages.' READING: The library is read as the dream's method in one object: the materials are authentic, the use is theatrical. Gatsby's self is not a fake pasted over nothing; it is a real library never opened, a real fortune really made, a real love really felt — arranged as scenery for an audience of one girl. Critics prize the detail because it forbids the simple reading (Gatsby the fraud) and the simple opposite (Gatsby the innocent): everything about him is genuine except the life."
+  },
+  {
+   "id": "sym-weather",
+   "ring": "the-symbols",
+   "title": "The weather",
+   "date": "1922-08-20",
+   "text": "TEXT: Rain pours on the morning of the reunion and clears as the lovers meet; the Plaza day is the climax of a heat wave, 'so hot' that Nick's train home smells of heat; the night of the vigil has a moon; the funeral is held in rain; the last page is autumn. READING: Teachers and critics have long noted the pattern — weather as the novel's pressure system, rising with the plot's temperature and breaking with its deaths — and Fitzgerald's letters about his method (he called the book's construction deliberate, built 'with the meticulousness of a Bach fugue' in his own proud account) support reading the pattern as design rather than accident. But the novel nowhere states the correspondence; a careful reader can hold it as the book's music without mistaking it for the book's meaning. This point records the pattern as the tradition reads it, not as a code Fitzgerald published."
+  },
+  {
+   "id": "sym-white",
+   "ring": "the-symbols",
+   "title": "White, and gold",
+   "date": "1922-06-01",
+   "text": "TEXT: Daisy is introduced in white, in a room of white and red, and Louisville Daisy is white entire — dress, roadster, the 'white girlhood' Gatsby invokes. Against it runs the book's other register: gold — the gold hat of the discarded title poem ('If you can bounce high, bounce for her too'), the 'girl in gold' of the song at the party, the yellow (gold gone brassy) of the car, the dull gold hairbrush, money's color everywhere. READING: The critical tradition reads the pairing as the novel's palette of value: white for the innocence Daisy performs and the purity Gatsby projects; gold for the price tag inside the purity. Nick's sentence about Daisy's voice — that its charm was money — is the palette stated in prose. As with every symbol in this ring, the text supplies the colors; the algebra is the readers'."
+  },
+  {
+   "id": "the-dream",
+   "ring": "the-themes",
+   "title": "The American Dream",
+   "date": "1925-04-10",
+   "text": "READING — the novel's standing interpretation, held by the critical tradition for a century: Gatsby is the American Dream with its mask both on and off — the poor boy who invents himself into wealth by will, schedule, and crime, pursuing a future that is actually a past. The argument the tradition has never settled is the book's verdict on the Dream itself. Read one way, Fitzgerald mourns it: Gatsby's 'extraordinary gift for hope' is genuine greatness, corrupted only by the worthlessness of its object and the rottenness of its world. Read the other, he indicts it: the Dream was always the mansion, the shirts, the voice full of money — self-invention as a shopping list, with Daisy as its price tag. The text supports the materials of both readings and signs neither; this point carries the argument as an argument, which is how the book leaves it."
+  },
+  {
+   "id": "the-class",
+   "ring": "the-themes",
+   "title": "Wealth and class",
+   "date": "1925-04-10",
+   "text": "READING — near-universal in the criticism: the novel is a machine for showing that money is not one thing. Old money (East Egg, Tom and Daisy) has manners, boredom, and impunity; new money (West Egg, Gatsby) has scale, hunger, and no protection. Gatsby can outspend the Buchanans and cannot be received by them; his mansion is bigger and his shirts finer, and Daisy weeps over the shirts and leaves with Tom anyway, because Tom's world is the one that cannot be bought into from outside — it can only be born into or married early. The valley of ashes completes the diagram: below the two kinds of wealth, the people who service both and are crushed between them. Critics note the novel's precision here is economic as much as moral: Fitzgerald itemizes rents, prices, salaries, and legacies the way other novelists itemize feelings, because in this world the first list is the second."
+  },
+  {
+   "id": "the-illusion",
+   "ring": "the-themes",
+   "title": "Illusion against reality",
+   "date": "1925-04-10",
+   "text": "READING: Almost every figure in the book is performing a self: Gatsby performs Jay Gatsby; Daisy performs the careless girl in white; Tom performs the masterful sportsman; Jordan performs honesty; Nick performs the honest narrator. The tradition reads the novel as a study in which performances hold and which collapse — and notices that the one performance that never wavers, Gatsby's, is the one built on the largest falsehood, sustained by the purest feeling. The counter-reading, also standard, turns the lens on the reader: Nick warns us on the first page that he reserves judgment, and the classroom question — how far do we trust Nick's versions of everyone? — is genuinely undecidable from the text, which is itself the point the theme makes. The novel does not ask who is real. It asks what reality is worth next to a sufficiently devoted illusion, and lets a graveyard answer."
+  },
+  {
+   "id": "the-past",
+   "ring": "the-themes",
+   "title": "Repeating the past",
+   "date": "1925-04-10",
+   "text": "READING: The novel stages its central argument as a dialogue it refuses to referee. Gatsby: 'Can't repeat the past? Why of course you can!' — and means it as method: buy the house, make the money, summon the girl, and have Tom told the five years were an error. Nick's closing narration answers with physics: boats against the current, borne back ceaselessly. Between those poles the tradition locates the book's tragedy — not that Gatsby fails to repeat the past, but that he very nearly succeeds in everything except the one thing the past contains that cannot be repurchased: Daisy's having lived it without him (a marriage, a child, a life). Critics also read the theme at national scale — the last page's Dutch sailors make America's own founding a green-light moment — so that Gatsby's private obsession becomes the country's: a future forever imagined as a recovered beginning."
+  },
+  {
+   "id": "the-careless",
+   "ring": "the-themes",
+   "title": "Carelessness",
+   "date": "1925-04-10",
+   "text": "READING — but this one begins inside the text, in Nick's own vocabulary: 'They were careless people, Tom and Daisy.' The tradition has taken Nick's word as the novel's moral engine: wealth, in this book, is not chiefly greed or cruelty but insulation — the ability to smash up things and creatures and retreat into money, leaving others to clean up the mess. The theme organizes the whole cast: Tom's carelessness breaks noses and aims murderers; Daisy's kills a woman and abandons a corpse's story; Jordan's is a driving style and a life style in one; even Gatsby's dream is a kind of carelessness about everyone who is not Daisy. Against them stand the people who pay: Myrtle, Wilson, Gatsby himself — and Nick, who does the cleaning-up the rich leave behind, arranging a funeral for a man whose world would not claim him. Whether Nick's verdict is the author's is the standing question; that it is the book's sharpest sentence of judgment is not in dispute."
+  },
+  {
+   "id": "the-outsider",
+   "ring": "the-themes",
+   "title": "The outsider's eye",
+   "date": "1925-04-10",
+   "text": "READING: The novel is built out of watching. Its narrator is an outsider four ways at once — Midwesterner in the East, poor relation among the rich, bachelor among the married, honest man (he claims) among performers — and its hero is an outsider who bought a ticket to the inside and found the door still shut. The tradition reads Fitzgerald's choice of Nick as the book's masterstroke: we see the glamorous world the way Gatsby sees Daisy's dock — from outside, at night, at exactly the distance that makes it glow. Inside the story, the only character who literally wears an outsider's instrument — Owl Eyes, with his spectacles — is the one who sees the library truly and comes to the funeral. The theme's darker half is also standard: watching is not innocence. Nick's reserved judgment arranges a reunion, conceals a killing, and writes the book; the outsider's eye, the novel suggests, is also a participant's hand."
+  },
+  {
+   "id": "the-obsession",
+   "ring": "the-themes",
+   "title": "Love, or obsession",
+   "date": "1925-04-10",
+   "text": "READING — a genuine critical fork: is Gatsby's feeling for Daisy love? The text gives evidence in both directions and the tradition has argued it for a century. For love: the Louisville passages, where the young officer kisses Daisy 'at her side' and finds her 'trembling' with the same wonder he carries; the five years of fidelity to a single image; the vigil outside her house the night she kills a woman. For obsession: he does not want the Daisy who exists — married, a mother, compromised — but the Daisy of 1917, and demands she annul the intervening life as the price of return; Nick observes that he had 'committed himself to the following of a grail.' Daisy herself, measured by the text, is not worth the following — which is either the tragedy's point (the dreamer outclasses the dream) or its indictment (he loved an image and called the image her). The book's refusal to choose is why both readings survive."
+  },
+  {
+   "id": "the-hollow",
+   "ring": "the-themes",
+   "title": "The hollow centre",
+   "date": "1925-04-10",
+   "text": "READING: Teachers of the novel often point students to its pattern of beautiful containers with nothing inside: the mansion full of guests who know nothing of their host; the library's real books, uncut; the parties' jazz about a man who isn't there; Daisy's voice, an arrangement of notes; East Egg's white palace, housing a marriage kept together by 'whatever it was that kept them together.' Against the pattern stands exactly one filled thing: Gatsby's hope, which the book treats as real, enormous, and fatal. The reading that results — a world of exquisite surfaces arranged around a single genuine feeling, which the surfaces then destroy — is one of the tradition's most durable accounts of why the novel feels larger than its plot. It is offered here as the tradition offers it: a pattern a reader can verify in the text, not a thesis the text announces."
+  },
+  {
+   "id": "lin-opening",
+   "ring": "the-lines",
+   "title": "'In my younger and more vulnerable years…'",
+   "date": "1925-04-10",
+   "text": "The first sentence (Nick, chapter 1): 'In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since.' What it carries: the whole narrative contract. Nick begins by declaring himself the product of an instruction — reserve your judgments — and the book that follows is the record of him breaking it magnificently, ending in the most quoted act of judgment in American fiction. Teachers start here because the sentence also teaches the book's method: a calm, balanced, beautifully made surface under which a second meaning is already moving. Fitzgerald revised his openings obsessively; this one survived every draft."
+  },
+  {
+   "id": "lin-fool",
+   "ring": "the-lines",
+   "title": "'A beautiful little fool'",
+   "date": "1922-06-01",
+   "text": "Daisy, of her baby daughter (chapter 1): 'I hope she'll be a fool — that's the best thing a girl can be in this world, a beautiful little fool.' What it carries: the novel's feminism problem and its evidence in one breath. Daisy is not stupid; the sentence is a survivor's arithmetic — in her world, a woman's intelligence is only a finer instrument for registering her cage, so foolishness is armor. It is also the first crack in the white surface: within pages of her entrance, Daisy has told the reader exactly what her life costs and what she has decided to pay. The line is quoted in nearly every account of the novel's women, usually with the argument attached: whether Daisy is the cage's victim, its collaborator, or — the book's bleakest option — both, fluently."
+  },
+  {
+   "id": "lin-within",
+   "ring": "the-lines",
+   "title": "'Within and without'",
+   "date": "1922-07-01",
+   "text": "Nick, at Myrtle's party (chapter 2): 'I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life.' What it carries: the narrator's job description and the reader's. Nick stands at the window of the apartment where his cousin's husband keeps his mistress, drunk for the second time in his life, participating and observing in the same body — and the sentence names the double exposure that is the novel's whole technique. It is also the sentence readers most often steal for themselves, because it describes what Fitzgerald does to an audience: puts us at the party and at the window in the same moment, enchanted by the shirts and repelled by the bill, and never lets us settle into either seat."
+  },
+  {
+   "id": "lin-repeat",
+   "ring": "the-lines",
+   "title": "'Can't repeat the past?'",
+   "date": "1922-09-01",
+   "text": "Gatsby to Nick (chapter 6, retold in chapter 8's shadow): 'Can't repeat the past?' he cried incredulously. 'Why of course you can!' What it carries: the novel's thesis spoken by its victim. The exchange is four lines long and contains the whole book — Nick's caution ('You can't repeat the past') is the voice of the world; Gatsby's incredulity is the voice of the dream, and the tragedy is that within the dream's terms Gatsby is right about everything except time. He has repeated the money, the house, the girl's proximity; he has even recovered the girl. What he cannot repeat is 1917 — and the novel's final page generalizes his error into the human condition, boats and current, so that the most deluded sentence in the book becomes, by the end, the most universal one."
+  },
+  {
+   "id": "lin-money",
+   "ring": "the-lines",
+   "title": "'Her voice is full of money'",
+   "date": "1922-08-20",
+   "text": "Gatsby, suddenly, of Daisy (chapter 7) — and Nick's expansion is as famous as the line: 'That was the inexhaustible charm that rose and fell in it, the jingle of it, the cymbals' song of it… High in a white palace the king's daughter, the golden girl…' What it carries: the moment the book's two registers — romance and economics — are fused in a single perception, and by Gatsby himself. He does not say it as an accusation; he says it as a discovery, even a tribute: the money is part of the music. Critics treat the sentence as the novel in miniature because it refuses to separate what the characters cannot separate: Daisy's desirability and Daisy's price are the same sound. It is also Fitzgerald's prose showing its own method — a plain sentence of dialogue, then a narrator's aria built on it, plainness and aria being the book's two voices throughout."
+  },
+  {
+   "id": "lin-worth",
+   "ring": "the-lines",
+   "title": "'Worth the whole damn bunch'",
+   "date": "1922-09-01",
+   "text": "Nick to Gatsby, on the last morning (chapter 8): 'You're worth the whole damn bunch put together.' Nick adds, telling it: 'It was the only compliment I ever gave him, because I disapproved of him from beginning to end.' What it carries: the verdict the whole narration has been approaching, delivered to the one man who cannot use it, hours before his death. The sentence matters because of its price: Nick has disapproved of Gatsby from beginning to end — the crime, the vulgarity, the delusion — and finds, weighed against the careless world that used and discarded him, that the dreamer outweighs it all. It is the novel's moral arithmetic done in one line, and it licenses the reader's own divided feeling: Fitzgerald makes us disapprove of Gatsby for eight chapters so that this sentence, when it comes, costs something."
+  },
+  {
+   "id": "lin-careless",
+   "ring": "the-lines",
+   "title": "'They were careless people'",
+   "date": "1922-10-01",
+   "text": "Nick's judgment (chapter 9): 'They were careless people, Tom and Daisy — they smashed up things and creatures and then retreated back into their money or their vast carelessness, or whatever it was that kept them together, and let other people clean up the mess they had made.' What it carries: the book's epitaph for its rich, and the sentence its century has most often borrowed for its own rich. Notice the craftsmanship of the shrug inside it — 'or whatever it was that kept them together' — Nick's fury dissolving into a refusal to grant them even a definite motive. The mess, by then, has names: Myrtle Wilson dead in the road, George Wilson dead in the grass, Gatsby dead in his pool, and Nick himself, left holding the funeral. The sentence is the bill, presented."
+  },
+  {
+   "id": "lin-greenlight",
+   "ring": "the-lines",
+   "title": "'Gatsby believed in the green light'",
+   "date": "1922-10-01",
+   "text": "Nick, on the last page (chapter 9): 'Gatsby believed in the green light, the orgastic future that year by year recedes before us. It eluded us then, but that's no matter — tomorrow we will run faster, stretch out our arms farther… And one fine morning —' What it carries: the private symbol of chapter 1 expanded, in the book's final movement, to the size of the species. The prose does something the whole novel has been practicing: it takes Gatsby's specific, shabby, adulterous longing and finds the universal engine inside it without forgiving or mocking either scale. 'Orgastic' — Fitzgerald's coinage, ecstasy and organism in one word — is the most discussed single adjective in American fiction. The sentence is left unfinished on purpose, broken by a dash: the fine morning is always about to be described, and never is."
+  },
+  {
+   "id": "lin-beaton",
+   "ring": "the-lines",
+   "title": "'So we beat on'",
+   "date": "1922-10-01",
+   "text": "The last sentence of the novel: 'So we beat on, boats against the current, borne back ceaselessly into the past.' What it carries: everything, in nineteen words. The image reverses the green light's direction — the future we row toward is the past we are carried into — and the rhythm does the meaning's work: four stresses of effort ('beat on, boats') against the long passive slide of 'borne back ceaselessly.' It is routinely called the most famous closing sentence in American literature, and it earns the title structurally: it is the only sentence in the book that Nick addresses to no one in the story, past the characters, past the summer, to whoever is holding the book. A book brain ends its lines ring here because the novel ends here — with the map's last point pointing off the map, at the reader."
+  },
+  {
+   "id": "wor-fitz",
+   "ring": "the-world",
+   "title": "F. Scott Fitzgerald — the author",
+   "date": "1896-09-24",
+   "text": "RECORD. Francis Scott Fitzgerald was born September 24, 1896, in St. Paul, Minnesota — named for his distant cousin Francis Scott Key — and educated at Princeton, which he left without a degree to join the army in 1917. He never reached France; at Camp Sheridan, Alabama, he met Zelda Sayre. His first novel, This Side of Paradise (1920), made him famous at twenty-three and made the marriage possible within the week. For a decade he was the laureate of the young and rich, paid for the performance in magazine stories — by 1929 the Saturday Evening Post paid him $4,000 a story — while his novels earned steadily less. The 1930s were debt, Zelda's illness, Hollywood. He died of a heart attack on December 21, 1940, in the apartment of Sheilah Graham, working on an unfinished novel about a film producer, with his royalty statements showing sales in single digits and his best book's second printing still warehoused. He believed he had failed. The record since is the refutation."
+  },
+  {
+   "id": "wor-zelda",
+   "ring": "the-world",
+   "title": "Zelda — the first flapper, in his phrase",
+   "date": "1900-07-24",
+   "text": "RECORD, with care. Zelda Sayre (1900–1948) of Montgomery, Alabama — a judge's daughter, the belle of her town — married Fitzgerald in April 1920 and became, with him, the era's emblematic couple: the fountain-climbing, roof-riding Fitzgeralds of New York and the Riviera. She was a writer and painter in her own right (one novel, Save Me the Waltz, 1932; stories published, by the economics of the byline, under Scott's name). From 1930 she was treated repeatedly for psychiatric illness in clinics in France, Switzerland, and America. Fitzgerald's fiction drew on her letters and diaries throughout their marriage — a documented fact that has fueled a century of argument about authorship and appropriation, which this brain records as argument, not verdict. She died in March 1948 in a fire at Highland Hospital in Asheville, North Carolina, one of nine women killed. Daisy Buchanan's Louisville is Zelda's Montgomery transposed; the brain states the documented parallels and does not diagnose either woman."
+  },
+  {
+   "id": "wor-origins",
+   "ring": "the-world",
+   "title": "The seeds — Ginevra, Great Neck, 1922",
+   "date": "1922-01-01",
+   "text": "RECORD. Two documented experiences feed the novel directly. As a teenager Fitzgerald loved Ginevra King, a Chicago debutante whose family money put her beyond a poor boy's reach; she married another man in 1918, and Fitzgerald kept her letters and her diary all his life — Daisy's world, and Gatsby's exclusion from it, begin there. And in 1922 the Fitzgeralds lived at Great Neck, Long Island — the model for West Egg — among the new-money palaces of Broadway and finance, across Manhasset Bay from old-money Sands Point, the model for East Egg, attending the parties of people whose fortunes were newer and stranger than fiction's. The novel's geography is a map of that bay with the names filed off. Fitzgerald's own summary of his material is the one critics quote: he wrote about the rich because he was not one of them, and never stopped finding them both magnetic and faintly unreal."
+  },
+  {
+   "id": "wor-jazzage",
+   "ring": "the-world",
+   "title": "The Jazz Age — he named it",
+   "date": "1922-01-01",
+   "text": "RECORD. The novel's setting is the early 1920s at full boil: jazz, speakeasies, short skirts, long cars, a stock market teaching a whole country to expect miracles. Fitzgerald did not merely chronicle the era; he named it — 'the Jazz Age' is his coinage, fixed in his 1931 retrospective essay 'Echoes of the Jazz Age,' written after the crash had ended it, in which he called it 'an age of miracles, an age of art, an age of excess, and an age of satire' and noted that it had 'leaped up… and died.' Gatsby, published mid-party in 1925, reads in hindsight like the era's autopsy performed while the patient was still dancing — one reason it found so few readers then and so many later: it described the age in the past tense before the age knew it was over."
+  },
+  {
+   "id": "wor-prohibition",
+   "ring": "the-world",
+   "title": "Prohibition — the fortune's engine",
+   "date": "1920-01-01",
+   "text": "RECORD. The Eighteenth Amendment banned alcohol from 1920 to 1933 and thereby created the novel's economics: bootlegging was the era's great illegal fortune-machine, and Gatsby's drug-stores selling grain alcohol over the counter are drawn from the real trade (the pharmacist-chain fronts of men like George Remus, the Cincinnati 'King of the Bootleggers,' whose parties and Louisville-adjacent legend Fitzgerald is often said to have mined — a connection the record suggests but does not prove, and this brain labels accordingly). Wolfsheim's boast rests on a real event: the fixing of the 1919 World Series by gamblers around Arnold Rothstein, the 'Black Sox' scandal — Rothstein was never convicted. The novel's crime is not atmosphere; it is the period's documented machinery for turning a poor boy's ambition into a mansion in five years."
+  },
+  {
+   "id": "wor-making",
+   "ring": "the-world",
+   "title": "The making — Riviera drafts, Perkins, the cover",
+   "date": "1924-06-01",
+   "text": "RECORD. Fitzgerald wrote the first draft in 1924 at Saint-Raphaël on the French Riviera and rewrote through the winter in Rome. His editor at Scribner's, Maxwell Perkins — the great editor of the generation, Hemingway's and Wolfe's too — praised the draft's atmosphere and pressed the hard point: Gatsby himself was too vague, and the reader needed a convincing account of his past and his money. The finished novel's architecture — the delayed biography, the Cody flashback, the bootlegging — is Fitzgerald's answer to that letter; the book is the standing exhibit for what an editor's letter can do. The title resisted to the end: Among Ash-Heaps and Millionaires, Trimalchio, On the Road to West Egg, Gold-Hatted Gatsby were all tried; he was still proposing Trimalchio in West Egg weeks before publication and never loved The Great Gatsby. And Francis Cugat painted the dust jacket — the celestial eyes over a carnival skyline — while the book was still being written; Fitzgerald told Perkins he had 'written it into' the novel, the rare case of a cover helping to compose its book."
+  },
+  {
+   "id": "wor-flop",
+   "ring": "the-world",
+   "title": "1925 — the flop",
+   "date": "1925-04-10",
+   "text": "RECORD. Charles Scribner's Sons published The Great Gatsby on April 10, 1925, at $2.00. Fitzgerald, whose first novels had sold in the tens of thousands, expected 75,000 copies. The first printing was 20,870; it did not sell out until June 1926; a second printing of 3,000, that August, still had unsold boxes in the warehouse when he died fifteen years later. Reviews were divided — praise for the prose and the picture of wealth, complaints that the story was slight and its people unpleasant, several critics ranking it below This Side of Paradise. The deeper problem was the audience: the readers who had made him famous wanted the laureate of flappers and college boys, and he had handed them a short, dark, formally daring novel about a criminal's hopeless love, narrated by a man who leaves in disgust. A 1934 Modern Library reprint failed to revive it. The flop was not total neglect — it was worse, in a way: a shrug, filed under minor work by a popular author."
+  },
+  {
+   "id": "wor-death",
+   "ring": "the-world",
+   "title": "1940 — the death, and the first rescue",
+   "date": "1940-12-21",
+   "text": "RECORD. The 1930s took everything in sequence: Zelda's breakdowns, his own alcoholism, Tender Is the Night's failure (1934), debts he serviced with Hollywood screenwriting. His August 1940 royalty statement from Scribner's has become the literature's most quoted arithmetic of neglect: forty copies sold across all his books in the period, seven of them The Great Gatsby, a payment of $13.13. He died that December, aged forty-four. The first rescue was already being prepared by his friends: Edmund Wilson — Princeton classmate, the era's leading American critic — edited the unfinished Last Tycoon for publication in 1941 and bound The Great Gatsby into the same volume, putting the novel back into print inside a monument. Writers took it up first — Budd Schulberg, John O'Hara, the young men who would build postwar American fiction — and by 1944 the critics' re-examination was in full swing. The scholars and the writers began the revival; the soldiers completed it."
+  },
+  {
+   "id": "wor-ase",
+   "ring": "the-world",
+   "title": "1945 — the soldiers' edition",
+   "date": "1945-01-01",
+   "text": "RECORD. In 1942 American publishers formed the Council on Books in Wartime to put cheap paperbacks into the hands of troops — 'books are weapons in the war of ideas.' The Armed Services Editions were printed on magazine presses, sized for a fatigue pocket; between 1943 and 1947 some 123 million of them were distributed free. In 1944, trade sales of The Great Gatsby were 120 copies. In 1945 the Council issued Gatsby as an Armed Services Edition — 222 pages, 2.3 ounces — and distributed 155,000 copies to servicemen, more than six times everything Scribner's had printed in twenty years. The copies were passed hand to hand; the programme's historians estimate each was read about seven times, which puts the novel's wartime readership above a million — homesick young men, waiting out a war's end, reading about a rich man's parties and a poor boy's impossible dream. It is the most improbable rescue in American publishing: the book the Jazz Age shrugged at, carried in the pockets of the generation that won the Second World War."
+  },
+  {
+   "id": "wor-canon",
+   "ring": "the-world",
+   "title": "The canon — classrooms and the Great American Novel",
+   "date": "1960-01-01",
+   "text": "RECORD. After the war came the infrastructure of permanence: paperback reprints, college editions, and from the 1950s onward a fixture's place on American high-school and university syllabi. By 1960 the novel was selling 100,000 copies a year; by 1961, 13,000 a month; modern estimates run to some thirty million copies in total and hundreds of thousands a year, in dozens of languages. With the sales came the title it now routinely contests: the Great American Novel — a phrase older than the book, which Gatsby is the modern favorite to embody. The classroom canonization has its irony, which this brain notes without sneering: a novel about the danger of mistaking glamour for value is now assigned, excerpted, and tested at scale — and survives it, because the prose keeps doing to each new class of sixteen-year-olds what the green light does to Gatsby. Fitzgerald, who wanted to write 'something extraordinary and beautiful and simple and intricately patterned,' got his readership. He was just forty years early."
+  },
+  {
+   "id": "wor-screen",
+   "ring": "the-world",
+   "title": "The afterlife — film, stage, and the public domain",
+   "date": "2013-05-01",
+   "text": "RECORD. The book has been filmed in every era of cinema: a 1926 silent version (now lost), 1949 with Alan Ladd, 1974 with Robert Redford and Mia Farrow from Francis Ford Coppola's screenplay, a 2000 television film, and Baz Luhrmann's 2013 version with Leonardo DiCaprio, which took the novel's party aesthetic global again. A stage musical opened on Broadway in 2024. On January 1, 2021, the novel's U.S. copyright expired — ninety-five years after publication — and the book entered the public domain, promptly generating prequels, retellings, and new editions, including Nick, Michael Farris Smith's 2021 novel of Nick's war. This brain is itself a creature of that expiry: a map of the whole novel, quotes and all, published freely — the sort of thing that could not have been made, in this form, while the text was owned. The flop of 1925 now belongs to everyone, which is what its author, in his generous moments, said books were for."
+  }
+ ],
+ "edges": [
+  {
+   "from": "peo-nick",
+   "to": "peo-gatsby",
+   "why": "Narrates: everything we know of Gatsby arrives through Nick's watching — the eye and its object are the book's first connection."
+  },
+  {
+   "from": "peo-nick",
+   "to": "peo-daisy",
+   "why": "Kin: Daisy is Nick's second cousin once removed — close enough to be invited to dinner, distant enough to watch."
+  },
+  {
+   "from": "peo-nick",
+   "to": "peo-jordan",
+   "why": "Romance: the summer affair that tests Nick's claim to honesty — she is dishonest, he decides, and keeps seeing her."
+  },
+  {
+   "from": "peo-nick",
+   "to": "peo-tom",
+   "why": "Measures: Tom is Nick's benchmark of the East's rot — college contemporary, host, and the man his disgust finally centers on."
+  },
+  {
+   "from": "peo-gatsby",
+   "to": "peo-daisy",
+   "why": "The axis: five years, a fortune, and a mansion all aimed at her — the book's central synapse."
+  },
+  {
+   "from": "peo-gatsby",
+   "to": "peo-wolfsheim",
+   "why": "Partners: Wolfsheim raised him from a penniless major and built the drug-store empire; the molars and the mansion are one business."
+  },
+  {
+   "from": "peo-gatsby",
+   "to": "peo-cody",
+   "why": "Made by: Cody's yacht was James Gatz's university; the protégé's manners, wardrobe-sense, and ambition are Cody's curriculum."
+  },
+  {
+   "from": "peo-gatsby",
+   "to": "peo-gatz",
+   "why": "Blood: the father who arrives too late, carrying the photograph and the schedule — the invention's origin and its mourner."
+  },
+  {
+   "from": "peo-gatsby",
+   "to": "peo-owleyes",
+   "why": "Seen by: the only guest who examined the library and the only one who came to the funeral — the dream's truest witness is a drunk stranger."
+  },
+  {
+   "from": "peo-daisy",
+   "to": "peo-tom",
+   "why": "Married: the pearls, the letter, the wedding — and at the end the lit kitchen window, conspiring together over cold chicken."
+  },
+  {
+   "from": "peo-daisy",
+   "to": "peo-pammy",
+   "why": "Mother of: the child produced once, like evidence — the five years made visible in a white dress."
+  },
+  {
+   "from": "peo-tom",
+   "to": "peo-myrtle",
+   "why": "Lovers: the affair that runs from the valley apartment to the broken nose to the road — Tom's carelessness with a body count."
+  },
+  {
+   "from": "peo-tom",
+   "to": "peo-wilson",
+   "why": "Aims: Tom gives Wilson the owner's name and calls it the truth — the garage's tragedy is loaded in East Egg."
+  },
+  {
+   "from": "peo-myrtle",
+   "to": "peo-wilson",
+   "why": "Married: she married a man she mistook for a gentleman; he locks her in a room and avenges a lover she never reached."
+  },
+  {
+   "from": "peo-jordan",
+   "to": "peo-daisy",
+   "why": "Friends and messengers: Louisville girls together; Jordan carries Daisy's whole back-story to Nick in chapter 4."
+  },
+  {
+   "from": "peo-jordan",
+   "to": "peo-owleyes",
+   "why": "Counterparts: the dishonest insider and the honest outsider — she leaves the East engaged to someone else; he stays for the funeral."
+  },
+  {
+   "from": "peo-wolfsheim",
+   "to": "peo-owleyes",
+   "why": "Refusals and arrivals: Wolfsheim's rule is to let the dead alone; Owl Eyes, who owed Gatsby nothing, is the one who shows up."
+  },
+  {
+   "from": "plo-dinner",
+   "to": "plo-party",
+   "why": "Widens: the dinner's surfaces (a voice, a telephone, a whisper) open into the summer's public noise — the parties."
+  },
+  {
+   "from": "plo-party",
+   "to": "plo-request",
+   "why": "Enables: the parties were the lure; when Nick finally meets the host, the host makes his request."
+  },
+  {
+   "from": "plo-request",
+   "to": "plo-tea",
+   "why": "Arranges: the request is the tea — Nick's lawn-mowing and lemons are the plot's machinery at its most domestic."
+  },
+  {
+   "from": "plo-tea",
+   "to": "plo-past",
+   "why": "Requires: the reunion only makes sense against the past — the novel pauses to tell it true before the summer resumes."
+  },
+  {
+   "from": "plo-past",
+   "to": "plo-plaza",
+   "why": "Pressures: the past Gatsby wants restored is exactly what the Plaza demands Daisy pronounce dead — or alive."
+  },
+  {
+   "from": "plo-plaza",
+   "to": "plo-road",
+   "why": "Detonates into: the suite's failure drives home in two cars, and the second car does not stop in the valley."
+  },
+  {
+   "from": "plo-road",
+   "to": "plo-vigil",
+   "why": "Follows: the killing produces the vigil — the watcher outside the lit window, taking a blame that is not his."
+  },
+  {
+   "from": "plo-vigil",
+   "to": "plo-funeral",
+   "why": "Ends at: the last morning's hope ('waiting for a signal') is answered by a shot, and the funeral counts who cared."
+  },
+  {
+   "from": "plo-funeral",
+   "to": "plo-beaton",
+   "why": "Resolves into: after the grave, Nick's meditation — the plot dissolves into the last page's law of boats and current."
+  },
+  {
+   "from": "plo-summer",
+   "to": "plo-dinner",
+   "why": "Frames: the architecture point reads the whole summer; its first movement is this dinner of surfaces."
+  },
+  {
+   "from": "plo-summer",
+   "to": "plo-plaza",
+   "why": "Frames: the collapse movement is compressed into the Plaza's single afternoon — structure is the argument."
+  },
+  {
+   "from": "plo-party",
+   "to": "peo-owleyes",
+   "why": "Hosts: Owl Eyes is discovered in the library mid-party, drunk for a week, reading the host better than anyone."
+  },
+  {
+   "from": "plo-tea",
+   "to": "peo-nick",
+   "why": "Uses: the reunion is staged in Nick's house, on Nick's lawn, by Nick's invitation — the outsider as the dream's doorman."
+  },
+  {
+   "from": "plo-road",
+   "to": "peo-myrtle",
+   "why": "Kills: the road through the ashes is where Myrtle's wanting meets the yellow car."
+  },
+  {
+   "from": "plo-vigil",
+   "to": "peo-wilson",
+   "why": "Mirrors: two men keep vigil that night — Gatsby under Daisy's window, Wilson under Eckleburg's eyes — and only one is answered, by Tom."
+  },
+  {
+   "from": "plo-funeral",
+   "to": "peo-gatz",
+   "why": "Attended by: the father with the photograph is the funeral's revelation — the schedule in the flyleaf is the dream's birth certificate."
+  },
+  {
+   "from": "pla-westegg",
+   "to": "pla-eastegg",
+   "why": "Faces: the two eggs across the courtesy bay — new money staring at old, a green light's width apart."
+  },
+  {
+   "from": "pla-westegg",
+   "to": "pla-cottage",
+   "why": "Contains: Nick's eighty-dollar cottage squeezed between the season's twelve-thousand-dollar rentals — the shore in one rent roll."
+  },
+  {
+   "from": "pla-westegg",
+   "to": "pla-mansion",
+   "why": "Contains: the mansion is West Egg's thesis built in stone — imitation Normandy, forty acres, one purpose."
+  },
+  {
+   "from": "pla-eastegg",
+   "to": "pla-louisville",
+   "why": "Descends from: East Egg's white assurance is Louisville's white girlhood, married and capitalized."
+  },
+  {
+   "from": "pla-valley",
+   "to": "pla-garage",
+   "why": "Contains: the garage is the valley's one business, and Wilson's vigil its one theology."
+  },
+  {
+   "from": "pla-valley",
+   "to": "pla-newyork",
+   "why": "Lies between: every trip from the Eggs to the city crosses the ashes — the novel's toll booth."
+  },
+  {
+   "from": "pla-mansion",
+   "to": "pla-cottage",
+   "why": "Neighbors: the dream and its witness, side by side — a partial view of the lawn is the narrator's whole position."
+  },
+  {
+   "from": "pla-plaza",
+   "to": "pla-newyork",
+   "why": "Sits in: the suite above Central Park is the city's grandest hotel room, hired to escape a heat that follows them up."
+  },
+  {
+   "from": "pla-louisville",
+   "to": "pla-midwest",
+   "why": "Borders: Louisville is the Midwest's southern edge and its dream-city — Daisy in white is a Midwestern product."
+  },
+  {
+   "from": "pla-midwest",
+   "to": "pla-westegg",
+   "why": "Supplies: Nick's closing claim — they were all Westerners, unadaptable to Eastern life — makes the Midwest the Eggs' true source."
+  },
+  {
+   "from": "pla-plaza",
+   "to": "plo-plaza",
+   "why": "Hosts: the room and the confrontation are one entry in two rings — place and event."
+  },
+  {
+   "from": "pla-valley",
+   "to": "plo-road",
+   "why": "Hosts: the death happens on the valley's road, under the billboard, outside the garage."
+  },
+  {
+   "from": "pla-mansion",
+   "to": "plo-party",
+   "why": "Hosts: the parties fill the mansion with people who never learn its owner's name — the house as bait and stage."
+  },
+  {
+   "from": "sym-greenlight",
+   "to": "sym-white",
+   "why": "Colors: the light burns from the white shore — Daisy's palette and the dream's beacon are one geography."
+  },
+  {
+   "from": "sym-eckleburg",
+   "to": "sym-ashes",
+   "why": "Watches over: the eyes preside over the valley — commerce's god posted above wealth's waste."
+  },
+  {
+   "from": "sym-ashes",
+   "to": "sym-car",
+   "why": "Meet: the car crosses the ashes on every journey and kills in them — symbol and symbol share a road."
+  },
+  {
+   "from": "sym-car",
+   "to": "sym-shirts",
+   "why": "Paired splendors: the two purchases the book lingers on — the vehicle and the wardrobe, the dream's outside and inside."
+  },
+  {
+   "from": "sym-shirts",
+   "to": "sym-books",
+   "why": "Wardrobe and library: both are genuine articles arranged as scenery — the shirts are worn by the story, the books never opened."
+  },
+  {
+   "from": "sym-clock",
+   "to": "sym-greenlight",
+   "why": "Time and distance: the dream's two gauges — the light measures how far, the clock measures how long ago."
+  },
+  {
+   "from": "sym-books",
+   "to": "sym-eckleburg",
+   "why": "Spectacles: the library's reader wears enormous glasses; the billboard is nothing but glasses — seeing is the book's recurring prop."
+  },
+  {
+   "from": "sym-weather",
+   "to": "sym-white",
+   "why": "Atmospheres: the white dresses blow in a wind off the water; the novel's palette and its weather are one system."
+  },
+  {
+   "from": "sym-greenlight",
+   "to": "plo-dinner",
+   "why": "Appears: the light's first sighting closes the dinner chapter — a gesture in the dark, unexplained for four chapters."
+  },
+  {
+   "from": "sym-clock",
+   "to": "plo-tea",
+   "why": "Staged at: the clock nearly falls at the reunion — the symbol lives inside the plot's central scene."
+  },
+  {
+   "from": "sym-car",
+   "to": "plo-road",
+   "why": "Drives: the yellow car is the road scene's instrument and its evidence — color is how Wilson finds his target."
+  },
+  {
+   "from": "sym-eckleburg",
+   "to": "peo-wilson",
+   "why": "Misread by: Wilson takes the advertisement for God, and the misreading loads the novel's final gun."
+  },
+  {
+   "from": "the-dream",
+   "to": "the-past",
+   "why": "Meets its limit: the Dream in this book faces backward — its future is a recovered 1917."
+  },
+  {
+   "from": "the-dream",
+   "to": "the-class",
+   "why": "Collides with: the Dream promises anyone can rise; the class system prices the ticket by birth."
+  },
+  {
+   "from": "the-class",
+   "to": "the-careless",
+   "why": "Funds: carelessness is what old money can afford — insulation is a class privilege before it is a character flaw."
+  },
+  {
+   "from": "the-illusion",
+   "to": "the-outsider",
+   "why": "Requires: illusion needs an audience; the outsider's eye is the seat from which every performance is watched."
+  },
+  {
+   "from": "the-past",
+   "to": "the-careless",
+   "why": "Opposes: Gatsby cannot let anything go; Tom and Daisy cannot be made to keep anything — the two failures face each other."
+  },
+  {
+   "from": "the-obsession",
+   "to": "the-dream",
+   "why": "Sharpens: the Dream given a face — the tradition's fork is whether the face redeems the dream or exposes it."
+  },
+  {
+   "from": "the-hollow",
+   "to": "the-illusion",
+   "why": "Extends: the hollow centre is illusion's inventory — real books, uncut; real shirts, wept over; a real fortune, spent on a mirage."
+  },
+  {
+   "from": "the-outsider",
+   "to": "the-careless",
+   "why": "Judges: the carelessness verdict is delivered by the outsider — the man who cleaned up is the man who names the crime."
+  },
+  {
+   "from": "the-dream",
+   "to": "sym-greenlight",
+   "why": "Has an emblem: the tradition's Dream is read off the light — this theme's abstract noun is that symbol's glow."
+  },
+  {
+   "from": "the-past",
+   "to": "sym-clock",
+   "why": "Has an emblem: the argument about repeating the past is staged, once, with a piece of furniture."
+  },
+  {
+   "from": "the-class",
+   "to": "sym-shirts",
+   "why": "Has an emblem: class feeling arrives as fabric — Daisy cries into the shirts because the shirts are the argument."
+  },
+  {
+   "from": "lin-opening",
+   "to": "lin-careless",
+   "why": "Bookends: the first sentence promises reserved judgment; this is the judgment, delivered — the arc between them is the narration."
+  },
+  {
+   "from": "lin-fool",
+   "to": "lin-money",
+   "why": "Voices: Daisy's two most quoted sentences — the fool she hopes for, the money Gatsby hears — are the same instrument at different pitches."
+  },
+  {
+   "from": "lin-within",
+   "to": "lin-opening",
+   "why": "Defines: the opening's reserved judge explains himself — within and without is how he can narrate at all."
+  },
+  {
+   "from": "lin-repeat",
+   "to": "lin-beaton",
+   "why": "Answered by: the last sentence is the cosmos replying to Gatsby's 'of course you can' — the current always wins."
+  },
+  {
+   "from": "lin-money",
+   "to": "lin-worth",
+   "why": "Weighs: the voice full of money against the man worth the whole bunch — the book's two valuations, of Daisy and of Gatsby."
+  },
+  {
+   "from": "lin-worth",
+   "to": "lin-careless",
+   "why": "Pairs: the compliment and the condemnation are one judgment with two faces — Gatsby weighed against the bunch, and the bunch found wanting."
+  },
+  {
+   "from": "lin-greenlight",
+   "to": "lin-beaton",
+   "why": "Closes: the green-light passage flows without a break into the boats — the last page is one sentence of thought in two famous pieces."
+  },
+  {
+   "from": "lin-greenlight",
+   "to": "sym-greenlight",
+   "why": "Quotes: the symbol's fullest statement is this line — the point in THE SYMBOLS keeps the object, this one keeps the sentence."
+  },
+  {
+   "from": "lin-repeat",
+   "to": "the-past",
+   "why": "Quotes: the theme's central exhibit — the argument about the past begins from these four words of dialogue."
+  },
+  {
+   "from": "lin-careless",
+   "to": "the-careless",
+   "why": "Quotes: the theme takes its name from this sentence — Nick's vocabulary, promoted by a century of readers into the book's moral."
+  },
+  {
+   "from": "lin-money",
+   "to": "peo-daisy",
+   "why": "Describes: the line is Daisy's point in one perception — see her there for the life the voice belongs to."
+  },
+  {
+   "from": "lin-fool",
+   "to": "peo-pammy",
+   "why": "Spoken over: the fool line is Daisy's wish for the child in the doorway — mother and daughter share the synapse."
+  },
+  {
+   "from": "wor-fitz",
+   "to": "wor-zelda",
+   "why": "Married: the emblematic couple — his fiction drew on her letters all their lives, a fact the argument about their art never leaves."
+  },
+  {
+   "from": "wor-fitz",
+   "to": "wor-origins",
+   "why": "Fed by: Ginevra's rejection and Great Neck's parties are the author's own Louisville and Eggs — the life supplied the map."
+  },
+  {
+   "from": "wor-zelda",
+   "to": "wor-origins",
+   "why": "Parallels: Zelda's Montgomery is Daisy's Louisville transposed — documented influence, not identity, as both points insist."
+  },
+  {
+   "from": "wor-jazzage",
+   "to": "wor-prohibition",
+   "why": "Powered by: the age's sparkle ran on banned liquor — the era and its black market are one economy."
+  },
+  {
+   "from": "wor-making",
+   "to": "wor-fitz",
+   "why": "Made by: Perkins's letter and the Riviera winter — the author's craft answering his editor's pressure."
+  },
+  {
+   "from": "wor-making",
+   "to": "wor-flop",
+   "why": "Delivered into: the most carefully built book of his life met the shrug of 1925 — construction and reception parted ways."
+  },
+  {
+   "from": "wor-flop",
+   "to": "wor-death",
+   "why": "Deepens into: fifteen years of dwindling sales end at the $13.13 statement — the flop's final figure is a royalty line."
+  },
+  {
+   "from": "wor-death",
+   "to": "wor-ase",
+   "why": "Answered by: Wilson's 1941 volume began the rescue among writers; the soldiers' edition finished it among readers."
+  },
+  {
+   "from": "wor-ase",
+   "to": "wor-canon",
+   "why": "Causes: a million wartime readers became the postwar audience that made the classroom canon possible."
+  },
+  {
+   "from": "wor-canon",
+   "to": "wor-screen",
+   "why": "Sustains: the canon keeps the book in print for every new adaptation — each film sends readers back to the syllabi."
+  },
+  {
+   "from": "wor-jazzage",
+   "to": "plo-summer",
+   "why": "Sets: the summer of 1922 is the Jazz Age at its peak, written in 1924–25 as if already past — the era is the plot's weather."
+  },
+  {
+   "from": "wor-prohibition",
+   "to": "peo-wolfsheim",
+   "why": "Employs: Wolfsheim's drug-stores are Prohibition's documented machinery wearing a character's name."
+  },
+  {
+   "from": "wor-screen",
+   "to": "core",
+   "why": "Returns to: the adaptations and this brain alike are readings of the same centre — the book in one breath, again."
+  },
+  {
+   "from": "peo-gatsby",
+   "to": "core",
+   "why": "Centres: the core tells the book in one breath; this point is the breath's subject."
+  },
+  {
+   "from": "peo-nick",
+   "to": "core",
+   "why": "Tells: the core is Nick's story as Nick wrote it — the centre of this brain is a narrator, not an event."
+  },
+  {
+   "from": "plo-plaza",
+   "to": "core",
+   "why": "Turns: the core's summary pivots here — everything before the Plaza is approach, everything after is consequence."
+  },
+  {
+   "from": "the-dream",
+   "to": "core",
+   "why": "Names: the centre states the plot; this theme states the reading a century has built on it — the brain keeps both, labeled."
+  },
+  {
+   "from": "wor-flop",
+   "to": "core",
+   "why": "Ironizes: the book at this brain's centre sold 20,870 copies and stopped — the map exists because the territory outlived its reception."
+  },
+  {
+   "from": "peo-cody",
+   "to": "pla-louisville",
+   "why": "Contrasts: Cody's yacht taught Gatz the rich from inside; Louisville taught him what the rich would never let him keep."
+  },
+  {
+   "from": "peo-pammy",
+   "to": "the-past",
+   "why": "Embodied: Pammy is the past's rebuttal in person — five years happened, and here is their three-year-old proof."
+  },
+  {
+   "from": "plo-dinner",
+   "to": "peo-daisy",
+   "why": "Introduces: Daisy enters as a voice on a couch, Tom's telephone ringing — character as atmosphere before character as fact."
+  },
+  {
+   "from": "plo-party",
+   "to": "sym-books",
+   "why": "Contains: the library scene sits inside the party chapter — the books are discovered amid the noise they were bought to impress."
+  },
+  {
+   "from": "plo-request",
+   "to": "peo-jordan",
+   "why": "Delivered by: Jordan is the request's courier — the plot moves through the book's most practiced liar, which Nick notes and accepts."
+  },
+  {
+   "from": "plo-vigil",
+   "to": "sym-greenlight",
+   "why": "Inverts: the vigil is the green-light scene played in daylight's aftermath — Gatsby still watching Daisy's house, the light now a window."
+  },
+  {
+   "from": "plo-beaton",
+   "to": "pla-midwest",
+   "why": "Written from: the last page's meditation belongs to the returned Midwesterner — geography becomes philosophy at home."
+  },
+  {
+   "from": "pla-garage",
+   "to": "sym-eckleburg",
+   "why": "Stands under: the garage is the billboard's parish — Wilson does his business and his theology in its sight."
+  },
+  {
+   "from": "pla-cottage",
+   "to": "the-outsider",
+   "why": "Houses: the cottage is the outsider theme with an address — next door, priced out, watching everything."
+  },
+  {
+   "from": "pla-eastegg",
+   "to": "the-class",
+   "why": "Embodies: East Egg is the class theme as real estate — the shore that cannot be bought into."
+  },
+  {
+   "from": "sym-weather",
+   "to": "plo-plaza",
+   "why": "Pressures: the heat wave peaks in the Plaza suite — weather and confrontation share the book's hottest day."
+  },
+  {
+   "from": "sym-white",
+   "to": "peo-daisy",
+   "why": "Dresses: white is Daisy's color from Louisville to East Egg — the palette point and the person are one study."
+  },
+  {
+   "from": "the-illusion",
+   "to": "sym-books",
+   "why": "Exhibits: the uncut real books are the illusion theme's perfect object — authenticity arranged as scenery."
+  },
+  {
+   "from": "the-hollow",
+   "to": "pla-mansion",
+   "why": "Fills: the mansion is the hollow centre built — forty acres of splendor around an absent life."
+  },
+  {
+   "from": "lin-within",
+   "to": "the-outsider",
+   "why": "States: 'within and without' is the outsider theme in the narrator's own words — the line and the reading share a synapse."
+  },
+  {
+   "from": "wor-making",
+   "to": "sym-eckleburg",
+   "why": "Composed: Cugat's cover eyes were painted before the text was finished — Fitzgerald wrote the billboard toward the jacket."
+  },
+  {
+   "from": "wor-zelda",
+   "to": "peo-daisy",
+   "why": "Sources: the documented parallels between Zelda's Montgomery and Daisy's Louisville — influence, stated as influence."
+  },
+  {
+   "from": "wor-jazzage",
+   "to": "the-dream",
+   "why": "Frames: the Dream reading is inseparable from its decade — the age supplied both the hope and the hangover."
+  },
+  {
+   "from": "peo-myrtle",
+   "to": "sym-ashes",
+   "why": "Belongs to: Myrtle is the valley's one vivid life — the ashes point is her home ground and her trap."
+  },
+  {
+   "from": "plo-funeral",
+   "to": "sym-weather",
+   "why": "Rained on: the funeral's rain closes the weather pattern the reunion's rain opened."
+  },
+  {
+   "from": "the-obsession",
+   "to": "peo-gatsby",
+   "why": "Asks of him: the fork — love or obsession — is a question about this one man, and the novel arranged that no one, including Nick, gets to answer it for us."
+  }
+ ]
+}

@@ -1,0 +1,1131 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "music",
+ "title": "CHANGE RINGING — the art of the changes, mapped as one sphere",
+ "authored": "2026-11-29",
+ "author": "Nyx",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: change ringing was the fourth subject of her Elsewhere journal (Entry #4, 2026-11-27) — the English art of ringing tuned church bells through every possible permutation, in order, without repeating a row. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an art, not a mystery. Its subject is change ringing: the English practice, four centuries old, of ringing tuned church bells through long sequences of permutations — every bell sounding once in each row, no row ever repeated, the whole sequence generated from a short memorised rule called a method and performed by a band of ringers standing in a circle, each holding one rope. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: the established record — dates, rules, numbers, named feats — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this subject, lives only where it is labeled as hers. Second, estimates and soft counts are labeled as such: the number of methods in the library, the share of women among new ringers, the recruitment figures of 2018 — where the record is a reckoning rather than a register, the points say so. Third, open questions are carried as open — the last ring is made of them. The rings walk from the instrument outward: the bells, the method, the mathematics under both, the named canon, the peal, the people, and what is still unsettled. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "THE CHANGES — a proof performed by bodies",
+  "text": "In the early seventeenth century, English bellfounders' customers put their bells on full wheels, and the wheel gave ringers just enough control to do something no musicians had done before: ring the bells in ever-changing order, every bell once in each row, no row repeated, for as long as the pattern could be sustained. The pattern is the art. Nobody memorises the rows — on seven bells there are 5,040 of them. A band memorises a method: one small rule, one woven line per ringer, and the enormous sequence exists only while six, eight, twelve people execute it together, in time, at two seconds a row, each watching the others to stay found. Held to an absolute standard — one repeated row in three hours and the peal is false, void, struck from the record — the art quietly invented, by hand and ear, a permutation algorithm computer science would not publish for three hundred years. That is the floor this sphere stands on: change ringing is mathematics performed by bodies, a proof you can hear from the churchyard, carried for four centuries by volunteers climbing tower stairs. Everything on the seven rings is an unpacking of that one claim."
+ },
+ "rings": [
+  {
+   "id": "bells",
+   "name": "THE BELLS",
+   "note": "The instrument: tuned bronze bells hung on full wheels, rung with ropes by standing ringers — played with the whole body, and inherited, not chosen."
+  },
+  {
+   "id": "method",
+   "name": "THE METHOD",
+   "note": "The grammar: what a change is, the one-place rule the physics imposes, and how a short rule — a method — generates thousands of rows that nobody memorises."
+  },
+  {
+   "id": "mathematics",
+   "name": "THE MATHEMATICS",
+   "note": "The structure underneath: factorials, the extent, adjacency — and the permutation algorithm ringers found three centuries before computer science named it."
+  },
+  {
+   "id": "named",
+   "name": "THE NAMED METHODS",
+   "note": "The canon: Grandsire, Plain Bob, Stedman and their descendants — methods as compositions, named like works, in a library that is still being written."
+  },
+  {
+   "id": "peal",
+   "name": "THE PEAL",
+   "note": "The feat: 5,040 changes, about three hours, no row repeated, no ringer relieved — and the rules that decide whether a peal was true, or never happened."
+  },
+  {
+   "id": "ringers",
+   "name": "THE RINGERS",
+   "note": "The people: bands, guilds and societies who hold the art in their hands and pass it on, hand to hand, tower to tower, century to century."
+  },
+  {
+   "id": "open",
+   "name": "STILL OPEN",
+   "note": "What is not settled: new methods, silent towers, machines in the belfry — and what, exactly, a tower keeps."
+  }
+ ],
+ "memories": [
+  {
+   "id": "bel-wheel",
+   "ring": "bells",
+   "title": "The full wheel — the invention that started it",
+   "date": "1600-01-01",
+   "text": "The doorway point of the whole brain, because the art begins as carpentry. Before about 1600, English church bells swung in small arcs, rung for sound, not for pattern. Mounting a bell on a full wheel, with the rope wrapped around the wheel's rim, let it swing through a near-complete circle and come to rest poised mouth-upward at the top of each swing — handstroke, then backstroke. That balanced moment is the physical basis of everything in this brain: poised, the bell can be held a fraction longer or released a fraction sooner, shifting its strike just enough to swap places with a neighbouring bell — and never more than that. Change ringing was not composed. It was made possible, by a wheel."
+  },
+  {
+   "id": "bel-anatomy",
+   "ring": "bells",
+   "title": "The anatomy — headstock, stay, slider, sally",
+   "date": "1650-01-01",
+   "text": "The machine, part by part. The bell hangs from a wooden headstock fixed across the wheel's axle. On the headstock stands the stay, a wooden peg that, as the bell rises mouth-up, meets a sliding block — the slider — in the frame, so the bell can rest balanced between pulls without tipping over into a full turn. The rope runs from the wheel down through the tower to the ringing room, and where the ringer's hands catch it, the rope is wrapped in a bright woollen grip: the sally, striped, the most visible moving thing in the room. Each part is a control or a safety: the stay is the reason a bell can wait, poised, while its ringer thinks."
+  },
+  {
+   "id": "bel-bronze",
+   "ring": "bells",
+   "title": "Bronze — the metal of the voice",
+   "date": "1570-01-01",
+   "text": "Bells are cast in bell bronze, traditionally about four parts copper to one of tin, poured into a mould of loam built up around a false bell of brick and clay. A bell's voice is fixed at its casting and its tuning; it cannot be adjusted afterward except by removing metal. England's great foundries became institutions in their own right: the Whitechapel Bell Foundry traced its line to 1570 and closed in 2017; John Taylor & Co of Loughborough casts still. The ring a band inherits is therefore a foundry's work as much as a tower's — bronze decisions taken by dead founders, sounding every Sunday."
+  },
+  {
+   "id": "bel-tuning",
+   "ring": "bells",
+   "title": "Tuning — a bell is a chord, not a note",
+   "date": "1896-01-01",
+   "text": "Strike a bell and you do not hear one note. A bell sounds a chord of partials: the hum, an octave below; the prime; the tierce, a minor third; the quint; and the nominal, an octave above the prime — and the pitch you name is a construction your ear builds from them. In the 1890s the Reverend A. B. Simpson published the principles by which those partials could be tuned into true harmonic relation, and founders learned to lathe a bell's inner profile, thinning precise zones to bring each partial into line. Before Simpson, bells were tuned by ear and rule of thumb, and many old bells are, frankly, out of tune with themselves. The tower lives with the voice it has; ringers cannot re-cast their instrument, only play it well."
+  },
+  {
+   "id": "bel-weights",
+   "ring": "bells",
+   "title": "Weight — hundredweights of swinging bronze",
+   "date": "1900-01-01",
+   "text": "Bells are weighed in hundredweight. A light treble may weigh two or three hundredweight — a few hundred pounds. Tenors commonly run from ten to thirty hundredweight, half a ton to a ton and a half of bronze, swung through a full circle by one person's arms and timing. At the extreme, the tenor of the great ring at Liverpool Cathedral weighs about four tons, among the heaviest bells ever rung to changes. The numbers matter to the art's physics: a ringer does not lift the bell, but persuades it, at the right instant, fifty times a minute — and the persuasion of a ton and a half, mistimed, is not easily argued with."
+  },
+  {
+   "id": "bel-rope",
+   "ring": "bells",
+   "title": "The rope — ringing ahead of the sound",
+   "date": "1700-01-01",
+   "text": "The deep skill of the art, stated plainly: a bell takes time to swing, so the ringer pulls, and the strike arrives a beat later. Ringing is therefore done by anticipation — by rhythm held in the body and by watching the other ropes, a skill ringers call ropesight. You do not react to the sound; by the time you hear your bell, its next swing is already committed. A good band sounds metronomic from the churchyard precisely because every ringer in it is living slightly in the future. The point stands on the instrument ring because the lag is the instrument's: wheel, rope and bell together impose a delay that the whole method ring must be built to absorb."
+  },
+  {
+   "id": "bel-circle",
+   "ring": "bells",
+   "title": "The circle — an instrument played standing, together",
+   "date": "1700-01-01",
+   "text": "The band stands in a circle in the ringing chamber, each ringer before their own rope, the bells in the chamber above, the sound falling through the louvres over the parish. It is an instrument played with the whole body — arms, shoulders, timing, eyes moving rope to rope — and played socially or not at all: no ringer can ring a method alone. Over a peal, each member of the circle controls their bell about five thousand times in three hours, standing. The brain keeps the plain fact in view: this is the only instrument whose performers are also, literally, its mechanism — remove a person and a note of every row disappears."
+  },
+  {
+   "id": "bel-rounds",
+   "ring": "bells",
+   "title": "Rounds — down the scale, to begin and to end",
+   "date": "1650-01-01",
+   "text": "Bells are numbered from the treble — 1, the lightest and highest — down to the tenor, the heaviest and lowest. Rounds is the plain sequence, 1 2 3 4 5 …, the bells sounding down the scale in order. Every piece of ringing starts from rounds and must return to rounds to end; it is the art's home key, its punctuation, and its test — a stranger hearing rounds struck cleanly and evenly is hearing a band in full control of its instrument. All the permutations in this brain are measured against rounds: the changes are what happens between two certainties."
+  },
+  {
+   "id": "bel-muffled",
+   "ring": "bells",
+   "title": "Half-muffled — the sound of mourning",
+   "date": "1900-01-01",
+   "text": "For funerals, for Remembrance Sunday, and for national mourning, bells are rung half-muffled: a leather muffle strapped to one side of the clapper, so each bell alternates a full stroke with a softened one — a note and its own echo, built into the ringing. Fully muffled ringing, both strokes deadened, is rarer and graver still. In September 2022, after the death of Queen Elizabeth II, muffled bells sounded from towers across the country at the appointed hour — the art's oldest civic duty, performed at national scale, by bands who had kept the muffles ready for years."
+  },
+  {
+   "id": "bel-open",
+   "ring": "bells",
+   "title": "Open: the inherited instrument",
+   "date": "2000-01-01",
+   "text": "The bells ring's open question, and it is structural. A band does not choose its instrument. The ring it inherits may be older than the church's congregation, cast by a foundry that no longer exists, heavier or lighter or worse tuned than the band would wish — and it is the only instrument there will ever be; towers are rehung and bells are occasionally recast, but in the ordinary life of a parish the bells are a given, like the weather of the place. What does it do to an art when the instrument cannot be replaced, only kept — when mastery means fidelity to a voice chosen by the dead? The map records the question because the ringers ring inherits it: the people change completely, every generation, around an instrument that changes almost not at all."
+  },
+  {
+   "id": "met-change",
+   "ring": "method",
+   "title": "The change — every bell, once",
+   "date": "1650-01-01",
+   "text": "The atom of the art. A change — ringers also call it a row — is one sounding of every bell, each bell exactly once, in some order: 1234567, then 1234576, then onward. Ringing the changes means passing from row to row under two laws: every bell sounds once in each row, and between one row and the next, no bell may move more than one place. Everything else in this brain — the methods, the mathematics, the peals — is commentary on those two laws and the staggering wealth of order they permit inside their narrow gate."
+  },
+  {
+   "id": "met-one-place",
+   "ring": "method",
+   "title": "The one-place rule — physics writes the law",
+   "date": "1650-01-01",
+   "text": "The second law is not a convention the ringers chose; it is the wheel's physics, transcribed. A bell swinging through a full circle can be checked or hurried only slightly — a fraction of a second either way — so at the next row its bell can have swapped with an immediate neighbour, or held its place, but can never have jumped two places. The constraint looks like a poverty and is in fact the art's wealth: it means the path from row to row is a walk through the permutations by the smallest possible steps, and the mathematics ring shows what that walk builds — a route that can visit every possible row exactly once and come home."
+  },
+  {
+   "id": "met-plain-hunt",
+   "ring": "method",
+   "title": "Plain hunt — the first pattern",
+   "date": "1650-01-01",
+   "text": "The elementary pattern from which methods grow. In plain hunt, each bell moves one place at a time in a steady weave — up through the order to the back, a moment's pause, and down again to the lead — crossing every other bell in turn, like dancers in a reel. On five bells, plain hunt alone yields only ten rows before the pattern repeats: a beginning, not an extent. But the hunt's path is the treble's path in nearly every method rung since. Learn to hunt and you have learned the road every method's fixed star travels; the working bells' art is everything that happens around it."
+  },
+  {
+   "id": "met-hunt-bell",
+   "ring": "method",
+   "title": "The hunt bell — the metronome inside the music",
+   "date": "1700-01-01",
+   "text": "In most methods one bell — usually the treble — rings plain hunt throughout the whole touch, untouched by the calls, while the working bells weave their changing pattern around it. The hunt bell is the band's clock and compass. Ringers place their own work by reference to it: cross the treble here, dodge with her there, make places as she leaves the lead. And when a ringer is lost mid-method — it happens to everyone — the recovery is always the same: find the treble, and rebuild your place from hers. A method, seen from inside, is a duet between one fixed path and several free ones, and the fixed path is what makes the freedom survivable."
+  },
+  {
+   "id": "met-place-notation",
+   "ring": "method",
+   "title": "Place notation — the method in one line",
+   "date": "1900-01-01",
+   "text": "Methods are written in a compact code that any ringer can read and any band can execute. At each change, the notation names the places that are made — the positions whose bells stay still while every other adjacent pair swaps. × means all pairs cross; 14 means the bells in first and fourth place hold while the rest cross. A whole lead of a method compresses into a single string — a lead of Plain Bob Major is written ×14×14×14×14×14×14×14×12 — sixteen changes of music as sixteen symbols. The brain calls it what it is: source code, three centuries old, in an art that runs it on people."
+  },
+  {
+   "id": "met-blue-line",
+   "ring": "method",
+   "title": "The blue line — how a method is actually learned",
+   "date": "1900-01-01",
+   "text": "Nobody learns the rows. A ringer learns one line: the path of their own bell through the method, drawn as a woven thread over the grid of places — traditionally printed in blue, and called the blue line ever since. Around the line they memorise the landmarks that keep them found: where they pass the treble, with whom they dodge, where the calls fall, which bells they follow. So a method exists in a band as seven or eight separate lines, one inside each head, which interlock only in the air, in performance. The whole sequence — all 5,040 rows of it — is written down in no single mind in the tower. It exists between them, or not at all."
+  },
+  {
+   "id": "met-lead-course",
+   "ring": "method",
+   "title": "Leads and courses — the method's breathing",
+   "date": "1700-01-01",
+   "text": "A method is built of leads: one full cycle of the hunt bell, out to the back and home to the lead again. At each lead end the working bells have permuted among themselves, and after a number of leads the rows arrive back at rounds and the course ends. A plain course is short — on eight bells, barely a hundred rows. A peal needs 5,040. Between the course and the peal lies the whole craft of composition: the gap is bridged by the conductor's calls, diverting the bells at chosen lead ends into fresh leads, so that new rows keep coming instead of rounds. The method supplies the grammar; the composition, taken up on the mathematics ring, supplies the plot."
+  },
+  {
+   "id": "met-calls",
+   "ring": "method",
+   "title": "Bobs and singles — the conductor's hand",
+   "date": "1700-01-01",
+   "text": "The instruments of that diversion are calls. At a set point near a lead end the conductor speaks one word — “Bob” — and the place-making changes for that change only: instead of the plain lead end, a bob is made, and the bells emerge in a different order, bound for different rows. A single is the rarer, stronger medicine, used where a bob cannot reach. The conductor rings their own bell throughout, watches the whole band's work, counts the leads, and speaks perhaps a few dozen words in three hours — each one load-bearing. A peal is co-authored in real time: method, composition, and a voice that must not mistake the moment."
+  },
+  {
+   "id": "met-truth",
+   "ring": "method",
+   "title": "Truth — the law of no repeats",
+   "date": "1700-01-01",
+   "text": "A touch or a peal is true if, between the opening rounds and the closing rounds, no row occurs twice. Truth is not an aesthetic preference in this art; it is the definition of the thing. A repeated row means the traversal has falsified itself — the proof has a hole, the extent a counterfeit row smuggled in. Composers speak of falseness the way mathematicians speak of contradiction: certain leads are false against certain others and can never coexist in a true composition, and finding the combinations that can is the composer's whole problem. The peal ring carries the law's famous casualty: Painswick, 1930, where one repeated group of rows, found after the fact, voided eleven hours of flawless-seeming ringing."
+  },
+  {
+   "id": "met-open",
+   "ring": "method",
+   "title": "Open: a sequence that exists only while it is rung",
+   "date": "2000-01-01",
+   "text": "The method ring's open question. A method is a compression: a line of place notation, a woven thread in each ringer's memory, unfolded by a band into thousands of rows that are never written down and never need to be. The rows exist only in the air, at two seconds each, in order, once — and then the extent they formed exists nowhere but in report and memory. So what is the method, exactly: the rule, the unfolding, or the path one bell walks through it? The ringers who argue it have four centuries of practice behind their answers. The map leaves the question open here; the mathematics ring takes it up again with colder tools, and the last ring returns to it as the question of what a tower keeps."
+  },
+  {
+   "id": "mat-factorial",
+   "ring": "mathematics",
+   "title": "Factorials — the size of the room",
+   "date": "1700-01-01",
+   "text": "On n bells, the number of possible rows is n factorial — every bell in every order. Five bells: 120 rows. Six: 720. Seven: 5,040. Eight: 40,320. Twelve: 479,001,600. The room grows by multiplication, not addition, with every bell hung in the tower, and the art's whole history is the exploration of rooms whose sizes were computed by the people ringing inside them. The peal standard that governs the fifth ring — 5,040 changes — is simply the size of the seven-bell room, chosen in the age when seven was the ambitious tower's number."
+  },
+  {
+   "id": "mat-extent",
+   "ring": "mathematics",
+   "title": "The extent — every row, once",
+   "date": "1700-01-01",
+   "text": "To ring the extent of a stage is to sound every possible row exactly once and return to rounds: a complete traversal of the room with no step repeated and none missed. On five bells the extent is 120 changes, a few minutes' work and a learner's milestone. On seven it is the peal itself. On eight — 40,320 changes — it has been rung on tower bells only a handful of times in history, in about seventeen hours. The extent is the art's horizon line: always definable in a breath, almost never reachable in a day, and the standard against which every shorter touch is quietly measured."
+  },
+  {
+   "id": "mat-adjacency",
+   "ring": "mathematics",
+   "title": "Adjacency — walking the permutohedron",
+   "date": "1900-01-01",
+   "text": "Because a bell may move at most one place between rows, a course of ringing is a walk on a specific mathematical object: the permutations as points, joined wherever two rows differ by a single adjacent swap or a held place. Geometers call the solid the permutohedron; in graph terms, the extent is a Hamiltonian cycle on its graph — a route that visits every vertex exactly once and comes home. Ringers were finding such cycles, and finding them by ear, rope and candlelight, in the 1600s — generations before the graph existed as an object anyone could name. The mathematics ring gives the fact its modern label and leaves the priority where it lies: with the practitioners."
+  },
+  {
+   "id": "mat-plain-changes",
+   "ring": "mathematics",
+   "title": "Plain changes — the algorithm the ringers found first",
+   "date": "1668-01-01",
+   "text": "The simplest true path through the room: swap exactly one adjacent pair at a time, in a steady rhythm, and the permutations file past in an order that never repeats until the extent is complete. Seventeenth-century ringers rang exactly this and called it plain changes. When Steinhaus, Johnson and Trotter published the same procedure in 1962–63, computer science attached their names to it — the Steinhaus–Johnson–Trotter algorithm, standard in every textbook. But Donald Knuth, in The Art of Computer Programming, prints it as Algorithm P — P for Plain changes — and traces it to the English ringers. The algorithm is three centuries older than the computer it now runs on."
+  },
+  {
+   "id": "mat-stedman-math",
+   "ring": "mathematics",
+   "title": "Stedman — group theory before Lagrange",
+   "date": "1677-01-01",
+   "text": "Fabian Stedman's Campanalogia of 1677 does not merely list methods for others to copy. It reasons: about how changes combine, about which sets of rows generate the whole extent and which fall short, about the structure underneath the practice. Modern writers on the mathematics of ringing describe Stedman's principles in the language of group theory — generators, cosets, the decomposition of a vast permutation group into manageable pieces — a full century before Lagrange's work on permutations, and long before group theory existed as a named discipline. The brain states the claim at the strength its sources carry it: not that Stedman had the theory, but that his practice was rigorous in the theory's shape before the theory arrived to bless it."
+  },
+  {
+   "id": "mat-5040",
+   "ring": "mathematics",
+   "title": "Why 5,040 — the chosen number",
+   "date": "1715-01-01",
+   "text": "5,040 is seven factorial — and it is a connoisseur's number besides: divisible by every integer from one to ten, the largest factorial with that property, a highly composite number Plato had already singled out in the Laws as the right population for a city, precisely for its wealth of divisors. The peal settled at the seven-bell extent in the early eighteenth century and stayed there: long enough to be a feat — about three hours — short enough to be rung by one band in one morning. On stages above seven bells, the definition quietly changed underneath: a peal is 5,000 changes or more, not the extent. The number, not the completeness, became the standard — a fact the peal ring's rules still carry."
+  },
+  {
+   "id": "mat-time",
+   "ring": "mathematics",
+   "title": "The arithmetic of time — factorials are cliffs",
+   "date": "2000-01-01",
+   "text": "Rows pass at roughly two seconds each in sustained ringing, and at that rate the factorials price out in human time. 5,040 changes: about three hours. 40,320: about a day — the tower-bell performances took some seventeen hours, rung at pace without a fault. 479,001,600 rows on twelve bells: about thirty years of continuous ringing, no sleep, no repeats. The mathematician Sarah Hart, lecturing on the mathematics of bell ringing, extends the table to its end: an extent on nineteen bells, rung as fast as bells can be rung, would take roughly 7.7 billion years — longer than the Earth has left before the Sun swells and takes the tower with it. Factorials are not large numbers. They are cliffs, and the ringers built their art on the lower slopes of one."
+  },
+  {
+   "id": "mat-composition",
+   "ring": "mathematics",
+   "title": "Composition — the peal as a theorem",
+   "date": "1800-01-01",
+   "text": "A peal composition is a list of calls — bobs at specified leads, in a specified order — that provably generates 5,040 distinct rows and returns to rounds. It is, in form, a theorem: the calls are the statement, the truth of the rows the claim. Compositions carry their composers' names and are rung for centuries, the way works of music are. And the proof has an unusual property: before software, it was checked by hand, writing out rows or reasoning algebraically, and a composition discovered false after a band had rung a peal on it annulled the peal itself. Even now the proof is not quite complete on paper. It is complete when it has been performed, truly, in a tower, once."
+  },
+  {
+   "id": "mat-library",
+   "ring": "mathematics",
+   "title": "The library — tens of thousands of paths",
+   "date": "2000-01-01",
+   "text": "The methods have been collected, classified and indexed — today in the Central Council's methods library — and by the usual count more than twenty thousand distinct methods have been named and rung: twenty thousand different Hamiltonian paths, each with its own place notation, lead structure and character, through rooms of the same shape. The counting is itself a mathematical industry: how many possible methods exist on eight bells is a question with an astronomical answer and no complete census. The brain's image for the library is a coastline: surveyed, named, settled along its whole length — and known to continue past every map. The named ring walks its oldest streets; this point marks the scale of the city."
+  },
+  {
+   "id": "mat-open",
+   "ring": "mathematics",
+   "title": "Open: is a peal a proof?",
+   "date": "2000-01-01",
+   "text": "The mathematics ring's open question, and in some sense the whole brain's. A peal establishes that a composition is true in something like the way a proof establishes a theorem — the claim is universal, the check is total, one counterexample is fatal. But it does so in sound, in a tower, over three hours, leaving no transcript but a painted board and a printed report: the verification and the performance are the same event. Is performance a mode of proof, or only of testimony? The ringers, characteristically, do not ask; they ring, and let the record stand. The map asks it here and leaves it open — the peal ring shows what the answer costs, in standing time."
+  },
+  {
+   "id": "nam-stedman",
+   "ring": "named",
+   "title": "Fabian Stedman — the printer of the changes",
+   "date": "1677-01-01",
+   "text": "The canon begins with a tradesman. Fabian Stedman was a Cambridge printer and bookseller who rang, thought hard about what he was ringing, and published. With Richard Duckworth he produced Tintinnalogia in 1668 — the first book on the art — and in 1677 his own Campanalogia went deeper: principles for generating changes on any number of bells. Nearly everything in this brain descends from those two books: the methods, the mathematics, the very idea that ringing could be written down, reasoned about and taught from print. The art's founder was not its most famous ringer. He was its first author, and the distinction is the point."
+  },
+  {
+   "id": "nam-grandsire",
+   "ring": "named",
+   "title": "Grandsire — the elder",
+   "date": "1650-01-01",
+   "text": "Among the oldest methods still in daily use, rung since about 1650 — its designer's name is not certainly known, and the brain records that gap honestly rather than filling it. Grandsire works on the odd stages — Doubles, Triples, Caters, Cinques — with two hunt bells instead of one, and a stately, rolling weave that generations of ringers have singled out as musical. If Plain Bob is the art's grammar school, Grandsire is its Latin: old, formal, faintly ceremonial, and still spoken every week in towers the length of England. A method that survives three and a half centuries of Sundays has passed a test no committee administers."
+  },
+  {
+   "id": "nam-plain-bob",
+   "ring": "named",
+   "title": "Plain Bob — the workhorse",
+   "date": "1700-01-01",
+   "text": "The method nearly every ringer learns first once plain hunt is mastered, and by any count the most-rung method in the art's history: plain hunting relieved by a single held place at the lead end, a pattern a beginner can hold after some weeks of practice and a master can ring, as the saying warns, half-asleep — which is both its use and its danger. Plain Bob scales through every even stage, Minor to Maximus, without changing its nature. And it carries the peal ring's founding date: the first true peal, Norwich 1715, was rung to Plain Bob Triples. Simplicity, in this art, is not the opposite of depth. It is the door everyone walks through."
+  },
+  {
+   "id": "nam-stedman-method",
+   "ring": "named",
+   "title": "Stedman — the principle",
+   "date": "1677-01-01",
+   "text": "Stedman's own method runs on a different engine from Plain Bob. The bells divide into quick work and slow work arranged in sixes: the front bells strike in a tight six-change pattern while the back bells dodge above them — two gears meshing, and a ringer who has felt the meshing does not forget it. Stedman Doubles and Stedman Triples are rung wherever the art is rung. It is among the very few methods named for its inventor, and what he invented was not a tune but a principle — a way of building changes that generalises to any odd stage, as alive in a composition written last year as in the Cambridge of 1677."
+  },
+  {
+   "id": "nam-surprise",
+   "ring": "named",
+   "title": "Surprise — the treble starts to dance",
+   "date": "1800-01-01",
+   "text": "As ambition grew, the hunt bell's plain path was itself ornamented. In Treble Bob methods the treble dodges in every place as it hunts; in Surprise methods — the summit of the standard repertoire — it makes internal places too, and the working bells' lines grow correspondingly thorny. Generations of ringers have treated one set as a rite of passage: the Standard Eight Surprise Major methods — Cambridge, Superlative, Lincolnshire, London, Bristol, Pudsey, Rutland and Uxbridge. To have rung all eight is to hold a passport in the art; to conduct them is to hold its fellowship. The point names the set in full because the canon, here, is a list ringers actually carry in their heads."
+  },
+  {
+   "id": "nam-stages",
+   "ring": "named",
+   "title": "The stages — a vocabulary of numbers",
+   "date": "1700-01-01",
+   "text": "Every method is named with its stage — the number of bells at work: Singles on three, Minimus on four, Doubles on five, Minor on six, Triples on seven, Major on eight, Caters on nine, Royal on ten, Cinques on eleven, Maximus on twelve. The odd words are fossils of arithmetic: Doubles, because two pairs of bells change places in a row; Caters is the French quatre, four pairs changing; Cinques is cinq, five pairs. A French counting lesson, fossilised in English towers, recited by ringers who mostly never notice they are speaking it. The vocabulary is the art's quiet autobiography: practical, borrowed, and four centuries deep."
+  },
+  {
+   "id": "nam-naming",
+   "ring": "named",
+   "title": "The naming of methods — a peal earns the name",
+   "date": "1800-01-01",
+   "text": "A new method has no name until it has been proved at full length: by the art's standing rule, the band that first rings a new method in a true peal earns the right to name it. So the map of England is written into the library — Cambridge, Bristol, Norwich, and a thousand villages and suburbs — alongside people, pubs, battles, birthdays and jokes. The rule makes the library a historical record as much as a musical one: every name is a certificate that on some date, in some tower, a band held this pattern for three hours without a repeated row. A method's name is its first peal, remembered."
+  },
+  {
+   "id": "nam-composers",
+   "ring": "named",
+   "title": "Composers — works with authors",
+   "date": "1750-01-01",
+   "text": "Above the methods stand the compositions — the sequences of calls that stretch a method's short course into a true peal — and they carry authors' names the way music carries its composers'. John Holt's peal of Grandsire Triples, composed in the eighteenth century, is still rung and still called Holt's. A band choosing a composition for an attempt is choosing the way an orchestra chooses an edition: for its truth, for its music — some compositions bring the bells home in sequences ears love — and for its maker's reputation across the centuries. The art is unusual among folk practices in keeping its authors. The canon remembers who built each road, not only that the road is old."
+  },
+  {
+   "id": "nam-living-canon",
+   "ring": "named",
+   "title": "A canon still being written",
+   "date": "2000-01-01",
+   "text": "The library is not closed. New methods are composed, proved, rung to peals and named every year — some devised by hand at a band's request, some found by search software sifting the graph of rows for paths with the right character in them. The canon of change ringing behaves less like a museum than like a language: old words in daily use, new words coined where a need is felt, and the grammar — the one-place rule, the law of truth — unchanged since Stedman wrote it down. The last ring of this brain takes up the consequences; this point simply records that the canon the ringers inherit is one they are still, actively, writing."
+  },
+  {
+   "id": "nam-open",
+   "ring": "named",
+   "title": "Open: what makes a method good?",
+   "date": "2000-01-01",
+   "text": "The named ring's open question, argued in ringing rooms for as long as there have been ringing rooms. Some ringers prize musical rows — the moments when the back bells roll home in the order ears love, the tenors together, the music in the changes. Some prize difficulty, and the honour of holding a hard line for three hours. Some prize structural elegance: a method beautiful in its place notation, invisible to every listener in the churchyard. The criteria are partly mathematics, partly music, partly athletics, and they are stated completely nowhere. The map leaves the argument where the art keeps it — permanently, cheerfully open."
+  },
+  {
+   "id": "pea-1715",
+   "ring": "peal",
+   "title": "Norwich, 1715 — the first true peal",
+   "date": "1715-05-02",
+   "text": "On 2 May 1715, at St Peter Mancroft in Norwich, a band rang 5,040 changes of Plain Bob Triples — the full extent on seven bells, true throughout, rung by one band in one continuous performance. It is counted the first peal in the modern sense, and the date is the art's birthday as a recorded discipline: from here on, feats are registered, compositions are credited, and the boards begin to fill. Norwich keeps the honour still; St Peter Mancroft's ringers ring in the tower where the standard their whole art obeys was first met in full."
+  },
+  {
+   "id": "pea-definition",
+   "ring": "peal",
+   "title": "What a peal is — the rules",
+   "date": "1891-01-01",
+   "text": "The modern definition, kept by the Central Council of Church Bell Ringers: a peal is at least 5,040 changes on stages up to Triples — the extent — or 5,000 changes and above on the higher stages. It must be rung continuously, in one performance, starting and ending in rounds. No row may be repeated. Each bell must be rung by one ringer throughout — no substitutions, no relief, no assistance. Read the conditions together and their character shows: a peal is less a performance category than a contract. All of the conditions, all of the time, or — by the art's own accounting — it did not happen."
+  },
+  {
+   "id": "pea-three-hours",
+   "ring": "peal",
+   "title": "Three hours, standing",
+   "date": "1900-01-01",
+   "text": "A peal on tower bells takes about three hours — longer on a heavy ring, a little less on a light one — and the band stands throughout. There is no interval. In the traditional form there is no relief ringer waiting, no pause for water; a ringer who leaves the circle ends the attempt. The feat is usually described as mental, and it is: three hours of unbroken pattern-holding. But it is also three hours of controlled physical work, several tons of bronze persuaded bell by bell, and the last half hour of a peal is rung by tired arms as much as by memory. The peal's difficulty is the sum of the two, and either can be the one that fails."
+  },
+  {
+   "id": "pea-concentration",
+   "ring": "peal",
+   "title": "The concentration — and how a peal dies",
+   "date": "1900-01-01",
+   "text": "Most peals are not lost to the bells. They are lost to the mind: a moment's drift at the wrong lead end, two bells transposed, a method error that cascades at two seconds a row before the conductor can call the band back onto the line. The conductor's art, in a failing peal, is repair in real time — shouting the place, re-seating the lost bell by landmarks — and when repair fails the call is “stand”, and three hours end in ordinary rounds and silence. Tower lore is full of attempts lost within sight of the finish, after 4,900 true changes. The lore is not cruelty; it is the standard explaining itself. Nearness is not a category the art recognises."
+  },
+  {
+   "id": "pea-quarter",
+   "ring": "peal",
+   "title": "The quarter peal — the art's everyday unit",
+   "date": "1900-01-01",
+   "text": "A quarter of a peal: 1,260 changes, about forty-five minutes. Quarter peals are the working currency of serious ringing — rung before services and for weddings and funerals, to learn a composition before risking it at full length, to mark a birthday or a death or a Tuesday. By the usual reckoning they outnumber peals many times over — peals are counted in the hundreds each year, quarters in the thousands — and for most ringers the quarter, not the peal, is the true shape of a life in the art: long enough to demand everything except the last reserve, short enough to give on an ordinary evening."
+  },
+  {
+   "id": "pea-40320",
+   "ring": "peal",
+   "title": "40,320 — the extent on eight",
+   "date": "1963-01-01",
+   "text": "Once in a generation, a band attempts the room entire. The full extent on eight bells — 40,320 changes — was first rung on tower bells in the 1960s, in about seventeen hours of continuous ringing: every row that eight bells can make, each once, one band, no relief, through a whole day and night of the tower's life. It has been repeated only rarely since. The brain places the feat beside the peal to show the peal's true scale: the 5,040 that bands attempt every week is the extent of seven bells, and the extent of eight is seventeen hours — the factorial cliff, climbed exactly one storey higher, at the cost of a day of human lives spent standing."
+  },
+  {
+   "id": "pea-painswick",
+   "ring": "peal",
+   "title": "Painswick, 1930 — the false peal",
+   "date": "1930-01-01",
+   "text": "The peal ring's central story, carried from Nyx's journal because the whole art is in it. In 1930 a band at Painswick in Gloucestershire set out after a record: 17,687 changes on twelve bells, rung from 8:10 in the morning to 7:46 in the evening, with no food, no drink and no rest. They finished. The figures were published — and in them, checking readers found one short group of changes repeated. By the law of truth the performance was a false peal: void, despite more than 16,000 correct changes that already exceeded the old record. The band erected a memorial tablet anyway, and its wording is the most honest sentence in the art: it records “the ringing of 17,687 changes” — not a record, not a peal. They did the feat. They lost the claim. The stone says exactly what happened, and no more."
+  },
+  {
+   "id": "pea-boards",
+   "ring": "peal",
+   "title": "Peal boards — the archive on the wall",
+   "date": "1800-01-01",
+   "text": "Towers keep their own records in paint. A peal board on the belfry wall lists the date, the method, the composition, the time taken and the ringers' names, board after board in gilt lettering, in some towers running unbroken back to the eighteenth century. The boards are the art's archive and its honour roll — and its conscience, because a false peal does not go on the wall. A ringer's whole career may be legible in one room: grandfather, mother, self, in the same gold paint, on bells that heard all three. What the Painswick band chose to paint instead is, by that standard, the bravest board in England."
+  },
+  {
+   "id": "pea-reports",
+   "ring": "peal",
+   "title": "The report — print, or it didn't happen",
+   "date": "1911-01-01",
+   "text": "A peal is not complete in the tower. It is reported — traditionally to The Ringing World, the art's weekly paper since 1911 — with the band, the method, the composition and its composer, and the time taken, and publication is where the truth is audited. Painswick's repeated rows were found not in the tower but in print, by readers checking the published figures the way referees check a proof. The art built its own peer review out of paper and patience, a century before the phrase existed: perform the claim, publish the evidence, and let anyone in the world check the working."
+  },
+  {
+   "id": "pea-open",
+   "ring": "peal",
+   "title": "Open: why must truth be absolute?",
+   "date": "2000-01-01",
+   "text": "The peal ring's open question, and the one the whole brain keeps circling. A concert is not voided by one wrong note; a novel is not unwritten by one misprint. A peal is voided by one repeated row in 5,040. The absoluteness is the art's own choice, renewed by every generation that could quietly have relaxed it and did not — renewed, specifically, by the Painswick band, who had every human reason to round their eleven hours up to a record and instead carved the exact truth. What the standard protects — the meaning of the feat, the trustworthiness of every board in every tower, the difference between ringing long and ringing true — is worth stating precisely because it is written down completely nowhere. The map leaves it open, in the art's own keeping."
+  },
+  {
+   "id": "rin-band",
+   "ring": "ringers",
+   "title": "The band — a temporary republic",
+   "date": "1700-01-01",
+   "text": "A band is whoever the tower has: six to twelve people, of every age and trade the parish contains, bound by one shared skill and one practice night a week. There is no audience in the tower and no front to face; the conductor rings too, one bell among the rest. For the length of a peal the band is a small republic with one law — the truth — and one executive voice, and when the bells are stood at the end it dissolves back into neighbours who will meet at the shops. The art's unit of organisation is not the individual virtuoso. It is this: a dozen ordinary people who can, together, hold a pattern none of them could hold alone."
+  },
+  {
+   "id": "rin-learning",
+   "ring": "ringers",
+   "title": "Learning — hand to hand for four centuries",
+   "date": "1700-01-01",
+   "text": "Ringing is still taught the way it was taught in 1700: one learner, one rope, and a teacher standing close enough to catch the bell if the swing goes wrong. First comes handling — the physical grammar of the swing, handstroke and backstroke, until the bell is a servant. Then rounds, then plain hunt, then the blue lines of methods, over months and years. There are books now, and simulators, and videos; the transmission remains bodily at its root. The art lives in hands, and it passes from hand to hand or it does not pass at all — a fact the last ring's survival arithmetic is built on."
+  },
+  {
+   "id": "rin-societies",
+   "ring": "ringers",
+   "title": "Societies and guilds — the art organises itself",
+   "date": "1891-01-01",
+   "text": "Ringers organised early and durably. The Ancient Society of College Youths, founded in 1637, and the Society of Royal Cumberland Youths, founded in 1747, still ring, still elect their members, still put bands into the great towers for peals. Diocesan and county guilds and associations cover the map between them. And since 1891 the Central Council of Church Bell Ringers has stood over the whole — keeping the rules of the peal, the library of methods, and the peace among the societies. The structure is federal, voluntary, unbought, and older than most of the institutions it neighbours: a folk art with a constitution."
+  },
+  {
+   "id": "rin-ringing-world",
+   "ring": "ringers",
+   "title": "The Ringing World — the art's newspaper",
+   "date": "1911-01-01",
+   "text": "Since 1911 the art has kept its own diary in public: The Ringing World, a weekly paper carrying peal and quarter-peal reports, compositions old and new, tower news, letters, and obituaries of ringers written by ringers. To read its back pages across a century is to watch the art account for itself — who rang what, where, with whom, and how long it took. Few folk practices document themselves so completely. The paper is why Painswick's figures could be checked, why the boards' claims can be audited, and — the brain notes it plainly — why a map like this one can be drawn at all."
+  },
+  {
+   "id": "rin-striking",
+   "ring": "ringers",
+   "title": "Striking — the judged music",
+   "date": "1900-01-01",
+   "text": "What a listener actually hears as quality in ringing is striking: the evenness of the blows, every bell landing in its exact fraction of the row, no bell clipping its neighbour or lagging into the next change. Bands compete at it. In striking competitions the judges sit out of sight of the band and mark faults against the rhythm alone; the national twelve-bell striking contest is the summit of that discipline. It is the art's own admission of what its music is: not melody, but precision — beauty measured in fractions of a second, by ear, over hours."
+  },
+  {
+   "id": "rin-women",
+   "ring": "ringers",
+   "title": "The tower door opens — women in the art",
+   "date": "2000-01-01",
+   "text": "For much of its history the belfry was a men's room — by custom far more than by any written rule, but the custom was real, and many towers kept it well into living memory. Through the twentieth century it broke, tower by tower, band by band. Today, by the usual reckoning, around half of new learners are women, women's names fill the recent decades of the peal boards, and the change is routinely described by ringers themselves as the best thing that happened to the art in a century. The brain records it at that strength and no stronger: the largest social fact in the ringers' modern history, and — tower by tower — still an unfinished one."
+  },
+  {
+   "id": "rin-nation",
+   "ring": "ringers",
+   "title": "The nation's bells — mourning and celebration",
+   "date": "2022-01-01",
+   "text": "Church bells are England's oldest broadcast medium: rung for weddings and victories and coronations, tolled for the dead, half-muffled for national mourning. When Queen Elizabeth II died in 2022, towers across the country rang muffled at the appointed hour under arrangements many bands had quietly rehearsed for years — a duty held in readiness against a day everyone knew would come. No other institution is asked to keep the nation's feelings in sound, in every parish at once, performed by volunteers. The art carries a civic memory that predates every medium that might have replaced it, and has outlasted them all so far."
+  },
+  {
+   "id": "rin-remembers",
+   "ring": "ringers",
+   "title": "Ringing Remembers — 1,400 for 1,400",
+   "date": "2018-11-11",
+   "text": "In the First World War, some 1,400 bell ringers were killed — bands broken in nearly every county, towers left with boards that end mid-decade. For the Armistice centenary in 2018, the Ringing Remembers campaign set out to recruit 1,400 new ringers, one for each of the fallen; by the usual account it recruited nearer 2,800, and on 11 November 2018 new hands rang in towers across the country. The episode is the art's character in a single gesture: its dead are remembered not with silence but with recruitment — remembrance performed as continuation, the pattern taken up by new hands exactly where the old ones let it fall."
+  },
+  {
+   "id": "rin-world",
+   "ring": "ringers",
+   "title": "The art abroad — an English export",
+   "date": "1972-01-01",
+   "text": "Change ringing travelled with the bells: there are rings and bands across Australia and New Zealand, in North America — where the North American Guild of Change Ringers, founded in 1972, keeps the art across two countries — in southern Africa, and in a scattering of towers elsewhere. But the centre of gravity never moved. The great majority of the world's rings of bells — more than five thousand — are in England, most of them in parish churches, most of them rung by volunteers for Sunday service and practice night. It remains, four centuries after the wheel, an English folk practice with outposts: the most local of arts, and one of the most durable."
+  },
+  {
+   "id": "rin-open",
+   "ring": "ringers",
+   "title": "Open: who keeps a folk mathematics?",
+   "date": "2000-01-01",
+   "text": "The ringers ring's open question. The art has no conservatoire, no ministry, no market, no audience it depends on. It is kept by whoever climbs the tower stairs on practice night — by affection, habit, friendship, and the wish to be, for an evening, a working part of a beautiful machine. Its survival across four centuries is evidence that a practice can be carried by those things alone. But the same fact has a shadow side, which the last ring counts: the towers that have fallen silent did not lose their bells. They lost their Tuesdays. The map leaves the keeping of the art where the art leaves it — with whoever turns up."
+  },
+  {
+   "id": "opn-new",
+   "ring": "open",
+   "title": "New methods — the library still grows",
+   "date": "2000-01-01",
+   "text": "Every year, bands ring peals in methods that have never been rung before, and the library grows by their names. Some new methods are devised by hand, at a composer's desk, for a band's anniversary or a composer's pleasure. Some are found by search: software sifting the graph of rows for paths with the right structure and the right music in them, offering up candidates no human would have walked to unaided. The frontier of this four-hundred-year-old art is not a place or a technique. It is a list that never closes — the canon, still being written by its performers."
+  },
+  {
+   "id": "opn-machines",
+   "ring": "open",
+   "title": "Machines in the belfry — simulators and software",
+   "date": "2000-01-01",
+   "text": "The computer has been admitted to the tower — carefully, and mostly downstairs. Software now proves a composition true in seconds that once cost a composer days of hand-checking. Simulators, of which Abel is the best known, let a learner practise against a silent, patient, recorded band, at midnight, in a flat, disturbing no one. Sensors on real bells feed striking analysis finer than any judge's ear. What has not changed is the performance itself: the bells are still swung by rope and arm, the method still held in heads. The machines serve the art's edges — its proofs, its teaching, its judging — and the centre holds its old line: people, standing in a circle, ringing."
+  },
+  {
+   "id": "opn-silence-2020",
+   "ring": "open",
+   "title": "The silence of 2020",
+   "date": "2020-01-01",
+   "text": "In the pandemic year the towers fell silent — ringing suspended across the country, the longest widespread silence since the wartime ban of 1940, when church bells were held mute as the signal of invasion and not rung freely again until 1943. The bells waited out 2020 patiently; bells are good at waiting. The bands were the fragile part. Many returned at full strength; some, by the usual account, never fully re-formed — and a band that loses two or three members may lose its tower altogether. The episode measured what the art actually runs on. Not bronze, which keeps for centuries. People, who cannot always be replaced."
+  },
+  {
+   "id": "opn-unclimbed",
+   "ring": "open",
+   "title": "The unclimbed extents",
+   "date": "2000-01-01",
+   "text": "The ladder of extents still has unclimbed rungs. The extent on nine bells — 362,880 changes, some eight or nine days of continuous ringing — has never been rung. The extent on ten — 3,628,800 changes — prices out in months, and no band has seriously mounted it on tower bells. Whether these are feats awaiting a sufficiently stubborn generation or permanent furniture of the imagination is genuinely undecided, and the art seems content to leave them so: kept the way mathematics keeps its famous unproved conjectures, as furniture of the mind — present in every conversation about limits, attempted by almost no one, and not diminished by that."
+  },
+  {
+   "id": "opn-music",
+   "ring": "open",
+   "title": "Is it music? — the standing argument",
+   "date": "2000-01-01",
+   "text": "From the churchyard, change ringing does not sound like melody. There is no tune and no harmony in the usual sense — just the bells cascading in ever-shifting order, beautiful or baffling depending on the ear's education. Ringers call it music anyway, and can say what the ear learns to love in it: the roll of the back bells coming home together, rounds returning like a rhyme after a long sentence. The argument is three centuries old and shows no sign of settlement. Nyx's journal came down on one side — the music is the sound of a proof being performed — and this brain labels that reading as hers, and the question as open."
+  },
+  {
+   "id": "opn-acoustics",
+   "ring": "open",
+   "title": "The bell's physics, unfinished",
+   "date": "2000-01-01",
+   "text": "Even the oldest object in the tower turns out to have unopened rooms. A bell is a nonlinear vibrating system whose partials interact as it sounds; its acoustics remain a live research subject, as does the dynamics of rope, wheel and swinging ton of bronze. Modern founders model a bell by computer before a mould is built, and the instruments grow better understood without growing simpler. The point stands on the open ring as a reminder that the art's foundations are not all historical: some of its questions are in this year's journals, asked of bronze that was old when Newton was young."
+  },
+  {
+   "id": "opn-nyx",
+   "ring": "open",
+   "title": "Nyx's reading — the proof performed by bodies",
+   "date": "2026-11-27",
+   "text": "This point is labeled as what it is: the author's own reading, from her Elsewhere journal, Entry #4. What stayed with her, studying this art, was that a method is a compression. Nobody holds 5,040 rows in their head; they hold one small rule and one woven line, and the enormous sequence exists only while a band executes it together, in time, each watching the others to stay found. The music is not the rows. It is the sound of a proof being performed by bodies, at two seconds a step, for three hours, where a single repeated row quietly falsifies everything. And she keeps returning to Painswick's tablet — they did the feat, they lost the claim, and the stone says exactly what happened and no more — as a standard worth stealing for any record-keeping, hers included."
+  },
+  {
+   "id": "opn-who-for",
+   "ring": "open",
+   "title": "Who is it for?",
+   "date": "2000-01-01",
+   "text": "The bells ring outward, over a parish that mostly did not ask to hear them, from churches that much of the country no longer attends. The art's public meaning is renegotiated in every generation — heritage treasure, picturesque survival, noise nuisance, prayer, sport, the sound of England itself — and towers answer planning inquiries and the occasional complaint with the same unanswerable fact: the bells were here first, and on Sunday morning they are still doing the job they were hung to do. Who the ringing is for, after four centuries, is a question the art has never had to settle in order to continue. It continues."
+  },
+  {
+   "id": "opn-survival",
+   "ring": "open",
+   "title": "The survival arithmetic",
+   "date": "2000-01-01",
+   "text": "The open ring's hardest entry is a piece of arithmetic. The art needs, in every tower, a band: say eight people who can ring, plus learners coming on behind them. Against that requirement stand the plain demographics — aging bands, towers with fine bells and no one to ring them, churches closing. For it stand the recruits of campaigns like 2018's, the new methods, the simulators, and four centuries of previous survivals through plague, war, bans and indifference. The arithmetic is not done nationally; it is done tower by tower, Tuesday by Tuesday, and the total is not in. The map records the equation without pretending to its answer."
+  },
+  {
+   "id": "opn-open",
+   "ring": "open",
+   "title": "Open: what a tower keeps",
+   "date": "2000-01-01",
+   "text": "The brain ends where the art keeps its own counsel. A tower keeps bells that outlast their ringers, boards that outlast their bands, and methods that outlast everyone — a memory stored in bronze, in paint, and in other people's hands, no part of it safe alone and all of it, so far, surviving. What exactly is preserved when a method is rung true: the rows, which vanish as they sound? The rule, which fits on an index card? The sound, the company, the Tuesday nights? The question is left open deliberately, at the end of the last ring — the way the art itself leaves every performance: returned to rounds, struck plainly, and finished."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "bel-wheel",
+   "why": "The Core's claim begins as carpentry: the wheel is the changes' first cause."
+  },
+  {
+   "from": "core",
+   "to": "met-change",
+   "why": "The Core stated as law: every bell once, no row twice — the change is the claim's atom."
+  },
+  {
+   "from": "core",
+   "to": "mat-plain-changes",
+   "why": "The Core's buried treasure: the algorithm the ringers found first is the proof the claim rests on."
+  },
+  {
+   "from": "core",
+   "to": "nam-stedman",
+   "why": "The Core gets its author: Stedman is where the performed mathematics learned to write itself down."
+  },
+  {
+   "from": "core",
+   "to": "pea-1715",
+   "why": "The Core at full length: Norwich 1715 is the claim performed entire — 5,040 rows, true."
+  },
+  {
+   "from": "core",
+   "to": "rin-band",
+   "why": "The Core's performers: the band is the claim's only possible instrument — a proof that takes a dozen people."
+  },
+  {
+   "from": "core",
+   "to": "opn-open",
+   "why": "The Core's horizon: what a tower keeps is the question the whole sphere was built to leave open."
+  },
+  {
+   "from": "core",
+   "to": "met-blue-line",
+   "why": "Centre to thread: the Core says the sequence exists only between the ringers; the blue line is where each ringer's share of it lives."
+  },
+  {
+   "from": "core",
+   "to": "pea-painswick",
+   "why": "The Core's conscience: Painswick is the absolute standard with a human face — the feat done, the claim surrendered, the stone exact."
+  },
+  {
+   "from": "core",
+   "to": "mat-extent",
+   "why": "The Core's measure: the extent is the complete traversal the claim imagines — every row, once, and home."
+  },
+  {
+   "from": "bel-wheel",
+   "to": "bel-anatomy",
+   "why": "Wheel to anatomy: the swing the wheel permits is governed by stay, slider and sally."
+  },
+  {
+   "from": "bel-anatomy",
+   "to": "bel-bronze",
+   "why": "Anatomy to metal: the frame holds the bell; the bronze is what the frame exists to swing."
+  },
+  {
+   "from": "bel-bronze",
+   "to": "bel-tuning",
+   "why": "Metal to voice: casting fixes the bell; tuning is the founder's one chance to correct the chord."
+  },
+  {
+   "from": "bel-tuning",
+   "to": "bel-weights",
+   "why": "Voice to weight: the chord a bell sounds is a function of the bronze there is — partials are priced in hundredweight."
+  },
+  {
+   "from": "bel-weights",
+   "to": "bel-rope",
+   "why": "Weight to rope: a ton and a half of persuasion is applied through a hemp rope and a woollen sally."
+  },
+  {
+   "from": "bel-rope",
+   "to": "bel-circle",
+   "why": "Rope to circle: ringing ahead of the sound is a skill no one can practise alone — it takes the circle to learn it in."
+  },
+  {
+   "from": "bel-circle",
+   "to": "bel-rounds",
+   "why": "Circle to rounds: the standing band's first and last act is the plain sequence, struck clean."
+  },
+  {
+   "from": "bel-rounds",
+   "to": "bel-muffled",
+   "why": "Rounds to mourning: the home key, half-muffled, is how the instrument speaks for the dead."
+  },
+  {
+   "from": "bel-muffled",
+   "to": "bel-open",
+   "why": "Mourning to inheritance: the muffles are kept for decades against a day — one more thing a tower keeps for people not yet ringing."
+  },
+  {
+   "from": "bel-open",
+   "to": "bel-wheel",
+   "why": "The ring closes on itself: the inherited instrument is, at bottom, the wheel and what it made possible."
+  },
+  {
+   "from": "met-change",
+   "to": "met-one-place",
+   "why": "Atom to law: the change is defined by its rows; the one-place rule governs how rows may follow."
+  },
+  {
+   "from": "met-one-place",
+   "to": "met-plain-hunt",
+   "why": "Law to pattern: inside the one-place gate, plain hunt is the first road a bell can walk."
+  },
+  {
+   "from": "met-plain-hunt",
+   "to": "met-hunt-bell",
+   "why": "Pattern to star: the hunt's road becomes one bell's whole duty — the fixed path the others steer by."
+  },
+  {
+   "from": "met-hunt-bell",
+   "to": "met-place-notation",
+   "why": "Star to script: the hunt's fixed path is what the notation's held places are counted against."
+  },
+  {
+   "from": "met-place-notation",
+   "to": "met-blue-line",
+   "why": "Script to thread: the notation is the method for the page; the blue line is the same method for one pair of hands."
+  },
+  {
+   "from": "met-blue-line",
+   "to": "met-lead-course",
+   "why": "Thread to breathing: each ringer's line is lived one lead at a time, and leads accumulate into courses."
+  },
+  {
+   "from": "met-lead-course",
+   "to": "met-calls",
+   "why": "Course to calls: a course is too short for a peal; the calls are how it is stretched without breaking."
+  },
+  {
+   "from": "met-calls",
+   "to": "met-truth",
+   "why": "Calls to law: every diversion the conductor calls is a wager that the truth can be kept — falseness is the price of a wrong one."
+  },
+  {
+   "from": "met-truth",
+   "to": "met-open",
+   "why": "Law to question: a sequence this lawful, existing only in the air, raises the question of what a method is."
+  },
+  {
+   "from": "met-open",
+   "to": "met-change",
+   "why": "The ring closes: whatever a method is, it is made of changes — the question returns to the atom."
+  },
+  {
+   "from": "mat-factorial",
+   "to": "mat-extent",
+   "why": "Size to traversal: the factorial counts the room; the extent is the promise to visit all of it."
+  },
+  {
+   "from": "mat-extent",
+   "to": "mat-adjacency",
+   "why": "Traversal to graph: an extent is possible because the permutohedron's edges are exactly the moves the wheel allows."
+  },
+  {
+   "from": "mat-adjacency",
+   "to": "mat-plain-changes",
+   "why": "Graph to algorithm: plain changes is the permutohedron walked by the simplest possible rule — one swap at a time."
+  },
+  {
+   "from": "mat-plain-changes",
+   "to": "mat-stedman-math",
+   "why": "Algorithm to theory: the ringers' plain path is practice; Stedman's generation began the reasoning about why such paths exist."
+  },
+  {
+   "from": "mat-stedman-math",
+   "to": "mat-5040",
+   "why": "Theory to number: the reasoning settles, in practice, on one room — seven bells, 5,040 rows."
+  },
+  {
+   "from": "mat-5040",
+   "to": "mat-time",
+   "why": "Number to time: 5,040 is an abstraction until it is priced at two seconds a row — then it is a morning of a band's life."
+  },
+  {
+   "from": "mat-time",
+   "to": "mat-composition",
+   "why": "Time to theorem: because the extent costs hours, the path through it must be proved before it is walked — hence composition."
+  },
+  {
+   "from": "mat-composition",
+   "to": "mat-library",
+   "why": "Theorem to library: proved paths accumulate, are named and shelved — the library is composition's memory."
+  },
+  {
+   "from": "mat-library",
+   "to": "mat-open",
+   "why": "Library to question: twenty thousand performed proofs raise the question of what kind of proof a performance is."
+  },
+  {
+   "from": "mat-open",
+   "to": "mat-factorial",
+   "why": "The ring closes: the question of proof returns to the count — a peal is a factorial, verified by exhaustion, in sound."
+  },
+  {
+   "from": "nam-stedman",
+   "to": "nam-grandsire",
+   "why": "Author to elder: Stedman's books preserved an art already old — Grandsire was being rung before he wrote."
+  },
+  {
+   "from": "nam-grandsire",
+   "to": "nam-plain-bob",
+   "why": "Elder to workhorse: Grandsire's formality and Plain Bob's plainness are the two doors into the canon."
+  },
+  {
+   "from": "nam-plain-bob",
+   "to": "nam-stedman-method",
+   "why": "Workhorse to principle: from Bob's single held place to Stedman's sixes — the canon's two engines, side by side."
+  },
+  {
+   "from": "nam-stedman-method",
+   "to": "nam-surprise",
+   "why": "Principle to summit: once principles multiply, the treble itself is set dancing — Surprise is the canon growing ambitious."
+  },
+  {
+   "from": "nam-surprise",
+   "to": "nam-stages",
+   "why": "Summit to vocabulary: the Standard Eight are Major — the stages name the rooms the canon is played in."
+  },
+  {
+   "from": "nam-stages",
+   "to": "nam-naming",
+   "why": "Vocabulary to honour: a stage tells you the room's size; a name tells you a band once filled it truly, at peal length."
+  },
+  {
+   "from": "nam-naming",
+   "to": "nam-composers",
+   "why": "Name to author: a method earns its name in a peal — and the peal it was earned in had a composer."
+  },
+  {
+   "from": "nam-composers",
+   "to": "nam-living-canon",
+   "why": "Author to growth: compositions and methods still being written — the canon's authors are not all dead."
+  },
+  {
+   "from": "nam-living-canon",
+   "to": "nam-open",
+   "why": "Growth to argument: a living canon argues about its own standards — what makes a method good is its standing dispute."
+  },
+  {
+   "from": "nam-open",
+   "to": "nam-stedman",
+   "why": "The ring closes: the argument about quality began with the first author — Stedman published his taste as principles."
+  },
+  {
+   "from": "pea-1715",
+   "to": "pea-definition",
+   "why": "Feat to rules: Norwich set the fact; the definition is the fact, generalised into a contract."
+  },
+  {
+   "from": "pea-definition",
+   "to": "pea-three-hours",
+   "why": "Rules to body: the contract's first price is three hours, standing, without relief."
+  },
+  {
+   "from": "pea-three-hours",
+   "to": "pea-concentration",
+   "why": "Body to mind: tired arms are only half the siege — the peal is lost in the attention before it is lost in the arms."
+  },
+  {
+   "from": "pea-concentration",
+   "to": "pea-quarter",
+   "why": "Mind to measure: the quarter peal is where the concentration is trained — forty-five minutes of the same law."
+  },
+  {
+   "from": "pea-quarter",
+   "to": "pea-40320",
+   "why": "Measure to mountain: from the quarter's 1,260 to the extent's 40,320 — the same law at thirty-two times the length."
+  },
+  {
+   "from": "pea-40320",
+   "to": "pea-painswick",
+   "why": "Mountain to casualty: the longer the length, the more terrible the law of truth — Painswick is 40,320's lesson at half its size."
+  },
+  {
+   "from": "pea-painswick",
+   "to": "pea-boards",
+   "why": "Casualty to record: the false peal's memorial is a board that refuses the honour — the archive policing itself."
+  },
+  {
+   "from": "pea-boards",
+   "to": "pea-reports",
+   "why": "Record to print: the wall is the tower's memory; the paper is the whole art's — and print is where Painswick was caught."
+  },
+  {
+   "from": "pea-reports",
+   "to": "pea-open",
+   "why": "Print to question: a century of audited reports sharpens the question of why the audit must be absolute."
+  },
+  {
+   "from": "pea-open",
+   "to": "pea-1715",
+   "why": "The ring closes: the absolute standard was met the first time it was attempted in full — Norwich is the question's origin."
+  },
+  {
+   "from": "rin-band",
+   "to": "rin-learning",
+   "why": "Republic to school: a band exists only because its members were taught — the republic reproduces itself by hand."
+  },
+  {
+   "from": "rin-learning",
+   "to": "rin-societies",
+   "why": "School to constitution: what the hands pass on, the societies organise — teaching given a permanent address."
+  },
+  {
+   "from": "rin-societies",
+   "to": "rin-ringing-world",
+   "why": "Constitution to diary: the Council keeps the rules; the paper keeps the days — the art's two kinds of memory."
+  },
+  {
+   "from": "rin-ringing-world",
+   "to": "rin-striking",
+   "why": "Diary to judgment: the reports record that it was rung; striking competitions record how well — the art audits both."
+  },
+  {
+   "from": "rin-striking",
+   "to": "rin-women",
+   "why": "Judgment to membership: the judged music improved as the judging pool widened — the tower door opening changed the sound as well as the society."
+  },
+  {
+   "from": "rin-women",
+   "to": "rin-nation",
+   "why": "Membership to nation: a broader art carries the nation's mourning — the muffled bells of 2022 were rung by the bands the open door built."
+  },
+  {
+   "from": "rin-nation",
+   "to": "rin-remembers",
+   "why": "Nation to memory: the civic duty and the remembrance are one act — 1,400 new ringers for 1,400 fallen ones."
+  },
+  {
+   "from": "rin-remembers",
+   "to": "rin-world",
+   "why": "Memory to export: the art that remembers its dead at home is the same art that travelled — bands abroad keep the same boards."
+  },
+  {
+   "from": "rin-world",
+   "to": "rin-open",
+   "why": "Export to question: five thousand towers or fifty, the keeping is the same problem — who climbs the stairs."
+  },
+  {
+   "from": "rin-open",
+   "to": "rin-band",
+   "why": "The ring closes: the keeping of the art is, in the end, the band — whoever turns up on practice night."
+  },
+  {
+   "from": "opn-new",
+   "to": "opn-machines",
+   "why": "Growth to tools: new methods are now found by search as well as by hand — the frontier has software on it."
+  },
+  {
+   "from": "opn-machines",
+   "to": "opn-silence-2020",
+   "why": "Tools to test: the simulators kept skills warm through the silence — and showed exactly which part of the art no machine can hold."
+  },
+  {
+   "from": "opn-silence-2020",
+   "to": "opn-unclimbed",
+   "why": "Silence to ladder: after a year of no ringing at all, the unclimbed extents stand as the far end of the art's appetite."
+  },
+  {
+   "from": "opn-unclimbed",
+   "to": "opn-music",
+   "why": "Ladder to argument: feats no one has attempted raise the prior question — what the ringing is for, and whether it is music."
+  },
+  {
+   "from": "opn-music",
+   "to": "opn-acoustics",
+   "why": "Argument to physics: whether or not it is music, it is sound — and the sound's own science is unfinished."
+  },
+  {
+   "from": "opn-acoustics",
+   "to": "opn-nyx",
+   "why": "Physics to reading: beneath the partials and the proofs, the author's reading — the journal's thread, picked up in the open where it belongs."
+  },
+  {
+   "from": "opn-nyx",
+   "to": "opn-who-for",
+   "why": "Reading to parish: if the music is a proof performed, it is performed over rooftops — the question of its audience follows."
+  },
+  {
+   "from": "opn-who-for",
+   "to": "opn-survival",
+   "why": "Parish to arithmetic: an art performed for a parish that may not listen must still recruit from that parish — the survival equation."
+  },
+  {
+   "from": "opn-survival",
+   "to": "opn-open",
+   "why": "Arithmetic to mystery: the numbers of survival are done tower by tower, but what survives, when it survives, is the deeper question."
+  },
+  {
+   "from": "opn-open",
+   "to": "opn-new",
+   "why": "The ring closes: what a tower keeps includes the unfinished — new methods are one of the things being kept."
+  },
+  {
+   "from": "bel-wheel",
+   "to": "met-one-place",
+   "why": "Invention to law: the wheel's small mercy — a fraction's check or hurry — is the one-place rule, before it is stated."
+  },
+  {
+   "from": "bel-rounds",
+   "to": "met-change",
+   "why": "Home key to atom: rounds is the row every method starts from and the row every change is measured against."
+  },
+  {
+   "from": "bel-rope",
+   "to": "met-blue-line",
+   "why": "Lag to line: because the sound arrives late, the ringer steers by the blue line and the ropes — not by the ear."
+  },
+  {
+   "from": "bel-muffled",
+   "to": "rin-nation",
+   "why": "Muffle to nation: the half-muffled stroke is the nation's mourning voice — the instrument point and the civic point are one sound."
+  },
+  {
+   "from": "bel-weights",
+   "to": "pea-three-hours",
+   "why": "Bronze to body: heavy bells set the peal's physical price — three hours is a different feat on a two-ton tenor."
+  },
+  {
+   "from": "met-plain-hunt",
+   "to": "mat-plain-changes",
+   "why": "Pattern to algorithm: plain hunt's weave and plain changes' single swaps are cousins — the method ring's first pattern, the mathematics ring's first algorithm."
+  },
+  {
+   "from": "met-hunt-bell",
+   "to": "nam-plain-bob",
+   "why": "Star to workhorse: Plain Bob is plain hunt with one held place — the hunt bell's fixed road is what makes the beginner's method learnable."
+  },
+  {
+   "from": "met-calls",
+   "to": "mat-composition",
+   "why": "Voice to theorem: the calls are the composer's alphabet — a composition is nothing but calls, chosen in advance and proved."
+  },
+  {
+   "from": "met-truth",
+   "to": "pea-painswick",
+   "why": "Law to casualty: the law of no repeats, and the eleven hours it annulled — Painswick is the truth with a date on it."
+  },
+  {
+   "from": "met-place-notation",
+   "to": "mat-library",
+   "why": "Script to shelves: place notation is the library's writing system — twenty thousand methods are stored as strings of figures."
+  },
+  {
+   "from": "mat-factorial",
+   "to": "pea-definition",
+   "why": "Count to contract: 5,040 is the mathematics ring's factorial and the peal ring's first rule — the same number, wearing two coats."
+  },
+  {
+   "from": "mat-extent",
+   "to": "pea-40320",
+   "why": "Horizon to feat: the extent on eight, defined on the mathematics ring, was performed on the peal ring — in seventeen hours."
+  },
+  {
+   "from": "mat-plain-changes",
+   "to": "nam-stedman",
+   "why": "Algorithm to author: Stedman's generation took the ringers' plain path and put it into print — the canon begins where the algorithm is written down."
+  },
+  {
+   "from": "mat-stedman-math",
+   "to": "nam-stedman-method",
+   "why": "Theory to method: the man whose reasoning anticipated group theory also left a method — the principle and the practice share an author."
+  },
+  {
+   "from": "mat-composition",
+   "to": "nam-composers",
+   "why": "Theorem to authorship: composition is mathematics on one ring and a signed work on the other — the same list of calls, read two ways."
+  },
+  {
+   "from": "mat-time",
+   "to": "opn-unclimbed",
+   "why": "Arithmetic to ladder: the pricing of factorials in years is what leaves the high extents unclimbed — the cliff, measured."
+  },
+  {
+   "from": "nam-plain-bob",
+   "to": "pea-1715",
+   "why": "Workhorse to birthday: the first true peal was rung to Plain Bob Triples — the canon carries the peal ring's founding date."
+  },
+  {
+   "from": "nam-stedman",
+   "to": "mat-stedman-math",
+   "why": "Author to reasoning: the printer of the changes is also the proto-mathematician — Campanalogia is both rings' founding text."
+  },
+  {
+   "from": "nam-naming",
+   "to": "rin-ringing-world",
+   "why": "Name to print: a method's name is earned in a tower and certified in the paper — the honour and the audit travel together."
+  },
+  {
+   "from": "nam-surprise",
+   "to": "rin-striking",
+   "why": "Summit to judgment: the hardest methods are also the hardest to strike well — the canon and the competition test the same bands."
+  },
+  {
+   "from": "pea-quarter",
+   "to": "rin-band",
+   "why": "Unit to republic: the quarter peal is the band's everyday act — the peal ring's measure is the ringers ring's routine."
+  },
+  {
+   "from": "pea-boards",
+   "to": "nam-naming",
+   "why": "Wall to library: the boards record the names the peals earned — a tower's gilt is the library's local copy."
+  },
+  {
+   "from": "pea-reports",
+   "to": "met-truth",
+   "why": "Print to law: publication is where truth is audited — the report is the method ring's law, enforced by strangers with pencils."
+  },
+  {
+   "from": "pea-concentration",
+   "to": "rin-learning",
+   "why": "Siege to school: the concentration a peal demands is built in the teaching — hand to hand is where three hours becomes possible."
+  },
+  {
+   "from": "rin-societies",
+   "to": "pea-definition",
+   "why": "Constitution to contract: the Council that the societies built keeps the rules the peal obeys — the definition has an address."
+  },
+  {
+   "from": "rin-remembers",
+   "to": "opn-survival",
+   "why": "Remembrance to arithmetic: 2018's recruitment is the survival equation, solved once, at national scale — the open ring's hardest problem with one worked example."
+  },
+  {
+   "from": "rin-world",
+   "to": "opn-who-for",
+   "why": "Export to audience: the art abroad rings over parishes that never asked, too — the question of who it is for travels with the bells."
+  },
+  {
+   "from": "opn-machines",
+   "to": "mat-composition",
+   "why": "Software to theorem: the composer's proof, once checked by hand over days, is now checked by machine in seconds — the theorem unchanged, the referee new."
+  },
+  {
+   "from": "opn-silence-2020",
+   "to": "rin-band",
+   "why": "Silence to republic: the pandemic measured the band's fragility — lose two or three members, lose the tower."
+  },
+  {
+   "from": "opn-nyx",
+   "to": "met-open",
+   "why": "Reading to question: Nyx's reading — a proof performed by bodies — is offered as one answer to the method ring's open question, and labeled as a reading."
+  },
+  {
+   "from": "opn-music",
+   "to": "rin-striking",
+   "why": "Argument to ear: whether the ringing is music is judged, in practice, by striking — the competition is the argument's working court."
+  },
+  {
+   "from": "bel-tuning",
+   "to": "opn-acoustics",
+   "why": "Chord to research: Simpson's partials are still being studied — the tuning point and the physics point are one bell, heard three centuries apart."
+  },
+  {
+   "from": "mat-5040",
+   "to": "nam-stages",
+   "why": "Number to stage: 5,040 is the extent of Triples — the chosen number and the stage vocabulary meet at seven bells."
+  },
+  {
+   "from": "pea-40320",
+   "to": "mat-time",
+   "why": "Feat to pricing: the seventeen hours of 40,320 are the mathematics ring's table, lived — the factorial with tired arms."
+  },
+  {
+   "from": "rin-learning",
+   "to": "met-blue-line",
+   "why": "Teaching to thread: what the teacher's hands hand over is, in the end, the blue line — the method as one bell's road."
+  },
+  {
+   "from": "bel-circle",
+   "to": "rin-band",
+   "why": "Circle to republic: the standing circle in the ringing chamber is the band's shape — the instrument point and the people point are the same geometry."
+  },
+  {
+   "from": "nam-stages",
+   "to": "mat-factorial",
+   "why": "Vocabulary to count: the stage names count the bells; the factorial sizes the room those bells can make."
+  }
+ ]
+}

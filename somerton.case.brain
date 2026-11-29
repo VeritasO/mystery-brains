@@ -1,0 +1,1101 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "case",
+ "title": "THE SOMERTON MAN CASE BRAIN — Tamám Shud, 1948: the man on the beach, the record, and the name announced in 2022",
+ "authored": "2026-11-28",
+ "author": "Nyx",
+ "directed_by": "80 — the Mystery Brains commission: the public record of unsolved cases, organised as brains that hold the evidence and the open questions and never convict (2026-11-28)",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the Somerton Man case (Adelaide, 1948) held as points on rings around one centre, joined by synapses that must state their reason. Sources: the coronial inquest transcript (1949–1958), the University of Adelaide case record, and the reporting of the ABC, CNN, Smithsonian Magazine and The Guardian, cross-checked against one another; every memory is traceable to the case's fact base. Contested claims are marked contested inside the points themselves, with claimant and disputant named — a brain that hides its disagreements is a story, not a record. The identification announced in 2022 is presented exactly as it stands: announced by its researchers, supported by the police process, not yet verified by them or adopted by a coroner. Enter at the centre for the case in one breath; at TIMELINE for the last day; at EVIDENCE for the scrap, the book and the unread letters; at JESTYN for the woman who asked to be left out of the record; at THE NAME for the seventy-three-year road to Carl Webb. Nothing in this brain is invented. Where the record ends, the points say so.",
+ "core": {
+  "id": "core",
+  "title": "THE CASE — one breath",
+  "text": "Before dawn on 1 December 1948, a well-dressed man was found dead on Somerton Beach in Adelaide, his head resting against the seawall, every label cut from his clothes, no wallet and no name. Months later police found, in a hidden pocket of his trousers, a scrap torn from a rare Rubaiyat of Omar Khayyam and printed with the words Tamám Shud — 'it is finished'. A coroner could not say who he was or how he died, and for seventy-three years no one could. In 2022, two researchers announced that DNA from hairs trapped in the plaster cast of his face had named him: Carl 'Charles' Webb, an electrical engineer and instrument maker from Melbourne. That name still awaits official confirmation — and it settles neither how he died, nor why he came to that beach. This brain holds the whole record: what is documented, what is claimed, and what remains unknown."
+ },
+ "rings": [
+  {
+   "id": "timeline",
+   "name": "TIMELINE",
+   "note": "The last day and the first morning — an arrival no one recorded, a beach at evening, and a body found at dawn."
+  },
+  {
+   "id": "the-man",
+   "name": "THE MAN",
+   "note": "The man himself, as his body and his pockets testified: his build, his clothes, his health — and the silence where his name should have been."
+  },
+  {
+   "id": "evidence",
+   "name": "EVIDENCE",
+   "note": "The physical record: a scrap of poetry in a hidden pocket, a rare book left in a car, a page of letters no one has read, and a suitcase stripped of names."
+  },
+  {
+   "id": "investigation",
+   "name": "THE INVESTIGATION",
+   "note": "The official effort: detectives, a coroner who would not guess, false names, a cast in plaster, and a grave marked unknown."
+  },
+  {
+   "id": "jestyn",
+   "name": "JESTYN",
+   "note": "Jessica Thomson and the people around the book — a nurse who asked to be left out of the record, and the soldier she gave a Rubaiyat to in 1945."
+  },
+  {
+   "id": "theories",
+   "name": "THEORIES",
+   "note": "The standing arguments — poison, his own act, another's act, espionage — each labelled with its evidence and its weaknesses. None of them is proven."
+  },
+  {
+   "id": "the-name",
+   "name": "THE NAME",
+   "note": "The seventy-three-year road to a name: rare ears, hairs in plaster, an opened grave, and the announcement of 2022 — and what a name does not settle."
+  }
+ ],
+ "memories": [
+  {
+   "id": "t-arrival",
+   "ring": "timeline",
+   "title": "An arrival no one recorded",
+   "date": "1948-11-30",
+   "text": "Police reconstruction — labelled as such. Police believed the man arrived at Adelaide railway station by overnight train on 30 November 1948, from Melbourne, Sydney or Port Augusta. No one recorded his arrival, and what he did between about 8:30 and 10:50 that morning has no satisfactory explanation in the record: police speculated he showered and shaved at the baths beside the station, but there was no Baths ticket on his body, and no record that the facilities were unavailable."
+  },
+  {
+   "id": "t-ticket",
+   "ring": "timeline",
+   "title": "The ticket he never used",
+   "date": "1948-11-30",
+   "text": "In his pocket was an unused second-class rail ticket from Adelaide to Henley Beach, for the 10:50 am train. He never boarded it. The ticket had been the first of only three issued between 6:15 am and 2:00 pm that day by that particular clerk for that train — a detail the police reconstruction rests on: the man was at the station that morning, bought a ticket out of the city, and then did something else instead."
+  },
+  {
+   "id": "t-suitcase-check",
+   "ring": "timeline",
+   "title": "The suitcase checked in",
+   "date": "1948-11-30",
+   "text": "Between 11:00 and 11:15 am on 30 November, a brown suitcase was checked into the cloakroom at Adelaide railway station; the luggage receipt was issued by R. Craig. The case stayed there, unclaimed, while its owner — as police later concluded it was the dead man's — walked out of the station with nothing but the small things in his pockets. It would not be opened for six weeks."
+  },
+  {
+   "id": "t-bus",
+   "ring": "timeline",
+   "title": "A sevenpenny bus ticket",
+   "date": "1948-11-30",
+   "text": "After 11:15 am he bought a 7d bus ticket and rode from North Terrace toward Somerton Park; the bus terminated at 11:44 am. Where he got off is not known — enquiries indicated he 'must have' alighted at Glenelg, less than a kilometre north of the Moseley Street address that a pencilled phone number would later lead police to. The bus ticket was in his pocket when he was found; the record cannot say whether it was the used one."
+  },
+  {
+   "id": "t-evening",
+   "ring": "timeline",
+   "title": "The man on the sand, 7 pm",
+   "date": "1948-11-30",
+   "text": "At about 7:00 pm, a couple walking the beach saw a man lying on his back against the seawall, in the spot where the body was later found. They saw him extend his right arm to its fullest extent and then drop it limply. Another witness that evening saw a man looking down at the prone figure from the top of the steps that led to the beach. Nobody went down to him. It was a warm evening, and a man asleep on the sand was not yet a mystery."
+  },
+  {
+   "id": "t-still",
+   "ring": "timeline",
+   "title": "The half hour he did not move",
+   "date": "1948-11-30",
+   "text": "A second couple watched the same figure from 7:30 to 8:00 pm, as the street lights came on. He did not move in that half hour — though they had the impression his position had changed. They remarked to each other that it was odd he was not reacting to the mosquitoes, and decided he was most likely drunk or asleep. The coroner later noted the formal limit of their evidence: none of the evening witnesses saw the man's face, so the record cannot prove the man they saw was the man found in the morning — though every witness believed it was, in the same place and the same distinctive position."
+  },
+  {
+   "id": "t-pasty",
+   "ring": "timeline",
+   "title": "The last meal",
+   "date": "1948-11-30",
+   "text": "The autopsy found his last meal had been a pasty, eaten about three to four hours before he died — which, on the estimated time of death, puts a man buying or being given a pasty somewhere in Adelaide late that evening, around 10 or 11 pm. No shop, no companion and no witness to that meal has ever been found. The pathologist did not believe the pasty was the source of any poison."
+  },
+  {
+   "id": "t-death",
+   "ring": "timeline",
+   "title": "About 2 am — an estimate",
+   "date": "1948-12-01",
+   "text": "Death was estimated at about 2:00 am on 1 December. The estimate came from the state of rigor mortis — described in the case record as a 'quick opinion' formed while the ambulance was in transit — and Dr Bennett, examining the body at 9:40 am, gave the same hour. The record carries its own caution: poisons can distort the progression of rigor, so if he was poisoned, 2 am is probably inaccurate. The hour is an estimate built on an assumption, and this brain keeps it labelled that way."
+  },
+  {
+   "id": "t-discovery",
+   "ring": "timeline",
+   "title": "Found at first light",
+   "date": "1948-12-01",
+   "text": "At 6:30 am on 1 December 1948, police were contacted: a man was lying dead on Somerton Park beach, across from the Crippled Children's Home, his head resting against the seawall, legs extended, feet crossed, as if he had died in his sleep. On the right collar of his coat lay a half-smoked cigarette — the coat unscorched, the cheek unblistered, as the inquest would note. The Advertiser named the finder as Mr J. Lyons of Somerton; other accounts of the morning add two men with a horse."
+  },
+  {
+   "id": "t-first-name",
+   "ring": "timeline",
+   "title": "The first name was wrong",
+   "date": "1948-12-03",
+   "text": "The Advertiser's first report, on 2 December, named the dead man as 'E. C. Johnson, about 45, of Arthur St, Payneham'. On 3 December, E. C. Johnson walked into a police station and identified himself — alive. The News put the dead man's photograph on its front page the same day, and the calls began. By 4 December police announced his fingerprints were not on South Australian records. The case's first lesson was also its pattern for seventy years: every name offered for this man would have to be proved, and most would collapse on inspection."
+  },
+  {
+   "id": "m-description",
+   "ring": "the-man",
+   "title": "The description",
+   "date": "1948-12-01",
+   "text": "Pathologist John Burton Cleland — the University of Adelaide professor who re-examined the body for the coroner, and not the coroner himself — described a man of 'Britisher' appearance, aged about 40 to 45, 180 centimetres tall (5 ft 11 in), with grey eyes and fair-to-ginger hair slightly grey at the temples, broad shoulders and a narrow waist, and he was in 'top physical condition'. It is a precise portrait of a man nobody could name."
+  },
+  {
+   "id": "m-hands",
+   "ring": "the-man",
+   "title": "Hands that had not laboured",
+   "date": "1948-12-01",
+   "text": "His hands and nails showed no signs of manual labour. His big and little toes met in a wedge shape, like those of a dancer or of someone who wore boots with pointed toes, and he had pronounced high calf muscles — consistent, the record says, with people who regularly wore high-heeled boots or shoes, or performed ballet. The anatomy is documented; the dancer is an interpretation laid over it, and this brain keeps the two separate. What the body states plainly is narrower: this was a fit man whose living had not been made with his hands."
+  },
+  {
+   "id": "m-rare-traits",
+   "ring": "the-man",
+   "title": "One in fifty, twice over",
+   "date": "1948-12-01",
+   "text": "Two rare traits were written in his body. His cymba — the upper hollow of the ear — was larger than his cavum, the lower hollow, a feature found in only 1 to 2 per cent of the Caucasian population, as anatomist Maciej Henneberg later established. And he had hypodontia: both his lateral incisors had never existed, a condition present in about 2 per cent of people. In 1948 these traits were curiosities in a pathologist's notes. Decades later they became the closest thing the unnamed man had to fingerprints — and the seed of one of the case's most delicate speculations."
+  },
+  {
+   "id": "m-dress",
+   "ring": "the-man",
+   "title": "Dressed for a city, not a beach",
+   "date": "1948-12-01",
+   "text": "He was found in a white shirt, a red, white and blue tie, brown trousers, socks and shoes, a brown knitted pullover, and a fashionable grey-and-brown double-breasted jacket of reportedly 'American' tailoring. He was clean-shaven. He had no hat — unusual for a man dressed so in 1948 — and no wallet. Nothing he wore was beachwear, and nothing he wore carried a name."
+  },
+  {
+   "id": "m-labels",
+   "ring": "the-man",
+   "title": "Every label removed",
+   "date": "1948-12-01",
+   "text": "Every label on his clothes had been removed. That single fact did more than anything else to make him a mystery: it reads, at first sight, like a man erasing himself. The record itself supplies the caution — under post-war rationing, clothing was scarce and secondhand clothes changed hands constantly, and removing a previous owner's tags was a common practice of the time. The removal is a fact. What it means — deliberation, or an ordinary wardrobe of other men's clothes — the record does not say, and this brain does not decide."
+  },
+  {
+   "id": "m-pockets",
+   "ring": "the-man",
+   "title": "What he carried",
+   "date": "1948-12-01",
+   "text": "The whole of his portable life, from his pockets: an unused rail ticket to Henley Beach; a bus ticket from the city; a narrow aluminium comb manufactured in the United States; a half-empty packet of Juicy Fruit chewing gum; an Army Club cigarette packet containing seven cigarettes of a different brand, Kensitas; and a quarter-full box of Bryant & May matches. No wallet, no money recorded, no letter, no key, no name. And one more thing, in a pocket within a pocket, that nobody found for six months."
+  },
+  {
+   "id": "m-autopsy",
+   "ring": "the-man",
+   "title": "What the autopsy found",
+   "date": "1948-12-01",
+   "text": "The autopsy described a body congested almost everywhere the examiners looked: congestion of the brain, its small vessels unusually discernible; of the pharynx and a gullet whitened and ulcerated in a patch; a stomach 'deeply congested', holding blood mixed with food; congestion in the duodenum and both kidneys; a liver heavy with blood, the centres of its lobules destroyed; acute gastritis haemorrhage; and a spleen 'strikingly large — about three times normal size'. And then the counterweight, in the same record: tests revealed no foreign substance in the body at all."
+  },
+  {
+   "id": "m-poison-opinion",
+   "ring": "the-man",
+   "title": "‘The death could not have been natural’",
+   "date": "1948-12-01",
+   "text": "Pathologist John Dwyer, who conducted the autopsy, concluded: 'I am quite convinced the death could not have been natural... the poison I suggested was a barbiturate or a soluble hypnotic.' That is the strongest sentence in the medical record, and it is an opinion, honestly labelled by its own wording — a suggestion. No poison was ever isolated from the body, then or since. Every poison theory in this case is built on the shape of the congestion and the absence of any natural cause, not on a substance anyone ever found."
+  },
+  {
+   "id": "m-embalmed",
+   "ring": "the-man",
+   "title": "Embalmed on the tenth day",
+   "date": "1948-12-10",
+   "text": "On 10 December 1948, with no identification achieved, the body was embalmed — a step the police said was the first time they had known it to be needed. It preserved the face for the morgue viewings that went on for months. It also, in the embalming formaldehyde, destroyed much of the man's DNA — a fact that would matter seventy years later, when science came back for the body and found the grave's evidence compromised, and the answer waiting somewhere no one had thought to look: in plaster."
+  },
+  {
+   "id": "m-silence",
+   "ring": "the-man",
+   "title": "No one came for him",
+   "date": "1948-12-04",
+   "text": "His photograph and fingerprints were circulated around the world. The FBI could not match the fingerprints to any file; Scotland Yard could offer nothing; his dental records matched no known person. No wife, employer, friend or family came forward to say his name — not in December 1948, and not in the years after, though by November 1953 police had received the 251st 'solution' from the public and judged that the only clue of any value remained his clothing. A man in top physical condition, well dressed and recently fed, had died in a public place, and the world contained no one who would claim him. That silence is itself one of the case's central facts."
+  },
+  {
+   "id": "e-scrap",
+   "ring": "evidence",
+   "title": "Two words in a hidden pocket",
+   "date": "1949-06-14",
+   "text": "Between 6 and 14 June 1949 — six months after the death, as the inquest approached — a re-examination of the dead man's clothing found a tiny rolled scrap of paper in a fob pocket sewn inside the pocket of his trousers. Printed on it were the words 'Tamám Shud'. Public library officials identified the phrase: Persian for 'ended' or 'finished', the last words of the Rubaiyat of Omar Khayyam. The scrap's reverse was blank. Police released its photograph to the press and searched Australia for the book it had been torn from."
+  },
+  {
+   "id": "e-edition",
+   "ring": "evidence",
+   "title": "A rare printing",
+   "date": "1949-06-01",
+   "text": "The scrap had been torn from the final page of a specific, uncommon book: a 1941 edition of Edward FitzGerald's translation of the Rubaiyat, published by Whitcombe & Tombs in Christchurch, New Zealand — a printing whose last page, unusually, had a blank reverse side. That blank verso is what made the scrap identifiable at all. The Rubaiyat itself is a book about living fully and facing the end without regret — a theme some police of the day read into the dead man's intentions, though at the inquest the police themselves gave the paper no significance."
+  },
+  {
+   "id": "e-car",
+   "ring": "evidence",
+   "title": "The book in the car",
+   "date": "1948-11-30",
+   "text": "The matching copy of the Rubaiyat had been left in an open-roof car parked on Jetty Road, Glenelg — a short walk from where the body was found. When exactly, the record does not agree with itself, and this brain records the disagreement rather than choosing: the finder placed it around 30 November 1948, the day before the body was found; retired detective Gerry Feltus wrote that it was found 'just after that man was found on the beach'; one newspaper account put it a week or two BEFORE the death. Accounts also differ on whether it lay in the car's rear floor well or on its back seat. The timing matters — the police reconstruction gives the dead man only one day in Adelaide — and it is unresolved."
+  },
+  {
+   "id": "e-finder",
+   "ring": "evidence",
+   "title": "The man who handed it in",
+   "date": "1949-07-22",
+   "text": "On 22 July 1949 a Glenelg businessman handed the book to police. He has never been officially identified: the lead detective, Lionel Leane, protected witnesses behind pseudonyms, and his name for this man was 'Ronald Francis'; some later accounts call him 'Mr Freeman'. He said he had not connected the book in his car to the case until he read a newspaper article about the scrap the previous day. His anonymity was deliberate police practice, not evasion on his part — but it means the book's chain of custody begins with a man the record will not name."
+  },
+  {
+   "id": "e-match",
+   "ring": "evidence",
+   "title": "The torn page matched",
+   "date": "1949-07-25",
+   "text": "Police examination — including microscopic comparison, completed by 25 July 1949 — confirmed that the scrap in the trousers had been torn from the final page of the car copy: the tear, the paper and the blank verso all agreed. The book was missing its 'Tamám Shud' from the last page, exactly where the scrap had come from. Whoever tore that page out carried the words away in a hidden pocket, and left the book in a stranger's car in Glenelg. Both halves of that act are documented. The person who did it is not."
+  },
+  {
+   "id": "e-code",
+   "ring": "evidence",
+   "title": "Five lines of capitals",
+   "date": "1949-07-22",
+   "text": "In the back of the book were faint indentations — writing pressed through from a page since removed — forming five lines of capital letters: WRGOABABD / MLIAOI (struck out) / WTBIMPANETP / MLIAOAIAQC / ITTMTSAMSTGAB. The transcription itself is uncertain at the edges: the first letter may be M or W; the fourth line is also read MLIIAIAQC; there is an 'x' above the last O of the third line, purpose unknown. The struck-out second line resembles the fourth, as if the writer corrected an error. This brain presents the lines exactly as the record holds them: as marks whose meaning has never been recovered."
+  },
+  {
+   "id": "e-code-attempts",
+   "ring": "evidence",
+   "title": "Seventy years of attempts",
+   "date": "1978-01-01",
+   "text": "The attempts are part of the record. In 1949 the lines went to Army Headquarters in Melbourne and to a Navy code-breaker, without result. In 1978, Department of Defence cryptographers, working for journalist Stuart Littlemore, reported it impossible to give 'a satisfactory answer': if the text is an encrypted message, its brevity leaves 'insufficient symbols' to extract a clear meaning — and it could be the 'meaningless' product of a 'disturbed mind'. In 2009–2011 Derek Abbott's team showed the letter frequencies are not random and concluded each letter most likely begins a word. In 2014 computational linguist John Rehling, finding no match in a large survey of literature, concluded the letters were most likely shorthand — initials of some English text — whose original can likely never be determined. Retired detective Gerry Feltus once suggested the last line might read 'It's Time To Move To South Australia Moseley Street...' — offered as a suggestion, not a solution. STATUS: undeciphered. No reading of these lines has ever satisfied the authorities on the case, and none is presented in this brain as true."
+  },
+  {
+   "id": "e-numbers",
+   "ring": "evidence",
+   "title": "Two numbers in the back",
+   "date": "1949-07-22",
+   "text": "Also pressed into the back of the book were two numbers. One was a local telephone number — unlisted — belonging to a nurse in Glenelg, whose home stood about 400 metres from the body. The other number has never been identified at all: no subscriber, no service, no explanation in seventy-five years. One number opened the case's most human corridor; the other is a small, complete silence, and it is recorded here as exactly that."
+  },
+  {
+   "id": "e-case-found",
+   "ring": "evidence",
+   "title": "The case in the cloakroom",
+   "date": "1949-01-14",
+   "text": "On 14 January 1949, staff at Adelaide railway station found a brown suitcase in the cloakroom, its own label removed, checked in after 11:00 am on 30 November 1948 — the morning of the reconstructed last day. Detectives Lionel Leane and Len Brown took charge of it. Police believed it was the dead man's: the timing, the station, and later the thread in its contents all pointed the same way. A man had arrived in a city, put his luggage into a locker, and never come back for it."
+  },
+  {
+   "id": "e-case-contents",
+   "ring": "evidence",
+   "title": "What the case held",
+   "date": "1949-01-14",
+   "text": "The inventory of a travelling life: a red checked dressing gown; a size-seven pair of red felt slippers; four pairs of underpants; pyjamas; shaving items; light brown trousers with sand in the cuffs; an electrician's screwdriver; a table knife cut down into a short sharp instrument; a pair of scissors with sharpened points; a small square of zinc, thought to be a sheath for the knife and scissors; a stencilling brush, of the kind merchant-ship officers used to stencil cargo; pencils and unused letter paper. Two absences were noted by police: no spare socks, and no correspondence — nothing written, nothing received."
+  },
+  {
+   "id": "e-thread",
+   "ring": "evidence",
+   "title": "The orange thread",
+   "date": "1949-01-14",
+   "text": "Among the contents was a card of Barbour orange waxed thread, of an unusual type not available in Australia — and it was the same thread that had been used to repair the lining of the pocket of the trousers the dead man was wearing. The very pocket, that is, in which the scrap was hidden. All identification marks had been stripped from the case's clothing too — except three that survived: 'T. Keane' on a tie, 'Keane' on a laundry bag, 'Kean' on a singlet, and three dry-cleaning marks. Police thought the names were overlooked, or left deliberately because Keane was not his name. No T. Keane was missing anywhere in the English-speaking world; the dry-cleaning marks, circulated nationwide, led nowhere. A coat in the case was American-made, its gusset and featherstitching never imported — he had been to America, or worn the clothes of a similar-sized man who had."
+  },
+  {
+   "id": "e-lost",
+   "ring": "evidence",
+   "title": "The evidence that no longer exists",
+   "date": "1986-01-01",
+   "text": "Much of the physical case is gone. The original Rubaiyat — the Freeman copy — was lost in the 1950s; what survives is photography. The brown suitcase and everything in it were destroyed in 1986, as 'no longer required'. The 1948 and 1949 autopsy reports are missing; witness statements have disappeared from the police file over the years. What remains is the record of examinations rather than the things examined — which is why this brain is careful, at every point, to distinguish what was found from what was said about what was found."
+  },
+  {
+   "id": "i-leane",
+   "ring": "investigation",
+   "title": "Detective Sergeant Leane",
+   "date": "1949-01-14",
+   "text": "Detective Sergeant Lionel Leane led the investigation, with Detective Len Brown; the pair took formal charge of the suitcase in January 1949. Leane's habits shaped the record itself: he protected witnesses' privacy in public statements with pseudonyms, which is why the man who found the book is 'Ronald Francis' and why the nurse in Moseley Street stayed unnamed for decades. The investigation he ran was energetic and worldwide — and it still ended, as he knew it might, without a name for the man on the beach."
+  },
+  {
+   "id": "i-inquest-opens",
+   "ring": "investigation",
+   "title": "The coroner opens",
+   "date": "1949-06-17",
+   "text": "Coroner Thomas Erskine Cleland opened the inquest within days of the discovery and adjourned it to 17 and 21 June 1949. His opening framed the whole case in four points, from the report he had received: the identity of the deceased was quite unknown; his death was not natural; it was probably caused by poison; and it almost certainly was not accidental. The alternatives, he said, were whether the man died by his own act or by the act of someone else — and until the circumstances excluded it, murder must remain under consideration. Early in the inquiry he said it plainly: 'I would be prepared to find that he died from poison, that the poison was probably a glucoside and that it was not accidentally administered; but I cannot say whether it was administered by the deceased himself or by some other person.'"
+  },
+  {
+   "id": "i-shoes",
+   "ring": "investigation",
+   "title": "Shoes too clean for the beach",
+   "date": "1949-06-17",
+   "text": "Re-examining the body, pathologist John Burton Cleland noted that the dead man's shoes were remarkably clean and appeared recently polished — not the condition expected of a man who had apparently wandered Glenelg all day. From this he raised, and the coroner repeated, a speculation: that the man may have died elsewhere and been carried to the beach, which would also explain the absence of vomiting and convulsions, the two main reactions to poison, anywhere at the scene. Both men stressed it was speculation. The evening witnesses were certain the figure they watched was in the same place, in the same distinctive position, as the body found at dawn."
+  },
+  {
+   "id": "i-hicks",
+   "ring": "investigation",
+   "title": "Exhibit C.18",
+   "date": "1949-06-21",
+   "text": "Professor Cedric Stanton Hicks, who held the chair of physiology and pharmacology at the University of Adelaide, testified that of a group of drugs, the variants he called 'number 1' and 'number 2' were extremely toxic in a relatively small oral dose, and would be extremely difficult, if not impossible, to identify even if suspected. He wrote the two names on a paper entered as Exhibit C.18. The names stayed secret until the 1980s — because the drugs were easily procurable by anyone from a chemist, no questions required. They were digitalis and ouabain, both cardiac glycosides. Hicks was candid about the gap in his own reasoning: the one fact not found was evidence of vomiting; its absence was not unknown, but he could make no 'frank conclusion' without it. If death came seven hours after the last movement witnesses saw, at 7 pm, the dose would have had to be massive — and could still have been undetectable. The 7 pm movement, he noted, could itself have been a last convulsion."
+  },
+  {
+   "id": "i-verdict",
+   "ring": "investigation",
+   "title": "‘I am unable to say’",
+   "date": "1958-03-14",
+   "text": "The inquest did not finally close in 1949. Coroner Cleland delivered his findings on 14 March 1958, nearly a decade later, and they are three sentences long: 'I am unable to say who the deceased was. He died on the shore at Somerton on the 1st December, 1948. I am unable to say how he died or what was the cause of death.' The inquest was adjourned sine die — without a day. The men and women at its centre, the Thomsons and Alf Boxall, are not mentioned in the findings at all. It remains one of the most honest documents in the case: an official refusal to guess, signed and sealed."
+  },
+  {
+   "id": "i-false-ids",
+   "ring": "investigation",
+   "title": "Eight positive identifications",
+   "date": "1949-02-01",
+   "text": "The names came in waves, and all of them broke. By early February 1949 there had been eight 'positive' identifications of the body — a missing stablehand, a steamship worker, a Swedish man, men from Darwin. Two people, then a third, identified him as 63-year-old woodcutter Robert Walsh, until one identifier, viewing the body again, retracted: a scar that should have been there was absent, and the legs were wrong. Seaman Tommy Reade of the SS Cycle was excluded by his own shipmates at the morgue. A report that a man resembling him had shown a military pension card in the name 'Solomonson' at a Glenelg hotel in November 1948 was never resolved. Victoria Police disproved twenty-eight claims in their state alone. Each false name taught the investigators the same discipline this brain is built on: an identification is a claim, and it stands only as long as its evidence does."
+  },
+  {
+   "id": "i-mangnoson",
+   "ring": "investigation",
+   "title": "The Mangnoson affair",
+   "date": "1949-06-06",
+   "text": "In June 1949 the case's shadow fell on another family, and this brain records the episode briefly and without embroidery. Keith Mangnoson had told police the dead man was Carl Thompsen, who had worked with him at Renmark in 1939. On 6 June 1949 Mangnoson's two-year-old son Clive was found dead in the sandhills at Largs Bay, some 20 kilometres north of Somerton, his father unconscious beside him; the coroner could not determine the boy's cause of death either. The boy's mother reported threats from a masked man — 'keep away from the police or else' — and two local officials received anonymous threatening calls. Police suspected the calls may have been a hoax. No link between the Mangnoson affair and the death on Somerton Beach was ever established, and none is implied here. It is in the record because it happened, in the same winter, to people who had tried to help."
+  },
+  {
+   "id": "i-cast",
+   "ring": "investigation",
+   "title": "The plaster cast",
+   "date": "1949-06-07",
+   "text": "Before the burial, police had a plaster cast made of the dead man's head and shoulders — the work of technician Paul Lawson, dated 7 June 1949 in the case timeline. It was a identification tool: a face that could be shown to witnesses long after the body was in the ground, preserving details photographs flatten. The cast is held today by the South Australian Police Historical Society. Nobody in 1949 could have known its real significance: trapped in the plaster were strands of the man's own hair."
+  },
+  {
+   "id": "i-burial",
+   "ring": "investigation",
+   "title": "Buried as the unknown man",
+   "date": "1949-06-14",
+   "text": "On 14 June 1949 the man was buried in Adelaide's West Terrace Cemetery — gravesite P3, Row 12, Grave 106. The Salvation Army conducted the service, and the South Australian Grandstand Bookmakers Association paid for it, to save him from a pauper's burial. His headstone described him with the only words anyone could honestly use: the unknown man, found at Somerton Beach. In the years after, flowers began appearing on the grave. Police questioned a woman seen leaving the cemetery; she said she knew nothing of the man. Who left the flowers was never established."
+  },
+  {
+   "id": "i-feltus",
+   "ring": "investigation",
+   "title": "The detective who wrote it down",
+   "date": "2010-01-01",
+   "text": "Former South Australian detective Gerry Feltus took the case up as a cold case and, in 2010, published The Unknown Man, the most careful modern account of the investigation. Feltus interviewed Jessica Thomson in 2002 and found her, in his words, either 'evasive' or simply unwilling to talk about it; he believed she knew the dead man's identity. He also stated her family had given him permission to disclose her identity after her death — while the names printed in his book remained pseudonyms. His book is part of the record now: a policeman's scaffold on which much later work, including this brain's fact base, stands."
+  },
+  {
+   "id": "i-phillips",
+   "ring": "investigation",
+   "title": "A chief justice reads the file",
+   "date": "1994-01-01",
+   "text": "In 1994, John Harber Phillips — Chief Justice of Victoria and chairman of the Victorian Institute of Forensic Medicine — reviewed the case to determine the cause of death and concluded: 'There seems little doubt it was digitalis.' His reasoning: the organs were engorged, consistent with digitalis; there was no evidence of natural disease; and there was an 'absence of anything seen macroscopically which could account for the death'. This brain records the conclusion with its status attached: it is the considered reading of a very senior jurist examining a paper record forty-five years on — not a toxicological finding, and no poison was ever detected in the body for it to rest on."
+  },
+  {
+   "id": "j-number",
+   "ring": "jestyn",
+   "title": "A number traced to Moseley Street",
+   "date": "1949-07-26",
+   "text": "On 26 July 1949, police traced the unlisted telephone number pressed into the back of the Rubaiyat. It belonged to a nurse living in Moseley Street, Glenelg — about 400 metres, a quarter of a mile, north of where the body had been found. With that single trace, the case acquired its second centre: not a beach, but a house; not a stranger's car, but a woman who had never asked to be part of any of it."
+  },
+  {
+   "id": "j-who",
+   "ring": "jestyn",
+   "title": "Jessica Thomson",
+   "date": "1949-07-26",
+   "text": "She was Jessica Ellen Thomson (1921–2007), born Jessie Harkness in Marrickville, Sydney. During the war she had nursed at Royal North Shore Hospital in Sydney. By 1949 she was living in Glenelg under the surname Thomson. The record adds a nuance the police of the day may not have known: she and Prosper Thomson were not married until May 1950, after his divorce was finalised — in 1949 she was living under her future husband's name, and told police she was married. She was 27 years old, raising a young son, and building a life in a new city. Then detectives knocked, holding a dead man's book with her telephone number in it."
+  },
+  {
+   "id": "j-account",
+   "ring": "jestyn",
+   "title": "Her account",
+   "date": "1949-07-26",
+   "text": "Her account to police never changed on any record available to this brain. She said she did not know the dead man, and did not know why he would have her phone number, or why he would visit her suburb on the night of his death. She also told them something stranger, in his favour or against him no one can say: at some time in late 1948, an unidentified man had attempted to visit her, and had asked a next-door neighbour about her. Who that man was — the dead man, or someone else entirely — the record does not establish, and her account is the only source for the visit at all."
+  },
+  {
+   "id": "j-viewing",
+   "ring": "jestyn",
+   "title": "Shown the cast",
+   "date": "1949-07-26",
+   "text": "Police showed her the plaster cast of the dead man's head and shoulders. She said she could not identify the person depicted. What happened around that statement is recorded by the men who were there, and this brain attributes it to them rather than stating it as fact: Detective Sergeant Leane described her reaction as 'completely taken aback, to the point of giving the appearance that she was about to faint'. Paul Lawson, who made the cast and was present, recalled years later that after looking at the bust she immediately looked away and would not look at it again. A reaction is not an identification, and shock at a death mask needs no hidden explanation. But the moment has carried the case's central question ever since: recognition, or horror — the record holds the descriptions, and cannot choose between them."
+  },
+  {
+   "id": "j-gift",
+   "ring": "jestyn",
+   "title": "The inscribed copy",
+   "date": "1945-08-01",
+   "text": "In August 1945, at the Clifton Gardens Hotel in Sydney, Jessica Harkness gave a copy of the Rubaiyat to a young army lieutenant named Alf Boxall, about to be posted overseas. In the front she wrote out verse 70 — 'Indeed, indeed, Repentance oft before / I swore — but was I sober when I swore? / And then and then came Spring, and Rose-in-hand / My thread-bare Penitence a-pieces tore' — and signed herself 'JEstyn'. It is the act that ties her name to the book forever: not the dead man's copy, but the same book, given by the same hand, three years before anyone died on Somerton Beach."
+  },
+  {
+   "id": "j-boxall",
+   "ring": "jestyn",
+   "title": "Boxall, alive in Sydney",
+   "date": "1949-07-27",
+   "text": "Because she had given him a Rubaiyat, police first suspected the dead man might be Alf Boxall himself. On 27 July 1949, Sydney detectives found him — alive, working in the maintenance section of the Randwick Bus Depot, where he had worked before the war. His copy of the Rubaiyat was intact, its 'Tamam Shud' still in place. He was unaware of any link between the dead man and himself, and there is no evidence he had any contact with Jessica Thomson after 1945. Boxall had served in the Water Transport Section of the Royal Australian Engineers, seconded to the North Australia Observer Unit, a special operations unit, rising from lance corporal to lieutenant in three months. In 1978, asked on television whether there was an espionage connection to the dead man, he answered: 'It's quite a melodramatic thesis, isn't it?' He died on 17 August 1995."
+  },
+  {
+   "id": "j-prosper",
+   "ring": "jestyn",
+   "title": "Prosper Thomson",
+   "date": "1950-05-01",
+   "text": "Prosper George Thomson was a hire-car proprietor of Moseley Street, Glenelg, established in Adelaide from 1947 — he appears in the Adelaide Local Court in July 1948 as defendant in a car-sale dispute. His divorce from his first wife was finalised in early 1950, and in May 1950 he and Jessica were married. The police of 1949 dealt with the household as it presented itself; the paperwork of two lives being joined was still unfinished. Prosper Thomson died on 26 April 1995. Nothing in the record connects him to the dead man, and this brain records him for one reason only: he was part of the household whose telephone number was found in a dead man's book."
+  },
+  {
+   "id": "j-privacy",
+   "ring": "jestyn",
+   "title": "A name kept out of the record",
+   "date": "1949-07-26",
+   "text": "In 1949 Jessica Thomson asked the police not to keep a permanent record of her name, or release it to third parties: to be linked to such a case, she said, would be embarrassing and harmful to her reputation. The police agreed — a decision the record itself notes hampered later investigations. For the rest of her life she appeared in print only under pseudonyms, 'Jestyn' among them. She died on 13 May 2007, her account unchanged, her privacy intact. Her name is used in this brain because it is now openly part of the public record — and the fact that she asked not to be in it is part of that record too, and is honoured here by the manner of the telling: her account, her words, and no verdict on either."
+  },
+  {
+   "id": "j-daughter",
+   "ring": "jestyn",
+   "title": "What her daughter said",
+   "date": "2013-11-01",
+   "text": "In November 2013, three of Jessica and Prosper Thomson's relatives gave interviews to the television program 60 Minutes. Her daughter Kate said her mother had told her she had lied to the police — that she did know the Somerton man's identity, and that his identity was 'known to a level higher than the police force'. Kate suggested her mother and the dead man may both have been spies, noting that Jessica taught English to migrants, was interested in communism, and could speak Russian, though she would not say where she had learned it. These are a daughter's claims about a mother who can no longer answer, made six years after her death, and nothing in the documentary record corroborates them. They are recorded here as claims — attributed, unverified, and left exactly there."
+  },
+  {
+   "id": "th-poison",
+   "ring": "theories",
+   "title": "THEORY — the poison",
+   "date": "1949-06-21",
+   "text": "THEORY — stated as a theory; it is also the closest the official record ever came to a conclusion. The reading: he died of a cardiac glycoside — the class of Hicks's Exhibit C.18, digitalis or ouabain — a small oral dose, undetectable by 1948 toxicology. Its support: the coroner's opening assessment (not natural, probably poison, not accidental); Dwyer's conviction that the death could not have been natural; the autopsy's pattern of congestion with no natural cause found; Phillips's 1994 agreement. Its weaknesses, stated plainly: no poison was ever detected in the body; no container, syringe or source was ever found; the expected vomiting was absent, a gap Hicks himself flagged; and the coroner, given a decade, still would not sign it. What the record proves is narrower than the theory: a healthy man died, and medicine could not find a natural reason."
+  },
+  {
+   "id": "th-suicide",
+   "ring": "theories",
+   "title": "THEORY — his own act",
+   "date": "1949-06-01",
+   "text": "THEORY — stated as a theory. The reading: he took poison himself, on the beach or brought there, and the torn words were his farewell — Tamám Shud, 'it is finished', carried in a hidden pocket like a signature. Its support: the Rubaiyat's theme of living fully and ending without regret, which led some police to this view at the time; the coroner's first alternative; the deliberation implied by a checked suitcase and a removed set of labels. Its weaknesses: the coroner also held the death 'almost certainly not accidental' while refusing to exclude another's hand; there was no note in any ordinary sense, no poison container, and no witness to any act of his that day after the bus. The inquest's police witnesses gave the scrap itself no significance. A farewell is one reading of two printed words; the words also end every copy of a famous poem."
+  },
+  {
+   "id": "th-murder",
+   "ring": "theories",
+   "title": "THEORY — another's act",
+   "date": "1949-06-17",
+   "text": "THEORY — stated as a theory. The reading: he was killed — poisoned elsewhere, or on the beach by someone with him — and the scene was arranged or simply left. Its support: the coroner's refusal to exclude it; the polished shoes and J. B. Cleland's speculation that the body was carried to its resting place, which would explain the absence of vomit and convulsions at the scene; and a witness who came forward in 1959 — eleven years later — reporting a well-dressed man carrying another man on his shoulders along that beach on the night. Its weaknesses: the lateness and loneliness of that 1959 report; the evening witnesses' certainty that the prone man was alive at 7 pm — he raised an arm — in the very place he was found; no mark of violence on the body; no suspect, then or ever. Murder is the alternative the coroner kept open. Keeping it open is not evidence for it."
+  },
+  {
+   "id": "th-spy",
+   "ring": "theories",
+   "title": "THEORY — the spy",
+   "date": "1949-01-01",
+   "text": "THEORY — stated as a theory, and the case's most durable speculation. The reading: the dead man was an intelligence agent, killed or self-killed in the opening moves of the Cold War. Its context is real: his death came months before ASIO was founded, amid the Venona revelations of Soviet espionage in Australia, with the Woomera Test Range and the Radium Hill uranium mine in his death's own state; former Chief Superintendent Len Brown, who worked the case in the 1940s, believed the man came from a Warsaw Pact country, which would explain the failure to identify him; and Alf Boxall, the man in the book's other story, had served in a special operations unit. Against the theory stands the whole documentary record: no document, file, artefact or defector has ever corroborated it, and Boxall himself called the espionage thesis melodramatic. It survives on atmosphere — a code-like text, an erased identity, a poison no one could find — and atmosphere is not evidence. This brain labels it, and leaves it, exactly there."
+  },
+  {
+   "id": "th-code-readings",
+   "ring": "theories",
+   "title": "THEORIES — reading the lines",
+   "date": "2009-01-01",
+   "text": "THEORIES — every reading of the five lines is unproven, and they are gathered here so none can borrow another's authority. That the letters are a one-time-pad cipher keyed to the Rubaiyat itself (explored by Abbott's team, following the lines' quatrain-like shape) — unproven, and the exact edition needed is lost. That each letter begins a word of an English text (Abbott's team; Rehling's analysis agrees on the initials and dissents on the genre, calling it shorthand) — the strongest statistical reading, and still not a decipherment. That the final line spells out a message about moving to Moseley Street (Feltus's suggestion) — offered and labelled as a guess. That the letters are the initials of racehorses' names (Abbott's later suggestion, from the identified man's betting interests) — speculation laid on an identification that itself awaits confirmation. The lines have resisted the Defence Department, two universities and seventy years of amateurs. What they are is known. What they say is not."
+  },
+  {
+   "id": "th-reynolds",
+   "ring": "theories",
+   "title": "PROPOSED NAME — H. C. Reynolds",
+   "date": "2011-10-01",
+   "text": "CONTESTED — a proposed identification, never adopted. In 2011 an Adelaide woman gave biological anthropologist Maciej Henneberg an identification card her father had kept: a document issued in the United States in February 1918 to H. C. Reynolds, a British foreign seaman, aged 18. Henneberg compared the card's photograph with the dead man's and found the ear shapes a 'very good' match, and a mole of the same shape in the same position on the cheek — together, he said, enough that in a forensic case he could make 'a rare statement positively identifying the Somerton man'. Against it: searches of the US and UK National Archives and the Australian War Memorial found no records of any H. C. Reynolds; and some independent researchers hold that the card belonged to Horace Charles Reynolds, a Tasmanian who died in 1953 — five years after the man on the beach, which would exclude him entirely. SA Police said their Major Crime Branch would examine the information. Nothing further was established, and the claim was overtaken by the DNA work of the following decade."
+  },
+  {
+   "id": "th-halban",
+   "ring": "theories",
+   "title": "PROPOSED NAME — Carl Josef Halban",
+   "date": "2022-01-04",
+   "text": "A proposed identification, recorded for completeness. On 4 January 2022, former Adelaide lawyer Sophie Holsman nominated the Somerton Man as Carl/Charles Josef Halban, an Austrian milliner born in Vienna in 1902. The nomination was made publicly and has no official standing; within seven months the DNA announcement of July 2022 had redrawn the field entirely. It is kept in this brain for the same reason the false names of 1949 are kept: the history of a case includes the names it was offered, and the discipline of recording what became of each."
+  },
+  {
+   "id": "th-robin",
+   "ring": "theories",
+   "title": "CONTESTED — the Robin Thomson speculation",
+   "date": "2010-06-01",
+   "text": "CONTESTED — the case's most delicate speculation, stated with its full anatomy so it can be weighed rather than whispered. Robin Thomson (1947–2009) was Jessica Thomson's son. In 2010 Derek Abbott noted that photographs of Robin showed the same two rare traits as the dead man: a cymba larger than the cavum, and hypodontia — and estimated the chance of coincidence at between one in ten and one in twenty million. From this grew the suggestion that the Somerton Man was Robin's father. Members of Robin's own family were divided in public: his widow and daughter supported exhumation for DNA testing and said publicly they believed the suggestion; his sister Kate opposed exhumation as disrespectful to her brother. Two rare traits are a coincidence worth testing — they were never proof of paternity, and this brain never treated them as such. The test, when it came, answered the question in the negative, on the researchers' own report: Abbott stated that the 2022 DNA survey showed no genetic tie between Robin's line and the man identified as Webb — in the Smithsonian's summary, definitively proving Robin was not Webb's son. That answer stands or falls with the Webb identification itself, which awaits official confirmation. Until then, the honest status is: a speculation, tested by its own proposer, and reported by him as refuted."
+  },
+  {
+   "id": "th-meeting",
+   "ring": "theories",
+   "title": "THEORY — he came to see her",
+   "date": "1949-07-26",
+   "text": "THEORY — stated as a theory; it is the reading Derek Abbott held for much of his investigation, and its furniture is all in the record: her unlisted number in his book; her house 400 metres from his body; her own report that an unidentified man had tried to visit her in late 1948; the reaction Leane and Lawson described when she saw the cast. Read together, they sketch a man who came to Glenelg to find a woman who would not know him. Against the theory stands the only first-person evidence there is: her denial, given in 1949 and never withdrawn — she did not know him, she said, nor why he had her number. Nothing documentary corroborates a meeting, a correspondence, or any contact between them. The theory explains the case's geography beautifully. Geography is all it explains, and this brain leaves the woman's own account standing where she left it."
+  },
+  {
+   "id": "th-webb-reading",
+   "ring": "theories",
+   "title": "THE RESEARCHERS' READING — a man in despair",
+   "date": "2022-07-26",
+   "text": "THEORY — the interpretation offered by the identifying researchers, labelled as theirs. Abbott and Fitzpatrick read their identified man as follows: Carl Webb had lost four close relatives in seven years, had a documented history of despair (his wife's account includes an ether overdose in 1946 and poems about death as his 'greatest desire'), and 'spiralled down'; on their reading of his history and the autopsy findings, he travelled to Adelaide — Abbott speculates, possibly to find his estranged wife Dorothy, who by 1951 was reported living at Bute, South Australia — and took his own life by poisoning. It is a coherent human story assembled from real documents. It is also an interpretation: no coroner has adopted it, no new evidence about the death itself accompanies the identification, and the manner of death remains exactly where the coroner left it in 1958 — unsaid."
+  },
+  {
+   "id": "th-unknowns",
+   "ring": "theories",
+   "title": "What remains unknown",
+   "date": "2026-11-28",
+   "text": "Stated plainly, as the record stands at the end of 2026. Who he was: announced as Carl 'Charles' Webb by the researchers in 2022 — not yet verified by South Australia Police or Forensic Science South Australia, and not adopted by any coroner. How he died: unknown — no poison was ever detected, and every mechanism proposed is a reading of a congestion pattern. By whose act: unknown — the coroner's two alternatives of 1949 stand exactly as he left them. Why he came to Adelaide: unknown. Whether he knew, or tried to visit, Jessica Thomson: unknown — her denial is the only first-person evidence. What the five lines of letters mean, or whether they encode anything at all: unknown, and on the best analysis likely unknowable. Who left the book in the car on Jetty Road, and when: unknown. Whether the man the witnesses watched on the evening of 30 November was the dead man: believed by every witness, formally unprovable, as the coroner said. What would settle the case is equally plain: the coroner's consideration of the police report on the exhumed remains — outstanding, on the latest reporting — and, for the death itself, evidence that may no longer exist anywhere. The brain closes where the record does: with a name announced, and the questions standing."
+  },
+  {
+   "id": "n-hair",
+   "ring": "the-name",
+   "title": "The hairs in the plaster",
+   "date": "1949-06-07",
+   "text": "The cast Paul Lawson made in June 1949 was meant to preserve a face. It preserved something better: strands of the man's hair, trapped in the plaster as it set. The body in the grave had been embalmed in formaldehyde, which destroyed much of its DNA; the hair in the bust sat in a police historical collection, dry and untouched, for over seventy years. The identification of the Somerton Man, when it finally came, did not come from the grave. It came from the mask."
+  },
+  {
+   "id": "n-abbott",
+   "ring": "the-name",
+   "title": "A physicist takes up the case",
+   "date": "2009-03-01",
+   "text": "In March 2009, Derek Abbott — a professor of electrical and electronic engineering at the University of Adelaide — began a sustained attempt on the case with his students: attacking the letter lines statistically, and campaigning to exhume the body for DNA. His housekeeping was as important as his theories. He found the 1948 and 1949 autopsy reports missing, and no entry for the man in the pathology records he searched. He researched the period packaging of Barbour thread for clues to where the suitcase's thread card was bought. Whatever is concluded about his theories, the modern case — its timeline, its inquest transcript, its public record — runs on rails his team laid."
+  },
+  {
+   "id": "n-mtdna",
+   "ring": "the-name",
+   "title": "Mitochondrial first light",
+   "date": "2018-02-01",
+   "text": "In December 2017 Abbott announced that three 'excellent' hairs, at the right growth stage for DNA extraction, had been found on the plaster cast and submitted to the Australian Centre for Ancient DNA at the University of Adelaide. By February 2018 the team had a high-definition analysis of the man's mitochondrial DNA: haplogroup H4a1a1a, carried by about 1 per cent of Europeans. It was the first genetic fact ever established about him. Its limit is written into the molecule: mitochondrial DNA descends only through the maternal line, so it could narrow a population but test almost no relationship. The name would need the nuclear DNA in the same hairs, and a genealogy to read it against."
+  },
+  {
+   "id": "n-refused",
+   "ring": "the-name",
+   "title": "Refused, then granted",
+   "date": "2019-10-14",
+   "text": "The grave stayed shut for a decade of asking. In October 2011, Attorney-General John Rau refused exhumation: there must be, he said, 'public interest reasons that go well beyond public curiosity or broad scientific interest'. The family's own divisions were part of the weather — some of Jessica Thomson's descendants sought the test, others opposed disturbing the grave. In October 2019 a new Attorney-General, Vickie Chapman, granted approval, the interested parties covering the costs. The law had not changed; the balance of reasons had — a technology that could plausibly finish the question, and a soldier-identification policy that treated naming the dead as a public good."
+  },
+  {
+   "id": "n-exhumation",
+   "ring": "the-name",
+   "title": "The exhumation",
+   "date": "2021-05-19",
+   "text": "On 19 May 2021, the grave at West Terrace Cemetery was opened, as part of Operation Persevere and Operation Persist, South Australia's programmes for historical unidentified remains. The remains lay deeper in the ground than expected, and police reported them in 'reasonable' condition, and said they were optimistic about recovering DNA. Forensic Science South Australia began the official work. Anne Coxon, its Assistant Director of Operations, said: 'The technology available to us now is clearly light years ahead of the techniques available when this body was discovered in the late 1940s.' From this point the case ran on two tracks: the state's, from the bones; and the researchers', from the hairs in the mask. The researchers' track finished first."
+  },
+  {
+   "id": "n-announcement",
+   "ring": "the-name",
+   "title": "26 July 2022",
+   "date": "2022-07-26",
+   "text": "On 26 July 2022, Derek Abbott and American forensic genealogist Colleen M. Fitzpatrick announced that the Somerton Man was Carl 'Charles' Webb, an electrical engineer and instrument maker born on 16 November 1905 in Footscray, Melbourne. The method: DNA sequenced from the hairs in the plaster cast, searched against genealogical databases, produced matches to descendants of two distant cousins of Webb — one on his father's side, one on his mother's. Around those matches the pair built a family tree of some 4,000 people and worked it down to the one man who fitted: right age, right build, and — in Fitzpatrick's words — 'Carl is the one with no documented death'. Abbott stated his confidence at 99.9 per cent. After seventy-three years, the unknown man had a name, a birthplace, a trade, and a family. The announcement is recorded in this brain as what it is: a claim by two named researchers, by a stated method, awaiting the state's verification."
+  },
+  {
+   "id": "n-official",
+   "ring": "the-name",
+   "title": "‘Cautiously optimistic’",
+   "date": "2022-07-26",
+   "text": "The official response was careful, and this brain keeps it at the centre of the identification's status. South Australia Police said they were 'cautiously optimistic that this may provide a breakthrough'. Forensic Science South Australia — still working on DNA from the exhumed remains — declined to comment and did not verify the result. Confirmation, police noted, would ultimately be a matter for the coroner. One human detail from the announcement deserves its place in the record: by the time the identification was made, none of Webb's living relatives had known him personally. The name was restored to a man whose whole family of memory had already gone."
+  },
+  {
+   "id": "n-webb-life",
+   "ring": "the-name",
+   "title": "Carl Webb of Footscray",
+   "date": "1905-11-16",
+   "text": "As far as the documents take him: Carl 'Charles' Webb was born on 16 November 1905 in Footscray, Melbourne, the youngest of six children. His father, Richard August Webb, had emigrated from Hamburg; his mother was Eliza Amelia Morris Grace. The family opened a bakery in Springvale, and the three sons all worked in it in time. When the bakery closed, Carl retrained as an electrical engineer and instrument maker — the trade of the screwdriver in the suitcase. War thinned the family around him: his brother Roy died in Burma in 1943, a prisoner on the Thailand–Burma Railway; his sister Freda's son John Keane died the same year with the RAAF in Britain. Abbott's research counts four close relatives lost in seven years. None of this explains a death. It restores a life to the shape the documents support, which is the most this brain ever claims for anyone in it."
+  },
+  {
+   "id": "n-webb-marriage",
+   "ring": "the-name",
+   "title": "Doff's account",
+   "date": "1941-10-04",
+   "text": "On 4 October 1941 Webb married Dorothy 'Doff' Robertson, a pharmacist and chiropodist; they lived in a flat in Bromby Street, South Yarra. What follows is her account, given to researchers, and recorded here as hers: the marriage was not harmonious, largely because of his personality — solitary, few friends, in bed by seven each night, but also moody, violent and threatening, especially when facing defeat even over trivial matters. He was fond of poetry and wrote poems of his own, 'most of them on the subject of death, which he claims to be his greatest desire'. In March 1946, she said, he attempted suicide with an overdose of ether; she nursed him back to health, he scolded her for it, and became more violent. In September 1946 she fled, alleging years of physical and verbal abuse. He moved out in 1947; after April 1947 no official record of him has been found. Family members later believed he had gone to Cottesloe, in Perth, and lost contact. Dorothy applied for divorce in June 1951, citing desertion; it was granted in April 1952. She was reported, by 1951, to be living at Bute, in South Australia."
+  },
+  {
+   "id": "n-keane-explained",
+   "ring": "the-name",
+   "title": "The Keane clothes, reconsidered",
+   "date": "2022-07-26",
+   "text": "The suitcase's surviving names — T. Keane, Keane, Kean — were the investigation's most taunting loose end for seventy years. The identification offered them a mundane home, and this brain records it as a plausible reading, not a proof. Webb's eldest sister Freda had married a Thomas Keane; her son John Keane — the nephew who died with the RAAF in 1943 — had possessions suggesting time in the United States: coins, a map of Chicago, consistent with aircrew training in Canada on the way to Britain. John Keane and Carl Webb lived a twenty-minute drive apart. On Abbott's reading, the American-made clothes marked 'Keane' were family hand-me-downs that kept their labels because nobody was erasing anything — the labels that were removed were removed the way everyone's secondhand labels were. If that is right, the case's most sinister-looking fact was always its most ordinary. It is not proven. It fits, and fitting is all it does."
+  },
+  {
+   "id": "n-photographs",
+   "ring": "the-name",
+   "title": "A face from the family album",
+   "date": "2022-11-01",
+   "text": "For seventy-three years the man's only faces were the morgue photograph and the plaster cast. In November 2022, the ABC's Australian Story revealed photographs of Carl Webb from the 1920s, found in a Webb family album — a young man in the decade before everything. An independent researcher had also found a 1921 Swinburne Technical College football team photograph including a 'C. Webb', though which player he is has not been individually established. The album photographs do not prove anything by themselves; resemblance is the weakest currency in this case's long history of false identifications. But they changed the case's emotional register for good: the unknown man now had a youth, and a family album to be missing from."
+  },
+  {
+   "id": "n-standing",
+   "ring": "the-name",
+   "title": "Where it stands",
+   "date": "2026-07-01",
+   "text": "As the record stands at the end of 2026: the name Carl 'Charles' Webb rests on the researchers' 2022 announcement, made with the police's support for the process and the family's knowledge — and it remains unverified by South Australia Police and Forensic Science South Australia, and unadopted by any coroner. In July 2026 the ABC reported that SA Police described their coronial investigation as complex and ongoing, with the report to the coroner still to be completed; the coroner will then decide whether a new inquest is needed. Reporting in 2026 also stated that the West Terrace grave stands empty and the remains are believed still held at the Forensic Science Centre, until the coroner's findings allow the family to choose a reburial. A man was buried in 1949 as the unknown man. He waits, still officially, for the record to catch up with the plaster, the hairs, and the name they carried."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "t-discovery",
+   "why": "Places: the core opens with the body at dawn; this is that moment, in the record's own detail."
+  },
+  {
+   "from": "core",
+   "to": "e-scrap",
+   "why": "Supports: the scrap in the hidden pocket is the case's signature object — the core's 'it is finished' comes from this point."
+  },
+  {
+   "from": "core",
+   "to": "m-description",
+   "why": "Explains: the core says a well-dressed man; this is the full portrait the pathologist left of him."
+  },
+  {
+   "from": "core",
+   "to": "j-number",
+   "why": "Places: the core's mystery has a second centre — the house 400 metres away that this number led to."
+  },
+  {
+   "from": "core",
+   "to": "i-verdict",
+   "why": "Explains: the core says a coroner could not say; this is the coroner's own three sentences, nine years on."
+  },
+  {
+   "from": "core",
+   "to": "n-announcement",
+   "why": "Supports: the core's announced name rests entirely on this point — its method, its makers, and its status."
+  },
+  {
+   "from": "core",
+   "to": "th-unknowns",
+   "why": "Explains: the core states what is known; this point states, just as plainly, what is not — the brain holds both."
+  },
+  {
+   "from": "t-arrival",
+   "to": "t-ticket",
+   "why": "Sequence: the reconstructed morning begins with a train he did not take."
+  },
+  {
+   "from": "t-ticket",
+   "to": "t-suitcase-check",
+   "why": "Sequence: from the ticket he did not use to the case he did not reclaim — the two artefacts of the same hour."
+  },
+  {
+   "from": "t-suitcase-check",
+   "to": "t-bus",
+   "why": "Sequence: the case goes into the cloakroom; the man goes onto a bus. The reconstruction's hinge."
+  },
+  {
+   "from": "t-bus",
+   "to": "t-evening",
+   "why": "Sequence: the bus sets him down somewhere near Glenelg; by evening a man is lying on the sand."
+  },
+  {
+   "from": "t-evening",
+   "to": "t-still",
+   "why": "Sequence: the arm that rose and fell at 7 pm; the stillness that followed it for half an hour."
+  },
+  {
+   "from": "t-still",
+   "to": "t-death",
+   "why": "Inference: the watchers' stillness and the estimated hour of death are read against each other — Hicks noted the 7 pm movement could have been a last convulsion."
+  },
+  {
+   "from": "t-pasty",
+   "to": "t-death",
+   "why": "Supports: the pasty is the autopsy's clock — three to four hours before death — and so fixes the evening's last meal."
+  },
+  {
+   "from": "t-death",
+   "to": "t-discovery",
+   "why": "Sequence: the estimated hour passes; the dawn finds what the night left."
+  },
+  {
+   "from": "t-discovery",
+   "to": "t-first-name",
+   "why": "Sequence: the first name attached to the body arrived within two days — and was wrong within three."
+  },
+  {
+   "from": "t-discovery",
+   "to": "m-embalmed",
+   "why": "Consequence: because no one could name him, the body was embalmed — the step that preserved his face and compromised his DNA."
+  },
+  {
+   "from": "t-bus",
+   "to": "e-case-found",
+   "why": "Cross-check: the bus ticket's morning is the same morning the suitcase entered the cloakroom — the reconstruction stands or falls on both."
+  },
+  {
+   "from": "t-arrival",
+   "to": "m-silence",
+   "why": "Explains: a man whose arrival no one recorded is a man no record could name; the worldwide silence begins here."
+  },
+  {
+   "from": "t-evening",
+   "to": "i-shoes",
+   "why": "Tension: the witnesses were certain of the man and the place; the clean shoes made the pathologist doubt the story they told. Both are in the record."
+  },
+  {
+   "from": "m-description",
+   "to": "m-hands",
+   "why": "Extends: the portrait's details — the hands and feet that said his living was not made by labour."
+  },
+  {
+   "from": "m-description",
+   "to": "m-rare-traits",
+   "why": "Extends: within the ordinary description sat two statistical rarities that later became his fingerprints."
+  },
+  {
+   "from": "m-description",
+   "to": "n-photographs",
+   "why": "Contrast: the pathologist's word-portrait, and — seventy-four years later — photographs of the young man the researchers named."
+  },
+  {
+   "from": "m-dress",
+   "to": "m-labels",
+   "why": "Extends: the clothes were good and American-cut; the labels were gone. The fact and its ambiguity stand together."
+  },
+  {
+   "from": "m-labels",
+   "to": "e-case-found",
+   "why": "Parallel: the labels were stripped from what he wore and from what he packed — the same gesture, in the case and on the man."
+  },
+  {
+   "from": "m-pockets",
+   "to": "e-scrap",
+   "why": "Places: the pockets held tickets and gum — and one thing more, in a pocket sewn inside a pocket, unfound for six months."
+  },
+  {
+   "from": "m-pockets",
+   "to": "t-ticket",
+   "why": "Detail: the unused Henley Beach ticket is one item of the pocket inventory; its story is told on the timeline."
+  },
+  {
+   "from": "m-autopsy",
+   "to": "m-poison-opinion",
+   "why": "Extends: the findings are the body's testimony; this is the pathologist's conclusion drawn from them — labelled by him a suggestion."
+  },
+  {
+   "from": "m-autopsy",
+   "to": "i-inquest-opens",
+   "why": "Supports: the autopsy's pattern — no natural cause — is what the coroner's four opening points were built on."
+  },
+  {
+   "from": "m-poison-opinion",
+   "to": "i-hicks",
+   "why": "Dialogue: Dwyer suggested a barbiturate; Hicks, under oath, pointed to a different class entirely. The record holds both."
+  },
+  {
+   "from": "m-autopsy",
+   "to": "th-poison",
+   "why": "Grounds: every poison theory in this case is a reading of this congestion pattern and this absence of natural cause."
+  },
+  {
+   "from": "m-embalmed",
+   "to": "n-hair",
+   "why": "Irony: the formaldehyde compromised the body's DNA — so the answer survived not in the embalmed body but in the plaster cast."
+  },
+  {
+   "from": "m-rare-traits",
+   "to": "n-mtdna",
+   "why": "Continuity: the traits were the body's statistical fingerprints while it had no name; the genetic work began from the same body, by another road."
+  },
+  {
+   "from": "m-silence",
+   "to": "i-false-ids",
+   "why": "Explains: the silence of anyone who knew him is why the names of strangers kept being offered — and kept collapsing."
+  },
+  {
+   "from": "e-scrap",
+   "to": "e-edition",
+   "why": "Identifies: the scrap's blank reverse pointed to one rare printing; this is the book it came from."
+  },
+  {
+   "from": "e-edition",
+   "to": "e-car",
+   "why": "Places: a copy of that printing was left in a car on Jetty Road — the trail from the pocket to Glenelg."
+  },
+  {
+   "from": "e-car",
+   "to": "e-finder",
+   "why": "Custody: the book in the car becomes evidence only when this unnamed man hands it in, eight months later."
+  },
+  {
+   "from": "e-finder",
+   "to": "e-match",
+   "why": "Custody: his copy is the one the scrap is tested against; the chain runs through his anonymous hands."
+  },
+  {
+   "from": "e-match",
+   "to": "e-code",
+   "why": "Reveals: the matched book carried more than the torn page — the indentations in its back cover are this point."
+  },
+  {
+   "from": "e-code",
+   "to": "e-code-attempts",
+   "why": "Sequence: the lines as recorded; then seventy years of attempts to read them, none successful."
+  },
+  {
+   "from": "e-code",
+   "to": "e-numbers",
+   "why": "Neighbours: the letter lines and the two numbers shared the back of the same book — one silence beside another."
+  },
+  {
+   "from": "e-numbers",
+   "to": "j-number",
+   "why": "Leads: of the two numbers, one was traced — to a nurse's house 400 metres from the body."
+  },
+  {
+   "from": "e-case-found",
+   "to": "e-case-contents",
+   "why": "Opens: the cloakroom case is found; this is everything inside it."
+  },
+  {
+   "from": "e-case-contents",
+   "to": "e-thread",
+   "why": "Detail: among the case's contents, one card of thread ties it to the trousers the dead man wore."
+  },
+  {
+   "from": "e-thread",
+   "to": "e-scrap",
+   "why": "Knot: the Barbour thread had repaired the lining of the very pocket in which the scrap was hidden."
+  },
+  {
+   "from": "e-thread",
+   "to": "n-keane-explained",
+   "why": "Re-read: the Keane names on the case's clothes were a taunt for seventy years; the identification gave them a mundane candidate home."
+  },
+  {
+   "from": "e-scrap",
+   "to": "th-suicide",
+   "why": "Feeds: the scrap's two words are the suicide theory's most-quoted exhibit — and the inquest police gave them no significance."
+  },
+  {
+   "from": "e-car",
+   "to": "th-meeting",
+   "why": "Furniture: a book left in a car near her suburb is part of the meeting theory's geography — recorded here as furniture, not proof."
+  },
+  {
+   "from": "e-lost",
+   "to": "n-abbott",
+   "why": "Motivates: the missing autopsy reports and vanished statements are what the modern investigation discovered it had to work without."
+  },
+  {
+   "from": "e-code-attempts",
+   "to": "th-code-readings",
+   "why": "Boundary: the documented attempts end in failure; the readings gathered as theories begin where the attempts stop."
+  },
+  {
+   "from": "i-leane",
+   "to": "e-finder",
+   "why": "Explains: the finder is 'Ronald Francis' because of this man's professional habit — pseudonyms for witnesses."
+  },
+  {
+   "from": "i-leane",
+   "to": "i-inquest-opens",
+   "why": "Sequence: the detectives' file becomes the coroner's inquiry; Leane's investigation is its foundation."
+  },
+  {
+   "from": "i-inquest-opens",
+   "to": "i-hicks",
+   "why": "Evidence: the inquest's scientific centre — a professor, two unnamed drugs, and a sealed exhibit."
+  },
+  {
+   "from": "i-inquest-opens",
+   "to": "m-poison-opinion",
+   "why": "Evidence: Dwyer's opinion was put before the coroner whose opening it shaped."
+  },
+  {
+   "from": "i-shoes",
+   "to": "th-murder",
+   "why": "Feeds: the polished shoes and the carried-body speculation are the murder theory's best furniture — labelled speculation by their own author."
+  },
+  {
+   "from": "i-hicks",
+   "to": "i-verdict",
+   "why": "Tension: Hicks could point to a class of poison but not conclude; nine years later the coroner concluded nothing either. The gap between them is the case."
+  },
+  {
+   "from": "i-verdict",
+   "to": "th-unknowns",
+   "why": "Frames: the coroner's three sentences define the questions the unknowns point simply restates in modern dress."
+  },
+  {
+   "from": "i-false-ids",
+   "to": "e-thread",
+   "why": "Method: the laundry-mark trail was one of the false-identification roads — circulated nationwide, and fruitless."
+  },
+  {
+   "from": "i-mangnoson",
+   "to": "i-verdict",
+   "why": "Parallel: the same coronial system, in the same winter, could not determine a child's cause of death either — the limits of 1949 forensic medicine, twice over."
+  },
+  {
+   "from": "i-cast",
+   "to": "i-burial",
+   "why": "Sequence: the cast was taken first; then the grave. The face was kept because the name was not."
+  },
+  {
+   "from": "i-cast",
+   "to": "j-viewing",
+   "why": "Use: the cast's first work was to be shown to witnesses — this is the viewing the case turns on."
+  },
+  {
+   "from": "i-cast",
+   "to": "n-announcement",
+   "why": "Continuity: the cast made to identify him in 1949 is the object that named him in 2022 — by the hair it kept, not the face."
+  },
+  {
+   "from": "i-burial",
+   "to": "n-exhumation",
+   "why": "Continuity: the grave the bookmakers paid for in 1949 is the grave the state opened in 2021."
+  },
+  {
+   "from": "i-burial",
+   "to": "n-standing",
+   "why": "Continuity: the grave that held the unknown man for seventy-two years now stands empty, on the latest reporting, pending the coroner."
+  },
+  {
+   "from": "i-feltus",
+   "to": "j-privacy",
+   "why": "Source: the modern account of her privacy — and of its cost to the investigation — comes substantially from this man's book."
+  },
+  {
+   "from": "i-feltus",
+   "to": "n-abbott",
+   "why": "Scaffold: the cold-case detective's record is the platform the university investigation built on."
+  },
+  {
+   "from": "i-phillips",
+   "to": "th-poison",
+   "why": "Support claimed: a chief justice's 1994 reading is the poison theory's most senior endorsement — and is labelled here as a reading, not a finding."
+  },
+  {
+   "from": "j-number",
+   "to": "j-who",
+   "why": "Identifies: the traced number becomes a person — a nurse from Marrickville, building a life in Glenelg."
+  },
+  {
+   "from": "j-number",
+   "to": "t-discovery",
+   "why": "Measure: her house stood about 400 metres from the spot where this point's body lay. Geography is documented; meaning is not."
+  },
+  {
+   "from": "j-who",
+   "to": "j-account",
+   "why": "Voice: who she was, in the record; then what she said, in her own account."
+  },
+  {
+   "from": "j-account",
+   "to": "j-viewing",
+   "why": "Sequence: she denied knowing him; then they showed her his face in plaster."
+  },
+  {
+   "from": "j-account",
+   "to": "j-gift",
+   "why": "Source: the gift of the other Rubaiyat is known because she told the police about it herself, in this account."
+  },
+  {
+   "from": "j-gift",
+   "to": "j-boxall",
+   "why": "Leads: her inscribed copy made this man a suspect in a death — until Sydney detectives found him alive."
+  },
+  {
+   "from": "j-gift",
+   "to": "e-edition",
+   "why": "Kinship: two copies of the same rare-hearted book — hers, given openly in 1945; his, torn and left in a car in 1948. No evidence connects the two copies but the woman who held one of them."
+  },
+  {
+   "from": "j-boxall",
+   "to": "th-spy",
+   "why": "Feeds and answers: Boxall's special-operations service feeds the spy theory; his own verdict on it — 'melodramatic' — is recorded in the same breath."
+  },
+  {
+   "from": "j-who",
+   "to": "j-prosper",
+   "why": "Context: the surname she was living under in 1949 was this man's, a year before the marriage that made it hers."
+  },
+  {
+   "from": "j-prosper",
+   "to": "j-privacy",
+   "why": "Context: the reputation she asked police to protect was a household's as much as a woman's — a new marriage, a young child, a hire-car business on Moseley Street."
+  },
+  {
+   "from": "j-privacy",
+   "to": "j-daughter",
+   "why": "Sequence: the name was kept out of the record for her lifetime; the family's public words came after her death, from her children."
+  },
+  {
+   "from": "j-daughter",
+   "to": "th-spy",
+   "why": "Source: the spy theory's most intimate version — that she too was an agent — comes from this daughter's claims, attributed and uncorroborated."
+  },
+  {
+   "from": "j-viewing",
+   "to": "th-meeting",
+   "why": "Feeds: the reaction Leane and Lawson described is the meeting theory's most human exhibit — and it is two men's description of a woman's face, not her words."
+  },
+  {
+   "from": "j-account",
+   "to": "th-meeting",
+   "why": "Counterweight: against the whole meeting theory stands this — her denial, given in 1949 and never withdrawn. The theory must carry it, and does."
+  },
+  {
+   "from": "th-poison",
+   "to": "th-suicide",
+   "why": "Alternatives: the coroner's own fork — the poison, if poison it was, given by his hand or another's. The theories share the evidence and divide on the hand."
+  },
+  {
+   "from": "th-suicide",
+   "to": "th-murder",
+   "why": "Alternatives: the same beach, the same night, two incompatible stories — the inquest refused to choose, and so does this brain."
+  },
+  {
+   "from": "th-murder",
+   "to": "t-evening",
+   "why": "Tension: if he was carried to the beach dead, the man the couples watched at 7 pm was already dead or was someone else — the witnesses believed neither."
+  },
+  {
+   "from": "th-spy",
+   "to": "e-code",
+   "why": "Prop: the spy theory's chief exhibit is these unread lines — a code implies a coder, and a coder implies a service. The implication is the theory's, not the record's."
+  },
+  {
+   "from": "th-code-readings",
+   "to": "th-unknowns",
+   "why": "Residue: after every reading fails, what remains is the unknowns point — the lines' meaning is on its list."
+  },
+  {
+   "from": "th-reynolds",
+   "to": "n-announcement",
+   "why": "Superseded: the ear-match claim of 2011 was the identification question's best pre-DNA answer; the DNA work redrew it."
+  },
+  {
+   "from": "th-halban",
+   "to": "n-announcement",
+   "why": "Superseded: the last name proposed before the announcement, overtaken by it within seven months."
+  },
+  {
+   "from": "th-robin",
+   "to": "n-announcement",
+   "why": "Answered, conditionally: the DNA announcement is the same event that, on its proposer's own report, closed this speculation — if the identification stands."
+  },
+  {
+   "from": "th-meeting",
+   "to": "th-webb-reading",
+   "why": "Rival journeys: one theory brings him to Adelaide for the nurse in Glenelg; the researchers' later reading brings him for his estranged wife. Both are labelled; neither is documented."
+  },
+  {
+   "from": "th-webb-reading",
+   "to": "n-webb-marriage",
+   "why": "Grounds: the researchers' reading of the death rests on this woman's account of the marriage — her words, his despair, their inference."
+  },
+  {
+   "from": "n-hair",
+   "to": "n-mtdna",
+   "why": "Sequence: the hairs waited in the plaster for seventy years; this is the first science ever drawn from them."
+  },
+  {
+   "from": "n-abbott",
+   "to": "n-mtdna",
+   "why": "Agency: the cast-hair programme was this team's work, from the 2009 campaign to the 2017 announcement of usable hairs."
+  },
+  {
+   "from": "n-abbott",
+   "to": "n-refused",
+   "why": "Campaign: the exhumation this point's team proposed was refused in 2011 and granted in 2019 — the decade between is the case's modern tempo."
+  },
+  {
+   "from": "n-refused",
+   "to": "n-exhumation",
+   "why": "Sequence: permission, then the opening of the grave — under two police operations for the unidentified dead."
+  },
+  {
+   "from": "n-exhumation",
+   "to": "n-announcement",
+   "why": "Parallel tracks: the state dug for DNA from the bones; the name came first from the other track — the hairs in the mask."
+  },
+  {
+   "from": "n-exhumation",
+   "to": "n-standing",
+   "why": "Unfinished: the official DNA work begun at the exhumation is the same work whose coronial report was still outstanding in 2026."
+  },
+  {
+   "from": "n-mtdna",
+   "to": "n-announcement",
+   "why": "Ladder: mitochondrial DNA could only narrow a population; the nuclear genealogy from the same hairs is what produced a name."
+  },
+  {
+   "from": "n-announcement",
+   "to": "n-official",
+   "why": "Status: the announcement and the official response are one event with two voices — confidence, and 'cautiously optimistic'. Both are recorded."
+  },
+  {
+   "from": "n-announcement",
+   "to": "n-webb-life",
+   "why": "Unfolds: a name is a door; behind it, the documented life — Footscray, the bakery, the instruments, the war's losses."
+  },
+  {
+   "from": "n-webb-life",
+   "to": "n-webb-marriage",
+   "why": "Continues: the life, continued into the marriage whose end is the last documented chapter before the silence of 1947."
+  },
+  {
+   "from": "n-webb-life",
+   "to": "n-photographs",
+   "why": "Face: the life in documents; then, months after the announcement, the life in photographs."
+  },
+  {
+   "from": "n-official",
+   "to": "n-standing",
+   "why": "Continuity: 'cautiously optimistic' in 2022; 'complex and ongoing' in 2026. The official position has moved slowly, and this brain tracks it as it moves."
+  },
+  {
+   "from": "n-standing",
+   "to": "th-unknowns",
+   "why": "Closes the loop: where the case stands is defined by what remains unknown — the two points are the same list, told from opposite ends."
+  }
+ ]
+}

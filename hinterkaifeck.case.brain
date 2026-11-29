@@ -1,0 +1,1111 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "case",
+ "title": "THE HINTERKAIFECK CASE BRAIN — the six of the Einöde Hinterkaifeck, 1922: the people, the record, the open questions",
+ "authored": "2026-11-28",
+ "author": "Nyx",
+ "directed_by": "80 — case brain for the Mystery Brains project, from the queue in CASES.md (Hinterkaifeck, Roanoke, Gardner): the same discipline on the six killings at Hinterkaifeck in Bavaria, 1922. (2026-11-28)",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the killings of six people at the lone farmstead of Hinterkaifeck in Upper Bavaria, on the night of 31 March – 1 April 1922, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the surviving investigation record (Neuburg prosecutor's file A 169/1922) as archived and summarised at hinterkaifeck.net, the 1922 statements and reports, the Donaukurier's anniversary scholarship, Leuschner's standard account, and the Fürstenfeldbruck police academy's 2007 review — cross-checked against each other, with their disagreements carried, not smoothed. This brain does not say who killed the six of Hinterkaifeck. No one was ever charged, and this brain charges no one: every suspect in it is a candidacy, labeled contested, with the evidence offered for the candidacy and the record's answer to it standing in the same point. What the family suffered in its own courts before 1922 is stated as the court record states it. The haunting talk and the devil are carried as what they are — testimony and the colour of 1922 — never as evidence. Enter at the centre for the case in one breath; at THE PEOPLE for the six, who come first; at THE DAYS BEFORE for the footprints that never led back; at THE OPEN QUESTIONS for what a century has not answered. Nothing in this brain is invented. Where the record ends, the points say so.",
+ "core": {
+  "id": "core",
+  "title": "THE CASE — one breath",
+  "text": "In the last days of March 1922, on a lone farm behind the hamlet of Kaifeck in Upper Bavaria, a farmer named Andreas Gruber found footprints in fresh snow that came out of the forest to his house — and none that went back. His family had heard footsteps in the attic where no one was; a newspaper no one had bought had appeared on the farm; a house key was gone. He told his neighbours, refused their help, and reported nothing. On the night of 31 March, Andreas, his wife Cäzilia, their widowed daughter Viktoria, and Viktoria's little girl Cäzilia were killed in the barn, one by one, with the farm's own mattock; in the house, Viktoria's baby son Josef was killed in his cot, and Maria Baumgartner, the new maid, in her bed — on her first night under that roof. For three days afterwards someone fed the cattle, ate the bread, and lit the fire, while the six lay dead. Neighbours found them on 4 April. Munich's investigators questioned more than a hundred people across sixty-four years, and charged none. The skulls sent to Munich were lost in a later war; the farm was pulled down within the year. The case is unsolved. This brain holds what the record holds — beginning, as it should, with the six themselves."
+ },
+ "rings": [
+  {
+   "id": "the-people",
+   "name": "THE PEOPLE",
+   "note": "The people first: the six who died, the husband who may not have, the neighbour who found them, the maid who left, and the ring of witnesses around a farm that kept itself to itself."
+  },
+  {
+   "id": "the-farm",
+   "name": "THE FARM",
+   "note": "The Einöde itself: a lone farmstead behind Kaifeck, its joined buildings and long attic, its forest, its tools, its animals — and what became of it."
+  },
+  {
+   "id": "the-days-before",
+   "name": "THE DAYS BEFORE",
+   "note": "The prelude, item by item: the maid who fled a haunted house, the footsteps in the attic, the stranger's newspaper, the lost key, the footprints that never led back."
+  },
+  {
+   "id": "the-night",
+   "name": "THE NIGHT",
+   "note": "31 March – 1 April 1922: what the record can reconstruct of the killings, and the empty centre where no witness stands."
+  },
+  {
+   "id": "the-discovery",
+   "name": "THE DISCOVERY",
+   "note": "Four days of a farm kept alive by someone, the absences that finally spoke, and the afternoon of 4 April when the neighbours went in."
+  },
+  {
+   "id": "the-investigation",
+   "name": "THE INVESTIGATION",
+   "note": "Reingruber's team, the autopsies, the skulls sent to Munich — and every candidacy the record holds, each labeled contested, each with its answer beside it."
+  },
+  {
+   "id": "the-open-questions",
+   "name": "THE OPEN QUESTIONS",
+   "note": "What a century has not answered: who was in the attic, why anyone stayed, and what evidence no longer exists to settle it."
+  }
+ ],
+ "memories": [
+  {
+   "id": "p-andreas",
+   "ring": "the-people",
+   "title": "Andreas Gruber — the farmer",
+   "date": "1858-11-09",
+   "text": "Andreas Gruber was born on 9 November 1858 at Grainstetten and came to Hinterkaifeck by his marriage in 1886 to Cäzilia Sanhüter, whose farm it was. He was 63 when he died. The record and the neighbourhood accounts remember a hard, stubborn, secretive man: a farmer who held his house to be his own affair, kept his family's sorrows behind his own door, and — in the last week of his life, with footprints in his snow and footsteps over his ceiling — refused his neighbours' help and sent no word to the police. In 1915 a court had convicted him and his daughter Viktoria of incest; he served a year in prison. That conviction is court record, and this brain states it as such. He was killed first among the four in the barn, or among the first — the record cannot order the four with certainty."
+  },
+  {
+   "id": "p-cazilia-elder",
+   "ring": "the-people",
+   "title": "Cäzilia Gruber — the farm was hers",
+   "date": "1849-11-27",
+   "text": "Cäzilia Gruber, née Sanhüter, was born on 27 November 1849 at Gerolsbach; she was 72 when she died (some accounts give 70 — the birth date fixes it). Hinterkaifeck came to her in 1877, in the divorce settlement from her first husband, Josef Asam, by whom she had three children. With Andreas she had two daughters, Viktoria and Sophie. The farm the world now names for its murders was hers for forty-five years — through two marriages, five children, and the long seclusion of the place. She was killed in the barn beside her husband, her daughter and her granddaughter. The record gives her few words of her own; she stands in it as the farm's first owner and its eldest dead."
+  },
+  {
+   "id": "p-viktoria",
+   "ring": "the-people",
+   "title": "Viktoria Gabriel — the daughter",
+   "date": "1914-03-11",
+   "text": "Viktoria Gabriel, née Gruber, was 35 when she died — the farm's daughter, its heir, and the centre of its story. She married Karl Gabriel of Waidhofen on 11 March 1914; the farm was transferred to the young couple that day. Karl was reported killed at Arras within the year, and Viktoria raised their daughter Cäzilia at Hinterkaifeck and sang in the church choir. What the courts did to her is record: convicted with her father in 1915, she served a month for what the indictment called their incestuous relationship — the record of a father's abuse, kept in the law's colder words. In 1919 she told her lover, Lorenz Schlittenbauer, that her newborn son Josef was her father's child; the second prosecution failed on Schlittenbauer's shifting testimony. She was killed in the barn with her parents and her daughter."
+  },
+  {
+   "id": "p-cazilia-young",
+   "ring": "the-people",
+   "title": "Cäzilia Gabriel — Cilli, seven years old",
+   "date": "1915-01-09",
+   "text": "Cäzilia Gabriel — Cilli — was born on 9 January 1915, weeks after her father Karl was reported killed in France, and she was seven years old when she died (some accounts vary her age; her birth date does not). She was the farm's schoolgirl: it was her unexplained absence from school, as much as anything, that told the village something was wrong. A school friend later reported the child's account of the night before the murders — her mother fleeing into the forest after a violent argument, found only hours later — testimony at second hand, and carried in this brain as such. She died in the barn with her mother and grandparents. What the autopsy found about her last hours stands in THE NIGHT, stated once, at the record's level."
+  },
+  {
+   "id": "p-josef",
+   "ring": "the-people",
+   "title": "Josef — two years old",
+   "date": "1919-09-01",
+   "text": "Josef was born in September 1919, Viktoria's son, and he was two years old when he was killed in his bassinet in his mother's room. His short life had already passed through the courts: his mother told Lorenz Schlittenbauer the boy was her own father's child; Schlittenbauer reported it, withdrew it, swore to it again, and finally agreed to accept the boy as his son. The record never settled who Josef's father was, and it cannot even settle his name — the papers carry him as Josef Gabriel and as Josef Gruber, a small fossil of the dispute. When Schlittenbauer entered the farmhouse alone on 4 April, he is reported to have said he had gone in to look for Josef. The boy he had agreed to call his son was already dead."
+  },
+  {
+   "id": "p-maria",
+   "ring": "the-people",
+   "title": "Maria Baumgartner — the maid of one day",
+   "date": "1922-03-31",
+   "text": "Maria Baumgartner was 44 when she came to Hinterkaifeck on the afternoon of Friday 31 March 1922 to take up the maid's place that had stood empty for six months. Her sister escorted her to the farm, stayed briefly, and left — most likely the last person outside the household to see its people alive. Maria had worked at the farm for a single day. That night she was killed in her bedchamber, in a house she had entered that afternoon, among people she had just met, in a quarrel — if quarrel it was — that cannot have been with her. Of all the six, her death is the plainest measure of the killer's intent: whoever came that night came for the household entire, witnesses included."
+  },
+  {
+   "id": "p-karl",
+   "ring": "the-people",
+   "title": "Karl Gabriel — the husband reported dead",
+   "date": "1914-12-12",
+   "text": "Karl Gabriel of Waidhofen married Viktoria Gruber on 11 March 1914 and received Hinterkaifeck with her. Called up when the Great War began, he was reported killed at the Battle of Arras on 12 December 1914; his body was never recovered, and his daughter was born the following month. Two of his comrades, Josef Bichler and Nikolaus Haas, later reported that they had positively identified his body in the field. Both things stand in the record — the identification and the unrecovered body — and between them grew one of the case's most durable candidacies: that Karl Gabriel had not died in France at all. That candidacy is examined in THE INVESTIGATION, labeled contested, with the claims and the answers side by side. As a man, he is here: a bridegroom of one spring, a soldier of one winter, a father who never saw his child."
+  },
+  {
+   "id": "p-schlittenbauer",
+   "ring": "the-people",
+   "title": "Lorenz Schlittenbauer — the neighbour",
+   "date": "1922-04-04",
+   "text": "Lorenz Schlittenbauer was the Grubers' near neighbour, a widower from 1918, and — after Karl Gabriel's reported death — Viktoria's lover, in marriage negotiations that collapsed into the paternity dispute over little Josef: he reported Andreas to the authorities, withdrew, swore again, and agreed in the end to accept the boy as his own. On 4 April 1922 it was Schlittenbauer who sent his sons to the silent farm, Schlittenbauer who went with two neighbours and found the bodies, and Schlittenbauer who unlocked the farmhouse door and went in alone. Suspicion settled on him early and never entirely lifted; he was never charged, and before his death in 1941 he won slander suits against those who called him the murderer of Hinterkaifeck. His candidacy, and the record's answers to it, stand in THE INVESTIGATION."
+  },
+  {
+   "id": "p-rieger",
+   "ring": "the-people",
+   "title": "Kreszenz Rieger — the maid who left",
+   "date": "1921-09-01",
+   "text": "Kreszenz Rieger worked at Hinterkaifeck from November 1920 to September 1921, and then she left — widely reported to have said the house was haunted, that she heard noises in the attic and felt watched in it. Her leaving is the prelude's first note: the farm stood without a maid for six months, until Maria Baumgartner came on the last day. Rieger survived, and so she became something none of the six could be — a witness. Her testimony afterwards named candidacy after candidacy: the Bichler brothers, Georg Siegl, the Thaler brothers, a stranger at her window on the night itself. Each is carried in this brain as her testimony, labeled with her name — the record of what one woman believed, offered to investigators who could prove none of it."
+  },
+  {
+   "id": "p-neighbours",
+   "ring": "the-people",
+   "title": "The neighbours — the ring of witnesses",
+   "date": "1922-04-04",
+   "text": "Hinterkaifeck kept itself to itself, but it was not unseen. Around it stood the small ring of people whose testimony is nearly all this case has: Michael Pöll and Jakob Sigl, who went in with Schlittenbauer on 4 April; the coffee sellers Hans and Eduard Schirovsky, who knocked on 1 April and left; the mechanic Albert Hofner, who repaired an engine in the empty yard for four and a half hours; the craftsman Michael Plöckl, blinded by a lantern in the night; the farmer Simon Reißländer, who saw two figures turn their faces away at the forest's edge. None of them saw the crime. Together, their small sightings — a gate open, a fire lit, a family missing from church — are the frame the record hangs on."
+  },
+  {
+   "id": "f-place",
+   "ring": "the-farm",
+   "title": "Hinterkaifeck — the farm behind Kaifeck",
+   "date": "1863-01-01",
+   "text": "Hinterkaifeck was an Einöde, a lone farmstead, in Upper Bavaria — about 500 metres south-west of Gröbern and a kilometre north of the hamlet of Kaifeck, in the municipality of Wangen, some 70 kilometres north of Munich. Its name was never an official place name: Hinter, behind — the farm behind Kaifeck, hidden in the woods. The farmstead was built around 1863 and came to Cäzilia Gruber in 1877. It was, by every account, a place apart: one household at the forest's edge, reached by farm tracks, keeping its own counsel. Everything in this case bends around that isolation — the unreported warnings, the four undiscovered days, and a killer whom no one saw come or go."
+  },
+  {
+   "id": "f-layout",
+   "ring": "the-farm",
+   "title": "One roof — house, stable, barn",
+   "date": "1922-03-31",
+   "text": "The farm's buildings stood joined in the Bavarian manner: dwelling house, stable and barn connected, so that the household could pass from kitchen to cattle without crossing the yard — and so could anyone who knew the way. One long attic ran over the buildings. There was a machine room, whose door Andreas found with its lock broken in the last week of March 1922. The layout is a fact of the case, not a detail: the four who died in the barn were killed a few steps, under cover, from the rooms where the other two died in their beds; and the attic above both house and barn was the one space the family feared and could never find occupied."
+  },
+  {
+   "id": "f-attic",
+   "ring": "the-farm",
+   "title": "The attic — the space above the ceiling",
+   "date": "1922-03-31",
+   "text": "The attic ran the length of the joined buildings, over the living rooms and the barn alike — a storage space of odds and ends, reached from within the farm. It is the case's most famous room. The maid Rieger heard noises in it and left the farm over them; the family heard footsteps in it through the last winter and Andreas searched it and found no one. After the demolition in 1923, the bloodied mattock — the weapon the investigation had failed to find — was discovered hidden in the attic, under its floor in some accounts. Whether anyone ever lived up there, hiding over the family in the days before the murders, is the theory the attic invites and the record never proves. The space is real; the occupant is not established."
+  },
+  {
+   "id": "f-forest",
+   "ring": "the-farm",
+   "title": "The forest edge",
+   "date": "1922-03-31",
+   "text": "Dense forest pressed close on Hinterkaifeck, and the case begins and ends at its edge. Out of the forest came the single line of footprints in the snow that Andreas found in the last days of March — to his machine-room door, and not back. At the forest's edge a stranger was seen watching the farm, in the accounts that came later. And at the forest's edge, at three in the morning after the murders, the farmer Simon Reißländer saw two figures who turned their faces away when they noticed him. The forest was the farm's wall and its blind side: whoever knew it could approach unseen, watch unobserved, and leave no road behind them."
+  },
+  {
+   "id": "f-isolation",
+   "ring": "the-farm",
+   "title": "A farm that kept itself to itself",
+   "date": "1922-03-31",
+   "text": "Hinterkaifeck's isolation was social as much as geographic. The family kept money in the house — a large sum was found untouched after the murders, which killed the robbery theory in its cradle. They employed farmhands and maids who came and went and carried tales both ways. Their sorrows were village knowledge since the trial of 1915, yet the household's door stayed shut: when the warnings came in March 1922, Andreas told neighbours and refused their help in the same breath. A farm that will not be helped cannot be watched over. The four days the six lay dead — with smoke rising, cattle fed, a mechanic working in the yard — measure exactly how far the place stood from every other door."
+  },
+  {
+   "id": "f-dog",
+   "ring": "the-farm",
+   "title": "The dog — who survived, and who he knew",
+   "date": "1922-04-04",
+   "text": "The farm's dog lived through the night of the murders unharmed — a small fact that has carried a century of questions. A dog that survives a household's destruction is a dog the killer did not fear, or did not meet, or knew. Kreszenz Rieger gave the fact its sharpest form in her testimony: the dog, she told investigators, barked at almost every visitor — but never at Anton Bichler, the harvest hand who later stood among her suspected names. That is her testimony, labeled with her name, and it proves nothing by itself; dogs are not witnesses. But the record kept it, and this brain keeps it where the record put it — beside the candidacies, as colour that investigators themselves weighed."
+  },
+  {
+   "id": "f-tools",
+   "ring": "the-farm",
+   "title": "The farm's own tools — the mattock",
+   "date": "1922-04-05",
+   "text": "The six were killed with a mattock — a Reuthaue, a heavy grubbing tool for roots and stumps — and the investigation concluded it was the farm's own: an implement of the household turned on the household. (The first reports named a Kreuzhacke, a pickaxe; the record settled on the mattock.) The tool itself was not found at the scene — it surfaced only at the demolition, hidden in the attic, covered in dried blood. A former farmhand, Georg Siegl, admitted to investigators that in his time at Hinterkaifeck he had carved the handle of that mattock and knew exactly where it was kept in the barn. The admission is record; what it means is not. A killer who uses the farm's own tool and hides it in the farm's own attic knew the farm — that much, the tool itself testifies."
+  },
+  {
+   "id": "f-animals",
+   "ring": "the-farm",
+   "title": "The animals — fed through the silence",
+   "date": "1922-04-02",
+   "text": "In the days between the murders and the discovery, the farm's cattle were fed and tended. Someone milked, foddered and kept the animals alive while their owners lay dead in the barn and the house — and the neighbours, passing, registered a farm that seemed merely quiet, not abandoned: smoke from the chimney, stock alive in the stalls. The fed animals are among the strongest evidence for the investigation's strangest inference — that the killer stayed at Hinterkaifeck for days after the killings. They are also the reason the alarm came so late: a farm whose animals are fed does not look like a farm whose people are dead."
+  },
+  {
+   "id": "f-demolition",
+   "ring": "the-farm",
+   "title": "The demolition — 1923",
+   "date": "1923-04-01",
+   "text": "Less than a year after the murders, in 1923, the farmstead of Hinterkaifeck was pulled down — the neighbourhood removing, in the words of the accounts, any reminder of the violence. The demolition did what the investigation could not: it produced the murder weapon, the bloodied mattock hidden in the attic, and a penknife lying in the hay of the barn that could be assigned to no one. That penknife would echo fifty years later, in a letter claiming a killer who regretted losing his. With the buildings gone, the scene of Germany's most famous unsolved crime ceased to exist as a place that could be re-examined. What could be asked of the farm had to be asked by April 1923, or never."
+  },
+  {
+   "id": "f-shrine",
+   "ring": "the-farm",
+   "title": "The shrine and the Waidhofen graves",
+   "date": "1923-05-01",
+   "text": "The six are buried at Waidhofen, where a memorial to them stands in the graveyard — buried, the record notes with a plainness that needs no help, without their skulls, which Munich never returned. Near the site of the farm a small concrete shrine, the Hinterkaifeck Andachtsstätte, was erected after the demolition, and a memorial card from the funeral asked prayers for the victims by name. Nothing else of Hinterkaifeck stands. The shrine and the gravestone are the case's only architecture now: six names, a forest edge, and a cleared space in the trees where a farm's roof once ran over a family, its cattle, and whatever walked its attic."
+  },
+  {
+   "id": "d-rieger-leaves",
+   "ring": "the-days-before",
+   "title": "Autumn 1921 — the maid walks out",
+   "date": "1921-09-01",
+   "text": "In September 1921, after some ten months at Hinterkaifeck, the maid Kreszenz Rieger quit her place and left the farm. It has been widely reported ever since that she left because she heard strange noises in the attic and believed the house to be haunted — that is her reported reason, and this brain carries it as testimony, not as a finding. What is certain is the vacancy she left: for six months the farm had no maid, the family did the work themselves, and the attic went on making its sounds to a smaller audience. When the Grubers at last hired again, the woman who came was Maria Baumgartner — on the last day of March 1922, the last day of all their lives."
+  },
+  {
+   "id": "d-haunting",
+   "ring": "the-days-before",
+   "title": "The haunting — and the devil",
+   "date": "1921-09-15",
+   "text": "What Rieger fled, the tellings named in the language of their place and year: a haunted house, an uncanny presence above the ceiling — in some retellings, the devil himself walking the attic. This brain files all of it under testimony and folklore, and it matters to say why it is kept at all. The haunting talk is not evidence of anything in the attic; it is evidence of what the people around Hinterkaifeck said and felt, in 1921 and 1922, before anyone knew there would be murders to explain. A maid frightened out of her place is a fact of behaviour. The devil is the colour her century gave the fear. The record holds both, and confuses them at its peril — and at ours."
+  },
+  {
+   "id": "d-attic-noises",
+   "ring": "the-days-before",
+   "title": "Footsteps over the ceiling",
+   "date": "1922-02-01",
+   "text": "Through the winter before the murders, the haunting stopped being the maid's story and became the family's own: the Grubers heard footsteps in the attic — weight moving above the ceiling, in a space that held stored odds and ends and the cold. Andreas climbed up and searched the attic and found no one there. He searched again, on the night the footprints were found in the snow, and found no one. The noises are testimony — the family's, reported by neighbours after the fact, since Andreas reported nothing to any authority while he lived. But they are the testimony the whole case turns on: if someone was in that attic, the murders began days before the mattock; if no one was, the farm died already frightened by an empty room."
+  },
+  {
+   "id": "d-newspaper",
+   "ring": "the-days-before",
+   "title": "The newspaper no one bought",
+   "date": "1922-03-01",
+   "text": "In March 1922 Andreas found on the farm a newspaper from Munich that nobody in the household had bought, ordered, or could account for. His first thought was that the postman had lost it — a reasonable, calming explanation, and a wrong one: it was established that no one in the vicinity subscribed to that newspaper. A strange paper on an isolated farm is a small thing, and that is exactly its weight in the record. Newspapers do not walk to lone farmsteads. Either a stranger had been on the farm and left it — reading, waiting, watching — or the paper arrived by some innocent route nobody reconstructed. It stands in the file unexplained: the first of the prelude's items, and the one that most plainly says someone had been there."
+  },
+  {
+   "id": "d-key",
+   "ring": "the-days-before",
+   "title": "The missing key",
+   "date": "1922-03-28",
+   "text": "In the last days before the murders, a house key went missing from the Gruber household. Andreas knew it and said so, in the same breath as the footprints and the attic footsteps, to neighbours who offered help he refused. A lost key on a working farm is ordinary; a lost key in that week, in that list, is not. The item earns its place in this brain twice over — once in the prelude, and once on the afternoon of 4 April, when the neighbours had to break through a gate to reach the barn, and Lorenz Schlittenbauer then opened the farmhouse's locked front door without difficulty and went in alone. Whether those two facts belong to the same key, the record never established. It is one of the case's cleanest open questions, and it stands in THE OPEN QUESTIONS in its own right."
+  },
+  {
+   "id": "d-footprints",
+   "ring": "the-days-before",
+   "title": "Footprints that never led back",
+   "date": "1922-03-29",
+   "text": "Days before the murders, in fresh snow, Andreas Gruber found a line of footprints coming out of the forest to his farm — crossing the yard to the door of the machine room — and no line of footprints going back. He followed them himself; he told his neighbours what the snow had told him. Of everything in the prelude, this is the item that has carried the case for a century, because it is the one Andreas verified with his own eyes and it admits so few innocent readings: a visitor who left by another way, a visitor who had not left, snow that melted or drifted over a return line, or a track laid by someone who knew exactly how it would read. The snow is gone and the reading is ours to argue; the fact is the farmer's: one way, in."
+  },
+  {
+   "id": "d-broken-lock",
+   "ring": "the-days-before",
+   "title": "The broken lock on the machine-room door",
+   "date": "1922-03-29",
+   "text": "The footprints in the snow ended at a door of the farm's machine room, and the lock on that door was broken. The detail stands in Andreas's own report to his neighbours, and it matters mechanically: the machine room was a way into the joined buildings that did not pass the family's doors. On 1 April, the day after the murders, the coffee sellers Schirovsky noticed the gate to that machine room standing open in the empty yard — the case's first recorded sighting of the farm after the killings, and nobody read it. A broken lock, an open gate: the farm's perimeter had been breached before the murders and stood open after them, and both facts waited days for anyone to put them together."
+  },
+  {
+   "id": "d-stranger",
+   "ring": "the-days-before",
+   "title": "The stranger at the forest edge",
+   "date": "1922-03-30",
+   "text": "In the accounts that gathered after the murders, there is a figure standing at the edge of the forest, watching the farm: Andreas and Viktoria saw him, the story runs, and when they looked again he was gone. This brain carries the stranger at the strength the record gives him — a reported sighting in later accounts, not a statement taken in April 1922 — and no stronger. He belongs to the prelude's pattern (the newspaper, the key, the tracks: a farm being studied), and he may belong to nothing but the pattern's power to attract a figure once a village knew what had happened in that clearing. He is filed here, labeled, because the record kept him; he is evidence of the case's atmosphere, not of a man's presence."
+  },
+  {
+   "id": "d-refused-help",
+   "ring": "the-days-before",
+   "title": "Help refused — nothing reported",
+   "date": "1922-03-30",
+   "text": "Andreas Gruber told several people what he had found and heard — the tracks, the footsteps, the newspaper, the key — and the record is unanimous on what he did next: nothing. He refused his neighbours' offers of help. He reported nothing to the police or the gendarmerie. The man who had served a prison sentence out of his own household's sorrows had his reasons, perhaps, for keeping authority away from his door; the record does not give them, and this brain does not invent them. What can be said is structural: every warning Hinterkaifeck produced died at its own fence. The prelude is a list of alarms that were heard by exactly the people who could not act on them, and silenced by the one man who could."
+  },
+  {
+   "id": "d-argument",
+   "ring": "the-days-before",
+   "title": "The night before — a flight into the forest",
+   "date": "1922-03-30",
+   "text": "One more item belongs to the prelude, and it is the frailest in this ring: according to a school friend of seven-year-old Cäzilia, the girl said that on the night before the murders her mother Viktoria had fled the farmstead into the forest after a violent argument with Andreas, and was found there only hours later. It is testimony at second hand — a child's report of a child's words, gathered after the fact — and this brain carries it at exactly that weight, no more. If it is true, the household's last night began in open rupture, with the daughter in the trees and the father searching; if it is not, it shows how quickly the case began generating the scenes it seemed to require. Either way, it is the prelude's last note before the mattock."
+  },
+  {
+   "id": "n-maria-arrives",
+   "ring": "the-night",
+   "title": "Afternoon, 31 March — the new maid arrives",
+   "date": "1922-03-31",
+   "text": "On the afternoon of Friday 31 March 1922, Maria Baumgartner arrived at Hinterkaifeck to take up her place, escorted by her sister, who stayed a short while and then left the farm. The sister was, in all likelihood, the last person outside the household to see its six inhabitants alive. Inside the farm that evening stood a family that had spent a week listening to its own attic: a farmer who had refused all help, a daughter who may — on a child's secondhand report — have fled to the forest the night before and been brought back, two children, an old woman, and a maid in her first hours under the roof. Nothing that evening was witnessed from outside. The night that followed is reconstruction, and this ring labels it so."
+  },
+  {
+   "id": "n-the-barn",
+   "ring": "the-night",
+   "title": "The barn — four killed one by one",
+   "date": "1922-03-31",
+   "text": "RECONSTRUCTION — the investigation's reading of the found state, labeled as such. Late on 31 March, Andreas Gruber, his wife Cäzilia, his daughter Viktoria and his granddaughter Cäzilia were killed in the barn, drawn there one by one, in the usual reading, and killed in sequence with blows to the head. The four bodies were found stacked together where the cattle stood, covered with hay, a board or door laid over them — arranged, that is, by hands that took time. Why four people would go one by one into a barn at night is the reconstruction's open seam: the court commission proposed they were drawn by the noise of restless animals, and the investigators' own measurements answered that barn noise cannot be heard from the house. Both stand in the record. The seam is carried, not stitched."
+  },
+  {
+   "id": "n-the-house",
+   "ring": "the-night",
+   "title": "The house — a baby and a maid in their beds",
+   "date": "1922-04-01",
+   "text": "RECONSTRUCTION — as the record found it. After the barn, the killer went into the living quarters of the joined farmhouse. Josef, two years old, was killed in his bassinet in his mother's room. Maria Baumgartner was killed in the maid's bedchamber — in her bed, on the first night she ever slept in that house. Neither could have been any part of whatever grievance or purpose brought the killer to Hinterkaifeck; their deaths define the night's scope. Whoever did this did not come to kill a person. They came to empty a farm — every witness, every child, the woman who had arrived that afternoon. The house killings are the record's plainest statement of the crime's completeness, and its coldest."
+  },
+  {
+   "id": "n-cazilia-hours",
+   "ring": "the-night",
+   "title": "The finding that follows the case — Cäzilia lived for hours",
+   "date": "1922-04-05",
+   "text": "At the autopsies on 5 April, the court physician Johann Baptist Aumüller established the finding that has followed this case for a century, stated here once, at the record's level and in its terms: the younger Cäzilia had been alive for several hours after the assault. Lying in the straw of the barn beside her mother and her grandparents, she had torn her hair out in tufts. This brain does not decorate the finding, dramatise it, or build on it beyond what it is — a physician's observation in an autopsy record, evidence that the barn's work was done and left, and that no one came back in time. It is the hardest sentence in the file. It is carried because the record carries it."
+  },
+  {
+   "id": "n-weapon",
+   "ring": "the-night",
+   "title": "The weapon — the farm's own mattock",
+   "date": "1922-04-05",
+   "text": "All six were killed by blows to the head, and Aumüller's autopsies fixed the most likely weapon: a mattock — the heavy Reuthaue of the farm's own tool stock. (The first reports had named a pickaxe, a Kreuzhacke; the investigation settled on the mattock, and the demolition later produced a bloodied one from the attic.) The weapon was not found at the scene in April 1922, though the farm was searched — it was hidden where the household itself kept its hidden things, above the ceiling. A killer who kills with the farm's tool, and hides it in the farm's attic, and feeds the farm's cattle, is a killer at home in the place. The investigation understood that from the first week. It is the closest thing to a signature the record holds."
+  },
+  {
+   "id": "n-figures",
+   "ring": "the-night",
+   "title": "3 a.m. — two figures at the forest edge",
+   "date": "1922-04-01",
+   "text": "TESTIMONY — one man's statement, taken 10 April 1922. Simon Reißländer, a farmer travelling home near Brunnen in the small hours of 1 April, saw two figures standing at the edge of the forest near Hinterkaifeck. When the strangers noticed him, they turned around, so that their faces could not be seen. That is the whole of it: two figures, at three in the morning, on the night of the murders, at the treeline of the murdered farm, unwilling to be seen. Reißländer's statement is the only sighting the record holds from inside the night itself. It cannot say who they were, whether they were one party or two strangers, or whether they had anything to do with the barn. It stands as the night watch the case was given: a turned back, twice."
+  },
+  {
+   "id": "n-lure",
+   "ring": "the-night",
+   "title": "The lure question — how do four people go to a barn?",
+   "date": "1922-04-06",
+   "text": "CONFLICT — carried unresolved, as the record leaves it. The reconstruction of the barn killings needs an answer to a plain question: what brings four people, one after another, out of a farmhouse into a barn in the night? The court commission's inspection record proposed a lure: the victims were drawn by noises from the restless animals. But the investigators themselves established that noise from the barn could not be heard from the house — the farm's own acoustics refute the file's own theory. Other readings exist (a call for help, a known voice, a staged alarm), and the record holds none of them. This brain leaves the question standing in the open, between the theory and its objection, because that is where a century of investigators have had to leave it."
+  },
+  {
+   "id": "n-one-or-more",
+   "ring": "the-night",
+   "title": "One killer, or more — never established",
+   "date": "1922-04-01",
+   "text": "The record never established how many people killed at Hinterkaifeck. The singular 'perpetrator' of the summaries is a convenience, not a finding. The night's work — four adults and children drawn out and killed in sequence, two more killed in their beds, bodies stacked and covered, a farm then kept for days — can be read as one person's long night or several people's divided labour, and the evidence does not choose. The two figures Reißländer saw at the forest edge keep the plural alive without proving it. Every candidacy in this brain should be read under this point's shadow: a theory that needs one man must say why one man suffices; a theory that needs two must say where the second stood. Most say neither."
+  },
+  {
+   "id": "n-silence",
+   "ring": "the-night",
+   "title": "The empty centre — no witness, no account",
+   "date": "1922-04-01",
+   "text": "This point holds the night itself, and it is deliberately close to empty. No one inside Hinterkaifeck survived to say what happened; no confession was ever made that the record could test; no letter, no diary, no deathbed word from inside that farm exists. Everything around this point — the barn, the house, the weapon, the figures at the treeline — is inference from what was found on 4 and 5 April, arranged by investigators into the most probable shape. The shape is good work and it may even be right, but it is not testimony. This brain leaves the space empty on purpose: the night of 31 March 1922 belongs to six dead people and to whoever killed them, and of those, none has spoken."
+  },
+  {
+   "id": "s-weekend",
+   "ring": "the-discovery",
+   "title": "The weekend — a farm kept alive",
+   "date": "1922-04-02",
+   "text": "Saturday and Sunday passed over Hinterkaifeck, and the farm behaved — outwardly — like a farm. Smoke rose from its chimney. Its cattle were fed and did not bawl with hunger. Someone ate the household's entire supply of bread and cut meat from the pantry and used the fireplace. The investigation read these signs, correctly in its own terms, as the traces of the killer remaining at the farm for some three days after the murders, living in the dead family's house among their bodies. It is an inference — no one saw the keeper of that weekend — and this brain labels it as the investigation's inference, drawn from evidence that has no other easy explanation. A farm with its people dead and its animals fed is a farm being impersonated."
+  },
+  {
+   "id": "s-schirovsky",
+   "ring": "the-discovery",
+   "title": "1 April — the coffee sellers knock and leave",
+   "date": "1922-04-01",
+   "text": "On 1 April, the day after the murders, the coffee sellers Hans and Eduard Schirovsky came to Hinterkaifeck to take an order, as their rounds required. They knocked at the door and at the window and got no answer. They walked around the yard and found no one — and they noticed that the gate to the machine room stood open, the same machine room whose lock Andreas had found broken days before. Then they left. It is the case's first missed rescue, and it is nobody's fault: a silent farm on a Saturday, an open gate, two travelling salesmen with a route to finish. But it fixes the weekend's strangeness in a dated statement — the farm stood open and empty-seeming while its six lay dead inside it, and the world walked around the yard and went away."
+  },
+  {
+   "id": "s-absence",
+   "ring": "the-discovery",
+   "title": "The absences — school, and Sunday worship",
+   "date": "1922-04-02",
+   "text": "What finally spoke for the six was not a sight but a set of absences, accumulating in the village's ordinary ledgers. Young Cäzilia did not come to school, and her absence stood unexplained day after day. And on Sunday 2 April the Gruber family — churchgoing people, Viktoria a singer in the choir — did not appear at worship. A farm family can miss a salesman; it does not miss church and school and market all at once without the pattern becoming a message. By Tuesday the pattern had completed itself, and the village did what villages do: it sent boys to look, and then it went itself. The discovery of Hinterkaifeck began as bookkeeping — the small, regular expectations of a community, failing one by one."
+  },
+  {
+   "id": "s-plockl",
+   "ring": "the-discovery",
+   "title": "The oven smoke — the passer-by and the lantern",
+   "date": "1922-04-02",
+   "text": "TESTIMONY — one craftsman's account, never followed up. On the night after the murders, Michael Plöckl passed Hinterkaifeck and saw that the oven was being heated — smoke, and a fire kept, in a house whose family (he did not know) was dead. A figure came out of the house, approached him, and shone a lantern into his face, blinding him; Plöckl hurried on his way. He also reported that the smoke had a revolting smell. His account was not investigated at the time, and the oven was never examined to learn what had been burned in it. Of all the investigation's loose threads, this is the one investigators themselves could least afford to drop: whatever went into that fire, in the one house in Bavaria where evidence was being destroyed, was never asked after."
+  },
+  {
+   "id": "s-hofner",
+   "ring": "the-discovery",
+   "title": "4 April, morning — the mechanic in the empty yard",
+   "date": "1922-04-04",
+   "text": "On the morning of 4 April, the mechanic Albert Hofner came to Hinterkaifeck to repair an engine, by arrangement. He waited about an hour for the family to appear. Nobody came — so he did the work anyway, alone in the yard of the farm, for roughly four and a half hours, with six dead people in the barn and the house around him, and then he left. His statement is among the discovery's most quietly terrible documents, and among its most useful: it fixes the farm's state on the last morning — doors shut, yard empty, no sign of the keeper of the weekend, the impersonation ended. Whoever had fed the cattle and lit the fire was gone by the time the village's ordinary business resumed."
+  },
+  {
+   "id": "s-boys",
+   "ring": "the-discovery",
+   "title": "The boys sent to look",
+   "date": "1922-04-04",
+   "text": "At about half past three on the afternoon of 4 April, Lorenz Schlittenbauer sent his son Johann, sixteen, and his stepson Josef Dick, nine, over to Hinterkaifeck to see whether they could make contact with the family. The boys went, saw no one, and came back with nothing. Only then did Schlittenbauer go himself, with neighbours. The errand matters to the record in two directions at once. It is the natural act of a worried neighbour — you send the boys first, on a school-day afternoon, before you trouble men. And it is the first move of a man who would spend the rest of his life under the case's suspicion, every gesture of that day weighed afterwards for what it might mean. The record holds the errand. What it meant is among the things it cannot settle."
+  },
+  {
+   "id": "s-finding",
+   "ring": "the-discovery",
+   "title": "4 April — the barn opened",
+   "date": "1922-04-04",
+   "text": "Later on 4 April, Lorenz Schlittenbauer came to Hinterkaifeck with Michael Pöll and Jakob Sigl. They found the doors locked. They broke through a gate to get into the barn — and there, under the hay where the cattle stood, they found the bodies of Andreas Gruber, his wife Cäzilia, his daughter Viktoria and his granddaughter Cäzilia, stacked together where the killer had arranged them four days before. In the house, shortly after, they found Maria Baumgartner and little Josef. Four days of smoke and fed cattle and missed church ended in that barn, in the smell and the straw, with three neighbours standing in it. Every account of the case begins twice — once in the snow, with the footprints, and once here."
+  },
+  {
+   "id": "s-house-entry",
+   "ring": "the-discovery",
+   "title": "The front door — unlocked without difficulty",
+   "date": "1922-04-04",
+   "text": "Immediately after the barn discovery, Lorenz Schlittenbauer went to the farmhouse, unlocked its front door without any difficulty, and entered the house alone. The doors had all been found locked; a house key had gone missing from the Gruber household in the days before the murders. Asked why he had gone in alone, into a house where a murderer might still be waiting, Schlittenbauer is reported to have said that he went to look for Josef — the two-year-old he had agreed to accept as his son. He is also known to have disturbed the bodies at the scene. The door, the key and the errand became the foundation stones of the suspicion that followed him to his grave; the record also holds his explanation, and the fact that a key can pass between households in more ways than guilt. Both stand here, as they stand in the file."
+  },
+  {
+   "id": "s-contamination",
+   "ring": "the-discovery",
+   "title": "The trampled scene",
+   "date": "1922-04-04",
+   "text": "Before the Munich investigators reached Hinterkaifeck, the scene had been walked through by the village. Neighbours and onlookers moved around the bodies and the potential evidence; Schlittenbauer himself disturbed the bodies; meals were cooked in the dead family's kitchen by the people who came to look. None of it was malice — it was a village in shock, in 1922, before any cordon existed — but the investigation's own accounts name it plainly as the handicap under which Reingruber's team began: footprints, fibres and traces could no longer be separated into the killer's, the discoverers' and the curious'. The farm had been contaminated by its community's grief before science reached it. Some of what the case lost, it lost in those first hours, in that kitchen, kindly."
+  },
+  {
+   "id": "i-reingruber",
+   "ring": "the-investigation",
+   "title": "Reingruber's team — Munich takes the case",
+   "date": "1922-04-05",
+   "text": "The investigation belonged to the Munich police, under Kriminaloberinspektor Georg Reingruber, with the public prosecutor at Neuburg an der Donau holding the file — Staatsanwaltschaft Neuburg, A 169/1922 — and a reward of 100,000 Mark offered for the solution. Reingruber's team worked a contaminated scene, a terrified countryside, and a case whose strangeness (the prelude, the staying killer, the missing weapon) outran the forensic habits of 1922: fingerprints, already common practice elsewhere, were not systematically taken — the failure the 2007 review would single out. What the team did do was exhaustive: statements by the hundred, arrests, candidacies pursued across decades. The file they built is the spine of this brain. That it ends without a charge is the case's verdict on itself, not on their diligence."
+  },
+  {
+   "id": "i-autopsies",
+   "ring": "the-investigation",
+   "title": "Aumüller — the autopsies in the barn",
+   "date": "1922-04-05",
+   "text": "On 5 April, the day after the discovery, the court physician Johann Baptist Aumüller performed the autopsies of the six in the barn at Hinterkaifeck itself. His findings anchor what the record knows of the night: the blows to the head; a mattock as the most likely weapon; and the observation that young Cäzilia had lived for hours after the assault, tearing her hair in the straw. The autopsies were thorough by the standards of their day and place — a barn, a provincial court physician, six bodies four days dead — and their limits are the case's limits: much of the detailed protocol survives only through secondary documents, after the war losses in the archives. Everything this brain says about the night's mechanics descends from Aumüller's table, and carries its limits with it."
+  },
+  {
+   "id": "i-skulls",
+   "ring": "the-investigation",
+   "title": "The skulls sent to Munich — and lost",
+   "date": "1922-04-06",
+   "text": "After the autopsies, the victims' skulls were removed and sent to Munich for further examination. The record's own summaries add the extraordinary detail that clairvoyants examined them there — a step the Munich of 1922 apparently countenanced, and which produced nothing. This brain states the two layers as they stand: the documented removal and dispatch, and the clairvoyant examination as the record and its anniversary literature carry it. What is beyond dispute is the end of the story. The skulls were never returned to Waidhofen. They were lost in Munich in the chaos of the Second World War, and the six lie in the Waidhofen graveyard without them. The single most examinable evidence in the case — the bone that met the mattock — was mislaid by the state that had taken it for safekeeping."
+  },
+  {
+   "id": "i-robbery",
+   "ring": "the-investigation",
+   "title": "Robbery — the first theory, abandoned",
+   "date": "1922-04-09",
+   "text": "The investigation opened, as the prosecutor's own reward poster shows, with the word Raubmord — robbery-murder. Travelling craftsmen, vagrants and villagers were questioned up and down the district; an itinerant with a record was, in those first weeks, the natural shape of the killer. Then the searchers finished their inventory of the house, and the theory collapsed: a large amount of money was found at Hinterkaifeck, untouched, where any robber would have taken it. The abandoned robbery line is worth a point of its own because it disciplines everything after it. The killer of Hinterkaifeck did not come for the farm's money — or came for it and, for reasons no theory has comfortably held, left it all behind and stayed to feed the cattle instead."
+  },
+  {
+   "id": "i-stay",
+   "ring": "the-investigation",
+   "title": "The killer stayed — the investigation's strangest inference",
+   "date": "1922-04-06",
+   "text": "From the fed cattle, the eaten bread, the cut meat and the used fireplace, the investigators drew the inference that has defined the case ever since: the perpetrator remained at Hinterkaifeck for days after the murders, living in the house with the six bodies, keeping the farm's routines so well that coffee sellers, a passing craftsman and a mechanic all read the place as merely silent. It is labeled here as what it is — an inference from traces, not a sighting — but it is an inference with no serious rival explanation: the bread did not eat itself. If it holds, the crime was not a night's work but a residence: someone who knew the farm's rhythms well enough to perform them, for three days, in the expectation of not being disturbed. The village's isolation, which failed to protect the family, protected the killer instead."
+  },
+  {
+   "id": "i-hundred",
+   "ring": "the-investigation",
+   "title": "A hundred questioned, none charged — 1922 to 1986",
+   "date": "1955-01-01",
+   "text": "Across the life of the file, more than one hundred people were questioned as suspects in the Hinterkaifeck murders. There were repeated arrests; there was never a charge that reached a court. The case was officially closed in 1955, and even then it would not quite die: the last interrogations were held in 1986, before the retirement of the detective chief superintendent who still carried it. Sixty-four years of questioning produced the archive this brain is built from — and a null result that is itself a finding. Either the killer stood inside that hundred and the evidence failed, or he stood outside it entirely and the net was woven in the wrong water. The file cannot say which. Neither can this brain."
+  },
+  {
+   "id": "i-gabriel",
+   "ring": "the-investigation",
+   "title": "CANDIDACY — Karl Gabriel, the husband who may not have died",
+   "date": "1914-12-12",
+   "text": "CANDIDACY — contested, in both directions. The claim: Karl Gabriel, reported killed at Arras on 12 December 1914 with his body never recovered, in fact survived — and came back. After the Second World War, prisoners of war from the Schrobenhausen region, released early from Soviet captivity, claimed they had been sent home by a German-speaking Soviet officer who claimed to be the Hinterkaifeck murderer; the officer was theorised to be Gabriel, who was said to have spoken of emigrating to Russia. The record's answers: some of those men later revised their statements, diminishing their credibility; and two of Gabriel's comrades, Josef Bichler and Nikolaus Haas, reported having positively identified his body in the field in 1914. A candidacy built on an unrecovered body, sustained by revised testimony, answered by an identification — it stands here as the record leaves it: open, and unproven."
+  },
+  {
+   "id": "i-schlittenbauer",
+   "ring": "the-investigation",
+   "title": "CANDIDACY — Lorenz Schlittenbauer, the neighbour who found them",
+   "date": "1925-01-01",
+   "text": "CANDIDACY — contested; never charged. The suspicion: he opened the locked farmhouse door without difficulty days after a key went missing (the record itself raised the possibility Viktoria had given him a key); he entered the house alone and disturbed the bodies; and remarks attributed to him were read as a killer's knowledge — above all, visiting the demolished site in 1925, his statement that the killer's attempt to bury the family in the barn had been hindered by frozen ground. The record's answers: as a neighbour he knew that land and its frost as well as any man alive; his explanation for entering the house — to look for little Josef, the son he had accepted — stands in the file; and before his death in 1941 he won several civil slander suits against people who named him the murderer of Hinterkaifeck. Suspicion and answer stand together here, as they must: the courts that heard him never charged him, and the village never acquitted him."
+  },
+  {
+   "id": "i-gump",
+   "ring": "the-investigation",
+   "title": "CANDIDACY — the Gump brothers, and a deathbed claim",
+   "date": "1951-01-01",
+   "text": "CANDIDACY — a claim, tested and not sustained. Adolf Gump was named within a week of the murders, on 9 April 1922, through his Freikorps Oberland connections and an Opole warrant over the killing of farmers in Upper Silesia in 1921. Nothing then tied him to Hinterkaifeck. In 1951 the candidacy revived on a deathbed: the brothers' sister, Kreszentia Mayer, claimed as she died that Adolf and Anton Gump had committed the murders. Prosecutor Andreas Popp questioned both men; Adolf had already died in 1944. Anton was remanded in custody, released after a short time, and in 1954 the case against him was finally discontinued — participation could not be proven. A sister's dying words against her brothers are the heaviest kind of claim a file can hold. The state weighed this one, in a courtroom's terms, and it did not hold. It is carried here as exactly that."
+  },
+  {
+   "id": "i-riegers-suspects",
+   "ring": "the-investigation",
+   "title": "CANDIDACIES — the names Kreszenz Rieger gave",
+   "date": "1922-04-24",
+   "text": "CANDIDACIES — resting on one witness's testimony, labeled with her name. The former maid Kreszenz Rieger suspected, first, the brothers Anton and Karl Bichler: Anton had worked the potato harvest at Hinterkaifeck and knew the premises, had spoken of the Grubers as people who ought to be dead, and was the one visitor the farm dog never barked at; and Rieger believed she had spoken through her window, on the night of the murders, with a stranger who was Karl. With them she named Georg Siegl, a former farmhand who knew of the family's money, was alleged to have broken into the house in November 1920 (which he rejected), and admitted he had carved the mattock's handle and knew where it was kept. She also pointed to the Thaler brothers, local burglars, one of whom she said had stood at her window asking who slept where. None of it was ever proven against any of them. Rieger's testimony is the record of a frightened woman's certainties, and this brain keeps it at that strength — no less, and no more."
+  },
+  {
+   "id": "i-later-claims",
+   "ring": "the-investigation",
+   "title": "LATER CLAIMS — letters, notes, and midnight confessors",
+   "date": "1971-01-01",
+   "text": "CLAIMS — attributed, never fact. The file kept growing paper long after 1922. In 1927 a stranger was said to have stopped a Waidhofen man at midnight, asked about the murders, announced himself the murderer, and run into the forest; he was never identified. In 1951, alongside the Gump deathbed claim, later literature carries a further claim tied to Gumpoldskirchen in Austria — a note said to name the murderer; its provenance in the surviving summaries is thin, it produced no charge, and it is carried here as a claim about a note, nothing more. In 1971 a woman wrote, as 'Therese T.', of a visit she had witnessed at twelve years old: the mother of two brothers, Karl S. and Andreas S. of Sattelberg, saying her sons had done the murders — and that Andreas regretted losing his penknife. A penknife had indeed been found at the demolition, unassignable; but it could easily have been a victim's, and Rieger was certain she had seen that very knife in the yard during her service. The line was followed, and ended, without result. Also filed here: Josef Betz's testimony that his roommate Peter Weber had once proposed killing Andreas for the family's money — public knowledge dressed as a plan, never acted on in any record."
+  },
+  {
+   "id": "i-2007",
+   "ring": "the-investigation",
+   "title": "2007 — the police academy's second investigation",
+   "date": "2007-01-01",
+   "text": "In 2007, fifteen students of the Fürstenfeldbruck police academy re-examined Hinterkaifeck with modern investigative method — the case's only systematic second investigation. Their report confirmed the original team's meticulousness and criticised its forensics, above all the failure to take fingerprints that were already standard practice in 1922. And then the report did the most Hinterkaifeck thing imaginable: all fifteen students, independently, agreed on who the main suspect was — and the name was withheld from publication, out of consideration for the suspect's living descendants. This brain does not guess the name, and notes what the withholding means: even the case's modern examiners concluded that naming a man on this evidence would be an act against the living, not a service to the dead. The file's last word is a silence, deliberately kept."
+  },
+  {
+   "id": "q-who",
+   "ring": "the-open-questions",
+   "title": "Who was in the attic?",
+   "date": "1922-03-31",
+   "text": "The prelude's items — the footsteps, the newspaper, the footprints that came one way — compose into the case's first and largest question: was someone living in the attic of Hinterkaifeck in the days before the murders, above the family's ceilings, listening to the house? The theory explains the prelude in one stroke and the killer's ease in the joined buildings in another. But the record holds no trace that settles it: Andreas searched the attic twice and found no one; no stores, bedding or leavings from an occupant were ever catalogued from it; the bloodied mattock hidden there proves a hiding-place, not a residence. The attic is the case's most inviting answer and its least examinable one — a room that burned no fuel, kept no diary, and was demolished in 1923."
+  },
+  {
+   "id": "q-footprints",
+   "ring": "the-open-questions",
+   "title": "The one-way footprints — what can snow prove?",
+   "date": "1922-03-29",
+   "text": "Andreas Gruber's footprints — one line in, none out — are the prelude's hardest fact and its most overworked. They prove a person crossed from the forest to the machine-room door in the snow's brief lifetime. They do not prove when, in what hour's snowfall; they do not prove the person entered, stayed, or left by the roof, the yard's far side, or a melted return line; and they reach us only through the report of the man who found them, retold by neighbours after his death. A century of retelling has polished the tracks into a symbol — the visitor who never left — and the symbol may be true. This brain restores the fact to its actual size: one line of prints, read by a frightened farmer, in snow that was gone before any investigator saw it."
+  },
+  {
+   "id": "q-key",
+   "ring": "the-open-questions",
+   "title": "The missing key and the opened door",
+   "date": "1922-04-04",
+   "text": "Two facts, four days apart, face each other across this case. In the last week of March, a house key went missing from the Gruber household. On 4 April, with every door of the farm found locked and the barn entered by force, Lorenz Schlittenbauer opened the farmhouse's front door without difficulty and walked in alone. If the same key connects the two facts, then the key passed — by gift, by theft, by finding — from the household to the neighbour, and the prelude and the discovery share an author. If it does not, a lost key and a neighbour's own key (or a door less locked than reported) are two ordinary facts wearing one sinister outline. The record raises the possibility and never resolves it. It remains the cleanest single question in the case: small, mechanical, and answerable in principle — by a file that no longer exists."
+  },
+  {
+   "id": "q-why-stay",
+   "ring": "the-open-questions",
+   "title": "Why stay three days?",
+   "date": "1922-04-02",
+   "text": "If the investigation's inference holds — and the fed cattle, eaten bread and lit fire say it does — then the killer of Hinterkaifeck did the strangest thing in the whole record: he stayed. For roughly three days he kept a dead family's farm, among their six bodies, performing the routines of the household he had emptied, while neighbours passed on the road and salesmen knocked at the door. No candidacy in the file comfortably explains the staying. Robbery does not need it; flight contradicts it; madness is a word, not an explanation. Readings exist — waiting for darkness or weather, watching for the alarm, a mind that had nowhere else to be, or a man who belonged to the place in some way the record never found — and each is a story laid over the same three days of smoke. The question stands open because the behaviour stands unexplained: it is the case's centre of gravity."
+  },
+  {
+   "id": "q-motive",
+   "ring": "the-open-questions",
+   "title": "No motive was ever established",
+   "date": "1922-04-09",
+   "text": "Strip the case to what the investigation could actually show, and motive is the empty chair. Robbery was abandoned over untouched money. The family's documented sorrows — the 1915 conviction, the paternity war, the collapsed marriage, the hostility between Andreas and Schlittenbauer — are context that surrounds several candidacies without constituting a motive for any of them: a grievance against Andreas does not explain Maria Baumgartner, in the house one day, or a two-year-old in his cot. The completeness of the killing is itself the obstacle — whoever emptied that farm acted past any single quarrel the record holds. This brain states the family's history at the record's level, in the people's own ring, and refuses the easy alchemy that turns a household's misery into a murderer's reason. The record never performed that alchemy. Neither do we."
+  },
+  {
+   "id": "q-josef",
+   "ring": "the-open-questions",
+   "title": "Josef's paternity — the record's unresolved centre",
+   "date": "1919-09-01",
+   "text": "Who fathered Josef Gabriel — or Josef Gruber, as the other papers name him — is the question the family's own courts could not settle while everyone in it was alive. Viktoria's reported words named her father. Schlittenbauer reported that, withdrew it, swore to it, and accepted the boy as his own. The 1915 conviction proves the father's abuse in an earlier period; it does not prove the child's conception. The question matters to this brain for two reasons. It is the human centre of the family's story — a two-year-old whose name the record itself cannot hold steady. And it is a standing warning to every reader of this case: the loudest certainty in the file, sworn and re-sworn by an interested man, dissolved in court for insufficiency. What was true of the paternity testimony is true of the murder testimony. Hold all of it the way the courts were forced to hold his."
+  },
+  {
+   "id": "q-karl",
+   "ring": "the-open-questions",
+   "title": "Did Karl Gabriel die at Arras?",
+   "date": "1945-06-01",
+   "text": "A bridegroom of March 1914 was reported killed that December, and the question of whether the report was true has outlived everyone who could answer it. For his death: two comrades who said they identified his body in the field. Against it: the body never recovered, and the post-1945 claims of a German-speaking Soviet officer who said he was the Hinterkaifeck murderer and sent Schrobenhausen men home early — claims their own makers partly revised. If Karl Gabriel lived, a road runs from the trenches to the farm that explains knowledge, grievance and disappearance in one line — which is precisely why the candidacy must be held to evidence rather than to its own elegance. The record holds an identification and an absence. Between them, a century has built a revenant. This brain keeps the door of the question open and the revenant labeled."
+  },
+  {
+   "id": "q-evidence-lost",
+   "ring": "the-open-questions",
+   "title": "The lost evidence — what would settle it is gone",
+   "date": "1945-01-01",
+   "text": "Ask what could settle Hinterkaifeck today, and the answer is an inventory of losses. The victims' skulls — the bone that met the weapon — were taken to Munich and lost in the Second World War. Much of the original file burned in the wartime archives; autopsy detail survives at second hand. The farm itself, the one scene, was demolished in 1923, a year after the crime. The crime scene was trampled in its first hours; the oven Plöckl saw burning was never examined; fingerprints were never taken. No physical evidence is known to survive that modern forensics could retest. The case is not unsolved for want of cleverness — a hundred suspects, two investigations, a century of books. It is unsolved because the evidence was spent, scattered and burned faster than the questions could be asked of it."
+  },
+  {
+   "id": "q-mueller",
+   "ring": "the-open-questions",
+   "title": "A LITERARY THEORY — Paul Mueller, from across an ocean",
+   "date": "2017-01-01",
+   "text": "THEORY — one author's, labeled with his own odds. In The Man from the Train (2017), Bill James, with Rachel McCarthy James, proposed that Paul Mueller — a German emigrant, the suspect in an 1898 Massachusetts family murder — was a serial killer of whole families in isolated farmhouses, and that Hinterkaifeck was among his crimes: the lone house, the farm tool, the stacked bodies, the absent robbery. James rated the chance Mueller was the Hinterkaifeck killer as 'more or less a toss-up.' The theory's strength is pattern; its weakness is everything else — no evidence places Mueller in Bavaria in 1922, or in Europe at all after his emigration. It is carried here because the case's literature carries it, and labeled for exactly what it is: a pattern argument by a gifted amateur, across an ocean and nineteen years, that the record can neither use nor quite dismiss."
+  },
+  {
+   "id": "q-questions",
+   "ring": "the-open-questions",
+   "title": "What any answer must answer",
+   "date": "1922-04-04",
+   "text": "This brain ends where the investigators of 1922, 1951 and 2007 all ended: with the list of things an answer would have to explain, in one pair of hands. The newspaper no one bought. The footprints that never led back, and the footsteps over the ceiling. The missing key, and the door it may have opened. Four people drawn to a barn that cannot be heard from the house. A maid of one day and a baby in his cot. A farm fed and fired for three days by its family's killer. Money untouched. A weapon hidden in the attic and found too late. Any account of Hinterkaifeck that answers some of these by forgetting the others is a story, not a solution. The record holds all of them at once, unsolved, and so — deliberately, and in the open — does this brain."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "p-andreas",
+   "why": "Places: the core is the whole case in one breath; this is the man at its centre — the farmer who found the footprints and refused the help."
+  },
+  {
+   "from": "core",
+   "to": "p-viktoria",
+   "why": "Places: the core names the daughter at the case's human centre — heir, mother, and the family's sorrow in one life."
+  },
+  {
+   "from": "core",
+   "to": "f-place",
+   "why": "Places: the core's lone farmstead, set down in full — the Einöde behind Kaifeck that everything else stands on."
+  },
+  {
+   "from": "core",
+   "to": "d-footprints",
+   "why": "Places: the prelude's hardest fact, the one Andreas verified with his own eyes — the tracks that came one way."
+  },
+  {
+   "from": "core",
+   "to": "n-the-barn",
+   "why": "Places: the core's night, in its reconstruction — four of the six, killed in the barn."
+  },
+  {
+   "from": "core",
+   "to": "n-silence",
+   "why": "Places: the empty centre of the night, which the core's last sentences circle — no witness, no account."
+  },
+  {
+   "from": "core",
+   "to": "s-finding",
+   "why": "Places: the core's fourth day — the neighbours in the barn, the discovery that ended the silence."
+  },
+  {
+   "from": "core",
+   "to": "i-reingruber",
+   "why": "Places: the investigation the core says charged no one — Reingruber's team and the file they built."
+  },
+  {
+   "from": "core",
+   "to": "i-hundred",
+   "why": "Places: the core's arithmetic of failure — a hundred questioned across sixty-four years, none charged."
+  },
+  {
+   "from": "core",
+   "to": "q-who",
+   "why": "Places: the question the core opens with and cannot close — who, if anyone, was in the attic."
+  },
+  {
+   "from": "p-andreas",
+   "to": "p-cazilia-elder",
+   "why": "Marriage: the farmer and the farm's owner — he came to Hinterkaifeck by marrying her, and they died in the same barn."
+  },
+  {
+   "from": "p-andreas",
+   "to": "p-viktoria",
+   "why": "Father and daughter: the 1915 conviction binds their points in the court record, stated as record in both."
+  },
+  {
+   "from": "p-cazilia-elder",
+   "to": "p-viktoria",
+   "why": "Mother and daughter: the farm passed down this line — Cäzilia's by settlement, Viktoria's by marriage portion."
+  },
+  {
+   "from": "p-viktoria",
+   "to": "p-cazilia-young",
+   "why": "Mother and daughter: Cilli was born weeks after her father's reported death and died beside her mother in the barn."
+  },
+  {
+   "from": "p-viktoria",
+   "to": "p-josef",
+   "why": "Mother and son: it was Viktoria's reported words that set the paternity dispute — and the courts — in motion."
+  },
+  {
+   "from": "p-viktoria",
+   "to": "p-karl",
+   "why": "Marriage: wed in March 1914, parted by December — her widowhood is the hinge of his candidacy."
+  },
+  {
+   "from": "p-viktoria",
+   "to": "p-schlittenbauer",
+   "why": "The relationship: Viktoria's lover after her widowhood, in the marriage negotiations that collapsed into court."
+  },
+  {
+   "from": "p-josef",
+   "to": "p-schlittenbauer",
+   "why": "The accepted son: Schlittenbauer agreed to call Josef his own — the errand he later said took him into the house alone."
+  },
+  {
+   "from": "p-andreas",
+   "to": "p-schlittenbauer",
+   "why": "Hostility: the neighbour Andreas fought over his daughter, in reports, in court, and in the village's memory."
+  },
+  {
+   "from": "p-maria",
+   "to": "p-rieger",
+   "why": "Successive maids: Rieger's leaving made the vacancy; Maria filled it on the last day — the two women bookend the prelude."
+  },
+  {
+   "from": "p-rieger",
+   "to": "d-rieger-leaves",
+   "why": "Her leaving: the maid's own point and the prelude's first item are the same event, seen from her life and from the case."
+  },
+  {
+   "from": "p-karl",
+   "to": "i-gabriel",
+   "why": "The candidacy: Karl the man stands in THE PEOPLE; Karl the theory — revenant or corpse — stands in THE INVESTIGATION."
+  },
+  {
+   "from": "p-schlittenbauer",
+   "to": "i-schlittenbauer",
+   "why": "The candidacy: the neighbour's biography here; the suspicion, and the record's answers to it, in THE INVESTIGATION."
+  },
+  {
+   "from": "p-rieger",
+   "to": "i-riegers-suspects",
+   "why": "Her testimony: nearly every name in that point came out of this woman's mouth — the brain keeps them tied to her."
+  },
+  {
+   "from": "p-neighbours",
+   "to": "s-finding",
+   "why": "The discoverers: Pöll and Sigl stand in the neighbours' ring of witnesses; the finding itself is theirs as much as Schlittenbauer's."
+  },
+  {
+   "from": "p-cazilia-young",
+   "to": "d-argument",
+   "why": "The school friend's report: the child's point and the prelude's frailest item — her words about her mother, at second hand."
+  },
+  {
+   "from": "f-place",
+   "to": "f-layout",
+   "why": "Ground and plan: the lone farmstead, and the joined buildings under one roof that shaped the night."
+  },
+  {
+   "from": "f-layout",
+   "to": "f-attic",
+   "why": "Plan and space: the attic runs over the joined buildings — the layout is what makes the attic everywhere at once."
+  },
+  {
+   "from": "f-attic",
+   "to": "d-attic-noises",
+   "why": "The sounds: the attic as a space, and the footsteps the family heard in it through the last winter."
+  },
+  {
+   "from": "f-place",
+   "to": "f-forest",
+   "why": "Setting: the farm at the forest's edge — the clearing and the trees that watched it."
+  },
+  {
+   "from": "f-forest",
+   "to": "d-footprints",
+   "why": "The approach: out of this forest came the one-way line of tracks in the snow."
+  },
+  {
+   "from": "f-forest",
+   "to": "n-figures",
+   "why": "The treeline at night: the forest's edge again, at 3 a.m., with two figures turning their faces away."
+  },
+  {
+   "from": "f-layout",
+   "to": "f-tools",
+   "why": "Household stock: the joined farm kept its tools within its own walls — the mattock among them."
+  },
+  {
+   "from": "f-tools",
+   "to": "n-weapon",
+   "why": "The tool and the act: the farm's mattock as an object here; as the autopsies' weapon, in THE NIGHT."
+  },
+  {
+   "from": "f-place",
+   "to": "f-isolation",
+   "why": "Place and posture: the farm's geography and its self-sufficiency are one fact stated twice."
+  },
+  {
+   "from": "f-isolation",
+   "to": "i-robbery",
+   "why": "The untouched money: the farm's habit of keeping cash in the house is what killed the robbery theory."
+  },
+  {
+   "from": "f-dog",
+   "to": "i-riegers-suspects",
+   "why": "Her sharpest detail: the dog that barked at everyone but Anton Bichler lives in Rieger's testimony, among her names."
+  },
+  {
+   "from": "f-animals",
+   "to": "s-weekend",
+   "why": "The tended stock: the animals as the farm's life here; as the weekend's evidence, in THE DISCOVERY."
+  },
+  {
+   "from": "f-demolition",
+   "to": "f-attic",
+   "why": "Found in the ruins: the demolition produced the mattock from the attic this point describes."
+  },
+  {
+   "from": "f-demolition",
+   "to": "f-shrine",
+   "why": "Aftermath: the pulled-down farm and the shrine that replaced it on the site."
+  },
+  {
+   "from": "f-shrine",
+   "to": "i-skulls",
+   "why": "The graves and the skulls: the six lie at Waidhofen without the skulls Munich kept and lost."
+  },
+  {
+   "from": "d-rieger-leaves",
+   "to": "d-haunting",
+   "why": "Departure and legend: her leaving is the fact; the haunting is the name the tellings gave it."
+  },
+  {
+   "from": "d-haunting",
+   "to": "d-attic-noises",
+   "why": "Colour and testimony: the devil-talk of 1921, and the family's own footsteps a winter later — labeled kinds of evidence, side by side."
+  },
+  {
+   "from": "d-attic-noises",
+   "to": "d-footprints",
+   "why": "Escalation: sounds above the ceiling, then tracks in the snow — the prelude tightening in the last week."
+  },
+  {
+   "from": "d-newspaper",
+   "to": "d-footprints",
+   "why": "Two traces of a visitor: a paper that walked to the farm, and feet that did — the prelude's paired proofs of presence."
+  },
+  {
+   "from": "d-key",
+   "to": "d-footprints",
+   "why": "Andreas's own list: the key and the tracks were reported together, to the same neighbours, in the same refusal of help."
+  },
+  {
+   "from": "d-broken-lock",
+   "to": "d-footprints",
+   "why": "Where the tracks ended: the one-way line stops at this door, with this lock broken."
+  },
+  {
+   "from": "d-broken-lock",
+   "to": "s-schirovsky",
+   "why": "The open gate: the breached machine room of the prelude, found standing open by the coffee sellers after the murders."
+  },
+  {
+   "from": "d-stranger",
+   "to": "d-footprints",
+   "why": "Figure and tracks: the watcher at the treeline and the line in the snow — the prelude's two signs of a studying presence."
+  },
+  {
+   "from": "d-newspaper",
+   "to": "d-stranger",
+   "why": "The pattern: an unexplained paper and an unexplained man — each weak alone, kept together at their labeled strength."
+  },
+  {
+   "from": "d-refused-help",
+   "to": "d-attic-noises",
+   "why": "The silenced alarm: the noises were heard, told — and, by this refusal, never reported to anyone who could act."
+  },
+  {
+   "from": "d-refused-help",
+   "to": "d-footprints",
+   "why": "The silenced alarm: the tracks were shown to neighbours and withheld from the police in the same gesture."
+  },
+  {
+   "from": "d-argument",
+   "to": "n-the-barn",
+   "why": "Eve and night: the reported flight into the forest, and the barn that followed a night later — sequence, not explanation."
+  },
+  {
+   "from": "n-maria-arrives",
+   "to": "p-maria",
+   "why": "Arrival: the maid's one day, told from her life in THE PEOPLE and from the night's edge here."
+  },
+  {
+   "from": "n-maria-arrives",
+   "to": "n-the-house",
+   "why": "First night, last night: she arrived in the afternoon and was killed in her bedchamber before another dawn."
+  },
+  {
+   "from": "n-the-barn",
+   "to": "n-the-house",
+   "why": "The two scenes: barn and house, one joined farmstead — the night's work in its two rooms."
+  },
+  {
+   "from": "n-the-barn",
+   "to": "n-weapon",
+   "why": "Scene and instrument: the barn killings and the mattock the autopsies named."
+  },
+  {
+   "from": "n-the-house",
+   "to": "n-weapon",
+   "why": "Scene and instrument: the same tool in the house — Josef and Maria died by it too."
+  },
+  {
+   "from": "n-cazilia-hours",
+   "to": "n-the-barn",
+   "why": "The finding and the scene: Aumüller's hours belong to the barn's straw, where she lay beside her family."
+  },
+  {
+   "from": "n-cazilia-hours",
+   "to": "i-autopsies",
+   "why": "Finding and source: this observation was made at that table, by that physician — the brain keeps them tied."
+  },
+  {
+   "from": "n-figures",
+   "to": "n-silence",
+   "why": "Seen and unseen: the night's only sighting stands at the edge of the night's empty centre."
+  },
+  {
+   "from": "n-lure",
+   "to": "n-the-barn",
+   "why": "The seam in the reconstruction: the lure theory exists to explain this scene — and the acoustics object, in the same record."
+  },
+  {
+   "from": "n-lure",
+   "to": "i-reingruber",
+   "why": "Theory and file: the court commission's proposal lives in the investigation's own papers, objection included."
+  },
+  {
+   "from": "n-one-or-more",
+   "to": "n-figures",
+   "why": "Number: the unanswered count of killers, and the two turned backs that keep the plural alive."
+  },
+  {
+   "from": "n-one-or-more",
+   "to": "q-who",
+   "why": "Number and presence: whether one man or several stood in that attic and that barn is one question wearing two forms."
+  },
+  {
+   "from": "n-silence",
+   "to": "q-questions",
+   "why": "Emptiness and list: the night's silence is why the closing questions must all be answered at once, by any answer."
+  },
+  {
+   "from": "n-weapon",
+   "to": "i-autopsies",
+   "why": "Instrument and finding: the mattock was Aumüller's conclusion before it was the demolition's discovery."
+  },
+  {
+   "from": "s-weekend",
+   "to": "s-plockl",
+   "why": "The kept farm, seen: the weekend's traces, and the one man who saw its fire and its keeper's lantern."
+  },
+  {
+   "from": "s-weekend",
+   "to": "i-stay",
+   "why": "Trace and inference: the weekend's signs are the evidence; the staying killer is the investigation's reading of them."
+  },
+  {
+   "from": "s-schirovsky",
+   "to": "s-absence",
+   "why": "Missed signs: the salesmen who saw nothing on Saturday, and the absences that finally said it by Tuesday."
+  },
+  {
+   "from": "s-absence",
+   "to": "s-finding",
+   "why": "Alarm and act: the accumulated absences are what sent the neighbours into that barn."
+  },
+  {
+   "from": "s-hofner",
+   "to": "s-boys",
+   "why": "The last morning: the mechanic's empty yard at midday, the boys' empty errand by afternoon — the impersonation over."
+  },
+  {
+   "from": "s-boys",
+   "to": "s-finding",
+   "why": "Errand and entry: the boys saw no one; the men who sent them then went in themselves."
+  },
+  {
+   "from": "s-boys",
+   "to": "p-schlittenbauer",
+   "why": "The sender: it was Schlittenbauer who sent the boys first — the gesture his whole later story would be weighed against."
+  },
+  {
+   "from": "s-finding",
+   "to": "s-house-entry",
+   "why": "Barn and house: the four found under the hay, and the door that then opened without difficulty."
+  },
+  {
+   "from": "s-house-entry",
+   "to": "d-key",
+   "why": "The two ends of one question: the key lost in March, the door opened in April — the record never joins them; this synapse only faces them."
+  },
+  {
+   "from": "s-house-entry",
+   "to": "i-schlittenbauer",
+   "why": "Act and suspicion: entering alone is the biography here; as the foundation of a candidacy, it stands in THE INVESTIGATION."
+  },
+  {
+   "from": "s-contamination",
+   "to": "s-finding",
+   "why": "Discovery and damage: the finding and the trampling were the same afternoon's work, by the same hands."
+  },
+  {
+   "from": "s-contamination",
+   "to": "i-reingruber",
+   "why": "Handicap: Reingruber's team inherited the scene this point describes — their file is read under its shadow."
+  },
+  {
+   "from": "i-reingruber",
+   "to": "i-autopsies",
+   "why": "Team and table: the Munich investigators and the physician whose findings anchor their file."
+  },
+  {
+   "from": "i-autopsies",
+   "to": "i-skulls",
+   "why": "Table and dispatch: the autopsies done, the skulls were taken from that barn to Munich — and lost to history."
+  },
+  {
+   "from": "i-robbery",
+   "to": "q-motive",
+   "why": "Theory and vacancy: robbery abandoned is the first shape of the motive question that never got answered."
+  },
+  {
+   "from": "i-hundred",
+   "to": "i-2007",
+   "why": "Two investigations: the file that ran to 1986, and the students who re-opened it in 2007 with the same null result."
+  },
+  {
+   "from": "i-gabriel",
+   "to": "q-karl",
+   "why": "Candidacy and question: Gabriel the suspect here; the open question of Arras in its own right, in THE OPEN QUESTIONS."
+  },
+  {
+   "from": "i-schlittenbauer",
+   "to": "q-key",
+   "why": "Suspicion and mechanism: the candidacy's weight rests on the key question, which has its own point."
+  },
+  {
+   "from": "i-gump",
+   "to": "i-later-claims",
+   "why": "Claim and company: the 1951 deathbed claim stands among the later claims — the year's other note among them."
+  },
+  {
+   "from": "i-gump",
+   "to": "i-hundred",
+   "why": "Pursued and closed: the Gump proceeding — custody, release, discontinuation — is one thread of the hundred's null result."
+  },
+  {
+   "from": "i-later-claims",
+   "to": "f-demolition",
+   "why": "The penknife: the 1971 letter's whole weight hangs on the object this demolition found in the hay."
+  },
+  {
+   "from": "i-later-claims",
+   "to": "q-mueller",
+   "why": "Claims, old and new: the file's paper accretions, and the literary theory that joined them in 2017."
+  },
+  {
+   "from": "i-2007",
+   "to": "q-questions",
+   "why": "The withheld name and the standing list: the modern review ended, as this brain does, with the questions unclosed."
+  },
+  {
+   "from": "i-skulls",
+   "to": "q-evidence-lost",
+   "why": "Loss upon loss: the skulls are the first item in the inventory of evidence that no longer exists."
+  },
+  {
+   "from": "i-hundred",
+   "to": "q-evidence-lost",
+   "why": "Effort and ashes: a hundred questioned, and the physical record burned, lost and demolished beneath the effort."
+  },
+  {
+   "from": "q-who",
+   "to": "d-attic-noises",
+   "why": "Question and testimony: the attic question is built from these footsteps — and from nothing firmer."
+  },
+  {
+   "from": "q-footprints",
+   "to": "d-footprints",
+   "why": "Fact and measure: the tracks as Andreas reported them, and the same tracks weighed for what snow can prove."
+  },
+  {
+   "from": "q-footprints",
+   "to": "q-who",
+   "why": "The paired unknowns: the visitor who never left the snow, and the occupant who never left a trace."
+  },
+  {
+   "from": "q-key",
+   "to": "d-key",
+   "why": "Question and item: the missing key of the prelude, facing the opened door of the discovery."
+  },
+  {
+   "from": "q-why-stay",
+   "to": "s-weekend",
+   "why": "Behaviour and evidence: the staying is inferred from the weekend's kept farm — the question stands on those traces."
+  },
+  {
+   "from": "q-josef",
+   "to": "p-josef",
+   "why": "Question and child: the paternity the courts couldn't settle belongs first to the boy whose name it unsettled."
+  },
+  {
+   "from": "q-josef",
+   "to": "i-schlittenbauer",
+   "why": "Testimony weighed: the man who swore, withdrew and swore again is the same man in both points — a standing lesson in this file's evidence."
+  },
+  {
+   "from": "q-evidence-lost",
+   "to": "f-demolition",
+   "why": "Loss and demolition: the farm's destruction is the largest single entry in the inventory of the gone."
+  },
+  {
+   "from": "q-questions",
+   "to": "q-who",
+   "why": "The list and its head: any answer must begin where the prelude begins — in the attic."
+  },
+  {
+   "from": "p-neighbours",
+   "to": "s-plockl",
+   "why": "One of the ring: Plöckl stands among the neighbours in THE PEOPLE; his lantern and the oven smoke belong to THE DISCOVERY."
+  },
+  {
+   "from": "f-dog",
+   "to": "s-finding",
+   "why": "Survivor at the scene: the dog lived through the night and was there, unharmed, when the neighbours broke in."
+  },
+  {
+   "from": "f-animals",
+   "to": "f-layout",
+   "why": "Stock and structure: the cattle were kept under the joined roofline — the same covered world the killer moved in."
+  },
+  {
+   "from": "s-plockl",
+   "to": "q-evidence-lost",
+   "why": "The unasked question: Plöckl's burning oven was never examined — an early entry in the inventory of the lost."
+  },
+  {
+   "from": "i-stay",
+   "to": "s-hofner",
+   "why": "Residence ended: the mechanic worked four hours in an empty yard — by the last morning, the keeper of the farm was gone."
+  },
+  {
+   "from": "q-motive",
+   "to": "q-why-stay",
+   "why": "The two voids: no motive ever established, and no reason ever given for the staying — the case's behavioural questions face each other."
+  },
+  {
+   "from": "q-karl",
+   "to": "i-hundred",
+   "why": "Pursued for decades: the Gabriel question ran the file's whole length, inside the hundred's null result."
+  },
+  {
+   "from": "q-mueller",
+   "to": "q-motive",
+   "why": "A motive dissolved: James's pattern-killer needs no local reason — his theory answers the motive question by removing it."
+  },
+  {
+   "from": "p-cazilia-elder",
+   "to": "f-place",
+   "why": "Owner and place: Hinterkaifeck came to Cäzilia in 1877 — the farm's history runs through her name before it runs through the murders."
+  },
+  {
+   "from": "d-haunting",
+   "to": "f-attic",
+   "why": "The haunted space: the devil-talk of the tellings attached itself to this room, above these ceilings."
+  },
+  {
+   "from": "i-robbery",
+   "to": "i-reingruber",
+   "why": "First theory: the robbery line was the Munich team's opening position — abandoned on their own inventory of the house."
+  },
+  {
+   "from": "s-absence",
+   "to": "p-cazilia-young",
+   "why": "The ledger that spoke: Cilli's empty place at school is half of this point — the child's absence, carried in her own ring."
+  }
+ ]
+}

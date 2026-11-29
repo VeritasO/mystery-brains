@@ -1,0 +1,1146 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "mystery",
+  "title": "THE D.B. COOPER CASE BRAIN — NORJAK, the only unsolved air piracy in U.S. history",
+  "authored": "2026-11-28",
+  "author": "Nyx",
+  "directed_by": "80 — original commission 2026-11-19 ('Search the web for a well known unsolved case, then take all the known data about that case and make a brain of it'); redo to the current family standard ordered 2026-11-28 ('redo zodiac and db cooper to be more aligned with the rest')",
+  "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the D.B. Cooper hijacking (FBI case name NORJAK) held as points on rings around one centre, joined by synapses that must state their reason. Sources: the FBI's own case summary, the FBI Vault NORJAK releases as reported, Encyclopaedia Britannica, HistoryLink, and the Wikipedia scaffold cross-checked against them. Contested claims are marked contested inside the points themselves, with claimant and disputant named — a brain that hides its disagreements is a story, not a record. No one was ever charged with this crime, and this brain charges no one: every suspect point opens with its status — candidacy, claim, confession, exclusion — and states the record's answer in the same breath. Enter at the centre for the case in one breath; at TIMELINE for the night itself; at SUSPECTS for the men accused, each wired to the evidence for and against him; at THEORIES for the argument that has run for fifty years. Nothing in this brain is invented. Where the record ends, the points say so.",
+  "core": {
+    "id": "core",
+    "title": "THE CASE — one breath",
+    "text": "On Thanksgiving Eve, November 24, 1971, a calm man in a suit who called himself Dan Cooper hijacked Northwest Orient Flight 305 between Portland and Seattle, showed a flight attendant a briefcase he said held a bomb, and traded 36 passengers for $200,000 in twenties and four parachutes; hours later, over the dark forests of southwestern Washington, he lowered the Boeing 727's aft airstair and jumped into the night — and in more than fifty years no one has proved who he was, whether he lived, or where the money went, $5,800 of it surfacing in a Columbia River sandbar in 1980. It is the only unsolved case of air piracy in United States history. No one was ever charged, and this brain charges no one: every candidacy in it is labeled, and every label carries the record's answer with it."
+  },
+  "rings": [
+    {
+      "id": "timeline",
+      "name": "TIMELINE",
+      "note": "The night itself — November 24, 1971, hour by hour, from a cash ticket in Portland to an empty plane in Reno."
+    },
+    {
+      "id": "the-man",
+      "name": "THE MAN",
+      "note": "Everything the witnesses and the profilers could say about the hijacker: his face, his clothes, his calm, his knowledge — and his borrowed name."
+    },
+    {
+      "id": "evidence",
+      "name": "EVIDENCE",
+      "note": "The physical record: a forgotten tie, eight cigarette butts, four parachutes, three sketches — and the evidence the file lost."
+    },
+    {
+      "id": "the-money",
+      "name": "THE MONEY",
+      "note": "Ten thousand traceable twenties: the microfilmed serials, the fifty-year silence of the list, and the $5,800 that came out of a riverbank."
+    },
+    {
+      "id": "suspects",
+      "name": "SUSPECTS",
+      "note": "The accused — each point opens with its status and carries the evidence for and against in the same breath. More than a thousand were processed; none was ever charged."
+    },
+    {
+      "id": "theories",
+      "name": "THEORIES",
+      "note": "The standing argument: died in the jump, survived it, or lived and lost the money — and the contradiction at the case's hinge."
+    },
+    {
+      "id": "the-search",
+      "name": "THE SEARCH",
+      "note": "Forty-five years of looking: soldiers, submarines, an SR-71, a moved drop zone, and a file that outlived the hunt."
+    }
+  ],
+  "memories": [
+    {
+      "id": "t-ticket",
+      "ring": "timeline",
+      "title": "A ticket bought with cash",
+      "date": "1971-11-24",
+      "text": "On the afternoon of November 24, 1971 — Thanksgiving Eve — a man giving the name 'Dan Cooper' paid cash for a one-way ticket on Northwest Orient Flight 305, Portland to Seattle. He carried a black attaché case and a brown paper bag, and took seat 18-E in the last row of the Boeing 727 (N467US). Nothing about him drew a second look."
+    },
+    {
+      "id": "t-note",
+      "ring": "timeline",
+      "title": "The note",
+      "date": "1971-11-24",
+      "text": "Shortly after the 2:50 p.m. takeoff, Cooper handed flight attendant Florence Schaffner a note; assuming it was a lonely businessman's phone number, she pocketed it unread. He leaned close: 'Miss, you'd better look at that note. I have a bomb.' The note, in neat felt-tip capitals, said he had a bomb in his briefcase and wanted her to sit by him — and he opened the case to show two rows of red cylinders, wires, and a large cylindrical battery."
+    },
+    {
+      "id": "t-demands",
+      "ring": "timeline",
+      "title": "The demands",
+      "date": "1971-11-24",
+      "text": "Speaking through Schaffner and then attendant Tina Mucklow, Cooper demanded $200,000 in negotiable American currency, delivered by 5:00 p.m., plus four parachutes — two main and two reserve. Analysts have long noted that two full sets implied he might take a hostage down with him, a quiet guarantee the equipment would not be sabotaged. Northwest's president authorized payment and total cooperation."
+    },
+    {
+      "id": "t-holding",
+      "ring": "timeline",
+      "title": "Two hours over Puget Sound",
+      "date": "1971-11-24",
+      "text": "While Flight 305 circled Puget Sound for about two hours, police and the FBI assembled the ransom — 10,000 unmarked $20 bills from Seattle First National Bank — and photographed every serial number onto microfilm. Four parachutes were gathered: two reserves from a skydiving school, two mains from a local pilot, all packed by rigger Earl Cossey. Aboard, Cooper stayed calm, recognized Tacoma from the air, and told Mucklow he held a grudge — just not against her airline."
+    },
+    {
+      "id": "t-seattle",
+      "ring": "timeline",
+      "title": "The Seattle exchange",
+      "date": "1971-11-24",
+      "text": "Flight 305 landed at Sea-Tac at 5:46 p.m. and parked away from the terminal. On Cooper's orders the 36 passengers stayed seated while Mucklow alone ferried the money aboard, then made three more trips for the parachutes; the passengers were then released, as were attendants Hancock and Schaffner. Finding the money in a cloth bag instead of the knapsack he had specified, Cooper cut the canopy out of one reserve parachute and stuffed cash into the empty container."
+    },
+    {
+      "id": "t-flightplan",
+      "ring": "timeline",
+      "title": "The flight plan south",
+      "date": "1971-11-24",
+      "text": "Cooper dictated the second flight himself: southeast toward Mexico City, at the slowest speed the 727 could hold — about 100 knots — no higher than 10,000 feet, landing gear down, flaps at 15 degrees, cabin unpressurized. Told that configuration limited the range to roughly 1,000 miles, he agreed to a refuelling stop at Reno. He first demanded takeoff with the aft airstair already down — 'It can be done, do it' — then relented and said he would lower it himself in the air."
+    },
+    {
+      "id": "t-takeoff2",
+      "ring": "timeline",
+      "title": "Back in the air",
+      "date": "1971-11-24",
+      "text": "At about 7:40 p.m. Flight 305 took off again with only Cooper and four crew aboard — Scott, Rataczak, Anderson, and Mucklow. Two F-106 fighters and a T-33 trainer trailed the slow jet in S-patterns, kept out of his sight. None of the chase pilots ever saw anyone leave the aircraft, and no radar painted a parachute in the moonless, clouded night."
+    },
+    {
+      "id": "t-lastseen",
+      "ring": "timeline",
+      "title": "The last sighting",
+      "date": "1971-11-24",
+      "text": "Minutes after takeoff Cooper sent Mucklow forward to the cockpit for good. As she turned to close the curtain, she saw him standing in the aisle tying the money bag around his waist — the last confirmed sight of him by anyone. She had begged him to take the bomb with him; he answered that he would disarm it or take it along. Whether the bomb was ever real remains unverified."
+    },
+    {
+      "id": "t-jump",
+      "ring": "timeline",
+      "title": "8:13 p.m. — the jump",
+      "date": "1971-11-24",
+      "text": "At about 8:00 p.m. a cockpit warning light showed the aft airstair deploying, and the crew's ears popped with the pressure change; Cooper refused intercom offers of help. At about 8:13 p.m. the tail pitched sharply upward — a motion the FBI later reproduced exactly by pushing a 200-pound sled out of the same aircraft's stair in the same configuration. Somewhere over southwestern Washington, in rain and darkness, Cooper went down the stairs with the money and two parachutes."
+    },
+    {
+      "id": "t-reno",
+      "ring": "timeline",
+      "title": "Reno: the empty plane",
+      "date": "1971-11-24",
+      "text": "Flight 305 landed at Reno at 11:02 p.m. with the airstair still down and no answer from the aft cabin. After a cautious search, agents confirmed Cooper was gone — and inventoried what he had left: his black clip-on tie and its mother-of-pearl clip, one intact main parachute, one cut-up reserve, and, in his ashtray, eight Raleigh cigarette butts."
+    },
+    {
+      "id": "t-crew",
+      "ring": "timeline",
+      "title": "The crew of Flight 305",
+      "date": "1971-11-24",
+      "text": "Six people ran the night, and every fact in this brain passed through their testimony: Captain William Scott, First Officer William Rataczak, and Flight Engineer Harold Anderson in the cockpit; Florence Schaffner, who pocketed the note unread and then read it; Tina Mucklow, who sat beside the hijacker for hours, ferried the money and parachutes aboard alone, and was the last person ever to see him; and Alice Hancock, released with the passengers at Seattle. They flew an impossible configuration for hours, landed an empty aircraft at Reno, and gave the FBI descriptions so consistent that the case's portrait has never needed another source. The record's calm is theirs before it is his."
+    },
+    {
+      "id": "m-description",
+      "ring": "the-man",
+      "title": "The description",
+      "date": "1971-11-24",
+      "text": "Attendants Schaffner and Mucklow, interviewed separately that night, gave nearly identical accounts: a white man in his mid-40s, 5 feet 10 to 6 feet tall, 170 to 180 pounds, brown eyes, short black hair combed back, olive-toned skin. Passengers who saw him disagreed at the edges — Bill Mitchell put him at 5'9\" to 5'10\" and 'slight'; Robert Gregory at 5'9\", and thought him possibly of Mexican-American or Native American descent. The consensus portrait is precise about everything except the man himself."
+    },
+    {
+      "id": "m-dress",
+      "ring": "the-man",
+      "title": "Office clothes, not jump gear",
+      "date": "1971-11-24",
+      "text": "He boarded in a dark business suit, white shirt, thin black clip-on tie, a black raincoat, and slip-on loafers — office clothes, not jump gear. The FBI would later make much of the loafers and trench coat: at 10,000 feet that night the slipstream ran near 200 mph and the wind chill was savage. What, if anything, he changed into from his brown paper bag was never established."
+    },
+    {
+      "id": "m-demeanor",
+      "ring": "the-man",
+      "title": "Calm, polite, and one grudge",
+      "date": "1971-11-24",
+      "text": "Every witness describes the same temperament: calm, polite, soft-spoken, never cruel. Mucklow: 'He was not nervous. He seemed rather nice.' He tried to tip the attendants from his own pocket, joked about giving Mucklow a packet of the ransom, and refused — with sudden heat — to say where he was from. His one self-revelation was a motive: 'It's not because I have a grudge against your airlines, it's just because I have a grudge.'"
+    },
+    {
+      "id": "m-voice",
+      "ring": "the-man",
+      "title": "No accent, a professional's vocabulary",
+      "date": "1971-11-24",
+      "text": "No witness reported any discernible accent, and his speech was quiet and correct. Yet his vocabulary was a professional's: he used aviation terms accurately throughout, and First Officer Rataczak told the FBI that Cooper 'displayed a specific knowledge of flying and aircraft in general.' A voice with no region and a vocabulary with a trade — both facts point somewhere, and neither has ever been followed to an address."
+    },
+    {
+      "id": "m-name",
+      "ring": "the-man",
+      "title": "Dan Cooper — and the D.B. error",
+      "date": "1971-11-24",
+      "text": "He called himself Dan Cooper — the only name he ever gave, and probably not his own. 'D.B. Cooper' is a newsroom accident: Oregon Journal reporter James Long garbled the alias against a deadline, UPI repeated it, and the error outran the truth permanently. Portland police did find and clear a real local man named D. B. Cooper; he was not the hijacker, and the initials were never the hijacker's."
+    },
+    {
+      "id": "m-comic",
+      "ring": "the-man",
+      "title": "The comic-book hypothesis",
+      "date": "1971-11-24",
+      "text": "HYPOTHESIS — contested, and carried as one: researchers have long noted that 'Dan Cooper' was already famous in French — the hero of a Belgian comic series, a Royal Canadian Air Force test pilot; one cover shows him parachuting. The comics were never translated or sold in the United States, so a hijacker borrowing the name had likely met them abroad, perhaps on a European posting, and may have spoken French. It is an elegant inference and entirely unproven — no evidence places the comics in Cooper's hands."
+    },
+    {
+      "id": "m-knowledge-flight",
+      "ring": "the-man",
+      "title": "He flew the plane from seat 18-E",
+      "date": "1971-11-24",
+      "text": "Cooper controlled the aircraft without ever entering the cockpit. His specified configuration — flaps 15 degrees, gear down, 10,000 feet, unpressurized, minimum speed — is exactly what lets a 727 fly slowly at low altitude without stalling, and it held the jet inside parachute-jump conditions for the whole southern leg. Mucklow also judged him familiar with the 727's refuelling times and procedures."
+    },
+    {
+      "id": "m-knowledge-airstair",
+      "ring": "the-man",
+      "title": "The airstair secret",
+      "date": "1971-11-24",
+      "text": "The decisive secret: Cooper knew the 727's aft airstair could be lowered in flight, and that the cockpit could not override the switch in the rear cabin — a feature civilian crews were never told about. The FBI speculated he learned it from the CIA's use of 727s to drop agents and supplies over Vietnam. Wherever he learned it, the knowledge was classified-grade in 1971, and it narrows the world he came from."
+    },
+    {
+      "id": "m-knowledge-local",
+      "ring": "the-man",
+      "title": "He knew the ground below",
+      "date": "1971-11-24",
+      "text": "Circling Seattle, Cooper looked down and remarked, 'Looks like Tacoma down there' — correctly. Told the parachutes were coming from McChord Air Force Base, he noted it was only a twenty-minute drive from Sea-Tac — also correctly. The FBI's profilers read these as the marks of a man who knew the Seattle area, possibly an Air Force veteran who had been stationed in it."
+    },
+    {
+      "id": "m-profile",
+      "ring": "the-man",
+      "title": "The FBI profile (1973)",
+      "date": "1973-05-01",
+      "text": "The FBI's internal profile (May 1973) pictured a military-trained parachutist rather than a sport skydiver — his age made him an outlier in skydiving clubs, where he would likely have been noticed — athletic, a regular exerciser, intelligent, methodical, a planner who worked alone and adapted fast. Profilers judged him financially desperate: men do not take this risk for thrills. They also noted he spilled his only drink and never asked for another — not an alcoholic — and smoked about a pack a day."
+    },
+    {
+      "id": "e-tie",
+      "ring": "evidence",
+      "title": "The forgotten tie",
+      "date": "1971-11-24",
+      "text": "In seat 18-E agents found the one thing Cooper's evidence discipline missed: his black clip-on tie, with a gold clip set with mother-of-pearl. The tie was a JCPenney brand sold only in that chain and discontinued in 1968 — an ordinary object that became the case's most productive artifact. It sat in evidence for three decades before science caught up with it."
+    },
+    {
+      "id": "e-tie-dna",
+      "ring": "evidence",
+      "title": "The tie's DNA — a frayed thread",
+      "date": "2007-01-01",
+      "text": "From samples taken off the tie in 2001, the FBI built a partial DNA profile, announced in 2007. But the Bureau attached its own warning: the tie carried multiple samples, and there is no proof any of them came from Cooper himself. Every DNA exclusion in the case — Weber, L. D. Cooper, Peterson — is measured against this frayed thread, and each inherits its uncertainty."
+    },
+    {
+      "id": "e-tie-particles",
+      "ring": "evidence",
+      "title": "Titanium on the tie",
+      "date": "2009-03-01",
+      "text": "In 2009 the citizen Cooper Research Team put the tie under an electron microscope and found hundreds of particles: unalloyed titanium, titanium-antimony alloys, bismuth, antimony, cerium, strontium sulfide, and pharmaceutical Lycopodium spores. Pure titanium was rare and specialized in the 1970s — aircraft fabrication, chemical plants; cerium and strontium sulfide point at Boeing's supersonic-transport project and Portland's cathode-ray-tube factories. The particles sketch a workplace, not a name."
+    },
+    {
+      "id": "e-butts",
+      "ring": "evidence",
+      "title": "Eight cigarette butts — destroyed",
+      "date": "1998-01-01",
+      "text": "Eight Raleigh filter-tipped butts from Cooper's ashtray were the best DNA source the case ever had — he had smoked them for hours. The lab found no usable fingerprints, the butts went back to the Las Vegas field office, and when the FBI sought them for DNA testing in 1998, they had been destroyed in custody. The loss is permanent, and it is the Bureau's own."
+    },
+    {
+      "id": "e-hair",
+      "ring": "evidence",
+      "title": "The lost hair",
+      "date": "2002-01-01",
+      "text": "Two hairs were recovered from his seat: a limb hair, destroyed after the lab found it microscopically uninformative, and a brown head hair from the headrest, preserved on a slide precisely because it was suitable for comparison. In 2002, during the DNA work, the FBI discovered the preserved hair had been lost. With the cigarette butts gone too, the tie became the case's only biological thread by default."
+    },
+    {
+      "id": "e-fingerprints",
+      "ring": "evidence",
+      "title": "66 fingerprints",
+      "date": "1971-11-25",
+      "text": "Agents lifted 66 latent fingerprints from the aircraft. No match has ever been announced, but the prints did quiet work for decades as an elimination tool: they are what removed Duane Weber from the suspect list in 1998, when his prints failed to match any of them. In a case with almost no positive identifications, the fingerprints are a machine for saying 'not him.'"
+    },
+    {
+      "id": "e-parachutes",
+      "ring": "evidence",
+      "title": "Two taken, two left",
+      "date": "1971-11-24",
+      "text": "Cooper received two main parachutes from pilot Norman Hayden and two reserves from a skydiving school, all packed by rigger Earl Cossey. He left two behind: an intact NB6 main — now on display at the Washington State Historical Society Museum — and the reserve whose canopy he had cut out to make a money bag, its shroud lines snipped. He jumped with one main and one reserve, and what he chose to take has been argued over ever since."
+    },
+    {
+      "id": "e-dummy",
+      "ring": "evidence",
+      "title": "The dummy reserve",
+      "date": "1971-11-24",
+      "text": "The reserve Cooper took was a dummy: a classroom training chute whose canopy was sewn shut, so students could feel a ripcord pull without any deployment. The FBI read his taking it as the mark of an amateur — an expert would have spotted it. But the harnesses he was given had no D-rings, so no reserve could have been attached as a reserve at all; Cossey guessed Cooper cut out the sewn canopy and used the container as a second money bag, exactly as Mucklow described him doing with the other reserve. A caution the later record adds: Cossey's own descriptions of the parachute rigging varied across the years, and claims built on his memory inherit its shifts."
+    },
+    {
+      "id": "e-note-gone",
+      "ring": "evidence",
+      "title": "The note he took back",
+      "date": "1971-11-24",
+      "text": "Before jumping, Cooper methodically reclaimed his paper trail: every note written by him or dictated by him, and even the spent matchbook from his cigarettes. The original hijack note — the one document in his own hand — went back into his pocket and was never recovered. Against that discipline, the forgotten tie stands out as the single lapse in an otherwise clean exit."
+    },
+    {
+      "id": "e-sketches",
+      "ring": "evidence",
+      "title": "Three sketches, one face",
+      "date": "1973-01-02",
+      "text": "Composite A, released days after the hijacking, was rejected by the very witnesses who inspired it — Schaffner called it a very poor likeness; wags dubbed it 'Bing Crosby.' Composite B (late 1972) was closer but too angry and too old. The revised Composite B of January 1973 drew the verdict 'a very close resemblance,' and the FBI declared it definitive that April — the face the case has worn ever since."
+    },
+    {
+      "id": "e-bomb",
+      "ring": "evidence",
+      "title": "The bomb that was never verified",
+      "date": "1971-11-24",
+      "text": "AN ABSENCE — the device the whole crime leaned on, and the one thing never examined. Schaffner saw it: two rows of four red cylinders, wires, a large cylindrical battery, inside the attaché case. It was never recovered, never tested, never proved real. Cooper told Mucklow he would disarm it or take it with him; if it went down the stairs with him, no trace of it has ever been found — and if it was a fake, its persuasiveness was itself a piece of tradecraft. The crew's decision not to test it was correct on any reading. Status: unverified. The threat is documented; the bomb is not."
+    },
+    {
+      "id": "mo-ransom",
+      "ring": "the-money",
+      "title": "10,000 traceable twenties",
+      "date": "1971-11-24",
+      "text": "The ransom was 10,000 unmarked $20 bills, about 19 pounds of cash, assembled by Seattle First National Bank; most serials began with 'L', the mark of the San Francisco Federal Reserve. Before delivery, the FBI recorded every serial number on microfilm — the bills were unmarked to the eye but traceable forever. That single precaution is why anything at all can still be proved about the money."
+    },
+    {
+      "id": "mo-serials-public",
+      "ring": "the-money",
+      "title": "The list, and the silence",
+      "date": "1972-01-01",
+      "text": "A month after the hijacking the FBI circulated the serial list to banks, casinos, racetracks, and police worldwide; in early 1972 the Attorney General released it to the public, and newspapers kept reward offers alive until 1974. The result is the case's loudest silence: in more than fifty years, not one ransom bill has ever been identified in circulation. Either the money was never spent, or it was spent somewhere the list never reached — and the list reached everywhere."
+    },
+    {
+      "id": "mo-tena",
+      "ring": "the-money",
+      "title": "Tena Bar, February 10, 1980",
+      "date": "1980-02-10",
+      "text": "On February 10, 1980, eight-year-old Brian Ingram, raking sand for a campfire at Tena Bar on the Columbia River, dug up three packets of rotting twenties — two of 100 bills, one of 90: $5,800, rubber bands still intact, in the same order as issued. The serials matched the ransom. Tena Bar sits about nine miles downstream of Vancouver, Washington, and twenty miles southwest of Ariel — and this remains the only confirmed physical evidence from the crime ever found outside the aircraft."
+    },
+    {
+      "id": "mo-tena-strata",
+      "ring": "the-money",
+      "title": "The strata say: after 1974",
+      "date": "1980-02-13",
+      "text": "Portland State geologist Leonard Palmer examined the find site and found the bills buried in sand layers above the sediment dumped by a 1974 Army Corps dredging operation. Stratigraphy therefore says the money arrived at Tena Bar after 1974 — at least three years after the hijacking. Whatever carried it there, it was not simply dropped in the river on the night of the jump and left where it fell."
+    },
+    {
+      "id": "mo-tena-hydrology",
+      "ring": "the-money",
+      "title": "How did the bundles travel?",
+      "date": "1980-02-13",
+      "text": "How the packets travelled is still fought over. A Corps hydrologist argued their rounded, matted decay meant river deposition — consistent with a Washougal River route into the Columbia. Against free-floating: three packets staying together on a long river journey, ten bills missing from one packet, and Agent Himmelsbach's point that rubber bands would have rotted away within a couple of years in the water. The bundles' survival is itself evidence — of a shorter, later, or drier journey than the simple story allows."
+    },
+    {
+      "id": "mo-diatoms",
+      "ring": "the-money",
+      "title": "The diatoms say: springtime",
+      "date": "2020-11-01",
+      "text": "CITIZEN SCIENCE — a contested implication, not an FBI conclusion: in late 2020, analysis of diatoms — microscopic algae — on the Tena Bar bills found only species that bloom in springtime. That means the money entered the water months after the November hijacking, not on the night of the jump. Survival proponents read it as proof the cash spent time somewhere dry first; skeptics note it says nothing about whose hands held it meanwhile. It quietly undermines the simplest version of the died-in-the-jump theory."
+    },
+    {
+      "id": "mo-aftermath",
+      "ring": "the-money",
+      "title": "The money's afterlife",
+      "date": "1986-01-01",
+      "text": "After years of negotiation, the recovered bills were divided in 1986 between Brian Ingram and Northwest's insurer; the FBI kept 14 bills as evidence. In 2008 Ingram auctioned fifteen of his notes for about $37,000 — the ransom's only verified market appearance, as collectibles. The remaining $194,200 has never surfaced in any form."
+    },
+    {
+      "id": "s-pool",
+      "ring": "suspects",
+      "title": "A thousand suspects, no charges",
+      "date": "1976-11-24",
+      "text": "Across 45 years the FBI processed more than a thousand 'serious suspects' — about 800 in the first five years alone, all but roughly two dozen eliminated. The list drew in publicity seekers, deathbed confessors, estranged relatives, and men who merely resembled a sketch. Nobody was ever charged; a Portland grand jury's 1976 indictment names 'John Doe, a.k.a. Dan Cooper.' Every named suspect on this ring is dead, and every candidacy here is contested."
+    },
+    {
+      "id": "s-mccoy",
+      "ring": "suspects",
+      "title": "Richard McCoy Jr. — the copycat",
+      "date": "1972-04-07",
+      "text": "CANDIDACY — ruled out by the FBI; the claim belongs to his family and two authors, and was renewed in 2024. Richard McCoy Jr., 29, a Vietnam Green Beret pilot and avid skydiver, hijacked another 727 five months later in a near-copy of Cooper's crime — four parachutes, $500,000, a bail-out over Utah — and was caught within two days, his ransom in his house. A 1991 book by his parole officer and a former FBI agent argued McCoy was Cooper; his family claimed the tie and pearl clip left on Flight 305 were his. In 2022 his children, Chanté McCoy and Richard McCoy III, showed investigator Dan Gryder a modified military parachute rig and a skydiving logbook found in an outbuilding on the family property in North Carolina; they say they waited until their mother was dead to speak. The FBI took the rig in 2023, searched the property, and tested the gear for some two years — then, in December 2025, returned it with no conclusion, neither crediting nor discrediting it; the return and its terms are known through the family's and Gryder's accounts, and the Bureau has made no public finding. AGAINST, per the FBI: wrong age, wrong ears, every attendant shown his photo said 'not him,' and credible evidence put him in Las Vegas that day and at a Utah Thanksgiving table the next. He was killed in an FBI shootout in 1974, after escaping prison."
+    },
+    {
+      "id": "s-weber",
+      "ring": "suspects",
+      "title": "Duane Weber — the deathbed confession",
+      "date": "1995-01-01",
+      "text": "CANDIDACY — excluded: his fingerprints failed to match in 1998, and his DNA later failed to match the tie samples — with the Bureau's own caveat on that DNA riding on the exclusion. Duane Weber, a WWII veteran with six prison terms for burglary and forgery, told his wife Jo three days before his 1995 death: 'I am Dan Cooper.' Jo later found a Cooper book with margin notes in his hand, remembered his bourbon and chain-smoking, and recalled him throwing a bag into the Columbia in 1979 just upstream of Tena Bar. Agent Himmelsbach conceded Weber fit the description and the criminal background he expected. The confession remains the most human story in the file, and the evidence says no."
+    },
+    {
+      "id": "s-christiansen",
+      "ring": "suspects",
+      "title": "Kenneth Christiansen — the insider",
+      "date": "2010-01-01",
+      "text": "CANDIDACY — the FBI's answer is on the record: he cannot be considered a prime suspect, and no direct evidence exists. Kenneth Christiansen was a Northwest Orient purser — an insider at the very airline hijacked — and a former Army paratrooper who smoked and drank bourbon. His brother Lyle became convinced after a TV documentary; investigator Skipp Porteous's 2010 book made the case publicly, and attendant Florence Schaffner said Christiansen's photos fit her memory better than other suspects' — though she could not identify him conclusively. AGAINST: at 5'8\" and 150 pounds he was shorter and lighter than the man the crew described. He died in 1994."
+    },
+    {
+      "id": "s-rackstraw",
+      "ring": "suspects",
+      "title": "Robert Rackstraw — the disputed revival",
+      "date": "2019-01-01",
+      "text": "CANDIDACY — eliminated by the FBI in 1979 for want of any direct evidence; revived as a claim in 2016, and disputed ever since. Robert Rackstraw, an Army helicopter crewman and pilot with parachute training and a criminal record, resembled the composites enough to draw investigators in 1978. Thomas Colbert's team revived him in 2016 with a book and a television programme, then announced a decades-old parachute strap (2017) and a coded 'confession letter' (2018) — neither confirmed by the FBI, and an attendant found no similarity in his photographs. Rackstraw denied it to the end, calling the claims nonsense of an expletive grade. He died in 2019, the case against him unproven."
+    },
+    {
+      "id": "s-smith",
+      "ring": "suspects",
+      "title": "William J. Smith — the analyst's case",
+      "date": "2018-11-01",
+      "text": "CANDIDACY — one analyst's construction (2018), unproven; the FBI declined to comment. William J. Smith, a New Jersey railroad yardmaster and WWII Navy aircrew veteran, was proposed in November 2018 by The Oregonian, from research by an Army data analyst sent to the FBI. The fit argued: age 43, naval aviation knowledge, and a motive with a date on it — the 1970 Penn Central bankruptcy had destroyed his pension, a grudge against the transportation establishment and a sudden need for money. The analyst tied the tie's aluminium spirals to locomotive shops and noted an 'Ira Daniel Cooper' in Smith's school yearbook as a possible source of the alias. No physical evidence supports the case; Smith lived on the East Coast. He died in 2018."
+    },
+    {
+      "id": "s-peterson",
+      "ring": "suspects",
+      "title": "Sheridan Peterson — the Boeing man",
+      "date": "2021-01-01",
+      "text": "CANDIDACY — excluded by the reported DNA comparison, which carries the tie-DNA caveat; the allegation's own proponent withdrew it. Sheridan Peterson was a Seattle-based Boeing technical editor and former smokejumper — a man whose job and hobbies sat exactly where the tie particles point — aged 44, with a close physical match; investigators looked at him early. Researcher Eric Ulis declared himself '98% convinced.' But Peterson said he was in Nepal at the time, and a reported DNA comparison using his daughter's sample did not match the tie profile; Ulis withdrew the allegation. He died in 2021. A different Peterson enters the file in 2024 — the two men are not related, and this brain keeps their candidacies apart."
+    },
+    {
+      "id": "s-dayton",
+      "ring": "suspects",
+      "title": "Barbara Dayton — the recanted confession",
+      "date": "1979-01-01",
+      "text": "CONFESSION — made in 1979, then recanted; never credited by the FBI. Barbara Dayton, a recreational pilot with explosives experience, told her friends Ron and Pat Forman in 1979 that she had staged the hijacking presenting as a man, to strike back at the FAA and airline industry that had blocked her path to a commercial pilot's licence, and that the money was hidden in a cistern near Woodburn, Oregon. She recanted — reportedly after learning hijacking charges could still be brought. The Formans took the story to the FBI only after her death in 2002; the Bureau dismissed it — she was the wrong height, and her blue eyes contradicted the witnesses' brown — and the cistern, when later checked, was empty. Her confession is in the file; so is its withdrawal."
+    },
+    {
+      "id": "s-braden",
+      "ring": "suspects",
+      "title": "Ted Braden — the commando",
+      "date": "1971-11-24",
+      "text": "CANDIDACY — believed by many in the Special Forces community; never charged, and no evidence places him on Flight 305. Ted Braden was a MACV-SOG commando and one of the Army's finest parachutists — 911 recorded jumps. If anyone alive knew the classified practice of jumping from 727s, it was men like Braden; after the Army he drove trucks for a company headquartered in Vancouver, Washington, across the river from Portland. AGAINST: his records put him at 5'8\", below the attendants' minimum height. The candidacy rests on capability and community conviction, and on nothing else."
+    },
+    {
+      "id": "s-ldcooper",
+      "ring": "suspects",
+      "title": "L. D. Cooper — the uncle",
+      "date": "2011-07-01",
+      "text": "CANDIDACY — a niece's memories; his DNA did not match the partial tie profile, subject to the standing caveat that the tie DNA may not be Cooper's at all. Lynn Doyle 'L. D.' Cooper was proposed in 2011 by his niece Marla, who remembered overheard plotting, a bloody shirt the day after the hijacking explained away as a car accident, and — strikingly — a Dan Cooper comic book thumbtacked to his wall. But he was no skydiver, and the FBI found no fingerprints on his guitar strap. He died in 1999; his niece's memories remain the whole of the case."
+    },
+    {
+      "id": "s-also-filed",
+      "ring": "suspects",
+      "title": "Also in the file — four more claims",
+      "date": "2018-05-01",
+      "text": "ALSO IN THE FILE — four more candidacies, each a claim, each carried with its answer. WALTER RECA (claim made public in 2018 by a friend, from taped conversations): Reca was said to have confessed on tape and named a landing site near Cle Elum, Washington — more than 150 miles from the flight path and every calculated drop zone; the geography alone has left the claim widely doubted. JOHN LIST: a mass murderer who vanished fifteen days before the hijacking, matching the moment and something of the description; captured in 1989, he denied it, and the FBI dropped him. JACK COFFELT: a story sold through intermediaries that collapsed when it contradicted details the FBI had never made public — the file itself was the refutation. WILLIAM GOSSETT: a former military man whose sons said, after his death, that he had told them he did it; the FBI's verdict was 'not one link' beyond his own statements. All four men are dead. None of the four claims is credited."
+    },
+    {
+      "id": "s-vpeterson",
+      "ring": "suspects",
+      "title": "Vince Peterson — the Crucible claim",
+      "date": "2024-01-01",
+      "text": "CANDIDACY — a claim of January 2024, resting on particle inference; unproven, and endorsed by no agency. Researcher Eric Ulis — who had earlier championed Sheridan Peterson, and withdrawn — announced a fresh analysis of the tie: titanium-antimony particles, he argued, trace to Crucible Steel, a Pittsburgh-area supplier that shipped titanium alloys to Boeing in the 1960s. On that reading he named Vince Peterson, a Pittsburgh titanium research engineer who died in 2002. The shared surname with Sheridan Peterson is coincidence; the men were not related. The claim's strength is the particles; its weakness is the particles too — the same exhibit has been read toward Boeing's supersonic-transport shops, Portland's tube factories, and locomotive works, and a workplace is not a name."
+    },
+    {
+      "id": "th-died",
+      "ring": "theories",
+      "title": "Died in the jump",
+      "date": "1971-11-24",
+      "text": "THE FBI'S LEAN — a theory with an institution behind it, not a finding of fact: he died that night. The canopy he jumped with could not be steered; he went out into rain, darkness, and a near-200 mph slipstream at 10,000 feet wearing loafers and a trench coat, over wooded wilderness, with no accomplice waiting and — on the Bureau's reading of the dummy reserve — without expert skill. Agent Larry Carr concluded he 'probably never even got his chute open'; Agent Richard Tosaw thought he landed in the Columbia and drowned."
+    },
+    {
+      "id": "th-survived",
+      "ring": "theories",
+      "title": "He made it",
+      "date": "1976-01-01",
+      "text": "THEORY — the counter-case, held by other agents and many researchers: a senior FBI man said in 1976, 'I think he made it. I think he slept in his own bed that night… they weren't even looking for him there.' Every one of the five 1972 copycat jumpers survived comparable or worse exits — one lost his money bag in the slipstream and walked away with scratches; another jumped into jungle at night; a third wore cowboy boots into January snow. Rigger Cossey himself said six or seven practice jumps would have sufficed for the jump itself."
+    },
+    {
+      "id": "th-lost-money",
+      "ring": "theories",
+      "title": "Survived, but lost the money",
+      "date": "1980-02-10",
+      "text": "THEORY — the hybrid: it reconciles the two loud facts — no trace of the man, $5,800 of the money in a riverbank: he lived, but the money did not stay with him. A bag torn away at the exit (exactly what happened to copycat McNally), a water landing that drowned the cash but not the man, or a cache lost and never recovered would each produce this record. It explains more of the evidence than either pure theory — and is directly supported by none of it."
+    },
+    {
+      "id": "th-unspent",
+      "ring": "theories",
+      "title": "The unspent money",
+      "date": "1972-01-01",
+      "text": "THE CONSTRAINT — not a theory but the wall every theory must climb: no ransom bill has ever surfaced in circulation. Death reads it one way: the money died with him, or lies where he fell. Survival reads it the other: a meticulous planner who retrieved his own spent matchbook would know the serials were published worldwide, and simply never spend a traceable note. The fact constrains all of them and proves none."
+    },
+    {
+      "id": "th-insider",
+      "ring": "theories",
+      "title": "The insider profile",
+      "date": "2009-03-01",
+      "text": "PROFILE — inference throughout, and labeled as such: follow the particles and the procedures and a profile assembles — a man from the aerospace or chemical world, who knew a classified airstair feature, airline refuelling practice, and the Seattle area; Boeing's supersonic-transport programme used the very compounds found on his tie. Agent Carr's refinement: an Air Force cargo loader, a trade that teaches parachutes, dispatching loads from aircraft, and aviation routine — knowledge enough to plan the crime, 'not necessarily sufficient to survive the jump he made.' Every element is inference; together they are the closest thing the case has to a portrait."
+    },
+    {
+      "id": "th-contradiction",
+      "ring": "theories",
+      "title": "Trained, or amateur? The hinge",
+      "date": "1973-05-01",
+      "text": "THE HINGE — a contradiction inside the evidence itself: the FBI profile says military-trained parachutist; the sewn-shut dummy reserve and the office clothes say amateur. Both verdicts rest on the same few objects — and the dummy may partly dissolve the paradox, since his harness had no D-rings with which to wear any reserve. Trained but rusty, trained on different gear, or a cargo man rather than a jumper: every theory of who he was passes through this needle's eye."
+    },
+    {
+      "id": "th-burglary",
+      "ring": "theories",
+      "title": "The Heisson burglary",
+      "date": "2019-01-01",
+      "text": "COINCIDENCE — contested: in 2019 the FBI released a report of a grocery-store burglary near Heisson, Washington, about three hours after the jump — inside one calculated drop zone — in which the thief took only survival items: beef jerky, gloves. If it was Cooper, he lived, landed near Heisson, and was already solving the wilderness problem before midnight. AGAINST: the burglar wore military boots with corrugated soles, and Cooper jumped in slip-on loafers. It remains an intriguing coincidence the Bureau itself chose to publish."
+    },
+    {
+      "id": "th-unknowns",
+      "ring": "theories",
+      "title": "What remains unknown",
+      "date": "2016-07-08",
+      "text": "Stated plainly, what is not known: who he was; whether he lived or died that night; where he came down; how $5,800 reached Tena Bar, or where the other $194,200 lies; whether the bomb was real; whether anyone waited for him on the ground; and whether the one DNA profile in evidence is even his. Fifty years of investigation narrowed the questions beautifully and answered none of them."
+    },
+    {
+      "id": "se-first",
+      "ring": "the-search",
+      "title": "The first search: Lake Merwin",
+      "date": "1971-11-25",
+      "text": "The first search followed the first mathematics: a landing zone in the Mount St. Helens foothills, a few miles southeast of Ariel, Washington, around Lake Merwin on the Lewis River. Agents and deputies combed Clark and Cowlitz counties on foot and by helicopter, ran patrol boats on Lake Merwin and Yale Lake, and knocked on farmhouse doors. They found no man, no parachute, no money — the first of many empty forests."
+    },
+    {
+      "id": "se-sr71",
+      "ring": "the-search",
+      "title": "The SR-71 overflights",
+      "date": "1971-12-06",
+      "text": "On December 6, 1971, J. Edgar Hoover approved an SR-71 Blackbird — the fastest reconnaissance aircraft in the world — to re-fly Flight 305's route and photograph it, hunting for anything Cooper carried out of the plane. It flew the route five times and was beaten by the Pacific Northwest's cloud and poor visibility. Even the best camera of the age could not see through that November's weather after the fact."
+    },
+    {
+      "id": "se-sled",
+      "ring": "the-search",
+      "title": "The 200-pound sled test",
+      "date": "1972-01-01",
+      "text": "To test whether the 8:13 p.m. tail pitch really meant a man had left the aircraft, FBI agents flew the same 727 in the same configuration and pushed a 200-pound sled out of the open airstair. The sled reproduced the upward pitch and the pressure change exactly. The test settled the one thing it could: a jump happened, at that moment, at roughly a man's weight with the money. Everything after that moment stayed dark."
+    },
+    {
+      "id": "se-spring72",
+      "ring": "the-search",
+      "title": "The spring 1972 ground search",
+      "date": "1972-03-01",
+      "text": "After the spring thaw of 1972, some 200 Fort Lewis soldiers joined FBI agents, Air Force personnel, Guardsmen, and volunteers for eighteen days of ground search in March and eighteen more in April, while a salvage firm's submarine probed Lake Merwin's 200-foot depths. The immense effort recovered nothing of Cooper's — its one grim find was the unrelated skeleton of a murdered teenager, Barbara Ann Derry. The forest kept the secret and surrendered someone else's."
+    },
+    {
+      "id": "se-placard",
+      "ring": "the-search",
+      "title": "The placard, 1978",
+      "date": "1978-11-01",
+      "text": "In November 1978 a deer hunter found, near a logging road about thirteen miles east of Castle Rock and north of Lake Merwin, the instruction placard for lowering a 727's aft airstair — torn from Flight 305, squarely within its flight path. It is the only piece of the aircraft ever found on the ground, and it corroborates the route, not the landing: a placard flutters down where it tears loose, not where a man comes down."
+    },
+    {
+      "id": "se-dropzone-revision",
+      "ring": "the-search",
+      "title": "The drop zone moves: Washougal",
+      "date": "1986-01-01",
+      "text": "The search's own ground later moved. Captain Scott maintained the flight path lay farther east than first plotted, and Continental pilot Tom Bohan, four minutes behind Flight 305, showed the FBI's wind data was wrong; recalculation shifted the probable drop zone to the Washougal River watershed. Agent Himmelsbach wrote in 1986 that if he were going to look for Cooper, he would head for the Washougal — which also happens to drain toward Tena Bar. The possibility stands open that the great searches of 1971–72 were thorough, heroic, and in the wrong watershed."
+    },
+    {
+      "id": "se-eruption",
+      "ring": "the-search",
+      "title": "Mount St. Helens, 1980",
+      "date": "1980-05-18",
+      "text": "THE GROUND ITSELF MOVED — on May 18, 1980, three months after the Tena Bar find, Mount St. Helens erupted, burying the northern search country — the Lewis River watershed the first searches had combed — under ash and debris flows. The FBI has said the eruption probably destroyed whatever physical clues remained in that zone. The same year gave the case its only recovered money and sterilized its first map; if he came down in the north, the mountain now keeps the evidence."
+    },
+    {
+      "id": "se-strap2017",
+      "ring": "the-search",
+      "title": "The 2017 strap claim",
+      "date": "2017-08-01",
+      "text": "CLAIM — unconfirmed by the FBI: in 2017 Thomas Colbert's volunteer investigators announced they had recovered a decades-old parachute strap at an undisclosed Pacific Northwest location, followed by a foam fragment they believed came from a parachute backpack. The FBI never confirmed either object as Cooper evidence. The claims belong to the Rackstraw candidacy that produced them, and are recorded here as claims — the Bureau's silence is the only official fact about them."
+    },
+    {
+      "id": "se-vault",
+      "ring": "the-search",
+      "title": "The 66-volume file",
+      "date": "2016-09-08",
+      "text": "The investigation's paper body is the 66-volume NORJAK file, preserved at FBI headquarters and released in batches through the FBI Vault — new batches were still appearing as late as 2025; Colbert and attorney Mark Zaid sued under the Freedom of Information Act in 2016 to force a fuller release. The file's slow publication has become the case's second life: citizen researchers now work evidence the Bureau shelved, and some of what this brain knows — the tie particles, the diatoms — exists because outsiders kept reading."
+    },
+    {
+      "id": "se-closure",
+      "ring": "the-search",
+      "title": "2016: the hunt stands down",
+      "date": "2016-07-08",
+      "text": "In July 2016 the FBI suspended the active investigation, redirecting its resources after 45 years, while announcing that field offices would still accept legitimate physical evidence tied to the parachutes or the ransom money. The file stays open to the public; the hunt does not. The crime remains what it was on the first night: the only documented unsolved case of air piracy in commercial aviation history."
+    },
+    {
+      "id": "se-legacy",
+      "ring": "the-search",
+      "title": "The Cooper vane",
+      "date": "1973-01-01",
+      "text": "The case rewrote aviation. After the 1972 copycat wave, the FAA required the 'Cooper vane' — a spring-loaded blade that locks a 727's airstair against opening in flight — and mandated peepholes in cockpit doors; universal screening of passengers and baggage began in 1973, and American hijackings collapsed. The hijacked 727 itself flew passengers into the 1980s and was scrapped for parts in 1996. The man's one permanent monument is a small aluminium vane that carries his wrong name."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "t-ticket",
+      "why": "Places: the core is the whole case in one breath; this is its first minute — a cash ticket and a borrowed name."
+    },
+    {
+      "from": "core",
+      "to": "mo-tena",
+      "why": "Supports: the Tena Bar money is the one physical fact anchoring the core — the case is unsolved, but it is not unfounded."
+    },
+    {
+      "from": "core",
+      "to": "th-unknowns",
+      "why": "Explains: the core states what is known; this point states, just as plainly, what is not — the brain holds both."
+    },
+    {
+      "from": "core",
+      "to": "se-closure",
+      "why": "Places: the core's 'only unsolved air piracy' status is made official here — the 2016 suspension that left the file open and ended the hunt."
+    },
+    {
+      "from": "core",
+      "to": "m-profile",
+      "why": "Explains: the core calls him unidentified; the profile is the closest the record comes to saying who he was."
+    },
+    {
+      "from": "t-ticket",
+      "to": "t-note",
+      "why": "Explains: the quiet passenger of the first point becomes the hijacker of the second — the note is where the ticket's anonymity ends."
+    },
+    {
+      "from": "t-note",
+      "to": "t-demands",
+      "why": "Depends on: the demands exist because the note's bomb claim was believed — the crew saw red cylinders and wires and never tested it."
+    },
+    {
+      "from": "t-demands",
+      "to": "t-holding",
+      "why": "Explains: the two-hour circling was the demands being assembled on the ground — money counted, serials filmed, parachutes gathered."
+    },
+    {
+      "from": "t-holding",
+      "to": "t-seattle",
+      "why": "Places: the holding pattern ends where the exchange happens — Seattle, 5:46 p.m., passengers out, money and parachutes in."
+    },
+    {
+      "from": "t-seattle",
+      "to": "t-flightplan",
+      "why": "Explains: with the exchange complete, the flight plan is Cooper's next authored document — the configuration that made the jump possible."
+    },
+    {
+      "from": "t-flightplan",
+      "to": "t-takeoff2",
+      "why": "Depends on: the slow, low, unpressurized configuration dictated here is what the escorts then had to follow — and what made a jump attemptable at all."
+    },
+    {
+      "from": "t-takeoff2",
+      "to": "t-lastseen",
+      "why": "Places: minutes into the second flight comes the last sighting — the money bag tied at his waist — after which the record is instruments only."
+    },
+    {
+      "from": "t-lastseen",
+      "to": "t-jump",
+      "why": "Explains: the tied money bag of the last sighting is the load that went down the stairs at 8:13 — man and ransom left the aircraft together."
+    },
+    {
+      "from": "t-jump",
+      "to": "t-reno",
+      "why": "Explains: Reno is the jump's proof by absence — an empty cabin, a deployed stair, and an inventory of what he left behind."
+    },
+    {
+      "from": "t-jump",
+      "to": "se-sled",
+      "why": "Supports: the sled test is this moment reproduced in a laboratory sky — it verifies the 8:13 pitch meant a man-sized load left the aircraft."
+    },
+    {
+      "from": "t-jump",
+      "to": "se-first",
+      "why": "Places: the jump's estimated position drew the first search map — Lake Merwin and the Lewis River country."
+    },
+    {
+      "from": "t-demands",
+      "to": "e-parachutes",
+      "why": "Explains: the four parachutes of the demand became the four physical parachutes of the evidence — two taken, two left, each half arguing a different theory."
+    },
+    {
+      "from": "t-seattle",
+      "to": "mo-ransom",
+      "why": "Places: the money that changed hands on the Seattle tarmac is the ransom whose serials had been filmed during the holding pattern."
+    },
+    {
+      "from": "t-flightplan",
+      "to": "m-knowledge-flight",
+      "why": "Supports: the dictated configuration is the primary exhibit for his flight knowledge — no ordinary passenger specifies flaps 15 and an unpressurized cabin."
+    },
+    {
+      "from": "t-note",
+      "to": "e-note-gone",
+      "why": "Explains: the note that opened the crime is also its most famous absence — he took it back before jumping, and it has never been seen since."
+    },
+    {
+      "from": "t-reno",
+      "to": "e-tie",
+      "why": "Places: the tie enters the record at Reno, in seat 18-E, in the inventory of the empty plane."
+    },
+    {
+      "from": "t-reno",
+      "to": "e-parachutes",
+      "why": "Places: the two parachutes he left were also Reno inventory — what he did not take defines what he did."
+    },
+    {
+      "from": "m-description",
+      "to": "e-sketches",
+      "why": "Supports: the sketches are this description drawn three times — each revision is the witnesses correcting the last drawing toward the man they saw."
+    },
+    {
+      "from": "m-description",
+      "to": "s-mccoy",
+      "why": "Undermines: McCoy's candidacy breaks first on this point — 29 years old with protruding ears, against a mid-40s description every attendant defended."
+    },
+    {
+      "from": "m-dress",
+      "to": "th-died",
+      "why": "Supports: the loafers and trench coat are load-bearing in the died-in-the-jump theory — office clothes against a 200 mph November slipstream."
+    },
+    {
+      "from": "m-demeanor",
+      "to": "m-profile",
+      "why": "Supports: the calm, the planning, the refusal to be rattled are the behaviours the 1973 profile was built from."
+    },
+    {
+      "from": "m-demeanor",
+      "to": "s-dayton",
+      "why": "Supports: Dayton's confession leaned on a grudge against the industry — and the hijacker's own sentence to Mucklow is the one motive the record actually contains."
+    },
+    {
+      "from": "m-name",
+      "to": "m-comic",
+      "why": "Explains: the comic hypothesis exists to explain this point — why a hijacker in Oregon would choose the name of a French-language comic hero."
+    },
+    {
+      "from": "m-comic",
+      "to": "s-ldcooper",
+      "why": "Supports: the comic book on L. D. Cooper's wall is the one place the comic hypothesis touches a named suspect — his niece's strongest card."
+    },
+    {
+      "from": "m-knowledge-airstair",
+      "to": "th-insider",
+      "why": "Supports: the classified airstair knowledge is the insider theory's foundation — it places his past inside aviation's closed rooms."
+    },
+    {
+      "from": "m-knowledge-flight",
+      "to": "th-insider",
+      "why": "Supports: flight-configuration fluency is the insider theory's second leg — he thought like crew, not like a passenger."
+    },
+    {
+      "from": "m-knowledge-local",
+      "to": "th-insider",
+      "why": "Supports: Tacoma recognized from the air and McChord's distance known cold — local fluency is the insider profile's geographic leg."
+    },
+    {
+      "from": "m-knowledge-airstair",
+      "to": "m-knowledge-flight",
+      "why": "Explains: two halves of one competence — he knew both what the aircraft could do and the secret it kept."
+    },
+    {
+      "from": "m-voice",
+      "to": "m-profile",
+      "why": "Supports: an accentless voice and a professional vocabulary fed the profile's picture of a trained, self-contained man."
+    },
+    {
+      "from": "m-description",
+      "to": "s-christiansen",
+      "why": "Undermines: Christiansen's candidacy is measured against this point and comes up two inches and some twenty-five pounds short."
+    },
+    {
+      "from": "m-description",
+      "to": "s-weber",
+      "why": "Supports: Weber's strongest asset was this point — Himmelsbach conceded he fit the description the attendants gave."
+    },
+    {
+      "from": "m-demeanor",
+      "to": "s-weber",
+      "why": "Supports: bourbon and chain-smoking — the habits witnesses recorded in the hijacker were Weber's habits too, part of why his confession was heard out at all."
+    },
+    {
+      "from": "m-name",
+      "to": "s-smith",
+      "why": "Supports: the 'Ira Daniel Cooper' in Smith's yearbook is offered as the alias's possible source — the name point and the Smith candidacy hold each other up, circumstantially."
+    },
+    {
+      "from": "e-tie",
+      "to": "e-tie-dna",
+      "why": "Depends on: everything the tie later yielded begins here — the DNA profile exists because this one forgotten object survived in evidence."
+    },
+    {
+      "from": "e-tie",
+      "to": "e-tie-particles",
+      "why": "Depends on: the particle analysis is the tie's second testimony, given thirty-eight years after its first."
+    },
+    {
+      "from": "e-tie-particles",
+      "to": "th-insider",
+      "why": "Supports: the particles are the insider theory's physical evidence — a workplace written in titanium and rare earths."
+    },
+    {
+      "from": "e-tie-particles",
+      "to": "s-peterson",
+      "why": "Supports: Peterson's candidacy drew strength from this point — a Boeing technical editor's tie would carry Boeing's dust."
+    },
+    {
+      "from": "e-tie-particles",
+      "to": "s-smith",
+      "why": "Supports: the analyst behind Smith read the same particles the other way — aluminium spirals toward locomotive shops, not aircraft plants. One exhibit, two workplaces."
+    },
+    {
+      "from": "e-tie-dna",
+      "to": "s-weber",
+      "why": "Undermines: Weber's DNA failing to match the tie samples closed the file his fingerprints had already shut — with the Bureau's caveat riding on both."
+    },
+    {
+      "from": "e-tie-dna",
+      "to": "s-peterson",
+      "why": "Undermines: the reported DNA comparison via Peterson's daughter ended the strongest insider candidacy — and its own caveat keeps the ending from being final."
+    },
+    {
+      "from": "e-tie-dna",
+      "to": "s-ldcooper",
+      "why": "Undermines: L. D. Cooper's exclusion also runs through this point — his DNA did not match a profile that may not be the hijacker's."
+    },
+    {
+      "from": "e-butts",
+      "to": "e-hair",
+      "why": "Explains: the butts and the hair are one story told twice — the case's best biological evidence, destroyed and lost in the Bureau's own custody."
+    },
+    {
+      "from": "e-butts",
+      "to": "th-unknowns",
+      "why": "Explains: the unknowns list is partly an artefact of these losses — questions DNA could have answered were discarded before DNA testing existed."
+    },
+    {
+      "from": "e-fingerprints",
+      "to": "s-weber",
+      "why": "Undermines: the fingerprints did the excluding first — Weber was removed as an active suspect in 1998 on prints, years before any DNA comparison."
+    },
+    {
+      "from": "e-parachutes",
+      "to": "e-dummy",
+      "why": "Explains: the dummy is one of the four parachutes of this point — the taken reserve whose sewn canopy became the case's most argued object."
+    },
+    {
+      "from": "e-dummy",
+      "to": "th-died",
+      "why": "Supports: the FBI's inexperience inference — an expert would have spotted a sewn-shut chute — is a pillar of the died-in-the-jump theory."
+    },
+    {
+      "from": "e-dummy",
+      "to": "th-contradiction",
+      "why": "Explains: the dummy is the contradiction's physical form — the object that makes a trained man look like an amateur."
+    },
+    {
+      "from": "e-dummy",
+      "to": "m-profile",
+      "why": "Undermines: the profile's military-parachutist verdict sits awkwardly on a man who carried off a dummy chute — the profile and the parachute argue with each other."
+    },
+    {
+      "from": "e-note-gone",
+      "to": "m-demeanor",
+      "why": "Supports: the reclaimed notes and matchbook are the demeanor point in action — methodical evidence discipline from a man who never raised his voice."
+    },
+    {
+      "from": "e-sketches",
+      "to": "s-rackstraw",
+      "why": "Supports: Rackstraw's candidacy began with resemblance to these composites — and an attendant's later rejection of his photograph is judged by the same witnesses who authored the face."
+    },
+    {
+      "from": "e-sketches",
+      "to": "s-mccoy",
+      "why": "Undermines: the sketch's own witnesses were shown McCoy's photograph and rejected him in detail — nose, hair, ears — the description defending itself."
+    },
+    {
+      "from": "mo-ransom",
+      "to": "mo-serials-public",
+      "why": "Depends on: the public serial list exists because the microfilm record of this point was made before the money ever reached the plane."
+    },
+    {
+      "from": "mo-serials-public",
+      "to": "th-unspent",
+      "why": "Explains: the unspent-money argument is this point's fifty-year result — a worldwide list, and not one bill ever reported against it."
+    },
+    {
+      "from": "mo-ransom",
+      "to": "mo-tena",
+      "why": "Supports: the Tena Bar packets are proved to be ransom by this point's microfilm — the serials are the chain of custody across nine years."
+    },
+    {
+      "from": "mo-tena",
+      "to": "mo-tena-strata",
+      "why": "Depends on: the find's meaning hangs on the strata — the same bills are a 1971 relic or a post-1974 arrival depending on the sand they lay in."
+    },
+    {
+      "from": "mo-tena",
+      "to": "mo-tena-hydrology",
+      "why": "Explains: the hydrology fight is the argument over this point's journey — how three bound packets crossed twenty miles of river country."
+    },
+    {
+      "from": "mo-tena",
+      "to": "mo-diatoms",
+      "why": "Depends on: the diatom reading re-dates this point's arrival in the water — spring, not November — and reopens every route proposed for it."
+    },
+    {
+      "from": "mo-tena-strata",
+      "to": "th-survived",
+      "why": "Supports: a post-1974 arrival is easier to square with living hands moving money than with a body in a 1971 river — the strata quietly aid the survival side."
+    },
+    {
+      "from": "mo-diatoms",
+      "to": "th-died",
+      "why": "Undermines: spring-only diatoms cut against the simplest died-that-night story, in which the money should have entered the water in November 1971."
+    },
+    {
+      "from": "mo-tena",
+      "to": "th-lost-money",
+      "why": "Supports: the Tena Bar packets are the lost-money theory's entire physical basis — money separated from the man, found without him."
+    },
+    {
+      "from": "mo-tena",
+      "to": "se-dropzone-revision",
+      "why": "Explains: the find's geography pressures the search map — Tena Bar is fed from the Washougal side, not by the Lewis River country first searched."
+    },
+    {
+      "from": "mo-aftermath",
+      "to": "mo-tena",
+      "why": "Explains: the 1986 division and the 2008 auction are this find's long tail — the only ransom money ever accounted for, accounted for as memorabilia."
+    },
+    {
+      "from": "mo-serials-public",
+      "to": "s-mccoy",
+      "why": "Undermines: McCoy's own 1972 ransom was found in his house two days after his jump; skeptics ask why Cooper's never surfaced once, if the same careful man held it."
+    },
+    {
+      "from": "s-pool",
+      "to": "s-mccoy",
+      "why": "Places: McCoy is the pool's most famous graduate — the suspect the FBI's own case page names, and the one it takes care to explain ruling out."
+    },
+    {
+      "from": "s-mccoy",
+      "to": "e-tie",
+      "why": "Supports: the McCoy family's claim that the tie and pearl clip left on Flight 305 were his is the candidacy's only physical-evidence card — claimed by family and authors; the Bureau's exclusion rested on description and alibi, not on the tie."
+    },
+    {
+      "from": "s-weber",
+      "to": "mo-tena",
+      "why": "Supports: Jo Weber's memory of a bag thrown into the Columbia upstream of Tena Bar in 1979 is the only suspect story that touches the money's actual resting place."
+    },
+    {
+      "from": "s-christiansen",
+      "to": "m-knowledge-flight",
+      "why": "Supports: an insider candidacy lives on knowledge — proponents argue a Northwest purser would know the airline's routines the way Cooper seemed to."
+    },
+    {
+      "from": "s-rackstraw",
+      "to": "se-strap2017",
+      "why": "Depends on: the 2017 strap claim exists because of this candidacy — Colbert's team produced both the suspect theory and the object said to support it."
+    },
+    {
+      "from": "s-smith",
+      "to": "m-demeanor",
+      "why": "Supports: Smith's proposed motive — a pension destroyed in a railroad bankruptcy — is built to fit the hijacker's one recorded sentence: 'I have a grudge.'"
+    },
+    {
+      "from": "s-dayton",
+      "to": "s-pool",
+      "why": "Places: Dayton belongs to the pool's confessor class — a full confession, recanted, in a file full of both."
+    },
+    {
+      "from": "s-braden",
+      "to": "m-knowledge-airstair",
+      "why": "Supports: Braden is the airstair knowledge made flesh — MACV-SOG men practised exactly the classified 727 jump the knowledge implies."
+    },
+    {
+      "from": "s-peterson",
+      "to": "th-insider",
+      "why": "Supports: Peterson is the insider theory with a name and a Boeing badge — which is why his DNA exclusion mattered beyond one man."
+    },
+    {
+      "from": "s-ldcooper",
+      "to": "s-pool",
+      "why": "Places: a niece's childhood memories put L. D. Cooper into the pool in 2011 — the file's most familial accusation."
+    },
+    {
+      "from": "th-died",
+      "to": "th-survived",
+      "why": "Explains: the two theories are one argument — nearly every fact in this brain is claimed by both, and the copycats' survival is the survival side's reply to the weather."
+    },
+    {
+      "from": "th-survived",
+      "to": "th-lost-money",
+      "why": "Explains: the lost-money hybrid is the survival theory absorbing the died theory's best evidence — the unspent, river-found cash."
+    },
+    {
+      "from": "th-unspent",
+      "to": "th-died",
+      "why": "Supports: the silence of the serial list is the died theory's quiet pillar — a living man holding $200,000 usually spends some of it."
+    },
+    {
+      "from": "th-unspent",
+      "to": "th-survived",
+      "why": "Undermines: the same silence cuts the other way — the FBI's own profile describes a man disciplined enough never to spend a traceable bill."
+    },
+    {
+      "from": "th-contradiction",
+      "to": "m-profile",
+      "why": "Explains: the contradiction is the profile arguing with the parachutes — this point names the argument through which the whole suspect list is filtered."
+    },
+    {
+      "from": "th-insider",
+      "to": "s-christiansen",
+      "why": "Supports: the insider theory is why a Northwest purser with parachute training could not simply be waved off — the profile kept Christiansen in the file despite the tape measure."
+    },
+    {
+      "from": "th-burglary",
+      "to": "th-survived",
+      "why": "Supports: if the Heisson burglar was Cooper, the survival question is answered — a dead man does not steal beef jerky and gloves three hours later."
+    },
+    {
+      "from": "th-burglary",
+      "to": "se-first",
+      "why": "Places: the burglary report matters because of geography — Heisson sat inside the drop zone the first search was drawn around."
+    },
+    {
+      "from": "th-unknowns",
+      "to": "e-butts",
+      "why": "Depends on: several unknowns are not mysteries but losses — the list is as long as it is partly because the butts and the hair are gone."
+    },
+    {
+      "from": "th-died",
+      "to": "se-first",
+      "why": "Explains: the died theory shaped the first search — it looked for a body and wreckage in the woods, not for a man walking out on a road."
+    },
+    {
+      "from": "se-first",
+      "to": "se-spring72",
+      "why": "Explains: the spring search is the first search enlarged — same counties, more men, a submarine — and the same empty result."
+    },
+    {
+      "from": "se-sr71",
+      "to": "se-first",
+      "why": "Supports: the SR-71 flights were the first search's eyes extended — the same ground, photographed from the edge of space, still unreadable."
+    },
+    {
+      "from": "se-placard",
+      "to": "t-jump",
+      "why": "Supports: the placard is the jump's only ground truth — a piece of the aircraft on the flight path, proof the stair opened where the route said it should."
+    },
+    {
+      "from": "se-placard",
+      "to": "se-first",
+      "why": "Places: found north of Lake Merwin, the placard landed inside the first search's map — the one object the search country ever gave back."
+    },
+    {
+      "from": "se-dropzone-revision",
+      "to": "se-first",
+      "why": "Undermines: the revision is the first search's quiet verdict — thorough, enormous, and possibly conducted one watershed too far west."
+    },
+    {
+      "from": "se-dropzone-revision",
+      "to": "mo-tena-hydrology",
+      "why": "Supports: the Washougal revision and the hydrology argument hold each other up — the river draining the revised drop zone is the route proposed for the bundles."
+    },
+    {
+      "from": "se-vault",
+      "to": "se-closure",
+      "why": "Explains: the Vault releases are the closure's other face — the Bureau stopped hunting and started publishing."
+    },
+    {
+      "from": "se-vault",
+      "to": "e-tie-particles",
+      "why": "Explains: the particle science exists because the file and the tie stayed accessible — citizen researchers re-worked shelved evidence with new instruments."
+    },
+    {
+      "from": "se-closure",
+      "to": "th-unknowns",
+      "why": "Explains: the closure froze the unknowns in place — after July 2016, new answers can only arrive as physical evidence walked in by the public."
+    },
+    {
+      "from": "se-legacy",
+      "to": "t-flightplan",
+      "why": "Explains: the Cooper vane exists because of this point — the airstair he specified and lowered is the one the vane now locks shut on every 727."
+    },
+    {
+      "from": "se-strap2017",
+      "to": "se-vault",
+      "why": "Places: the strap claim lives in the case's second life — announced by citizen investigators working the released file, confirmed by no laboratory."
+    },
+    {
+      "from": "m-dress",
+      "to": "t-jump",
+      "why": "Explains: the office clothes of this point are the clothes he jumped in — the timeline's weather (rain, darkness, a 200 mph slipstream) is what makes the wardrobe evidence."
+    },
+    {
+      "from": "m-voice",
+      "to": "th-insider",
+      "why": "Supports: an accentless voice with a professional's aviation vocabulary is the insider profile's fourth leg — he sounded like the industry he is theorized to have come from."
+    },
+    {
+      "from": "m-knowledge-local",
+      "to": "se-dropzone-revision",
+      "why": "Explains: he read the ground from the air on the way in; the search's argument ever since has been about that same ground — which watershed his local knowledge was flying over."
+    },
+    {
+      "from": "e-hair",
+      "to": "e-tie-dna",
+      "why": "Explains: the lost hair was the comparison sample the DNA era needed — its loss was discovered in 2002, during the very tie-DNA work this point records."
+    },
+    {
+      "from": "e-fingerprints",
+      "to": "s-pool",
+      "why": "Explains: the fingerprints were the pool's quiet instrument — an elimination machine run against a thousand men, Weber most famously."
+    },
+    {
+      "from": "mo-aftermath",
+      "to": "mo-serials-public",
+      "why": "Explains: the afterlife is the serial list's only exception — ransom bills surfaced as collectibles at auction, never once as currency in circulation."
+    },
+    {
+      "from": "s-braden",
+      "to": "th-insider",
+      "why": "Supports: Braden is the insider profile at full size — the classified 727-jump practice the profile infers, held as one man's actual service record."
+    },
+    {
+      "from": "se-sr71",
+      "to": "se-spring72",
+      "why": "Explains: air and ground were one hunt — the Blackbird's photographs and the soldiers' boots read the same forests in the same months and found the same nothing."
+    },
+    {
+      "from": "se-sled",
+      "to": "e-parachutes",
+      "why": "Explains: the sled's 200 pounds stood in for the man plus the money he had stuffed into a parachute container — the load this point inventories, weighed in flight."
+    },
+    {
+      "from": "se-spring72",
+      "to": "se-dropzone-revision",
+      "why": "Undermines: the spring search's thoroughness is what makes the revision sting — the effort was real and enormous; the watershed may have been wrong."
+    },
+    {
+      "from": "se-legacy",
+      "to": "se-closure",
+      "why": "Explains: the vane and the closure are the case's two permanences — one locked the airstair on every 727 forever; the other shelved the hunt while leaving the file open."
+    },
+    {
+      "from": "t-crew",
+      "to": "t-lastseen",
+      "why": "Places: Mucklow belongs to this crew — the last sighting is hers, and the crew point is where her name is kept."
+    },
+    {
+      "from": "t-crew",
+      "to": "m-demeanor",
+      "why": "Supports: the demeanor record is the crew's testimony — the calm this point describes was reported, detail for detail, by the six people of the crew point."
+    },
+    {
+      "from": "e-bomb",
+      "to": "t-note",
+      "why": "Depends on: the bomb enters the record inside the note — the threat that opened the crime is this point's unverified device, described once and never examined."
+    },
+    {
+      "from": "e-bomb",
+      "to": "t-lastseen",
+      "why": "Explains: the bomb's last mention is the last sighting's — Mucklow begging him to take it, Cooper promising to disarm it or take it along; after that, silence on both."
+    },
+    {
+      "from": "se-eruption",
+      "to": "se-dropzone-revision",
+      "why": "Explains: the eruption fell on the first map, not the revised one — whatever the Lewis River country held past 1980, the mountain took it, which is one more reason the argument moved to the Washougal."
+    },
+    {
+      "from": "se-eruption",
+      "to": "mo-tena",
+      "why": "Places: three months apart in 1980, the river gave back $5,800 and the mountain buried the northern zone — the case's one recovery and its largest loss, in a single year."
+    },
+    {
+      "from": "s-also-filed",
+      "to": "s-pool",
+      "why": "Places: these four are the pool's long tail — the claims that were heard, tested against the file, and not credited."
+    },
+    {
+      "from": "s-also-filed",
+      "to": "se-vault",
+      "why": "Explains: Coffelt's claim failed against non-public details — the file itself, this point's subject, was the instrument that refuted him."
+    },
+    {
+      "from": "s-vpeterson",
+      "to": "e-tie-particles",
+      "why": "Depends on: the Crucible claim is a re-reading of this exhibit — the same particles, a new workplace, a new name; the exhibit has now supported several of each."
+    },
+    {
+      "from": "s-vpeterson",
+      "to": "s-peterson",
+      "why": "Explains: two Petersons, one surname, no relation — the 2024 claim's engineer and the Boeing editor of this point are different men, and the brain keeps their candidacies separate."
+    }
+  ]
+}

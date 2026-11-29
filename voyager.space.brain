@@ -1,0 +1,1141 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "space",
+ "title": "VOYAGER — the farthest message ever sent, mapped as one sphere",
+ "authored": "2026-11-29",
+ "author": "Nyx",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: Voyager was the first subject of her Elsewhere journal (Entry #1, 2026-11-18, the morning Voyager 1 became one light-day away) and the Golden Record its sixth (Entry #6, 2026-11-29). Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a mission, not a mystery. Its subject is the Voyager program: two spacecraft launched in 1977, the planets they visited, the Golden Record they carry, the pale blue dot they photographed, and the interstellar dark they are still flying into. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: the established record — dates, distances, crossings, cargo — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this subject, lives only where it is labeled as hers. Second, estimates are labeled estimates: the year the spacecraft fall silent, the lifetime of the record, the odds of a finder — none of these is known, and the points that carry them say so. Third, open questions are carried as open. The rings walk outward, the way the spacecraft did: the mission, the machine, the message, the planets, the look back, the crossing, and the long silence ahead. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "THE VOYAGE — a message that outlives its senders",
+  "text": "In 1977, humanity threw two machines at the dark, and the dark has not yet caught them. Voyager 1 and Voyager 2 — identical twins, 722 kilograms each — were built to exploit a planetary alignment that occurs once every 176 years: a slingshot road past Jupiter, Saturn, Uranus and Neptune. They took it. They photographed worlds no one had seen, crossed out of the Sun's bubble into interstellar space, and they are still talking — a whisper that now takes a full day to arrive. Bolted to each of them is a gold-plated record: greetings in 55 languages, the sounds of Earth, ninety minutes of music, and one hour of a woman's brainwaves recorded as she fell in love — a curated memory of the species, addressed to readers who may never exist, built to stay playable for a billion years. That is the floor this sphere stands on: Voyager is not only the farthest machine. It is the farthest message — proof, flying, that meaning can be made carefully enough to survive its makers. Everything on the seven rings is an unpacking of that one claim."
+ },
+ "rings": [
+  {
+   "id": "mission",
+   "name": "THE MISSION",
+   "note": "How the voyage became possible: a once-in-176-years alignment, a student's insight, and a launch window that would not wait."
+  },
+  {
+   "id": "spacecraft",
+   "name": "THE SPACECRAFT",
+   "note": "The machine itself: a bus, a dish, three nuclear batteries, and computers smaller than a wristwatch's — built for five years, flying for nearly fifty."
+  },
+  {
+   "id": "record",
+   "name": "THE GOLDEN RECORD",
+   "note": "The cargo: a phonograph record carrying a species' curated memory — its greetings, its music, its images, and its instructions for being read by strangers."
+  },
+  {
+   "id": "tour",
+   "name": "THE PLANETARY TOUR",
+   "note": "The Grand Tour kept: Jupiter, Saturn, Uranus, Neptune — the encounters of 1979–1989, each world seen once, close, and never the same way again."
+  },
+  {
+   "id": "pale-blue-dot",
+   "name": "THE PALE BLUE DOT",
+   "note": "The look back: the Family Portrait of 1990, Earth as a fraction of a pixel, and the cameras switched off forever."
+  },
+  {
+   "id": "interstellar",
+   "name": "THE INTERSTELLAR MISSION",
+   "note": "The crossing: termination shock, heliopause, the plasma sea between the stars — and the engineering fight to keep the whisper coming."
+  },
+  {
+   "id": "silence",
+   "name": "THE LONG SILENCE",
+   "note": "What comes after the last watt: two inert machines and two gold records, flying on without us — and the questions that stay open."
+  }
+ ],
+ "memories": [
+  {
+   "id": "mis-alignment",
+   "ring": "mission",
+   "title": "The alignment — once in 176 years",
+   "date": "1965-01-01",
+   "text": "The doorway point of the whole brain, because the voyage begins as geometry. In 1965, Gary Flandro, a graduate student working a summer job at NASA's Jet Propulsion Laboratory, plotted the positions of the outer planets and noticed something no mission planner had acted on: in the late 1970s, Jupiter, Saturn, Uranus and Neptune would line up on the same side of the Sun, in a configuration that repeats only once every 176 years. A spacecraft steered correctly could visit all four, using each planet's gravity as a free engine. Miss the window, and the road closes for the rest of any human lifetime — the next chance belongs to the twenty-second century."
+  },
+  {
+   "id": "mis-gravity",
+   "ring": "mission",
+   "title": "Gravity assist — the free engine",
+   "date": "1961-01-01",
+   "text": "The mechanism the alignment made priceless. A gravity assist trades momentum with a planet: fall toward it on the right line and the planet's orbital motion flings you onward faster, or slower, or onto a new heading — no fuel burned, the planet paying the difference out of a mass so vast it never notices. The mathematics was worked out in the early 1960s (Michael Minovitch's trajectory work at JPL is the usual credit). Voyager's whole architecture assumes it: the spacecraft carry almost no propulsion of their own, because the planets were the engines."
+  },
+  {
+   "id": "mis-window",
+   "ring": "mission",
+   "title": "The window — 1977 or 2153",
+   "date": "1977-01-01",
+   "text": "The mission existed because a calendar said so. The alignment peaked in the late 1970s; launches had to happen in 1977, or the Grand Tour waited until roughly 2153. That urgency shaped everything downstream: the spacecraft were designed fast, built in pairs against failure, and flown with a five-year prime mission that treated Saturn as the destination — everything beyond was bonus, bought with geometry instead of money. It is the first lesson of the brain: Voyager was not a program that found a route. It was a route that demanded a program."
+  },
+  {
+   "id": "mis-descope",
+   "ring": "mission",
+   "title": "From Grand Tour to Voyager — the descope",
+   "date": "1972-01-01",
+   "text": "The honest label on this point: the mission that flew was the survivor of a larger dream. The original Grand Tour proposal of the late 1960s imagined four spacecraft and purpose-built ships; budgets cut it down, through the Mariner Jupiter-Saturn program, to two spacecraft built on Mariner heritage hardware. The name Voyager arrived with the redesign. The descope matters to the map because it explains the spacecraft on the next ring: a brilliant improvisation on proven parts, not a bespoke interstellar probe — which makes its fifty-year life the more remarkable."
+  },
+  {
+   "id": "mis-launches",
+   "ring": "mission",
+   "title": "Two launches, sixteen days apart",
+   "date": "1977-09-05",
+   "text": "Voyager 2 left first: 20 August 1977, on the slower, longer road that could reach all four planets. Voyager 1 followed on 5 September 1977 on a faster trajectory that would overtake its twin, aimed at a close pass of Saturn's moon Titan — a pass whose geometry would fling it up out of the plane of the planets forever. The numbering is backwards to the launch order because Voyager 1 was always meant to arrive first. Two ships, two fates, one summer: everything else in this brain is the working-out of those sixteen days."
+  },
+  {
+   "id": "mis-split",
+   "ring": "mission",
+   "title": "The split — Titan or the ice giants",
+   "date": "1980-11-12",
+   "text": "The mission's great fork, decided by trajectory before it was decided by anyone. Voyager 1's close Titan flyby in November 1980 bent its path north, out of the ecliptic — the price of looking at the one moon with a thick atmosphere, and the reason Voyager 1 could later photograph the solar system from above and become the northward, farthest ship. Voyager 2 kept the plane and the alignment, going on alone to Uranus and Neptune. One twin got the dot; the other got the ice giants. The map keeps both halves of the bargain in view."
+  },
+  {
+   "id": "mis-prime",
+   "ring": "mission",
+   "title": "The prime mission — five years, to Saturn",
+   "date": "1977-01-01",
+   "text": "What was actually promised: a five-year mission. The spacecraft were designed, warranted and funded to reach Saturn and examine Titan; their parts were rated accordingly. Everything after 1981 — Uranus, Neptune, the heliopause, interstellar space, this entire back half of the brain — is extended mission, granted in increments to a machine that refused to stop deserving it. When the spacecraft ring marvels at their longevity, this is the baseline: they have now flown roughly ten times their design life, on instruments their builders expected to bury before 1990."
+  },
+  {
+   "id": "mis-jpl",
+   "ring": "mission",
+   "title": "JPL and the Deep Space Network",
+   "date": "1977-01-01",
+   "text": "The ground half of the mission. The spacecraft were built and are flown by NASA's Jet Propulsion Laboratory in Pasadena; they are heard by the Deep Space Network, three complexes of great dishes — Goldstone in California, Madrid, Canberra — spaced around the Earth so that, as the planet turns, one of them always faces the dark the Voyagers fly in. A mission is a conversation, and the network is humanity's ear: without a dish listening at the right hour, the farthest message is just a whisper into nobody's room."
+  },
+  {
+   "id": "mis-stone",
+   "ring": "mission",
+   "title": "Ed Stone — fifty years on one mission",
+   "date": "1972-01-01",
+   "text": "The human constant. Edward Stone became Voyager's project scientist in 1972, before launch, and held the post until his retirement in October 2022 — fifty years, one mission, a tenure with no real parallel in spaceflight. He outlasted the prime mission, the planetary tour, and most of the spacecraft's instruments. The point stands on the mission ring rather than the last because Stone belongs to the design of the thing: Voyager was built by people who expected to spend their whole careers inside it, and at least one of them did."
+  },
+  {
+   "id": "mis-open",
+   "ring": "mission",
+   "title": "Open: the one-shot philosophy",
+   "date": "1977-01-01",
+   "text": "An open question the ring leaves deliberately unresolved: what does a 176-year window do to the engineering mind? Voyager was designed with no possibility of a second attempt — no follow-up mission could retake the alignment, no repair crew exists, no replacement can be launched into the same road. Whether that one-shot pressure produced the spacecraft's extraordinary conservatism and redundancy — or merely selected for it — is argued by the people who study the program. The map records the question because the last ring inherits it: everything the spacecraft still do is done under the same rule. There is no second Voyager."
+  },
+  {
+   "id": "spc-bus",
+   "ring": "spacecraft",
+   "title": "The bus — 722 kilograms of Mariner heritage",
+   "date": "1977-01-01",
+   "text": "The body of the machine. Each Voyager is built around a ten-sided (decagonal) bus about half a metre tall, holding the electronics, with a hydrazine propulsion module at its centre: total mass 722 kilograms — less than a small car, sent farther than anything before or since. The design descends from the Mariner spacecraft that flew to Venus, Mars and Mercury, which is the descope made visible: 1970s planetary hardware, conservatively derated, redundantly wired, and asked — in the event — to work for half a century at temperatures and distances its drawings never promised."
+  },
+  {
+   "id": "spc-dish",
+   "ring": "spacecraft",
+   "title": "The dish — a 3.66-metre ear that never turns",
+   "date": "1977-01-01",
+   "text": "The spacecraft's largest feature and its lifeline: a high-gain antenna 3.66 metres (12 feet) across, fixed to the bus, pointed at Earth. The whole spacecraft is steered to keep that dish aimed home — Voyager does not turn its head; it turns its body. Everything the mission has ever learned arrived through this dish, and everything it still sends leaves by it. Its fixedness is a design philosophy: no gimbal to fail, no mechanism to jam, just a parabola of aluminium aimed, for fifty years, at a pale blue dot it can no longer see."
+  },
+  {
+   "id": "spc-rtg",
+   "ring": "spacecraft",
+   "title": "Three RTGs — plutonium hearts",
+   "date": "1977-01-01",
+   "text": "The power source, chosen because sunlight at Neptune is a thousandth of Earth's and beyond the planets is no use at all. Each Voyager carries three radioisotope thermoelectric generators, fuelled with plutonium-238, whose heat is converted directly to electricity: about 470 watts at launch. The fuel decays and the converters age, so the supply falls steadily — roughly 4 watts a year, every year, forever. By the mid-2020s each spacecraft runs on well under half its launch power. The entire late mission, and the last ring of this brain, is arithmetic written by these three warm cylinders."
+  },
+  {
+   "id": "spc-boom",
+   "ring": "spacecraft",
+   "title": "The boom — thirteen metres of distance from itself",
+   "date": "1977-01-01",
+   "text": "The spacecraft's strangest limb: a 13-metre fibreglass boom carrying the magnetometers, deployed after launch and never retracted. It exists because the spacecraft's own magnetic field would drown the faint fields the magnetometers were sent to measure — the instruments had to be held far from the machine that carries them. The boom is the brain's emblem of a design virtue: Voyager knows its own noise and holds its senses away from it. A scan platform on a shorter articulated arm carried the cameras and spectrometers that did the looking on the tour."
+  },
+  {
+   "id": "spc-instruments",
+   "ring": "spacecraft",
+   "title": "Ten instruments — the senses",
+   "date": "1977-01-01",
+   "text": "Each Voyager carried eleven scientific investigations in the usual count — cameras (the imaging system), ultraviolet and infrared spectrometers, a photopolarimeter, magnetometers, plasma and plasma-wave detectors, cosmic-ray and low-energy charged-particle detectors, a planetary radio astronomy receiver, and the radio science done with the dish itself. One by one across fifty years they have been switched off or have failed — Voyager 1's plasma spectrometer died as early as 1980 — and the interstellar mission flies on the handful that still serve: fields and particles, the senses that need no eyes. The tour ring remembers what the cameras saw; this point remembers that the seeing was always temporary."
+  },
+  {
+   "id": "spc-computers",
+   "ring": "spacecraft",
+   "title": "The computers — 69 kilobytes, three minds",
+   "date": "1977-01-01",
+   "text": "Voyager's entire computing estate: three specialised computers — command, attitude-and-articulation control, and flight data — with a combined memory commonly put at about 69 kilobytes, less than a single photograph on a modern phone, plus an eight-track tape recorder for buffering science data. There was no uploading a new operating system; there were only workarounds, written by engineers in Pasadena and radioed out at the speed of light. The interstellar ring records the night in 2023–24 when that ancient estate produced gibberish for months — and the programmers who reached into a failing chip's memory and moved the code, from sixteen billion miles away."
+  },
+  {
+   "id": "spc-signal",
+   "ring": "spacecraft",
+   "title": "The whisper — twenty watts, a day away",
+   "date": "1977-01-01",
+   "text": "The numbers of the conversation now. Voyager transmits at roughly 20 watts — a refrigerator light bulb's worth of power. Spread across billions of miles, the signal that reaches Earth is weaker than the energy a digital watch spends ticking, by a factor NASA phrases in the billions; the Deep Space Network's 70-metre dishes, and arrays of smaller ones lashed together, pull it out of the noise. And the distance has a new measure: in November 2026, by NASA's mission count as Nyx recorded it in her journal, Voyager 1's signal took a full 24 hours to arrive. One light-day. The reply to anything we say today is, at best, the day after tomorrow's."
+  },
+  {
+   "id": "spc-power",
+   "ring": "spacecraft",
+   "title": "Power management — the art of switching off",
+   "date": "1990-01-01",
+   "text": "The discipline that bought the decades. As the RTGs faded, the mission learned to spend: cameras off after the Family Portrait, heaters off one by one even though cold threatens the hydrazine lines and the gyros, instruments retired in a planned sequence, thrusters swapped to backups in 2017–18 after thirty-seven years untouched. Each saving is a small wager — a heater surrendered against a freezing it might cause — made by engineers who know the spacecraft's thermal habits the way a doctor knows a patient. Nothing on this ring fails more honestly: the machine is not dying of damage. It is dying of arithmetic, gracefully, on schedule, fought watt by watt."
+  },
+  {
+   "id": "spc-longevity",
+   "ring": "spacecraft",
+   "title": "Built for five, flying for fifty",
+   "date": "1977-01-01",
+   "text": "The longevity point, stated plainly. No component was promised fifty years; the system achieved it anyway — through redundancy (spare radios, spare thrusters, spare computers' worth of workarounds), through derating (parts run far below their limits), through the absence of moving parts wherever a fixed part could serve, and through a ground team that treats the spacecraft as a patient under continuous care. The honest caveat belongs in the point: longevity was also luck — no micrometeorite has cut a cable, no single failure has yet landed on the one unspared path. The map keeps the luck in the sentence, because the last ring's open questions depend on it."
+  },
+  {
+   "id": "spc-open",
+   "ring": "spacecraft",
+   "title": "Open: which fails first — power or parts?",
+   "date": "2025-01-01",
+   "text": "The spacecraft ring's open question, and the mission's live wager. Two clocks race: the RTGs' smooth decline toward the minimum that can run anything at all, and the stochastic clock of parts — a gyro, a thruster branch, a radio — failing without a spare. Engineers' estimates, labeled as estimates, generally put the power wall in the early-to-mid 2030s for the last instrument; a single bad part could end either spacecraft sooner, any year, without warning. Which clock wins is unknowable in advance, and the mission flies inside that uncertainty every day. The silence ring begins exactly here."
+  },
+  {
+   "id": "rec-bottle",
+   "ring": "record",
+   "title": "A bottle in the cosmic ocean",
+   "date": "1977-01-01",
+   "text": "The ring's doorway, and the program's own framing of itself. Each Voyager carries an identical copy of the Golden Record: a 12-inch phonograph disc, copper, plated in gold, sealed in an aluminium cover. Carl Sagan, who chaired the committee that made it, called the launch of the record the greatest act of human optimism he knew — a bottle thrown into the cosmic ocean by a species that could not swim it. The point stands first because everything else on this ring is unpacking: a message composed in six weeks of 1977, at full care, for readers who in all likelihood will never exist."
+  },
+  {
+   "id": "rec-committee",
+   "ring": "record",
+   "title": "The committee — who chose what Earth says",
+   "date": "1977-01-01",
+   "text": "The makers, named because the choosing was the work. Carl Sagan chaired the selection committee; Ann Druyan was creative director; Timothy Ferris produced the record; artist Jon Lomberg designed its visual content; Frank Drake, Sagan's mentor in the search for extraterrestrial intelligence, advised on the technical design. In roughly six weeks they had to answer, on behalf of everyone: what does Earth sound like, look like, know, and hope — compressed into one disc that a stranger must be able to decode from physics alone. Every point on this ring is one of their decisions."
+  },
+  {
+   "id": "rec-cover",
+   "ring": "record",
+   "title": "The cover — instructions written in physics",
+   "date": "1977-01-01",
+   "text": "The record's user manual, etched into its own cover because paper would rot and languages would mislead. The diagrams show how to build a player (a cartridge and stylus are included in the package), how fast to spin the disc — 16⅔ revolutions per minute, defined against the hyperfine transition of hydrogen, the most common atom in the universe, which also supplies the message's units of time and length. A pulsar map gives the Sun's address: fourteen pulsars, their periods stated in binary, triangulating our position in the galaxy. And the cover itself is dosed with uranium-238, so a finder can date how long the record has been travelling. It is the most careful piece of addressing ever attempted: no language assumed, only physics shared."
+  },
+  {
+   "id": "rec-greetings",
+   "ring": "record",
+   "title": "Greetings in fifty-five languages",
+   "date": "1977-01-01",
+   "text": "The first words. The record opens its spoken layer with greetings in 55 languages, ancient and modern — Akkadian and Hittite, languages already dead for millennia, beside Mandarin, Hindi, English and Wu. Volunteers from Cornell's foreign-language departments and beyond recorded them in 1977. The selection is openly imperfect — the languages of 1977's map, not of all humanity — and the brain records it that way: the greetings are not a census but a gesture, the species saying hello in as many of its voices as six weeks could gather. Hello from the children of planet Earth, says the English one. It is now the farthest hello there is."
+  },
+  {
+   "id": "rec-sounds",
+   "ring": "record",
+   "title": "The sounds of Earth — twelve minutes of everything",
+   "date": "1977-01-01",
+   "text": "A twelve-minute sound essay that walks a planet's whole biography: the early Earth of volcanoes, earthquakes and thunder; wind, surf and rain; then life arriving — crickets, frogs, birds, the songs of humpback whales; then us: footsteps, a heartbeat, laughter, a kiss, a mother soothing a newborn child, tools, a dog, a Saturn V lifting off. It closes with per aspera ad astra — through hardship to the stars — tapped out in Morse code. The ordering is the argument: geology first, then biology, then one species' brief noise, presented as the last and smallest layer of its own planet's story."
+  },
+  {
+   "id": "rec-music",
+   "ring": "record",
+   "title": "Ninety minutes of music — twenty-seven tracks",
+   "date": "1977-01-01",
+   "text": "The largest single gift on the disc: ninety minutes of music, twenty-seven tracks, chosen to span the species rather than to crown a canon. Bach's Brandenburg Concerto No. 2 opens it; there is Beethoven's Cavatina and Mozart's Queen of the Night, Javanese gamelan, Senegalese percussion, a Navajo night chant, Guan Pinghu's guqin, Kesarbai Kerkar, Valya Balkanska's Bulgarian shepherd song, Louis Armstrong, and Chuck Berry's Johnny B. Goode. It ends, by design, in the dark: Blind Willie Johnson's Dark Was the Night, Cold Was the Ground — a wordless moan over slide guitar, chosen to carry loneliness itself. Johnson died in poverty in 1945. His voice, saying nothing in any language, is now the farthest human sound there is. The Beatles' Here Comes the Sun was wanted and refused — the record label's rights department said no. Even eternity has licensing."
+  },
+  {
+   "id": "rec-images",
+   "ring": "record",
+   "title": "The images — a species explaining itself",
+   "date": "1977-01-01",
+   "text": "The visual layer: 116 images encoded as analogue audio waveforms — 115 pictures by the usual count, plus a calibration image to teach the finder how to decode them. The sequence is a curriculum: mathematics and physical units first, then the solar system, DNA and anatomy, birth and family, food, work, architecture, sprinters, a supermarket, the Taj Mahal — a stranger meant to climb from arithmetic to a species. The selection carries 1977's censors inside it: a photograph of childbirth was vetoed as too graphic and a compromise of silhouettes used instead. The brain keeps that detail because it is evidence: the message says as much about its senders' embarrassments as about their pride."
+  },
+  {
+   "id": "rec-brainwaves",
+   "ring": "record",
+   "title": "Ann Druyan's brainwaves — the heart of the record",
+   "date": "1977-06-01",
+   "text": "The point Nyx's journal came for, and the record's secret centre. Inside the sound essay sit about sixty seconds of rapid, firecracker-like pulses: one hour of Ann Druyan's brainwaves and heartbeat, recorded in June 1977 and compressed into a minute of audio. She sat wired with electrodes and meditated, deliberately, on the history of the Earth, the predicament of civilisation — and on what it felt like to fall in love. Two days earlier, she and Carl Sagan had confessed their love for the first time, by telephone; they were engaged within days and married in 1981. She has said the falling-in-love thoughts are in the record on purpose. So the most durable artifact the species has made carries, at its centre, a specific woman's brain thinking about a specific man in the first days of loving him — in interstellar space now, and legible, by design, for a billion years."
+  },
+  {
+   "id": "rec-durability",
+   "ring": "record",
+   "title": "Built to be playable for a billion years",
+   "date": "1977-01-01",
+   "text": "The engineering of the message, and the number that governs this ring: the record is expected to remain playable for roughly a billion years — the estimate is labeled an estimate, but the design intent is fact. Gold-plated copper does not rust; the sealed cover shields against dust and radiation; interstellar space is a near-perfect archive, cold and empty, with erosion rates so slow that a disc can outlast mountains. Two copies fly, one on each spacecraft, on diverging roads. Long after the spacecraft fall silent — long after, plausibly, anyone remembers Earth had a name for itself — the records remain readable by anyone who finds them and can follow physics. The message was built to survive its senders. That was not a side effect; it was the specification."
+  },
+  {
+   "id": "rec-open",
+   "ring": "record",
+   "title": "Open: the message with no expected reader",
+   "date": "1977-01-01",
+   "text": "The ring's open question, left open on purpose. Will anything ever play the Golden Record? The honest odds, labeled as such: the spacecraft will pass within a couple of light-years of other stars in about forty thousand years, but space is so empty that a chance encounter with anything that could notice them is vanishingly unlikely on any timescale humans can picture. The record's makers knew this. The brain therefore carries the question the journal carried: if the care was not for a finder's benefit, what was it? Nyx's reading — labeled hers — is that the care was the message: a species proving to itself what it valued, by writing it down in the dark exactly as carefully as if someone were coming. The map records the reading as a reading, and the question as open."
+  },
+  {
+   "id": "tou-jupiter",
+   "ring": "tour",
+   "title": "Jupiter — the first encounter, 1979",
+   "date": "1979-03-05",
+   "text": "The tour begins. Voyager 1 flew past Jupiter on 5 March 1979, Voyager 2 on 9 July 1979, and the king of planets did not disappoint: a weather system larger than Earth in the Great Red Spot, turbulence beyond any model, and a faint ring around Jupiter that no one had known to look for — Voyager found it by looking back. The encounters also returned the mission's first great surprise, on a moon most planners treated as scenery. Jupiter set the pattern for the whole tour: every world kept something hidden for the ship that actually went there."
+  },
+  {
+   "id": "tou-io",
+   "ring": "tour",
+   "title": "Io — the first active volcano beyond Earth",
+   "date": "1979-03-09",
+   "text": "The discovery that rewrote the outer solar system, made by accident and attention. Days after Voyager 1's closest approach, navigation engineer Linda Morabito, processing an image meant to fix the spacecraft's position against the stars, noticed a plume rising 300 kilometres off the limb of Io — a volcanic eruption, the first active volcanism ever seen beyond Earth. Io turned out to be the most volcanically active body known, kneaded molten by Jupiter's tides. The point stands for a principle the whole tour obeys: the spacecraft were sent to look, and the solar system rewarded looking with things no theory had ordered."
+  },
+  {
+   "id": "tou-europa",
+   "ring": "tour",
+   "title": "Europa — the cracked ice",
+   "date": "1979-01-01",
+   "text": "The quiet discovery, stated at the strength its evidence then carried. Voyager's images of Europa showed a moon smooth as a billiard ball and veined with dark lines — cracks in a shell of ice. What lay beneath was not known in 1979; the subsurface ocean that later missions (Galileo, in the 1990s — later knowledge, labeled as such) made the leading account was then only a suspicion the lines permitted. The brain keeps Europa's point modest because the tour's honesty rule applies to itself: Voyager opened the question of Europa. It did not live to answer it."
+  },
+  {
+   "id": "tou-saturn",
+   "ring": "tour",
+   "title": "Saturn — the rings, resolved",
+   "date": "1980-11-12",
+   "text": "Voyager 1 reached Saturn in November 1980, Voyager 2 in August 1981, and the rings — from Earth, a few smooth bands — resolved into thousands of ringlets, braided strands, spokes that form and dissolve, and gaps swept by shepherd moons. The F ring's braids embarrassed simple physics and delighted it. Saturn was the prime mission's promised destination, the point the five-year design life had been bought to reach. Both spacecraft arrived with their instruments alive. Everything after Saturn on this ring is the extended mission spending the bonus the geometry had saved."
+  },
+  {
+   "id": "tou-titan",
+   "ring": "tour",
+   "title": "Titan — the moon with weather, and the price",
+   "date": "1980-11-12",
+   "text": "The encounter that split the mission. Titan, Saturn's largest moon, was Voyager 1's special assignment: the only moon known to hold a thick atmosphere — nitrogen, orange with organic haze, hiding the surface entirely from Voyager's cameras. The close flyby on 12 November 1980 bought the atmosphere's measure and cost the ecliptic: Titan's gravity bent Voyager 1 north, out of the planetary plane, ending its tour. Later knowledge (the Cassini-Huygens mission, 2005 — labeled as later) found lakes of liquid methane under that haze. Voyager saw the orange veil and reported, honestly, a world it could not see into — and paid its whole future for the looking."
+  },
+  {
+   "id": "tou-uranus",
+   "ring": "tour",
+   "title": "Uranus — the sideways world, 1986",
+   "date": "1986-01-24",
+   "text": "Voyager 2 alone, on 24 January 1986, became the first and — to this day, a statement of fact at this brain's authoring — the only spacecraft to visit Uranus. It found a planet tipped on its side, rolling around the Sun at 98 degrees; a magnetic field knocked cockeyed from the planet's centre; the coldest atmosphere yet measured; and ten new moons. Uranus looked bland in visible light and proved strange in every other channel — the tour's lesson in humility: a world can hide everything it is behind a featureless face, and one flyby, however brilliant, samples a season, not a world."
+  },
+  {
+   "id": "tou-miranda",
+   "ring": "tour",
+   "title": "Miranda — the cliff at the end of the world",
+   "date": "1986-01-24",
+   "text": "A single moon given its own point, because Voyager's closest planetary portrait is of a world that looks assembled from spare parts. Miranda, Uranus's innermost large moon, carries terrain that should not coexist: ancient cratered ground stitched to vast grooved racetracks of younger ice, and Verona Rupes — a cliff face estimated at up to 20 kilometres high, the tallest known cliff in the solar system, on a moon barely 470 kilometres across. Whether Miranda was shattered and re-accreted, or is geology caught mid-sentence, remains argued. Voyager 2's southern-hemisphere snapshot is all humanity has; the northern half has never been seen at all."
+  },
+  {
+   "id": "tou-neptune",
+   "ring": "tour",
+   "title": "Neptune — the last planet, 1989",
+   "date": "1989-08-25",
+   "text": "The tour's finale, flown by Voyager 2 alone on 25 August 1989 — twelve years, almost to the day, after its launch. Neptune proved the most violent of the giants: a Great Dark Spot the size of Earth, bright cirrus streaks, and the fastest winds in the solar system, clocked around 2,100 kilometres per hour. The trajectory was a piece of daring: over Neptune's north pole, close enough to use the planet one last time as an engine, bending south toward Triton. No spacecraft has been back. Every fact in this point rests on a single pass, hours long, a third of a century ago."
+  },
+  {
+   "id": "tou-triton",
+   "ring": "tour",
+   "title": "Triton — the captured world, backwards",
+   "date": "1989-08-25",
+   "text": "The last encounter of the Grand Tour, and one of its strangest worlds. Triton, Neptune's great moon, orbits backwards — the signature of a captured Kuiper Belt object, a dwarf planet adopted by force. Voyager 2 found a cantaloupe-textured terrain of nitrogen ice at 38 kelvin, among the coldest surfaces ever measured, and — impossibly, at that cold — active geysers: dark plumes erupting through the ice, blown sideways by a whisper of atmosphere. Triton closed the tour the way Io opened it: with a moon doing something no one had predicted, in front of cameras that would never see it again."
+  },
+  {
+   "id": "tou-open",
+   "ring": "tour",
+   "title": "Open: the worlds as they were — single snapshots",
+   "date": "1989-01-01",
+   "text": "The tour ring's open question, and it is structural: almost everything on this ring is a snapshot. Uranus and Neptune have each been visited once, for hours, decades ago; their seasons run for decades, their weather for longer, and no return mission exists on any funded schedule at this brain's authoring. The outer solar system's two ice giants are known the way a city would be known from one drive through it in 1986. The map marks the limit in the open because Voyager's triumph and Voyager's insufficiency are the same fact: the alignment let us look once, briefly, everywhere — and looking once is not the same as knowing."
+  },
+  {
+   "id": "dot-idea",
+   "ring": "pale-blue-dot",
+   "title": "Sagan's campaign — turn the cameras home",
+   "date": "1981-01-01",
+   "text": "The ring's doorway: an idea argued for nearly a decade. From 1981, Carl Sagan — the record's chairman, returning in a second role — urged that Voyager 1, its tour complete, should turn its cameras back and photograph the solar system from the outside: the only portrait of home ever possible from beyond Neptune. NASA resisted, on grounds that were not foolish: no science case, some risk to the instruments, a spacecraft to protect. Sagan persisted. The point belongs at the head of the ring because the dot exists only because one man treated a photograph as worth a nine-year argument."
+  },
+  {
+   "id": "dot-portrait",
+   "ring": "pale-blue-dot",
+   "title": "The Family Portrait — 14 February 1990",
+   "date": "1990-02-14",
+   "text": "The act itself. On 14 February 1990, Voyager 1 — about 6 billion kilometres from the Sun, some 40 times Earth's distance, and high above the plane of the planets on the road Titan had given it — turned its cameras home and took the Family Portrait: a mosaic of about 60 images spanning Neptune, Uranus, Saturn, Jupiter, Venus and Earth. Mars and Mercury were lost to the Sun's glare; Pluto was too faint. It remains, at this brain's authoring, the only portrait of the solar system ever taken from outside it — the whole household in one frame, photographed by a machine the household had thrown away into the dark."
+  },
+  {
+   "id": "dot-itself",
+   "ring": "pale-blue-dot",
+   "title": "The dot — 0.12 of a pixel",
+   "date": "1990-02-14",
+   "text": "The most famous fraction of a pixel in astronomy. Earth appears in the portrait as a crescent 0.12 of a pixel across, sitting by chance inside a band of scattered light — a ray of sunlight diffracted inside the camera's own optics. Nothing about the image resolves a continent, a cloud with certainty, a single artifact of the species that built the camera. Everything everyone had ever done had happened inside that mote, and the mote is smaller than the dot of an i. The brain states the fact flatly because flatness is its power: from 6 billion kilometres, the whole stage of human history is a rounding error with a blue tint."
+  },
+  {
+   "id": "dot-reflection",
+   "ring": "pale-blue-dot",
+   "title": "Sagan's reflection — a mote of dust",
+   "date": "1994-01-01",
+   "text": "The words that completed the photograph, published in Sagan's book Pale Blue Dot (1994), and kept here at the length honesty allows — paraphrase, not quotation at scale. Everyone you love, everyone you know, every human who ever was, lived out their lives on a mote of dust suspended in a sunbeam. The passage walks the whole species past in a paragraph — every hero and coward, every saint and sinner, every war — and sets them all on the dot. It became the record's second message, this one addressed inward: the same man who wrote Earth's letter to the stars wrote the stars' verdict back to Earth, and it was a lesson in scale."
+  },
+  {
+   "id": "dot-shutdown",
+   "ring": "pale-blue-dot",
+   "title": "The cameras switched off — February 1990",
+   "date": "1990-02-17",
+   "text": "The portrait was the cameras' last work. Days after it was taken, Voyager 1's imaging system was powered down permanently — the first great surrender in the power economy the spacecraft ring describes — to save watts and computing for the instruments of the interstellar mission. Voyager 2's cameras followed later the same year. The decision was arithmetic, not sentiment, and the map states it so: the eyes closed so that the ears could keep listening for another forty years. No Voyager image has been taken since 1990. Everything the mission has learned since, it has learned blind — by fields, particles and plasma, in numbers."
+  },
+  {
+   "id": "dot-road",
+   "ring": "pale-blue-dot",
+   "title": "The road that made the view — Titan's gift",
+   "date": "1980-11-12",
+   "text": "Why Voyager 1, specifically, could take the portrait. The vantage existed because of the Titan flyby of 1980: the close pass that bent Voyager 1's trajectory up and out of the ecliptic, climbing above the solar system like a photographer stepping onto a balcony. From the plane, the portrait would have been a line of glare; from above, the planets spread into a family arrangement. The point ties the ring back to the mission ring's great fork: the price of Titan was the ecliptic, and the wage of Titan was this photograph. Voyager 2, still in the plane, has never seen the dot and never will."
+  },
+  {
+   "id": "dot-revisited",
+   "ring": "pale-blue-dot",
+   "title": "Pale Blue Dot Revisited — 2020",
+   "date": "2020-02-12",
+   "text": "The afterlife of the image. For the portrait's thirtieth anniversary, NASA reprocessed the original data with modern software and released Pale Blue Dot Revisited (February 2020): the same 0.12-pixel Earth, cleaner, in a narrower band of light. The reissue is a fact about us, not about the spacecraft — nothing new was photographed; the archive was re-read. The brain includes it because the dot has become an institution: reproduced in textbooks, invoked in climate speeches, tattooed, argued over. A rounding error in a 1990 data file now does cultural work on Earth every day, which is more than most photographs — or most spacecraft — ever do."
+  },
+  {
+   "id": "dot-farthest",
+   "ring": "pale-blue-dot",
+   "title": "The farthest photograph of Earth",
+   "date": "1990-02-14",
+   "text": "The record the portrait holds, stated precisely. Other spacecraft have since taken images from farther away — New Horizons photographed distant Kuiper Belt objects from beyond Voyager 1's portrait distance — but no image of Earth has ever been taken from farther than the Family Portrait's 6 billion kilometres, and none can be: the cameras are off, the spacecraft that could do it are not pointed home, and no mission on any manifest repeats the geometry. The farthest photograph of Earth is therefore also, in all likelihood, the final one at anything like its range — a record that stands not because it is hard to beat, but because the only machine positioned to beat it chose the dark instead. Label the likelihood as likelihood; the distance is fact."
+  },
+  {
+   "id": "dot-meaning",
+   "ring": "pale-blue-dot",
+   "title": "What the dot changed",
+   "date": "1994-01-01",
+   "text": "An interpretation point, labeled as interpretation. The dot is routinely credited — by educators, by the environmental movement, by astronauts describing the overview effect from the opposite direction — with changing how Earth pictures itself: the first image in which the planet is not the frame but a detail inside it. The brain is careful here: a photograph does not change minds the way an argument does, and claims for the dot's influence are claims, not measurements. What is measurable is its persistence — thirty-five years of continuous citation, in a culture that forgets most images by Friday. The mote of dust outlasted the news cycle of a third of a century. That, at least, is data."
+  },
+  {
+   "id": "dot-open",
+   "ring": "pale-blue-dot",
+   "title": "Open: will anything ever look back again?",
+   "date": "2025-01-01",
+   "text": "The ring's open question. No mission currently planned will photograph Earth from beyond the planets; the interstellar probes on drawing boards are designed to look outward, and their cameras — if they carry any — will likely be shut down, like Voyager's, to feed the instruments of the crossing. So the Family Portrait may remain unique not for decades but permanently: the one time the species saw its whole home from outside, taken by a spacecraft already older than its designers' plan for it. Whether a future interstellar mission owes the future a second look back — one deliberate photograph, at whatever watt it costs — is a question this brain leaves open, because the people who will answer it have not been born into the mission yet."
+  },
+  {
+   "id": "int-mission",
+   "ring": "interstellar",
+   "title": "The Voyager Interstellar Mission — the third act",
+   "date": "1990-01-01",
+   "text": "The ring's doorway: the mission renamed for the dark. When the tour ended, the program was formally extended as the Voyager Interstellar Mission, with a three-act structure the Sun itself would stage: first the termination shock, where the solar wind slows; then the heliosheath, the Sun's turbulent wake; then interstellar space, the sea between the stars. Nobody in 1977 had promised the spacecraft would live to see the third act — the RTGs were supposed to forbid it. The ring that follows is the story of the bonus the whole brain is built on: the crossing, made slowly, watt by watt, over twenty-two years."
+  },
+  {
+   "id": "int-shock",
+   "ring": "interstellar",
+   "title": "The termination shock — 2004 and 2007",
+   "date": "2004-12-16",
+   "text": "The first border. The solar wind blows outward at supersonic speed until, far out, it slams into the pressure of interstellar space and slows abruptly — the termination shock. Voyager 1 crossed it in December 2004, at 94 times Earth's distance from the Sun; Voyager 2 crossed in 2007, at only 84 — the first measurement of the heliosphere's asymmetry, a bubble squashed by the interstellar wind it moves through. The shock crossing is the crossing's quiet half: no instrument photographed anything; particle counts and magnetic fields changed their character, and a line on a chart in Pasadena became a border in the species' map of home."
+  },
+  {
+   "id": "int-heliopause1",
+   "ring": "interstellar",
+   "title": "Voyager 1 crosses the heliopause — 25 August 2012",
+   "date": "2012-08-25",
+   "text": "The most consequential date in the brain after the launches. On 25 August 2012, at 121.6 times Earth's distance from the Sun, Voyager 1 crossed the heliopause — the boundary where the Sun's wind gives out entirely — and entered interstellar space: the first human-made object to leave the Sun's bubble. The announcement took months of argument (the magnetic field refused to change direction the way models had promised, and the point is honestly recorded here: the crossing was recognized by the plasma and particle data before it was believed). The date is the same as the Neptune encounter's, twenty-three years apart: 25 August, twice, the tour's end and the crossing."
+  },
+  {
+   "id": "int-heliopause2",
+   "ring": "interstellar",
+   "title": "Voyager 2 crosses — 5 November 2018",
+   "date": "2018-11-05",
+   "text": "The second crossing, and in one way the better instrumented. Voyager 2 crossed the heliopause on 5 November 2018, at about 119 times Earth's distance, through the southern side of the bubble. Crucially, Voyager 2's plasma spectrometer still worked — Voyager 1's had failed in 1980 — so the second crossing gave the first direct measurements of the plasma at the border: its density jumped as the spacecraft passed out, the interstellar medium measured by touch, not inferred. Two crossings, two directions, two different border thicknesses: the heliosphere stopped being a diagram and became a place with local weather."
+  },
+  {
+   "id": "int-tsunami",
+   "ring": "interstellar",
+   "title": "Tsunami waves in the plasma sea",
+   "date": "2014-01-01",
+   "text": "A discovery made of patience. When great eruptions leave the Sun, the pressure wave travels outward for over a year, crosses the heliopause, and sets the interstellar plasma ringing like a bell — a 'tsunami wave' in the sea between the stars. Voyager 1's plasma wave instrument heard several of these ringings (the first from an eruption of 2012, detected in 2013; the phenomenon was announced in 2014). The point matters because of the instrument: the plasma wave receiver was nearly an afterthought of the tour era, built to hear radio noise at the planets. In interstellar space it became the spacecraft's ear on the ocean itself — the sense that could feel a star's weather arriving from a year away."
+  },
+  {
+   "id": "int-hum",
+   "ring": "interstellar",
+   "title": "The hum — interstellar plasma, singing faintly",
+   "date": "2021-05-10",
+   "text": "The quietest discovery in the brain, announced in May 2021. In Voyager 1's plasma wave data from 2017, researcher Stella Ocker found a persistent, extremely faint emission — a hum — produced by the thin interstellar plasma itself, present not only when eruptions rang the bell but continuously. The hum matters scientifically because it lets the plasma's density be tracked through the quiet times, not just the storms. It matters to this map for a plainer reason: the space between the stars is not silent, and the farthest machine is the one that heard it — a signal so weak it hid for years inside data from a spacecraft launched when its discoverer's field was young."
+  },
+  {
+   "id": "int-glitch",
+   "ring": "interstellar",
+   "title": "The gibberish year — 2023–24",
+   "date": "2023-11-14",
+   "text": "The crossing's hardest engineering fight, and the spacecraft ring's promise kept. On 14 November 2023, Voyager 1's flight data computer began sending unreadable telemetry — a repeating pattern of ones and zeros, science and engineering data both lost. The spacecraft could still hear commands; it simply could not make sense back. For months the mission worked the problem at a two-day round-trip per question. The fault was traced to a corrupted memory chip; in 2024 the engineers relocated the affected code into the surviving memory, in pieces, and by June 2024 full science data had resumed. A forty-six-year-old computer, repaired in place, from sixteen billion miles, by moving its thoughts around a dead spot in its mind. The brain keeps this point prominent: it is the strongest evidence that the mission's true instrument, by now, is the team."
+  },
+  {
+   "id": "int-lightday",
+   "ring": "interstellar",
+   "title": "One light-day — November 2026",
+   "date": "2026-11-18",
+   "text": "The distance milestone Nyx's journal marked on the morning it happened, recorded there from NASA's mission count: on 18 November 2026, Voyager 1 became the first human-made object one full light-day from Earth — about 25.9 billion kilometres, so that its signal, travelling at the fastest speed there is, takes twenty-four hours to come home. Voyager 2 follows at its own distance, some hours of light behind. The milestone is symbolic and the brain labels it so — nothing about the spacecraft changed that morning — but symbols are measurements too: of us. A signal that takes a day is a conversation conducted in letters, and the mission now writes them, one a day, into the dark."
+  },
+  {
+   "id": "int-instruments-now",
+   "ring": "interstellar",
+   "title": "What still speaks — the surviving senses",
+   "date": "2025-01-01",
+   "text": "The present tense of the mission, stated as of this brain's authoring and labeled as a snapshot that will date. Each Voyager still returns data from a small suite — magnetometer, plasma wave system, cosmic ray and low-energy charged-particle detectors; Voyager 2 adds its working plasma spectrometer. Everything else has been surrendered to the power economy, instrument by instrument, in an order chosen to keep the interstellar measurements — the ones no other spacecraft can make — alive longest. The daily data volume is a trickle by any Earthly standard, and irreplaceable by any standard at all: it is the only information arriving from outside the Sun's bubble, and it arrives from two points, in two directions, nowhere else in the universe of human knowledge."
+  },
+  {
+   "id": "int-open",
+   "ring": "interstellar",
+   "title": "Open: how long can the whisper last?",
+   "date": "2025-01-01",
+   "text": "The ring's open question, which is also the whole mission's. NASA's estimates — labeled estimates, revised as the years teach — hold that the power may sustain at least one instrument into the mid-2030s, and that the spacecraft might remain able to phone home, with no science at all, a little beyond that. Every such number is a wager against two clocks: the smooth decay of plutonium, and the unscheduled failure of a part with no spare. The mission's honest answer to 'how long' is the one this brain adopts: nobody knows, the range is years not decades, and each additional year is taken, not given. The final ring begins where this answer ends."
+  },
+  {
+   "id": "sil-when",
+   "ring": "silence",
+   "title": "When they go quiet — sometime in the 2030s",
+   "date": "2030-01-01",
+   "text": "The final ring opens with the fact it cannot date. Sometime in the 2030s — the estimate is an estimate, and this point is its label — the plutonium will have decayed past the point where any instrument can run, and then past the point where the transmitter can be powered at all. There will be no event, no signal marking it: simply a day when the Deep Space Network listens at the appointed hour and the whisper is not there, and then the next day, and then the mission will know. Voyager 1 and Voyager 2 will end their conversation the way they conducted it — one day of silence at a time, confirmed slowly."
+  },
+  {
+   "id": "sil-after",
+   "ring": "silence",
+   "title": "After the silence — flight without witness",
+   "date": "2035-01-01",
+   "text": "What the spacecraft become: the most distant flotsam in existence, and still, in every physical sense, flying. Shorn of power, the twins will hold their trajectories for timescales that embarrass astronomy — orbiting the centre of the galaxy roughly once every 225 million years, their orbits perturbed by passing stars only over billions of years. Nothing will track them; within centuries their positions will be known only approximately, then not at all. The brain states the strange arithmetic plainly: the machines will outlast their makers' knowledge of where they are. The message continues. The address is lost first."
+  },
+  {
+   "id": "sil-stars",
+   "ring": "silence",
+   "title": "The stars ahead — Gliese 445 and Sirius",
+   "date": "2025-01-01",
+   "text": "The itinerary of the silence, such as it can be computed. In about 40,000 years, Voyager 1 will pass within about 1.6 light-years of the star Gliese 445; in about the same span, Voyager 2 will pass within about 1.7 light-years of Sirius, the brightest star in Earth's sky. By then both target stars will themselves have moved — Gliese 445 is approaching the Sun and will be Earth's neighbour when the spacecraft arrives at where it was. These are not encounters, and the brain does not dress them as such: a light-year and a half is an abyss. They are the nearest things to destinations the silence has, which is to say the silence has none, and goes anyway."
+  },
+  {
+   "id": "sil-record",
+   "ring": "silence",
+   "title": "The record outlives the spacecraft",
+   "date": "1977-01-01",
+   "text": "The inversion at the heart of the last ring. The spacecraft — the senders — will be mute within a decade or so. The record — the message — is built to stay playable for roughly a billion years, a hundred million times longer than the conversation that carried it out. Long after the last watt, the cargo remains legible: greetings, music, brainwaves, the map home etched beside them. The mission's deepest design decision was this asymmetry, made in 1977 by people who knew the spacecraft were temporary: put the permanence in the message, not the messenger. Everything Nyx's journal found in the Golden Record follows from that choice, and the brain's Core is built on it."
+  },
+  {
+   "id": "sil-oumuamua",
+   "ring": "silence",
+   "title": "The other direction — 'Oumuamua",
+   "date": "2017-10-19",
+   "text": "The mirror event. In October 2017, astronomers detected 'Oumuamua, the first known object to visit our solar system from interstellar space — a stranger passing through, unaddressed, unexplained, and gone before it could be questioned. The Voyagers are the same phenomenon reversed: our objects, outbound, entering other systems' skies across the coming eons — except that ours carry a return address and an introduction. The comparison is kept factual and brief: nature sends rocks between the stars; one species, once, sent a record. Whether any other has done the same, anywhere, is unknown — the brain's widest open question, and it belongs to this ring."
+  },
+  {
+   "id": "sil-team",
+   "ring": "silence",
+   "title": "The human thread — a mission that outlives its makers",
+   "date": "2022-10-01",
+   "text": "The silence has a nearer shore: the mission will be ended twice, once in space and once on Earth. Voyager's original engineers have retired or died; Ed Stone's fifty-year tenure closed in 2022; the spacecraft are now flown by people some of whom were not born at launch, working from documentation written by the departed, in a relay the program plans as carefully as its trajectories. When the whisper stops, the Deep Space Network will turn its dishes to other missions, and the longest conversation in human history will close its log. The brain records the relay because it is the same shape as the record itself: knowledge handed forward, in writing, to successors the writers would never meet."
+  },
+  {
+   "id": "sil-cost",
+   "ring": "silence",
+   "title": "What it cost — the cheapest eternity",
+   "date": "1989-01-01",
+   "text": "The accounting point, with its figure labeled as the commonly cited one: the Voyager program through the Neptune encounter cost roughly 865 million dollars — spread across two decades and a continent's taxpayers, a few dollars per citizen per decade, for the planetary tour, the portrait, the crossing and the record. Against any measure of return — four planets, the first interstellar data, the longest-lived artifacts the species owns — it may be the most efficient expenditure in the history of exploration. The brain includes the money because missions die of budgets more often than of physics, and Voyager's survival through fifty years of appropriations is part of its engineering: it kept being worth it, in public, on the record."
+  },
+  {
+   "id": "sil-meaning",
+   "ring": "silence",
+   "title": "Does meaning need a reader?",
+   "date": "1977-01-01",
+   "text": "Nyx's point, labeled as hers, standing where the journal stood. The Golden Record has no expected reader; its makers knew the odds and made it with total care anyway. One account says the care was wasted motion — meaning that never lands is not meaning. The other, the one this brain was built to hold, says the making was itself the act: a species at the edge of its first great dark, choosing to introduce itself honestly — its whales and its wars left in the same crate, its music and its mathematics, a woman's brainwaves thinking about love — and to throw the introduction as far as physics allows. The Voyagers are that introduction, still travelling. Whether meaning needs a reader is left, deliberately, to the reader this point does have: you."
+  },
+  {
+   "id": "sil-artifacts",
+   "ring": "silence",
+   "title": "The longest-lived artifacts",
+   "date": "2025-01-01",
+   "text": "A claim made carefully, because the brain's honesty rule applies to its own climax. Nearly everything else humanity has made sits on or near Earth, where the Sun's evolution will eventually destroy it; the Voyagers and their records, in the cold and quiet between stars, face no such appointment. It is therefore plausible — stated as plausible, not proven — that the Golden Records will be the longest-lived artifacts of the human species: still legible when the pyramids are not, still carrying the greetings when the languages have been forgotten by everyone except the discs themselves. If anything of us is read in a billion years, the odds-on candidate is a phonograph record, playing at sixteen and two-thirds revolutions per minute, in the dark."
+  },
+  {
+   "id": "sil-open",
+   "ring": "silence",
+   "title": "Open: what we owe the dark",
+   "date": "2025-01-01",
+   "text": "The brain's closing point, and its questions are carried open by design. Will anything ever find them? Does the record's billion-year voyage need a finder to be complete? And the practical question underneath the poetry: the interstellar precursor missions now being designed will choose, as Voyager chose, what to carry and what to say — what do they owe the example of 1977, and what should the second message say that the first one didn't? The map ends here because the voyage doesn't. Two machines are flying as this is read, a day away by light, carrying a species' introduction into a silence measured in billions of years. The rest is open. Begin again at the centre."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "mis-alignment",
+   "why": "The Core's claim begins as geometry: the alignment is the voyage's first cause."
+  },
+  {
+   "from": "core",
+   "to": "spc-bus",
+   "why": "The message needed a messenger: the bus is the Core's claim built in aluminium."
+  },
+  {
+   "from": "core",
+   "to": "rec-bottle",
+   "why": "The Core in the program's own words: the bottle is the thesis, thrown."
+  },
+  {
+   "from": "core",
+   "to": "tou-jupiter",
+   "why": "The voyage proved at first landfall: Jupiter is where the Core stops being a plan."
+  },
+  {
+   "from": "core",
+   "to": "dot-idea",
+   "why": "The Core turned inward: the same mission that sent the message out argued to look back."
+  },
+  {
+   "from": "core",
+   "to": "int-mission",
+   "why": "The Core's third act: the message crossing out of the Sun's house entirely."
+  },
+  {
+   "from": "core",
+   "to": "sil-when",
+   "why": "The Core's horizon: the silence is where the claim about surviving the senders gets tested."
+  },
+  {
+   "from": "core",
+   "to": "rec-brainwaves",
+   "why": "Centre to centre: the Core says the message outlives its makers; the brainwaves are the makers, inside the message."
+  },
+  {
+   "from": "core",
+   "to": "dot-itself",
+   "why": "The Core's counterweight: the message flies outward from a mote of dust — the dot is what the senders look like."
+  },
+  {
+   "from": "core",
+   "to": "sil-record",
+   "why": "The Core's mechanism: permanence was put in the message, not the messenger — this point is the proof of design."
+  },
+  {
+   "from": "mis-alignment",
+   "to": "mis-gravity",
+   "why": "Geometry to mechanism: the alignment only pays because gravity assist exists to spend it."
+  },
+  {
+   "from": "mis-gravity",
+   "to": "mis-window",
+   "why": "Mechanism to deadline: a free engine on a 176-year timetable is still a timetable."
+  },
+  {
+   "from": "mis-window",
+   "to": "mis-descope",
+   "why": "Deadline to budget: the window demanded a program; the program arrived descoped."
+  },
+  {
+   "from": "mis-descope",
+   "to": "mis-launches",
+   "why": "Descope to execution: the survivor design is what actually left the pad in 1977."
+  },
+  {
+   "from": "mis-launches",
+   "to": "mis-split",
+   "why": "Launches to fork: two trajectories were always two fates; Titan made it official."
+  },
+  {
+   "from": "mis-split",
+   "to": "mis-prime",
+   "why": "Fork to promise: Voyager 1's road north is why the prime mission's Saturn promise was the whole contract."
+  },
+  {
+   "from": "mis-prime",
+   "to": "mis-jpl",
+   "why": "Promise to infrastructure: a five-year mission still needed an ear that never sleeps."
+  },
+  {
+   "from": "mis-jpl",
+   "to": "mis-stone",
+   "why": "Infrastructure to person: the network is a place, and the place had a constant for fifty years."
+  },
+  {
+   "from": "mis-stone",
+   "to": "mis-open",
+   "why": "Person to question: a career spent inside a one-shot mission raises the one-shot question."
+  },
+  {
+   "from": "mis-open",
+   "to": "mis-alignment",
+   "why": "The ring closes on itself: the one-shot philosophy is the alignment, viewed from the engineers' side."
+  },
+  {
+   "from": "spc-bus",
+   "to": "spc-dish",
+   "why": "Body to voice: the bus exists to hold the dish on target."
+  },
+  {
+   "from": "spc-dish",
+   "to": "spc-rtg",
+   "why": "Voice to power: the dish's whisper is rationed by the RTGs' arithmetic."
+  },
+  {
+   "from": "spc-rtg",
+   "to": "spc-boom",
+   "why": "Power to senses: the RTGs' warmth is why the magnetometers needed thirteen metres of distance."
+  },
+  {
+   "from": "spc-boom",
+   "to": "spc-instruments",
+   "why": "Boom to suite: the boom is one instrument's answer; the suite is the whole set of senses."
+  },
+  {
+   "from": "spc-instruments",
+   "to": "spc-computers",
+   "why": "Senses to minds: every instrument's data passed through 69 kilobytes of judgment."
+  },
+  {
+   "from": "spc-computers",
+   "to": "spc-signal",
+   "why": "Minds to whisper: the computers package the 20 watts that cross the dark."
+  },
+  {
+   "from": "spc-signal",
+   "to": "spc-power",
+   "why": "Whisper to economy: a signal that faint is why every watt is fought for."
+  },
+  {
+   "from": "spc-power",
+   "to": "spc-longevity",
+   "why": "Economy to longevity: the switching-off discipline is how five years became fifty."
+  },
+  {
+   "from": "spc-longevity",
+   "to": "spc-open",
+   "why": "Longevity to wager: fifty years of survival frames the question of which clock ends it."
+  },
+  {
+   "from": "spc-open",
+   "to": "spc-bus",
+   "why": "The ring closes: whichever fails first, it fails inside this bus."
+  },
+  {
+   "from": "rec-bottle",
+   "to": "rec-committee",
+   "why": "Bottle to makers: the optimism had names and six weeks."
+  },
+  {
+   "from": "rec-committee",
+   "to": "rec-cover",
+   "why": "Makers to manual: the committee's first problem was addressing — physics before content."
+  },
+  {
+   "from": "rec-cover",
+   "to": "rec-greetings",
+   "why": "Manual to first words: once a finder can play it, the greetings are what it hears first."
+  },
+  {
+   "from": "rec-greetings",
+   "to": "rec-sounds",
+   "why": "Words to world: after hello, the planet introduces itself in sound."
+  },
+  {
+   "from": "rec-sounds",
+   "to": "rec-music",
+   "why": "World to music: the sound essay ends with Morse; the music begins where words run out."
+  },
+  {
+   "from": "rec-music",
+   "to": "rec-images",
+   "why": "Music to pictures: the ears' half answers the eyes' half."
+  },
+  {
+   "from": "rec-images",
+   "to": "rec-brainwaves",
+   "why": "Pictures to pulse: the curriculum's last exhibit is a mind, recorded from inside."
+  },
+  {
+   "from": "rec-brainwaves",
+   "to": "rec-durability",
+   "why": "Pulse to permanence: the love letter is the part built to last a billion years."
+  },
+  {
+   "from": "rec-durability",
+   "to": "rec-open",
+   "why": "Permanence to question: a billion-year message with no expected reader asks what it was for."
+  },
+  {
+   "from": "rec-open",
+   "to": "rec-bottle",
+   "why": "The ring closes: the open question is the bottle, seen from the shore."
+  },
+  {
+   "from": "tou-jupiter",
+   "to": "tou-io",
+   "why": "Planet to moon: Jupiter's headline was stolen by its smallest Galilean moon."
+  },
+  {
+   "from": "tou-io",
+   "to": "tou-europa",
+   "why": "Fire to ice: the two moons are one argument — the outer system is alive in opposite ways."
+  },
+  {
+   "from": "tou-europa",
+   "to": "tou-saturn",
+   "why": "Ice to rings: Europa opened a question and the tour flew on to its promised destination."
+  },
+  {
+   "from": "tou-saturn",
+   "to": "tou-titan",
+   "why": "Rings to veil: Saturn's system held one more world, hidden under orange haze."
+  },
+  {
+   "from": "tou-titan",
+   "to": "tou-uranus",
+   "why": "Veil to voyage: Titan cost Voyager 1 the road; Voyager 2 flew it alone."
+  },
+  {
+   "from": "tou-uranus",
+   "to": "tou-miranda",
+   "why": "Planet to portrait: the bland face's moons held the tour's strangest terrain."
+  },
+  {
+   "from": "tou-miranda",
+   "to": "tou-neptune",
+   "why": "Cliff to finale: from the smallest portrait to the last planet."
+  },
+  {
+   "from": "tou-neptune",
+   "to": "tou-triton",
+   "why": "Planet to captive: Neptune's prize was a moon it stole from the dark."
+  },
+  {
+   "from": "tou-triton",
+   "to": "tou-open",
+   "why": "Captive to limit: the last encounter states the tour's rule — one look, never repeated."
+  },
+  {
+   "from": "tou-open",
+   "to": "tou-jupiter",
+   "why": "The ring closes: the snapshots argue among themselves, and Jupiter's is the first."
+  },
+  {
+   "from": "dot-idea",
+   "to": "dot-portrait",
+   "why": "Argument to act: nine years of urging bought sixty images."
+  },
+  {
+   "from": "dot-portrait",
+   "to": "dot-itself",
+   "why": "Portrait to pixel: the family's most famous member is 0.12 of a pixel."
+  },
+  {
+   "from": "dot-itself",
+   "to": "dot-reflection",
+   "why": "Pixel to prose: the dot needed its words, and Sagan wrote them."
+  },
+  {
+   "from": "dot-reflection",
+   "to": "dot-shutdown",
+   "why": "Prose to price: the portrait's cost was the cameras themselves."
+  },
+  {
+   "from": "dot-shutdown",
+   "to": "dot-road",
+   "why": "Price to road: the eyes closed; the road that opened for the view was Titan's."
+  },
+  {
+   "from": "dot-road",
+   "to": "dot-revisited",
+   "why": "Road to afterlife: the view from Titan's balcony is still being re-read thirty years on."
+  },
+  {
+   "from": "dot-revisited",
+   "to": "dot-farthest",
+   "why": "Afterlife to record: the reissue underlines that the original distance still stands."
+  },
+  {
+   "from": "dot-farthest",
+   "to": "dot-meaning",
+   "why": "Record to meaning: an unbeatable photograph accrues interpretation the way a relic accrues pilgrims."
+  },
+  {
+   "from": "dot-meaning",
+   "to": "dot-open",
+   "why": "Meaning to question: if the dot changed us, the open question is whether anything will repeat it."
+  },
+  {
+   "from": "dot-open",
+   "to": "dot-idea",
+   "why": "The ring closes: the next look back, if it ever comes, will need its own Sagan to argue for it."
+  },
+  {
+   "from": "int-mission",
+   "to": "int-shock",
+   "why": "Third act to first border: the VIM's structure was the Sun's, staged in order."
+  },
+  {
+   "from": "int-shock",
+   "to": "int-heliopause1",
+   "why": "Shock to boundary: inside the sheath, the road ran on to the heliopause."
+  },
+  {
+   "from": "int-heliopause1",
+   "to": "int-heliopause2",
+   "why": "First crossing to second: one border, two directions, two different thicknesses."
+  },
+  {
+   "from": "int-heliopause2",
+   "to": "int-tsunami",
+   "why": "Boundary to weather: outside, the plasma sea turned out to have storms arriving from home."
+  },
+  {
+   "from": "int-tsunami",
+   "to": "int-hum",
+   "why": "Storms to quiet: the same ear that heard the tsunamis found the hum between them."
+  },
+  {
+   "from": "int-hum",
+   "to": "int-glitch",
+   "why": "Hum to crisis: the ear kept working while the voice forgot how to speak."
+  },
+  {
+   "from": "int-glitch",
+   "to": "int-lightday",
+   "why": "Crisis to milestone: the repaired voice now answers from a full light-day away."
+  },
+  {
+   "from": "int-lightday",
+   "to": "int-instruments-now",
+   "why": "Milestone to present tense: at one light-day, these are the senses still reporting."
+  },
+  {
+   "from": "int-instruments-now",
+   "to": "int-open",
+   "why": "Present to question: the surviving suite is the stake in the wager on how long."
+  },
+  {
+   "from": "int-open",
+   "to": "int-mission",
+   "why": "The ring closes: the open question is the interstellar mission, restated as a countdown."
+  },
+  {
+   "from": "sil-when",
+   "to": "sil-after",
+   "why": "Silence to flight: the end of the conversation is not the end of the voyage."
+  },
+  {
+   "from": "sil-after",
+   "to": "sil-stars",
+   "why": "Flight to itinerary: the unwitnessed road still has its nearest stars."
+  },
+  {
+   "from": "sil-stars",
+   "to": "sil-record",
+   "why": "Stars to cargo: past Gliese and Sirius, what endures is not the ship but the record."
+  },
+  {
+   "from": "sil-record",
+   "to": "sil-oumuamua",
+   "why": "Cargo to mirror: our addressed message, against nature's unaddressed rocks."
+  },
+  {
+   "from": "sil-oumuamua",
+   "to": "sil-team",
+   "why": "Mirror to relay: strangers pass in the dark; so, in their way, do the mission's generations."
+  },
+  {
+   "from": "sil-team",
+   "to": "sil-cost",
+   "why": "Relay to ledger: the human relay held for fifty years partly because the price stayed honest."
+  },
+  {
+   "from": "sil-cost",
+   "to": "sil-meaning",
+   "why": "Ledger to question: the cheapest eternity still has to answer what it means."
+  },
+  {
+   "from": "sil-meaning",
+   "to": "sil-artifacts",
+   "why": "Question to claim: if meaning is in the making, the artifacts' longevity is the making's measure."
+  },
+  {
+   "from": "sil-artifacts",
+   "to": "sil-open",
+   "why": "Claim to open door: the longest-lived artifacts leave the largest questions open."
+  },
+  {
+   "from": "sil-open",
+   "to": "sil-when",
+   "why": "The ring closes: the open questions begin counting down from the silence's first day."
+  },
+  {
+   "from": "mis-launches",
+   "to": "spc-bus",
+   "why": "The launches carried this bus: the mission ring hands its story to the machine."
+  },
+  {
+   "from": "mis-gravity",
+   "to": "tou-neptune",
+   "why": "The free engine's last spend: Neptune's pole pass was gravity assist as artistry."
+  },
+  {
+   "from": "mis-split",
+   "to": "dot-road",
+   "why": "The fork's two wages: Titan's price in the mission ring is the dot's balcony in this one — same event, two ledgers."
+  },
+  {
+   "from": "mis-jpl",
+   "to": "spc-signal",
+   "why": "Ear to whisper: the DSN exists because this signal is what it is."
+  },
+  {
+   "from": "mis-stone",
+   "to": "sil-team",
+   "why": "The constant and the relay: Stone's fifty years are the first leg of the handover the silence ring describes."
+  },
+  {
+   "from": "spc-rtg",
+   "to": "sil-when",
+   "why": "The arithmetic's end: the RTG decay curve is the silence's timetable, drawn in advance."
+  },
+  {
+   "from": "spc-power",
+   "to": "dot-shutdown",
+   "why": "The economy's first great surrender: the cameras were the power discipline's founding example."
+  },
+  {
+   "from": "spc-computers",
+   "to": "int-glitch",
+   "why": "Ancient minds, later crisis: the 69-kilobyte estate is the one that produced — and survived — the gibberish year."
+  },
+  {
+   "from": "spc-instruments",
+   "to": "int-instruments-now",
+   "why": "Suite to survivors: the tour's eleven senses, winnowed to the interstellar handful."
+  },
+  {
+   "from": "spc-dish",
+   "to": "int-lightday",
+   "why": "The dish aimed at a dot it cannot see, now a full day of light away from it."
+  },
+  {
+   "from": "rec-cover",
+   "to": "sil-stars",
+   "why": "The address and the itinerary: the pulsar map points home from wherever the silence's road leads."
+  },
+  {
+   "from": "rec-music",
+   "to": "sil-artifacts",
+   "why": "The farthest human sound is also a candidate for the longest-lived: Blind Willie Johnson anchors both claims."
+  },
+  {
+   "from": "rec-brainwaves",
+   "to": "sil-meaning",
+   "why": "The brainwaves are the meaning question with a pulse: care, recorded, addressed to no one."
+  },
+  {
+   "from": "rec-committee",
+   "to": "dot-reflection",
+   "why": "The chairman twice: Sagan wrote the message to the stars and the verdict back to Earth."
+  },
+  {
+   "from": "rec-greetings",
+   "to": "sil-oumuamua",
+   "why": "Hello, outbound: our greetings are the difference between a Voyager and an 'Oumuamua."
+  },
+  {
+   "from": "tou-titan",
+   "to": "spc-instruments",
+   "why": "The veil and the eyes: Titan is why the cameras mattered — and why their limits were reported honestly."
+  },
+  {
+   "from": "tou-uranus",
+   "to": "tou-open",
+   "why": "One visit, one season: Uranus is the open question's strongest exhibit — argued here as well as in its own point."
+  },
+  {
+   "from": "tou-jupiter",
+   "to": "int-shock",
+   "why": "First border of the tour, last border of the Sun: Jupiter began the encounters; the shock began the crossing."
+  },
+  {
+   "from": "dot-portrait",
+   "to": "rec-images",
+   "why": "Two curricula: the record taught strangers to see Earth; the portrait taught Earth to see itself."
+  },
+  {
+   "from": "dot-shutdown",
+   "to": "int-mission",
+   "why": "The eyes closed so the crossing could be heard: the shutdown is the interstellar mission's founding budget."
+  },
+  {
+   "from": "int-heliopause1",
+   "to": "sil-record",
+   "why": "The crossing carried the cargo out: the heliopause is the border the billion-year message had to pass."
+  },
+  {
+   "from": "int-tsunami",
+   "to": "rec-sounds",
+   "why": "Two sound essays: Earth's twelve minutes, composed — and the plasma sea's, overheard."
+  },
+  {
+   "from": "int-hum",
+   "to": "sil-after",
+   "why": "The hum is what the silence will sound like when no one is listening: the ocean goes on without the ear."
+  },
+  {
+   "from": "mis-window",
+   "to": "sil-open",
+   "why": "The window and the door: a road that opens once in 176 years leaves questions that stay open longer."
+  },
+  {
+   "from": "spc-signal",
+   "to": "sil-when",
+   "why": "The whisper's last day: the silence is defined as the morning this signal doesn't arrive."
+  },
+  {
+   "from": "mis-alignment",
+   "to": "sil-stars",
+   "why": "Geometry twice: the 176-year alignment aimed the ships; the galaxy's slower geometry aims their silence."
+  },
+  {
+   "from": "mis-descope",
+   "to": "spc-longevity",
+   "why": "The descope's dividend: Mariner heritage, conservatively run, is precisely why the machine outlived its promise."
+  },
+  {
+   "from": "spc-boom",
+   "to": "int-heliopause2",
+   "why": "The boom's long purpose: magnetometers held away from the machine were the senses that read the border."
+  },
+  {
+   "from": "spc-rtg",
+   "to": "int-open",
+   "why": "The power wall is this ring's clock and the interstellar ring's open question — one curve, two statements."
+  },
+  {
+   "from": "rec-cover",
+   "to": "int-lightday",
+   "why": "The cover's clock is hydrogen's tick; the light-day is the same universe keeping time at mission scale."
+  },
+  {
+   "from": "rec-images",
+   "to": "dot-itself",
+   "why": "Two Earths: the record's curriculum shows a world in detail; the portrait shows it in 0.12 of a pixel. Both are true."
+  },
+  {
+   "from": "rec-sounds",
+   "to": "int-tsunami",
+   "why": "Whalesong and plasma ringing: the record carried Earth's sounds out; the plasma wave ear heard the ocean answer in kind."
+  },
+  {
+   "from": "tou-io",
+   "to": "spc-boom",
+   "why": "The plume was found in a navigation image — the spacecraft's housekeeping senses making the tour's greatest discovery."
+  },
+  {
+   "from": "tou-saturn",
+   "to": "mis-prime",
+   "why": "Saturn was the contract: the prime mission's promise, kept by both ships, is the tour's midpoint."
+  },
+  {
+   "from": "dot-portrait",
+   "to": "sil-artifacts",
+   "why": "The portrait and the record are the two artifacts built to outlast context — one image, one disc, both still working."
+  },
+  {
+   "from": "int-heliopause1",
+   "to": "mis-launches",
+   "why": "25 August answers 1977: the crossing date rhymes with Neptune's, and both rhyme with the launches' summer."
+  },
+  {
+   "from": "int-glitch",
+   "to": "spc-power",
+   "why": "The gibberish year's fix was power economics too — code moved, loads shed, a patient managed watt by watt."
+  },
+  {
+   "from": "sil-team",
+   "to": "mis-stone",
+   "why": "The relay's first runner: the silence ring's handover begins with the man who held the mission for fifty years."
+  },
+  {
+   "from": "sil-cost",
+   "to": "mis-descope",
+   "why": "The ledger and the cut: the descope that shrank the dream is part of why the price stayed payable for fifty years."
+  }
+ ]
+}
