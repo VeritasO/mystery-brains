@@ -4,7 +4,16 @@
 
 Please don't download the `.html` files from this repo's file pages. GitHub serves those files as plain text, so phones and some browsers save them as `…html.txt` — and a `.txt` file won't open as a brain. (If you already saved one that way, just rename it so it ends in `.html` and it will work.)
 
-All 13 brains are also attached to this repo's **Releases** (latest release) as downloads that keep their `.html` names.
+All 18 brains are also attached to this repo's **Releases** (latest release) as downloads that keep their `.html` names.
+
+## 🧠 Brain Kit v3 — the brains got an upgrade, and the Kit is open
+
+Every brain now runs **Brain Kit v3**: a **guided tour** that walks the case for you, a **read-aloud voice** (Auto-read), **focus mode** (one point and everything it touches), an **index** of every point, **keyboard navigation**, **a shareable link for every point**, an idle showcase spin, and text-size + contrast toggles — still one single `.html` file per brain: no app, no account, no server, works offline.
+
+**The Kit is open.** Build your own brain with the [Brain Kit](brain-kit/) — the template, builder and verifier are all in this repo.
+
+- Kit code: **AGPL-3.0-or-later**
+- Brain content: **CC BY-SA 4.0** — free to use and augment, with credit, and derivatives shared under the same terms.
 
 # Mystery Brains
 

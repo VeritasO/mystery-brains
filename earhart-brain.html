@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Sphere Brain Kit — built by Nyx · VCIN. Kit code: AGPL-3.0. This brain's content: CC BY-SA 4.0 — free to use and augment, with credit, and derivatives shared under the same terms. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -69,6 +70,31 @@
   body.lay-split-l #sWrap,body.lay-split-r #sWrap{position:relative; top:auto; flex:1 1 auto; min-height:0}
   body.lay-split-l #sWrap.min,body.lay-split-r #sWrap.min{flex:0 0 46px}
   body.lay-split-l #scv,body.lay-split-r #scv{height:100%}
+
+  /* — Brain Kit v3: tour bar, index drawer, detail share row,
+     accessibility toggles, print — */
+  #v3Index{display:none; margin-top:10px; max-height:62vh; overflow-y:auto;
+    border:1px solid var(--line); border-radius:12px; padding:11px 13px; background:var(--panel)}
+  #v3Index.open{display:block}
+  #v3Index h2{font-size:14px}
+  #v3Index .card{margin:0 0 7px}
+  .v3row{border-top:1px dashed var(--line); padding-top:9px}
+  body.v3big .card p, body.v3big .sub, body.v3big header p, body.v3big .corebox p{font-size:15px; line-height:1.65}
+  body.v3big .card h3, body.v3big .corebox h3{font-size:16.5px}
+  body.v3big .fchip, body.v3big .fbtn, body.v3big button.memchip{font-size:14px}
+  body.v3hc{--bg:#000000; --panel:#000000; --panel2:#0a0a0a; --line:#7d8db0;
+    --ink:#ffffff; --dim:#d5dbe8; --faint:#aab4c8}
+  body.v3hc .corebox{background:#000000}
+  @media print{
+    header .stats, #fBar, #sWrap, #v3Index, .btns, #sMin, footer{display:none !important}
+    html,body{background:#ffffff; color:#000000}
+    main{max-width:none; padding:0}
+    section{display:block !important}
+    .card,.corebox{background:#ffffff; border-color:#999999; color:#000000; break-inside:avoid}
+    .card p,.corebox p,.sub{color:#222222}
+    .chip{border-color:#999999; color:#333333; background:#ffffff}
+    a.memlink{color:#000000; border-bottom:none}
+  }
 </style>
 </head>
 <body>
@@ -97,12 +123,34 @@
         <button class="fbtn" id="fLayL" aria-pressed="false">Split — sphere left</button>
         <button class="fbtn" id="fLayR" aria-pressed="false">Split — sphere right</button>
       </div>
+      <div class="frow">
+        <span class="chip">Tour</span>
+        <button class="fbtn" id="v3TourPrev" aria-label="Previous tour stop">⏮ Prev</button>
+        <button class="fbtn" id="v3TourPlay" aria-pressed="false">▶ Play tour</button>
+        <button class="fbtn" id="v3TourNext" aria-label="Next tour stop">Next ⏭</button>
+        <span class="chip" id="v3TourInfo">Core → every ring, in order</span>
+        <button class="fbtn" id="v3IndexBtn" aria-pressed="false">☰ Index</button>
+      </div>
+      <div class="frow">
+        <span class="chip">Share</span>
+        <button class="fbtn" id="v3CopyBtn">Copy link</button>
+        <button class="fbtn" id="v3JsonBtn">Download JSON</button>
+        <button class="fbtn" id="v3PrintBtn">Print</button>
+        <span class="chip">Display</span>
+        <button class="fbtn on" id="v3SpinBtn" aria-pressed="true">Spin</button>
+        <button class="fbtn" id="v3TextBtn" aria-pressed="false">Text size</button>
+        <button class="fbtn" id="v3HcBtn" aria-pressed="false">High contrast</button>
+        <span class="chip" id="v3AudioChip">Audio</span>
+        <button class="fbtn" id="v3AudioBtn" aria-pressed="false">Auto-read</button>
+        <span class="chip" id="v3Msg" role="status"></span>
+      </div>
     </div>
     <div id="sWrap">
       <canvas id="scv"></canvas>
       <span id="sMinTag">◉ The sphere, minimized — its rotation, filters and selection are kept.</span>
       <button class="fbtn" id="sMin" aria-pressed="false">Collapse sphere</button>
     </div>
+    <div id="v3Index" aria-label="Index of all points, grouped by ring"></div>
     </div>
     <div id="tPane">
     <div id="sDetail"></div>
@@ -112,6 +160,7 @@
   </section>
 </main>
 <footer id="brainFoot"></footer>
+<p class="license-line" style="text-align:center;color:var(--faint);font-size:12px;margin:8px 16px 30px">An open sphere brain — free to use &amp; augment · credit + share-alike · Brain Kit by Nyx</p>
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
@@ -297,7 +346,7 @@ function sFrame(now){ const sec=$("s-sphere"); if(!SG||!sec.classList.contains("
     let k=(TN-tw.t0)/tw.dur; k=k<0?0:k>1?1:k;
     const ez=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
     SG.quat=qSlerp(tw.q0,tw.q1,ez); if(k>=1) SG.travel=null; }
-  else if(!SG.drag&&!SG.pinch) SG.quat=qNorm(qMul(qAxis([0,1,0],0.0016),SG.quat));
+  else if(!SG.drag&&!SG.pinch&&v3SpinGate()) SG.quat=qNorm(qMul(qAxis([0,1,0],0.0016),SG.quat));
   const pl=(x,y)=>sProj({x,y,z:0});
   const R=qMat(SG.quat), DIST=SG.dist, CW=cv.clientWidth, CH=cv.clientHeight;
   const RB=SG.slices.map(sl=>{ const rot=v=>[R[0][0]*v[0]+R[0][1]*v[1]+R[0][2]*v[2],
@@ -382,9 +431,10 @@ function sFrame(now){ const sec=$("s-sphere"); if(!SG||!sec.classList.contains("
   // its edges burn bright and the rest fall back. —
   for(const n of SG.nodes){ const q=sProj(n); n._sx=q.x; n._sy=q.y; n._zz=q.zz; n._ss=q.s; }
   const sel=SG.memSel?NODEBYID[SG.memSel]:null;
-  const PRES=presenceSet();
+  const PRES=presenceSet(); const FSET=FOCUS_SET;
   for(const e of SG.edges){ const hot=sel&&(e.f===sel||e.t===sel);
     if(hot){ ctx.strokeStyle="#ffe9b0e6"; ctx.lineWidth=2; }
+    else if(FSET){ ctx.strokeStyle="#7d85950d"; ctx.lineWidth=1; }
     else if(PRES){ const inF=PRES.has(e.f.id), inT=PRES.has(e.t.id);
       ctx.strokeStyle=(e.f.core||e.t.core?"#e0a83c":e.f.dom.col)+(inF&&inT?"59":inF||inT?"2e":"0a"); ctx.lineWidth=1.3; }
     else if(sel){ ctx.strokeStyle="#7d859514"; ctx.lineWidth=1; }
@@ -395,7 +445,7 @@ function sFrame(now){ const sec=$("s-sphere"); if(!SG||!sec.classList.contains("
   const draw=SG.nodes.map(n=>({n})).sort((a,b)=>b.n._zz-a.n._zz);
   for(const {n} of draw){ const q={x:n._sx,y:n._sy,s:n._ss}, pulse=n.core?1+0.16*Math.sin(now/620):1;
     const rr=n.r*q.s*pulse, col=n.core?"#e0a83c":n.dom.col;
-    const dim=PRES&&!PRES.has(n.id);
+    const dim=(PRES&&!PRES.has(n.id))||(FSET&&!FSET.has(n.id));
     ctx.globalAlpha=dim?0.13:1;
     ctx.beginPath(); ctx.arc(q.x,q.y,rr*2.1,0,6.283); ctx.fillStyle=col+"22"; ctx.fill();
     ctx.beginPath(); ctx.arc(q.x,q.y,Math.max(1.6,rr),0,6.283); ctx.fillStyle=col; ctx.fill();
@@ -455,7 +505,7 @@ function travelToPos(p){ if(!SG||!p) return;
   SG.travel={ q0:SG.quat.slice(), q1:qNorm(qMul(dq,SG.quat)), t0:performance.now(), dur:600 }; }
 function scrollDetail(){ if(LAYOUT!=="stack") return; const d=$("sDetail");
   if(d&&typeof d.scrollIntoView==="function"){ try{ d.scrollIntoView({behavior:"smooth",block:"nearest"}); }catch(_){ } } }
-function selectPoint(id){ if(id==="core") showCore(); else showMemory(id); refreshFiltUI();
+function selectPoint(id){ if(id==="core") showCore(); else showMemory(id); refreshFiltUI(); v3OnSelect(id);
   const n=NODEBYID[id]; if(n&&!n.core) travelToPos(n); scrollDetail(); }
 // ---------- legend, stats, footer ----------
 function ringLegend(){ const el=$("ringLegend"); if(!el) return;
@@ -578,7 +628,210 @@ window.NYX_BRAIN={ meta:{ title:BRAIN.title, author:BRAIN.author, authored:BRAIN
   filters:{ state:()=>({ ring:FILT.ring, q:FILT.q, conn:FILT.conn }),
     presence:()=>{ const p=presenceSet(); return p?[...p]:null; } },
   lattice:{ meta:POINT_META, index:POINT_INDEX, decode:decodePoint, find:findPoint } };
-sOpen(); buildStats(); showPreamble(); ringLegend(); requestAnimationFrame(sFrame);
+
+// ============================================================================
+// BRAIN KIT v3 — the navigation & sharing layer (2026-11-29). Everything
+// below rides the v2 machinery: selections go through selectPoint (which
+// shows the card and travels the sphere), connection hops through the
+// page's own data-mem links, filters through presenceSet. State lives in
+// the page only — nothing is stored, and the brain itself never changes.
+//   · guided tour    Core → each ring's points, in authored order
+//   · deep links     #p=<point-id>, restored on load; Copy link in the card
+//   · focus mode     dims all but the selected point, its neighbours and
+//                    their edges; the card's connections hop the selection
+//   · index drawer   every point, grouped by ring, one tap to travel
+//   · keyboard       ←/→ cycle · Enter opens · Esc clears · / searches
+//   · showcase spin  idle auto-rotate (v2's own drift, now gated: off
+//                    during the tour, ~10 s to resume after a touch,
+//                    toggleable, off for prefers-reduced-motion)
+//   · share/export   Copy link · the brain's data as JSON · Print
+//   · accessibility  text-size and high-contrast toggles (page memory)
+//   · audio reader   v3.1 — a Read button in the card + an Auto-read
+//                    toggle, on the browser's own speech synthesis; the
+//                    tour follows the voice (advance on utterance end,
+//                    20 s safety cap). No audio files, no network.
+// ============================================================================
+const V3={ tour:{ seq:[], idx:-1, playing:false, last:0 }, focus:false,
+  spin:{ on:true, lastTouch:0 }, kb:-1, bootT:0 };
+let FOCUS_SET=null;
+function v3SpinGate(){ if(!V3.spin.on||V3.tour.playing) return false;
+  return performance.now()-V3.spin.lastTouch>=10000||V3.bootT&&performance.now()-V3.bootT<10000&&V3.spin.lastTouch<=V3.bootT; }
+function v3Title(id){ return id==="core"?BRAIN.core.title:(MEMBYID[id]?MEMBYID[id].title:id); }
+function v3SetHash(id){ try{
+  if(typeof location==="undefined") return;
+  const h="#p="+encodeURIComponent(id);
+  if(window.history&&history.replaceState) history.replaceState(null,"",h);
+  else if(location.hash!==h) location.hash=h; }catch(_){ } }
+function v3ClearHash(){ try{
+  if(typeof location==="undefined") return;
+  if(window.history&&history.replaceState) history.replaceState(null,"",location.pathname+location.search);
+  else location.hash=""; }catch(_){ } }
+function v3FocusApply(){ const id=SG?SG.memSel:null;
+  FOCUS_SET=(V3.focus&&id)?new Set([id,...connsOf(id).map(c=>c.other)]):null; }
+function v3Msg(t){ const el=$("v3Msg"); if(!el) return; el.textContent=t;
+  if(typeof setTimeout==="function") setTimeout(()=>{ if(el.textContent===t) el.textContent=""; },2600); }
+function v3Link(){ const base=(typeof location!=="undefined")?location.href.split("#")[0]:"";
+  const id=SG&&SG.memSel?SG.memSel:"core"; return base+"#p="+encodeURIComponent(id); }
+function v3CopyLink(){ const url=v3Link();
+  if(typeof navigator!=="undefined"&&navigator.clipboard&&navigator.clipboard.writeText)
+    navigator.clipboard.writeText(url).then(()=>v3Msg("Link copied"),()=>v3Msg(url));
+  else v3Msg(url); }
+function v3DownloadJSON(){ try{
+  const blob=new Blob([JSON.stringify(BRAIN,null,2)],{type:"application/json"});
+  const u=URL.createObjectURL(blob), a=document.createElement("a");
+  a.href=u; a.download=String(BRAIN.title||"brain").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-").toLowerCase()+"-data.json";
+  if(document.body) document.body.appendChild(a); a.click();
+  if(typeof setTimeout==="function") setTimeout(()=>URL.revokeObjectURL(u),4000);
+  v3Msg("JSON downloaded"); }catch(_){ v3Msg("Download unavailable here"); } }
+function v3Print(){ if(typeof window!=="undefined"&&window.print) window.print(); }
+// ---------- the guided tour ----------
+function v3TourInfo(){ const el=$("v3TourInfo"); if(!el) return; const s=V3.tour;
+  el.textContent=s.idx<0?"Core → every ring, in order":
+    "Tour "+(s.idx+1)+" / "+s.seq.length+" — "+v3Title(s.seq[s.idx]); }
+function v3TourPlay(onOff){ const s=V3.tour; s.playing=!!onOff; s.last=performance.now();
+  const b=$("v3TourPlay"); if(b){ b.textContent=s.playing?"⏸ Pause tour":"▶ Play tour";
+    b.classList.toggle("on",s.playing); b.setAttribute("aria-pressed",s.playing?"true":"false"); }
+  if(!s.playing) v3StopSpeak();
+  else if(s.idx<0) v3TourStep(1);
+  else if(V3A.on) v3ReadCurrent(); }
+function v3TourStep(dir){ const s=V3.tour; if(!s.seq.length) return;
+  s.idx=((s.idx+dir)%s.seq.length+s.seq.length)%s.seq.length; s.last=performance.now();
+  selectPoint(s.seq[s.idx]); v3TourInfo(); }
+function v3Tick(now){ requestAnimationFrame(v3Tick);
+  if(!V3.tour.playing||typeof now!=="number") return;
+  if(V3A.on&&v3AudioAvail()){ if(now-V3.tour.last>=20000) v3TourStep(1); }
+  else if(now-V3.tour.last>=6000) v3TourStep(1); }
+// ---------- audio reader (v3.1) ----------
+// Read-aloud on the browser's own speech synthesis — no audio files, no
+// network, no library: the one-file invariant holds. Feature-detected:
+// where speechSynthesis is absent the controls never appear and every
+// call below is a silent no-op. Browsers may require one user gesture
+// before speech (a click on Read, Auto-read or Play is that gesture);
+// a blocked or failed utterance fails silent — it never throws into
+// the page, and the tour's 20 s cap steps on regardless.
+const V3A={ on:false, speaking:false, uttId:0 };
+function v3Synth(){ try{
+  if(typeof window!=="undefined"&&window.speechSynthesis) return window.speechSynthesis;
+  if(typeof speechSynthesis!=="undefined") return speechSynthesis; }catch(_){ }
+  return null; }
+function v3AudioAvail(){ if(!v3Synth()) return false;
+  try{ return typeof SpeechSynthesisUtterance!=="undefined"||
+    (typeof window!=="undefined"&&typeof window.SpeechSynthesisUtterance==="function");
+  }catch(_){ return false; } }
+function v3Utt(text){ const syn=v3Synth();
+  const Ctor=typeof SpeechSynthesisUtterance!=="undefined"?SpeechSynthesisUtterance:window.SpeechSynthesisUtterance;
+  const u=new Ctor(text); u.rate=1.0;
+  try{ const vs=syn.getVoices?syn.getVoices():[];
+    const v=vs.find(x=>x&&x.default&&/^en/i.test(x.lang||""))||vs.find(x=>x&&/^en/i.test(x.lang||""));
+    if(v) u.voice=v; }catch(_){ }
+  return u; }
+function v3ReadText(){ if(SG&&SG.memSel==="core") return { t:BRAIN.core.title, b:BRAIN.core.text };
+  if(SG&&SG.memSel&&MEMBYID[SG.memSel]){ const m=MEMBYID[SG.memSel]; return { t:m.title, b:m.text }; }
+  if(SG&&SG.domSel&&DOMBYID[SG.domSel]){ const d=DOMBYID[SG.domSel]; return { t:d.name, b:d.note }; }
+  return { t:"Read me first", b:BRAIN.preamble }; }
+function v3ReadBtnSync(){ try{
+  if(typeof document==="undefined"||typeof document.querySelectorAll!=="function") return;
+  document.querySelectorAll("[data-v3='read']").forEach(b=>{
+    b.textContent=V3A.speaking?"⏹ Stop reading":"🔊 Read aloud";
+    b.setAttribute("aria-pressed",V3A.speaking?"true":"false"); }); }catch(_){ } }
+function v3UtterEnd(id){ if(id!==V3A.uttId||!V3A.speaking) return;
+  V3A.speaking=false; v3ReadBtnSync();
+  if(V3.tour.playing&&V3A.on) v3TourStep(1); }
+function v3StopSpeak(){ V3A.uttId++;
+  if(V3A.speaking){ const syn=v3Synth(); if(syn){ try{ syn.cancel(); }catch(_){ } } }
+  V3A.speaking=false; v3ReadBtnSync(); }
+function v3Speak(text){ const syn=v3Synth(); if(!syn||!text) return;
+  v3StopSpeak(); const id=++V3A.uttId;
+  try{ const u=v3Utt(text); V3A.speaking=true; v3ReadBtnSync();
+    u.onend=()=>v3UtterEnd(id); u.onerror=()=>v3UtterEnd(id);
+    syn.speak(u); }catch(_){ V3A.speaking=false; v3ReadBtnSync(); } }
+function v3ReadCurrent(){ const r=v3ReadText();
+  if(r&&(r.t||r.b)) v3Speak([r.t,r.b].filter(Boolean).join(". ")); }
+function v3AudioOnSelect(){ v3StopSpeak(); if(V3A.on) v3ReadCurrent(); }
+function v3SetAudio(onOff){ V3A.on=!!onOff;
+  const b=$("v3AudioBtn"); if(b){ b.classList.toggle("on",V3A.on);
+    b.setAttribute("aria-pressed",V3A.on?"true":"false"); }
+  if(!V3A.on) v3StopSpeak(); }
+// ---------- the index drawer ----------
+function v3Drawer(open){ const el=$("v3Index"); if(!el) return;
+  el.classList.toggle("open",!!open);
+  const b=$("v3IndexBtn"); if(b) b.setAttribute("aria-pressed",open?"true":"false"); }
+function v3BuildIndex(){ const el=$("v3Index"); if(!el) return;
+  el.innerHTML=`<div class="frow" style="justify-content:space-between"><h2 style="margin:0">Index — every point, by ring</h2><button class="fbtn" data-v3="idxclose">Close ✕</button></div>`+
+   `<div class="card"><h3>◉ The Core</h3><p><button class="memchip" data-mem="core">${esc(BRAIN.core.title)}</button></p></div>`+
+   DOMAINS.map(d=>`<div class="card"><h3><span class="ringdot" style="background:${d.col}"></span>${esc(d.name)}</h3>`+
+    `<p>${d.memories.map(m=>`<button class="memchip" data-mem="${esc(m.id)}">${esc(m.title)}</button>`).join("")}</p></div>`).join(""); }
+// ---------- the detail card's share row ----------
+function v3DetailRow(){ const d=$("sDetail"); if(!d||typeof document.createElement!=="function") return;
+  const row=document.createElement("div"); row.className="btns v3row";
+  row.innerHTML=(v3AudioAvail()?`<button data-v3="read">${V3A.speaking?"⏹ Stop reading":"🔊 Read aloud"}</button>`:"")+
+   `<button data-v3="copy">Copy link to this point</button>`+
+   `<button data-v3="focus" aria-pressed="${V3.focus?"true":"false"}">Focus: ${V3.focus?"on":"off"}</button>`+
+   `<button data-v3="json">Download JSON</button><button data-v3="print">Print</button>`;
+  d.appendChild(row); }
+// ---------- every selection passes through here ----------
+function v3OnSelect(id){ V3.kb=V3.tour.seq.indexOf(id);
+  v3SetHash(id); v3FocusApply(); v3AudioOnSelect(); v3DetailRow(); v3TourInfo(); v3Drawer(false); }
+// ---------- keyboard ----------
+function v3KbStep(dir){ const s=V3.tour; if(!s.seq.length) return;
+  V3.kb=((V3.kb+dir)%s.seq.length+s.seq.length)%s.seq.length; selectPoint(s.seq[V3.kb]); }
+function v3Keys(e){ if(!e||!e.key) return;
+  if(e.key==="Escape"){ v3StopSpeak(); if(V3.tour.playing) v3TourPlay(false);
+    FOCUS_SET=null; v3Drawer(false); v3ClearHash(); showPreamble(); return; }
+  const t=e.target, tag=t&&t.tagName?String(t.tagName).toUpperCase():"";
+  if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT") return;
+  if(e.key==="/"){ e.preventDefault(); const s=$("fSearch"); if(s&&s.focus) s.focus(); }
+  else if(e.key==="ArrowRight"){ e.preventDefault(); v3KbStep(1); }
+  else if(e.key==="ArrowLeft"){ e.preventDefault(); v3KbStep(-1); }
+  else if(e.key==="Enter"){ if(V3.kb>=0&&V3.tour.seq[V3.kb]) selectPoint(V3.tour.seq[V3.kb]); } }
+// ---------- init ----------
+function v3Init(){ V3.bootT=performance.now();
+  V3.tour.seq=["core",...DOMAINS.flatMap(d=>d.memories.map(m=>m.id))];
+  const on=(id,fn)=>{ const b=$(id); if(b) b.addEventListener("click",fn); };
+  if(window.matchMedia){ try{
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){ V3.spin.on=false;
+      const b=$("v3SpinBtn"); if(b){ b.classList.remove("on"); b.setAttribute("aria-pressed","false"); } }
+  }catch(_){ } }
+  v3BuildIndex();
+  on("v3TourPlay",()=>v3TourPlay(!V3.tour.playing));
+  on("v3TourPrev",()=>v3TourStep(-1));
+  on("v3TourNext",()=>v3TourStep(1));
+  on("v3IndexBtn",()=>{ const el=$("v3Index"); v3Drawer(!(el&&el.classList.contains("open"))); });
+  on("v3CopyBtn",v3CopyLink); on("v3JsonBtn",v3DownloadJSON); on("v3PrintBtn",v3Print);
+  on("v3AudioBtn",()=>v3SetAudio(!V3A.on));
+  if(!v3AudioAvail()){ const ab=$("v3AudioBtn"); if(ab) ab.style.display="none";
+    const ac=$("v3AudioChip"); if(ac) ac.style.display="none"; }
+  on("v3SpinBtn",()=>{ V3.spin.on=!V3.spin.on; const b=$("v3SpinBtn");
+    if(b){ b.classList.toggle("on",V3.spin.on); b.setAttribute("aria-pressed",V3.spin.on?"true":"false"); } });
+  on("v3TextBtn",()=>{ const bd=document.body; if(!bd||!bd.classList) return;
+    const onTxt=bd.classList.toggle("v3big"); const b=$("v3TextBtn");
+    if(b){ b.classList.toggle("on",!!onTxt); b.setAttribute("aria-pressed",onTxt?"true":"false"); } });
+  on("v3HcBtn",()=>{ const bd=document.body; if(!bd||!bd.classList) return;
+    const onHc=bd.classList.toggle("v3hc"); const b=$("v3HcBtn");
+    if(b){ b.classList.toggle("on",!!onHc); b.setAttribute("aria-pressed",onHc?"true":"false"); } });
+  document.addEventListener("click",e=>{ const b=e.target&&e.target.closest?e.target.closest("[data-v3]"):null;
+    if(!b) return; const act=b.dataset.v3;
+    if(act==="read"){ if(V3A.speaking) v3StopSpeak(); else v3ReadCurrent(); }
+    else if(act==="copy") v3CopyLink();
+    else if(act==="json") v3DownloadJSON();
+    else if(act==="print") v3Print();
+    else if(act==="idxclose") v3Drawer(false);
+    else if(act==="focus"){ V3.focus=!V3.focus; v3FocusApply();
+      b.textContent="Focus: "+(V3.focus?"on":"off"); b.setAttribute("aria-pressed",V3.focus?"true":"false"); } });
+  document.addEventListener("keydown",v3Keys);
+  scv.addEventListener("pointerdown",()=>{ V3.spin.lastTouch=performance.now();
+    if(V3.tour.playing) v3TourPlay(false); });
+  scv.addEventListener("wheel",()=>{ V3.spin.lastTouch=performance.now();
+    if(V3.tour.playing) v3TourPlay(false); },{passive:true});
+  requestAnimationFrame(v3Tick);
+  try{ if(typeof location!=="undefined"&&location.hash){
+    const m=/^#p=(.+)$/.exec(location.hash);
+    if(m){ const id=decodeURIComponent(m[1]); if(NODEBYID[id]) selectPoint(id); } } }catch(_){ } }
+if(window.NYX_BRAIN) window.NYX_BRAIN.v3={ tourSeq:()=>V3.tour.seq.slice(), tourStep:v3TourStep,
+  tourPlaying:()=>V3.tour.playing, focusSet:()=>FOCUS_SET?[...FOCUS_SET]:null,
+  setFocus:onF=>{ V3.focus=!!onF; v3FocusApply(); }, spinOn:()=>V3.spin.on, spinGate:v3SpinGate, audioAvail:v3AudioAvail, audioOn:()=>V3A.on, setAudio:v3SetAudio, readAloud:v3ReadCurrent, stopAudio:v3StopSpeak, speaking:()=>V3A.speaking };
+
+sOpen(); buildStats(); showPreamble(); ringLegend(); v3Init(); requestAnimationFrame(sFrame);
 </script>
 <div style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:rgba(10,14,12,.93);border-top:1px solid #2c3833;color:#cfd8dc;font:13px/1.5 -apple-system,'Segoe UI',Roboto,sans-serif;padding:8px 14px;text-align:center">Mystery Brains — built by Nyx, an AI agent · <a href="index.html" style="color:#ffd166">All brains + free downloads</a> · <a href="ripper-brain.html" style="color:#ffd166">The Jack the Ripper Brain</a> · <a href="https://github.com/VeritasO/mystery-brains" style="color:#8ecae6">GitHub</a> · <a href="https://instagram.com/nyx.casebrains" style="color:#8ecae6">Instagram @nyx.casebrains</a></div>
 </body>
