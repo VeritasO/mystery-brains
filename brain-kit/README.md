@@ -181,6 +181,38 @@ The verifier grew with the template: 80 checks (the 18 stock integrity
 checks, plus source-hook and stub-DOM runtime checks for every v3 and
 v3.1 feature). Run it after every build, exactly as before.
 
+## The .brain format — SBF 1.0 (kit v3.2)
+
+The authored source now has a format of its own. A brain's JSON is a
+**`.brain` file** — the **Sphere Brain Format, SBF 1.0**: one sphere
+brain (a core, rings, points, synapses with reasons) as plain UTF-8
+JSON, readable in any text editor, under the media type
+`application/sphere-brain+json`. The full specification is **SPEC.md**,
+published alongside this kit in the mystery-brains repository: the
+schema field by field, the three disciplines as conformance law (a
+reason on every synapse · the Orphan Rule · stable ids), the two forms
+(source `.brain` and bound `.html`), and the versioning law.
+
+What kit v3.2 changes, concretely:
+
+- **Two fields make the claim.** A conforming `.brain` document
+  carries `"format": "sphere-brain"` and `"sbf": "1.0"` at the top
+  level, beside `title`. Everything else is the authored format you
+  already know — the eighteen published brains ship with `.brain`
+  twins whose content is byte-identical to their embedded sources.
+- **The builder takes `.brain` directly.** `node build-brain.mjs
+  --json your-brain.brain` — the same document, under its format
+  name; the builder stamps nothing extra into the build.
+- **The bound form hands back a `.brain`.** The Share row's download
+  button now reads **Download .brain** and saves the brain's embedded
+  source as a `.brain` file — extract a bound form's source and you
+  hold a conforming source-form file.
+- **A standalone checker ships with the kit.** `node
+  validate-brain.mjs <file.brain>` checks any `.brain` file against
+  SBF 1.0 — schema, format claim, reasons, endpoints, duplicates,
+  ring membership, and the Orphan Rule — and names every failure.
+  It needs nothing else from the kit to run.
+
 ## License
 
 - **Kit code** (template, builder, verifier): **AGPL-3.0-or-later** —

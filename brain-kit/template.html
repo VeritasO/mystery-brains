@@ -134,7 +134,7 @@
       <div class="frow">
         <span class="chip">Share</span>
         <button class="fbtn" id="v3CopyBtn">Copy link</button>
-        <button class="fbtn" id="v3JsonBtn">Download JSON</button>
+        <button class="fbtn" id="v3JsonBtn">Download .brain</button>
         <button class="fbtn" id="v3PrintBtn">Print</button>
         <span class="chip">Display</span>
         <button class="fbtn on" id="v3SpinBtn" aria-pressed="true">Spin</button>
@@ -677,12 +677,12 @@ function v3CopyLink(){ const url=v3Link();
     navigator.clipboard.writeText(url).then(()=>v3Msg("Link copied"),()=>v3Msg(url));
   else v3Msg(url); }
 function v3DownloadJSON(){ try{
-  const blob=new Blob([JSON.stringify(BRAIN,null,2)],{type:"application/json"});
+  const blob=new Blob([JSON.stringify(BRAIN,null,2)],{type:"application/sphere-brain+json"});
   const u=URL.createObjectURL(blob), a=document.createElement("a");
-  a.href=u; a.download=String(BRAIN.title||"brain").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-").toLowerCase()+"-data.json";
+  a.href=u; a.download=String(BRAIN.title||"brain").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-").toLowerCase()+".brain";
   if(document.body) document.body.appendChild(a); a.click();
   if(typeof setTimeout==="function") setTimeout(()=>URL.revokeObjectURL(u),4000);
-  v3Msg("JSON downloaded"); }catch(_){ v3Msg("Download unavailable here"); } }
+  v3Msg(".brain downloaded"); }catch(_){ v3Msg("Download unavailable here"); } }
 function v3Print(){ if(typeof window!=="undefined"&&window.print) window.print(); }
 // ---------- the guided tour ----------
 function v3TourInfo(){ const el=$("v3TourInfo"); if(!el) return; const s=V3.tour;
@@ -767,7 +767,7 @@ function v3DetailRow(){ const d=$("sDetail"); if(!d||typeof document.createEleme
   row.innerHTML=(v3AudioAvail()?`<button data-v3="read">${V3A.speaking?"⏹ Stop reading":"🔊 Read aloud"}</button>`:"")+
    `<button data-v3="copy">Copy link to this point</button>`+
    `<button data-v3="focus" aria-pressed="${V3.focus?"true":"false"}">Focus: ${V3.focus?"on":"off"}</button>`+
-   `<button data-v3="json">Download JSON</button><button data-v3="print">Print</button>`;
+   `<button data-v3="json">Download .brain</button><button data-v3="print">Print</button>`;
   d.appendChild(row); }
 // ---------- every selection passes through here ----------
 function v3OnSelect(id){ V3.kb=V3.tour.seq.indexOf(id);

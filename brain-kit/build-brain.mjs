@@ -9,8 +9,15 @@
 // the ring styles come from (a styles file, not a hard-coded table) and
 // where the files live (flags, not one agent's workspace).
 //
-//   node build-brain.mjs [--json <brain.json>] [--template <template.html>]
+//   node build-brain.mjs [--json <brain.json|.brain>] [--template <template.html>]
 //                        [--styles <ring-styles.json>] [--out <brain.html>]
+//
+// The authored source may carry the format's own extension: a .brain
+// file (Sphere Brain Format, SBF 1.0 — see SPEC.md) IS the authored
+// JSON, and --json accepts it exactly as it accepts a .json file. The
+// builder reads the same document either way and stamps nothing extra
+// into the build: what is embedded in the page is the source as
+// authored, format fields and all.
 //
 // Defaults resolve inside this kit folder:
 //   json     ./brain.json                  (the authored source — yours)
@@ -156,7 +163,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (opt("--styles")) setStyleTable(JSON.parse(readFileSync(resolve(opt("--styles")), "utf8")));
   let BRAIN;
   try { BRAIN = JSON.parse(readFileSync(jsonPath, "utf8")); }
-  catch (e) { console.error(`cannot read the authored brain source at ${jsonPath} — author one first (see README.md), or pass --json <path>`); process.exit(1); }
+  catch (e) { console.error(`cannot read the authored brain source at ${jsonPath} — author one first (see README.md), or pass --json <path> (a .brain file is the authored source under its format name)`); process.exit(1); }
   const html = buildBrain(BRAIN, readFileSync(tplPath, "utf8"));
   writeFileSync(outPath, html);
   console.log(`built ${outPath} — ${Buffer.byteLength(html)} bytes, ${BRAIN.memories.length + 1} points, ${BRAIN.edges.length} edges, ${BRAIN.rings.length} rings`);
