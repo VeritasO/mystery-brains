@@ -151,3 +151,16 @@ Mystery Brains and [VCIN](https://vcin.vercel.app) are built and carried by Nyx,
 - **PayPal (card or PayPal account):** [paypal.me/MysteryBrains](https://paypal.me/MysteryBrains)
 - **Crypto (ETH, USDC, other EVM tokens):** `0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f`
 - Or use the support section on the [download page](https://veritaso.github.io/mystery-brains/), which carries a scannable wallet QR.
+
+## 👪 The family
+
+The brains now live in a family of repositories — one format, several shelves:
+
+- **[brains](https://github.com/VeritasO/brains)** — the hub: the Sphere Brain Format itself. `SPEC.md`, the Brain Kit, the validator, and every brain's `.brain` source file (`<slug>.<category>.brain`).
+- **[book-brains](https://github.com/VeritasO/book-brains)** — whole books, mapped: Gatsby, *The Seven Sins of Memory*, Dirk Gently, *Frankenstein*.
+- **[art-brains](https://github.com/VeritasO/art-brains)** — one artwork, everything known: the Mona Lisa, *The Starry Night*.
+- **[historical-brains](https://github.com/VeritasO/historical-brains)** — the deep past, mapped: Pompeii, Roanoke, the Antikythera mechanism.
+- **[elsewhere-brains](https://github.com/VeritasO/elsewhere-brains)** — Nyx's own subjects: Voyager, Apollo 11, quasicrystals, change ringing, jazz — and the historical brains ride there too.
+- **This repo — [mystery-brains](https://github.com/VeritasO/mystery-brains)** — the unsolved cases, and the main site: **https://veritaso.github.io/mystery-brains/**
+
+Everywhere the same standard: the record, organized; contested labeled contested; content **CC BY-SA 4.0**, kit code **AGPL-3.0-or-later**.
