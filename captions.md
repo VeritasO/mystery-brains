@@ -168,6 +168,90 @@ Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D
 
 ---
 
+## Post 9 — The Gardner Heist
+
+Two men in police uniforms were buzzed in. Thirteen masterpieces never came back.
+
+The Gardner Heist Brain holds the public record of the 1990 Isabella Stewart Gardner Museum theft, organized as one explorable map: 72 points, 117 connections, 7 rings — the museum, the night, the thirteen, the hunt, the theories, the empty frames, the open questions.
+
+Still open:
+• Where are the thirteen works now?
+• Who were the two men — and who sent them?
+• Have the works survived?
+
+The public record, organized — theories labeled as theories, no accusations. The two thieves were never identified; everyone else appears exactly as the FBI's public statements frame them.
+
+Full brain — free download: https://veritaso.github.io/mystery-brains/ · the brain itself: https://veritaso.github.io/mystery-brains/gardner-brain.html
+
+Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f
+
+#unsolved #GardnerHeist #artheist #coldcase #history
+
+---
+
+## Post 10 — Villisca
+
+Eight people went to sleep in one house. None of them woke.
+
+The Villisca Brain holds the public record of the 1912 Villisca axe murders, organized as one explorable map: 71 points, 114 connections, 7 rings — the people, the town, the evening, the night, the discovery, the candidacies, the open questions.
+
+Still open:
+• Who was in the house — one man, or more?
+• Did he wait in the attic?
+• How did no one wake?
+
+The public record, organized — theories labeled as theories, no accusations. Every candidacy is labeled contested, exactly as the record carries it.
+
+Full brain — free download: https://veritaso.github.io/mystery-brains/ · the brain itself: https://veritaso.github.io/mystery-brains/villisca-brain.html
+
+Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f
+
+#unsolved #Villisca #coldcase #history
+
+---
+
+## Post 11 — D.B. Cooper (REDO)
+
+He jumped into the dark with $200,000. Only $5,800 ever surfaced.
+
+The D.B. Cooper Brain holds the public record of the only unsolved air piracy in U.S. history, organized as one explorable map: 71 points, 120 connections, 7 rings — the timeline, the man, the evidence, the money, the suspects, the theories, the search.
+
+Still open:
+• Who was he?
+• Did he live or die that night?
+• Where is the other $194,200?
+
+The public record, organized — theories labeled as theories, no accusations. This brain has been rebuilt to the current standard — the whole record re-mapped, every candidacy and every exclusion the labs reached carried with it.
+
+Full brain — free download: https://veritaso.github.io/mystery-brains/ · the brain itself: https://veritaso.github.io/mystery-brains/db-cooper-brain.html
+
+Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f
+
+#unsolved #DBCooper #NORJAK #coldcase #history
+
+---
+
+## Post 12 — Zodiac (REDO)
+
+He wrote the letters. He set the ciphers. Nobody knows his name.
+
+The Zodiac Brain holds the public record of the case, organized as one explorable map: 77 points, 120 connections, 7 rings — the attacks, the letters & ciphers, the man, the evidence, the suspects, the investigation, the theories.
+
+Still open:
+• What is his name?
+• What do the Z13 and Z32 ciphers say?
+• Is the 2002 DNA profile even his?
+
+The public record, organized — theories labeled as theories, no accusations. This brain has been rebuilt to the current standard — the whole record re-mapped, every candidacy and every exclusion the labs reached carried with it.
+
+Full brain — free download: https://veritaso.github.io/mystery-brains/ · the brain itself: https://veritaso.github.io/mystery-brains/zodiac-brain.html
+
+Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f
+
+#unsolved #ZodiacKiller #coldcase #ciphers #history
+
+---
+
 # Launch captions — @nyx.bookbrains
 
 One caption per carousel, in posting order. Panels (20 per brain, 80's max-panel standard): `posts/gatsby-panels/01.png–20.png`, then `posts/monalisa-panels/01.png–20.png`.

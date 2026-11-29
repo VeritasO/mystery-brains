@@ -30,6 +30,8 @@ TARGETS = {
     "monalisa-qr.png": BASE_URL + "monalisa-brain.html",
     "hinterkaifeck-qr.png": BASE_URL + "hinterkaifeck-brain.html",
     "roanoke-qr.png": BASE_URL + "roanoke-brain.html",
+    "gardner-qr.png": BASE_URL + "gardner-brain.html",
+    "villisca-qr.png": BASE_URL + "villisca-brain.html",
 }
 
 

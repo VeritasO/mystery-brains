@@ -405,6 +405,58 @@ def render(case: dict) -> Image.Image:
         d.line([X(bx - dw), X(by + badge_r * 0.14), X(bx + dw),
                 X(by + badge_r * 0.14)], fill=NEAR_BLACK,
                width=max(2 * SS, wdt // 2))
+    elif case["emblem"] == "giltframe":
+        # an empty gilt picture frame — gold double frame, nothing
+        # inside (Gardner: the frames still hang, empty, by the will)
+        gw = darken_to("#ffd166", 0.30)
+        wdt = max(3 * SS, int(X(badge_r * 0.13)))
+        fx, fy = badge_r * 0.64, badge_r * 0.54
+        d.rectangle([X(bx - fx), X(by - fy), X(bx + fx), X(by + fy)],
+                    outline=gw, width=wdt)
+        ix, iy = fx * 0.70, fy * 0.66
+        d.rectangle([X(bx - ix), X(by - iy), X(bx + ix), X(by + iy)],
+                    outline=gw, width=max(2 * SS, wdt // 2))
+    elif case["emblem"] == "farmhouse":
+        # a farmhouse with a silo — walls, pitched roof, chimney, and
+        # the round silo beside it (Villisca: the house on East 2nd
+        # Street, drawn plainly; a house, nothing more)
+        wdt = max(3 * SS, int(X(badge_r * 0.10)))
+        hw, top, bot = badge_r * 0.42, by - badge_r * 0.02, by + badge_r * 0.52
+        apex = (X(bx - badge_r * 0.18), X(by - badge_r * 0.60))
+        eave_l = (X(bx - badge_r * 0.60), X(top))
+        eave_r = (X(bx + badge_r * 0.26), X(top))
+        d.line([apex, eave_l], fill=NEAR_BLACK, width=wdt)
+        d.line([apex, eave_r], fill=NEAR_BLACK, width=wdt)
+        # chimney
+        chx, chw = bx + badge_r * 0.02, badge_r * 0.13
+        d.line([X(chx), X(by - badge_r * 0.40), X(chx), X(by - badge_r * 0.62)],
+               fill=NEAR_BLACK, width=wdt)
+        d.line([X(chx + chw), X(by - badge_r * 0.44), X(chx + chw),
+                X(by - badge_r * 0.62)], fill=NEAR_BLACK, width=wdt)
+        d.line([X(chx), X(by - badge_r * 0.62), X(chx + chw),
+                X(by - badge_r * 0.62)], fill=NEAR_BLACK, width=wdt)
+        # house body
+        hl, hr = bx - badge_r * 0.18 - hw, bx - badge_r * 0.18 + hw
+        d.line([X(hl), X(bot), X(hl), X(top)], fill=NEAR_BLACK, width=wdt)
+        d.line([X(hr), X(bot), X(hr), X(top)], fill=NEAR_BLACK, width=wdt)
+        d.line([X(hl), X(bot), X(bx + badge_r * 0.78), X(bot)],
+               fill=NEAR_BLACK, width=wdt)
+        dw = badge_r * 0.13
+        dcx = bx - badge_r * 0.18
+        d.line([X(dcx - dw), X(bot), X(dcx - dw), X(by + badge_r * 0.16)],
+               fill=NEAR_BLACK, width=max(2 * SS, wdt // 2))
+        d.line([X(dcx + dw), X(bot), X(dcx + dw), X(by + badge_r * 0.16)],
+               fill=NEAR_BLACK, width=max(2 * SS, wdt // 2))
+        d.line([X(dcx - dw), X(by + badge_r * 0.16), X(dcx + dw),
+                X(by + badge_r * 0.16)], fill=NEAR_BLACK,
+               width=max(2 * SS, wdt // 2))
+        # silo: two verticals and a domed cap, right of the house
+        sl, sr = bx + badge_r * 0.46, bx + badge_r * 0.74
+        stop = by - badge_r * 0.18
+        d.line([X(sl), X(bot), X(sl), X(stop)], fill=NEAR_BLACK, width=wdt)
+        d.line([X(sr), X(bot), X(sr), X(stop)], fill=NEAR_BLACK, width=wdt)
+        d.arc([X(sl), X(stop - badge_r * 0.14), X(sr), X(stop + badge_r * 0.14)],
+              start=180, end=360, fill=NEAR_BLACK, width=wdt)
     elif case["emblem"] == "cro":
         # the letters carved on the post — CRO, the colony's whole
         # surviving message in its short form (Roanoke)
@@ -489,7 +541,8 @@ def main() -> int:
                                       "innermost ring first")
     ap.add_argument("--emblem", choices=["question", "zodiac", "compass",
                                          "year1888", "book", "tent", "frame",
-                                         "house", "cro", "none"],
+                                         "house", "cro", "giltframe",
+                                         "farmhouse", "none"],
                     default="question")
     ap.add_argument("--handle", help="footer handle line "
                                      "(default @nyx.casebrains)")

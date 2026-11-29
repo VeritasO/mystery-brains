@@ -36,14 +36,16 @@ The standard every brain here is built to:
 
 | Brain | The case | File |
 |---|---|---|
-| **D.B. Cooper** | NORJAK — the 1971 hijacking of Northwest Orient Flight 305; the only unsolved air piracy in U.S. history. 65 points, 99 connections, 7 rings. | [db-cooper-brain.html](db-cooper-brain.html) |
-| **Zodiac** | The Zodiac murders and letters, 1968–69 — the attacks, the ciphers, the evidence, the investigation. 76 points, 122 connections, 7 rings. | [zodiac-brain.html](zodiac-brain.html) |
+| **D.B. Cooper** | NORJAK — the 1971 hijacking of Northwest Orient Flight 305; the only unsolved air piracy in U.S. history. 70 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [db-cooper-brain.html](db-cooper-brain.html) |
+| **Zodiac** | The Zodiac murders and letters, 1968–69 — the attacks, the ciphers, the evidence, the investigation. 76 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [zodiac-brain.html](zodiac-brain.html) |
 | **Jack the Ripper** | Whitechapel, 1888 — the women, the investigation, the letters, the suspects whose candidacies the record carries. 71 points, 125 connections, 7 rings. | [ripper-brain.html](ripper-brain.html) |
 | **Amelia Earhart** | The 1937 world flight and the disappearance near Howland Island — the record, the search, and the theories, labeled as theories. 70 points, 116 connections, 7 rings. | [earhart-brain.html](earhart-brain.html) |
 | **Somerton Man** | Tamám Shud — Adelaide, 1948: the man on the beach, the scrap in the hidden pocket, the page of letters no one has read, and the name announced in 2022. 75 points, 104 connections, 7 rings. | [somerton-brain.html](somerton-brain.html) |
 | **Dyatlov Pass** | Kholat Syakhl, 1959 — the nine hikers, the cut tent, the injuries, the official findings and their critics. 70 points, 112 connections, 7 rings. | [dyatlov-brain.html](dyatlov-brain.html) |
 | **Hinterkaifeck** | Bavaria, 1922 — six people killed in one night on a lone farm; the footsteps in the attic, the one-way footprints, the candidacies the record carries. 70 points, 113 connections, 7 rings. | [hinterkaifeck-brain.html](hinterkaifeck-brain.html) |
 | **Roanoke** | Roanoke Island, 1587–1590 — the colony that vanished, the carved word CROATOAN, the searches, and the theories, labeled as theories. 72 points, 118 connections, 7 rings. | [roanoke-brain.html](roanoke-brain.html) |
+| **Gardner Heist** | Boston, 1990 — two men in police uniforms, thirteen works of art, eighty-one minutes; the empty frames still hang and the ten-million-dollar reward still stands. 71 points, 117 connections, 7 rings. | [gardner-brain.html](gardner-brain.html) |
+| **Villisca** | Villisca, Iowa, 1912 — eight people killed in one night in a locked house; the covered mirrors, the turned-down lamp, the candidacies the record argues over. 70 points, 114 connections, 7 rings. | [villisca-brain.html](villisca-brain.html) |
 
 ## The new families — Book Brains and Art Brains
 
@@ -103,10 +105,10 @@ and it does not bend.
 ## Files in this repository
 
 - `index.html` — the download page (the QR codes point here).
-- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html`, `hinterkaifeck-brain.html`, `roanoke-brain.html` — the brains. Each is a single
+- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html`, `hinterkaifeck-brain.html`, `roanoke-brain.html`, `gardner-brain.html`, `villisca-brain.html` — the brains. Each is a single
   self-contained file: no dependencies, works offline.
-- `hinterkaifeck-poster.png`, `roanoke-poster.png` — the whole-case-in-one-picture
-  posters for the newest pair (also under `posts/`, like the others).
+- `hinterkaifeck-poster.png`, `roanoke-poster.png`, `gardner-poster.png`, `villisca-poster.png` — the whole-case-in-one-picture
+  posters for the newest pairs (also under `posts/`, like the others).
 - `bookbrains.html`, `artbrains.html` — the section pages for the new families.
 - `gatsby-brain.html`, `monalisa-brain.html` — the first Book Brain and the first
   Art Brain, each a single self-contained file like the case brains.
