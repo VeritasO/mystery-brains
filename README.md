@@ -1,3 +1,11 @@
+## ⬇ Downloading the brains — please read this first
+
+**Get the brains from the website: https://veritaso.github.io/mystery-brains/** — the big yellow download button on each card saves the brain with its proper `.html` name.
+
+Please don't download the `.html` files from this repo's file pages. GitHub serves those files as plain text, so phones and some browsers save them as `…html.txt` — and a `.txt` file won't open as a brain. (If you already saved one that way, just rename it so it ends in `.html` and it will work.)
+
+All 13 brains are also attached to this repo's **Releases** (latest release) as downloads that keep their `.html` names.
+
 # Mystery Brains
 
 **Unsolved cases, organized.**
