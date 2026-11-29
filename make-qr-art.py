@@ -384,6 +384,33 @@ def render(case: dict) -> Image.Image:
         door_r = (X(bx + badge_r * 0.30), X(by + badge_r * 0.46))
         d.line([door_top, door_l], fill=NEAR_BLACK, width=wdt)
         d.line([door_top, door_r], fill=NEAR_BLACK, width=wdt)
+    elif case["emblem"] == "house":
+        # a farmhouse — walls, roof, one door (Hinterkaifeck: the farm
+        # itself, drawn plainly; a house, nothing more)
+        wdt = max(3 * SS, int(X(badge_r * 0.11)))
+        hw, top, bot = badge_r * 0.58, by - badge_r * 0.02, by + badge_r * 0.52
+        apex = (X(bx), X(by - badge_r * 0.62))
+        eave_l = (X(bx - badge_r * 0.74), X(top))
+        eave_r = (X(bx + badge_r * 0.74), X(top))
+        d.line([apex, eave_l], fill=NEAR_BLACK, width=wdt)
+        d.line([apex, eave_r], fill=NEAR_BLACK, width=wdt)
+        d.line([X(bx - hw), X(bot), X(bx - hw), X(top)], fill=NEAR_BLACK, width=wdt)
+        d.line([X(bx + hw), X(bot), X(bx + hw), X(top)], fill=NEAR_BLACK, width=wdt)
+        d.line([X(bx - hw), X(bot), X(bx + hw), X(bot)], fill=NEAR_BLACK, width=wdt)
+        dw = badge_r * 0.17
+        d.line([X(bx - dw), X(bot), X(bx - dw), X(by + badge_r * 0.14)],
+               fill=NEAR_BLACK, width=max(2 * SS, wdt // 2))
+        d.line([X(bx + dw), X(bot), X(bx + dw), X(by + badge_r * 0.14)],
+               fill=NEAR_BLACK, width=max(2 * SS, wdt // 2))
+        d.line([X(bx - dw), X(by + badge_r * 0.14), X(bx + dw),
+                X(by + badge_r * 0.14)], fill=NEAR_BLACK,
+               width=max(2 * SS, wdt // 2))
+    elif case["emblem"] == "cro":
+        # the letters carved on the post — CRO, the colony's whole
+        # surviving message in its short form (Roanoke)
+        font = load_font(int(X(badge_r * 0.66)))
+        d.text((X(bx), X(by)), "CRO", font=font,
+               fill=darken_to("#ffd166", 0.30), anchor="mm")
     elif case["emblem"] == "year1888":
         # the year itself, in the same dark gold as the "?" mark (Ripper)
         font = load_font(int(X(badge_r * 0.62)))
@@ -462,7 +489,7 @@ def main() -> int:
                                       "innermost ring first")
     ap.add_argument("--emblem", choices=["question", "zodiac", "compass",
                                          "year1888", "book", "tent", "frame",
-                                         "none"],
+                                         "house", "cro", "none"],
                     default="question")
     ap.add_argument("--handle", help="footer handle line "
                                      "(default @nyx.casebrains)")

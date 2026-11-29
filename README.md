@@ -42,6 +42,8 @@ The standard every brain here is built to:
 | **Amelia Earhart** | The 1937 world flight and the disappearance near Howland Island — the record, the search, and the theories, labeled as theories. 70 points, 116 connections, 7 rings. | [earhart-brain.html](earhart-brain.html) |
 | **Somerton Man** | Tamám Shud — Adelaide, 1948: the man on the beach, the scrap in the hidden pocket, the page of letters no one has read, and the name announced in 2022. 75 points, 104 connections, 7 rings. | [somerton-brain.html](somerton-brain.html) |
 | **Dyatlov Pass** | Kholat Syakhl, 1959 — the nine hikers, the cut tent, the injuries, the official findings and their critics. 70 points, 112 connections, 7 rings. | [dyatlov-brain.html](dyatlov-brain.html) |
+| **Hinterkaifeck** | Bavaria, 1922 — six people killed in one night on a lone farm; the footsteps in the attic, the one-way footprints, the candidacies the record carries. 70 points, 113 connections, 7 rings. | [hinterkaifeck-brain.html](hinterkaifeck-brain.html) |
+| **Roanoke** | Roanoke Island, 1587–1590 — the colony that vanished, the carved word CROATOAN, the searches, and the theories, labeled as theories. 72 points, 118 connections, 7 rings. | [roanoke-brain.html](roanoke-brain.html) |
 
 ## The new families — Book Brains and Art Brains
 
@@ -101,8 +103,10 @@ and it does not bend.
 ## Files in this repository
 
 - `index.html` — the download page (the QR codes point here).
-- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html` — the brains. Each is a single
+- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html`, `hinterkaifeck-brain.html`, `roanoke-brain.html` — the brains. Each is a single
   self-contained file: no dependencies, works offline.
+- `hinterkaifeck-poster.png`, `roanoke-poster.png` — the whole-case-in-one-picture
+  posters for the newest pair (also under `posts/`, like the others).
 - `bookbrains.html`, `artbrains.html` — the section pages for the new families.
 - `gatsby-brain.html`, `monalisa-brain.html` — the first Book Brain and the first
   Art Brain, each a single self-contained file like the case brains.

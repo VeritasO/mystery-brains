@@ -28,6 +28,8 @@ TARGETS = {
     "qr-dyatlov.png": BASE_URL + "dyatlov-brain.html",
     "gatsby-qr.png": BASE_URL + "gatsby-brain.html",
     "monalisa-qr.png": BASE_URL + "monalisa-brain.html",
+    "hinterkaifeck-qr.png": BASE_URL + "hinterkaifeck-brain.html",
+    "roanoke-qr.png": BASE_URL + "roanoke-brain.html",
 }
 
 

@@ -126,6 +126,48 @@ Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D
 
 ---
 
+## Post 7 — Hinterkaifeck
+
+Footprints in the snow came out of the forest to the farm. None ever went back.
+
+The Hinterkaifeck Brain holds the public record of the 1922 Bavaria farm killings, organized as one explorable map: 71 points, 113 connections, 7 rings — the people, the farm, the days before, the night, the discovery, the investigation, the open questions.
+
+Still open:
+• Who was in the attic — if anyone was?
+• What can one-way footprints actually prove?
+• Why stay three days on the farm you have just emptied?
+
+The public record, organized — theories labeled as theories, no accusations. Every suspect in this brain is a candidacy, labeled contested, exactly as the record carries it.
+
+Full brain — free download: https://veritaso.github.io/mystery-brains/ · the brain itself: https://veritaso.github.io/mystery-brains/hinterkaifeck-brain.html
+
+Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f
+
+#unsolved #Hinterkaifeck #coldcase #history
+
+---
+
+## Post 8 — Roanoke
+
+A whole colony vanished. One word was carved on a post.
+
+The Roanoke Brain holds the public record of the 1587 colony, organized as one explorable map: 73 points, 118 connections, 7 rings — the people, the voyages, the colony, the parting, the return, the theories, the open questions.
+
+Still open:
+• Did the colony reach Croatoan — and live on there?
+• Did part of it move fifty miles inland, as the map hints?
+• What single find would settle it?
+
+The public record, organized — theories labeled as theories, and contested where the record contests them; no verdict.
+
+Full brain — free download: https://veritaso.github.io/mystery-brains/ · the brain itself: https://veritaso.github.io/mystery-brains/roanoke-brain.html
+
+Support the work: paypal.me/MysteryBrains (card or PayPal) · crypto — 0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f
+
+#unsolved #Roanoke #LostColony #coldcase #history
+
+---
+
 # Launch captions — @nyx.bookbrains
 
 One caption per carousel, in posting order. Panels (20 per brain, 80's max-panel standard): `posts/gatsby-panels/01.png–20.png`, then `posts/monalisa-panels/01.png–20.png`.

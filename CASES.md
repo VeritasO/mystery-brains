@@ -21,20 +21,14 @@ Picked next by 80's word; this list is the menu, not a schedule.
   104 connections, 7 rings. `somerton-brain.html`
 - **Dyatlov Pass — the Urals, 1959.** Published 2026-11-28. 70 points, 112 connections,
   7 rings. `dyatlov-brain.html`
+- **Hinterkaifeck — Bavaria, 1922.** Published 2026-11-28. 70 points, 113 connections,
+  7 rings. `hinterkaifeck-brain.html`
+- **The Roanoke Colony — Virginia, 1590.** Published 2026-11-28. 72 points,
+  118 connections, 7 rings. `roanoke-brain.html`
 
 ## Candidates
 
-1. **Hinterkaifeck — Bavaria, 1922.**
-   A family, a farm, footprints in the snow that led to the house and never
-   back. Everyone involved has been dead for generations, and the German
-   public record is deep and well preserved.
-
-2. **The Roanoke Colony — Virginia, 1590.**
-   The oldest American mystery: a colony vanished, one word carved on a post.
-   Documents and archaeology only — no accusation surface at all — and close
-   to home.
-
-3. **The Gardner Museum Heist — Boston, 1990.**
+1. **The Gardner Museum Heist — Boston, 1990.**
    Thirteen works of art, half a billion dollars, empty frames still hanging,
    a reward still standing. Buildable entirely from the theft-and-investigation
    record. *Care rule for this one:* a few persons of interest named over the
