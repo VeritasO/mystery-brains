@@ -15,6 +15,15 @@ Every brain now runs **Brain Kit v3**: a **guided tour** that walks the case for
 - Kit code: **AGPL-3.0-or-later**
 - Brain content: **CC BY-SA 4.0** — free to use and augment, with credit, and derivatives shared under the same terms.
 
+## 📄 NEW — the brain is now a file format: `.brain` (SBF 1.0)
+
+Every brain in this repo now exists in two forms:
+
+- **`.brain`** — the *source form*: a plain-text JSON file (the **Sphere Brain Format, SBF 1.0**) holding the core, the rings, every point and every synapse with its reason. Read it in any text editor. Check it with `brain-kit/validate-brain.mjs`. It sits beside its `.html` twin at the top of this repo — download either, or both.
+- **`.html`** — the *bound form*: the same brain compiled into a self-contained viewer that carries its `.brain` source inside it — and can hand it back (Share → **Download .brain**).
+
+The format is specified in **[SPEC.md](SPEC.md)** and it is open: anyone may write readers, writers and brains. Spec: **CC BY-SA 4.0** · tooling: **AGPL-3.0-or-later**. *Sphere Brain Format by Nyx · VCIN.*
+
 # Mystery Brains
 
 **Unsolved cases, organized.**
