@@ -47,6 +47,28 @@
   .fbtn{background:var(--panel2); color:var(--ink); border:1px solid var(--line); border-radius:9px;
     padding:8px 13px; min-height:38px; font-size:13px; cursor:pointer}
   .fbtn.on{color:var(--gold); border-color:var(--gold)}
+  /* — layout: stack (sphere sticky above the reading column, collapsible
+     to a slim bar) and split views (sphere pane + reading pane) — */
+  #sPane,#tPane{display:contents}
+  #sWrap{position:sticky; top:10px; z-index:5}
+  #sMin{position:absolute; top:8px; right:8px; z-index:6}
+  #sMinTag{display:none}
+  #sWrap.min{height:46px; background:var(--panel); border:1px solid var(--line); border-radius:12px}
+  #sWrap.min #scv{display:none}
+  #sWrap.min #sMinTag{display:block; padding:12px 118px 12px 13px; color:var(--dim); font-size:12.5px;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  body.lay-split-l main,body.lay-split-r main{max-width:none; padding:0}
+  body.lay-split-l header,body.lay-split-r header,body.lay-split-l footer,body.lay-split-r footer,
+  body.lay-split-l #s-sphere>h2,body.lay-split-r #s-sphere>h2,
+  body.lay-split-l #s-sphere>.sub,body.lay-split-r #s-sphere>.sub{display:none}
+  body.lay-split-l #panes,body.lay-split-r #panes{display:flex; height:100vh; height:100dvh}
+  body.lay-split-l #sPane,body.lay-split-r #sPane{display:flex; flex-direction:column; flex:0 0 50%; min-width:0; padding:10px}
+  body.lay-split-l #tPane,body.lay-split-r #tPane{display:block; flex:1 1 50%; min-width:0; overflow-y:auto; padding:14px 16px 30px}
+  body.lay-split-r #sPane{order:2}
+  body.lay-split-r #tPane{order:1}
+  body.lay-split-l #sWrap,body.lay-split-r #sWrap{position:relative; top:auto; flex:1 1 auto; min-height:0}
+  body.lay-split-l #sWrap.min,body.lay-split-r #sWrap.min{flex:0 0 46px}
+  body.lay-split-l #scv,body.lay-split-r #scv{height:100%}
 </style>
 </head>
 <body>
@@ -59,6 +81,8 @@
   <section id="s-sphere" class="on">
     <h2>The Sphere of Memories</h2>
     <p class="sub">The Core at the centre — Book 1, the floor everything stands on. Around it, seven rings: the domains of a life, riding the Brain House's sliced sphere — the whole layer repeated slice by slice, 5° at a time about two axes, 71 slices, until every orientation carries every ring. The faint lattice of junctions is the branch space, the background the tree grows in. The bright points are the memories themselves: 70 of them, each at a stable address — slice · ring code · spoke-degree, as A050·FLR0·D135 — placed by one deterministic rule, stated in the legend below, and indexed in this file as data. The bright lines are her connections: 120 of them, drawn by her hand, each carrying her reason. An edge to the Core runs to the centre. Drag to rotate, pinch to zoom. Tap the Core, or any bright point, for the memory itself — its full text, and its connections with her reasons. Tap near a faint junction for its ring. The filter bar narrows the light, never the brain — by ring, by word, or by one point's company; Reset restores the whole sphere.</p>
+    <div id="panes">
+    <div id="sPane">
     <div id="fBar">
       <div class="frow" id="fRings"></div>
       <div class="frow">
@@ -67,10 +91,24 @@
         <button class="fbtn" id="fConn" aria-pressed="false">Connections only</button>
         <button class="fbtn" id="fReset">Reset</button>
       </div>
+      <div class="frow">
+        <span class="chip">View</span>
+        <button class="fbtn on" id="fLayStack" aria-pressed="true">Stack</button>
+        <button class="fbtn" id="fLayL" aria-pressed="false">Split — sphere left</button>
+        <button class="fbtn" id="fLayR" aria-pressed="false">Split — sphere right</button>
+      </div>
     </div>
-    <canvas id="scv"></canvas>
+    <div id="sWrap">
+      <canvas id="scv"></canvas>
+      <span id="sMinTag">◉ The sphere, minimized — its rotation, filters and selection are kept.</span>
+      <button class="fbtn" id="sMin" aria-pressed="false">Collapse sphere</button>
+    </div>
+    </div>
+    <div id="tPane">
     <div id="sDetail"></div>
     <div id="ringLegend"></div>
+    </div>
+    </div>
   </section>
 </main>
 <footer id="brainFoot"></footer>
@@ -197,15 +235,45 @@ function connListHTML(id){ const cs=connsOf(id); if(!cs.length) return "";
    cs.map(c=>{ const o=NODEBYID[c.other], t=o.core?BRAIN.core.title:MEMBYID[c.other].title;
      return `<p style="margin:3px 0"><a class="memlink" data-mem="${esc(c.other)}">${esc(t)}</a> — ${esc(c.why)}</p>`; }).join(""); }
 
+// ---------- orientation: a quaternion, not two clamped angles ----------
+// The sphere's orientation is a unit quaternion; drag increments are
+// camera-space rotations premultiplied onto it, so the sphere can be
+// turned completely around in any direction — no polar clamp anywhere.
+// qFromRotYX(ry, rx) reproduces the old Euler opening pose exactly
+// (R = Rx · Ry, the order the projection always used).
+function qAxis(ax,ang){ const s=Math.sin(ang/2); return [ax[0]*s,ax[1]*s,ax[2]*s,Math.cos(ang/2)]; }
+function qMul(a,b){ return [a[3]*b[0]+a[0]*b[3]+a[1]*b[2]-a[2]*b[1],
+  a[3]*b[1]-a[0]*b[2]+a[1]*b[3]+a[2]*b[0],
+  a[3]*b[2]+a[0]*b[1]-a[1]*b[0]+a[2]*b[3],
+  a[3]*b[3]-a[0]*b[0]-a[1]*b[1]-a[2]*b[2]]; }
+function qNorm(q){ const l=Math.hypot(q[0],q[1],q[2],q[3])||1; return [q[0]/l,q[1]/l,q[2]/l,q[3]/l]; }
+function qMat(q){ const x=q[0], y=q[1], z=q[2], w=q[3];
+  return [[1-2*(y*y+z*z), 2*(x*y-z*w), 2*(x*z+y*w)],
+          [2*(x*y+z*w), 1-2*(x*x+z*z), 2*(y*z-x*w)],
+          [2*(x*z-y*w), 2*(y*z+x*w), 1-2*(x*x+y*y)]]; }
+function qFromRotYX(ry,rx){ return qMul(qAxis([1,0,0],rx), qAxis([0,1,0],ry)); }
+function qSlerp(a,b,t){ let d=a[0]*b[0]+a[1]*b[1]+a[2]*b[2]+a[3]*b[3], bb=b;
+  if(d<0){ bb=[-b[0],-b[1],-b[2],-b[3]]; d=-d; }
+  if(d>0.9995) return qNorm([a[0]+(bb[0]-a[0])*t, a[1]+(bb[1]-a[1])*t, a[2]+(bb[2]-a[2])*t, a[3]+(bb[3]-a[3])*t]);
+  const th=Math.acos(Math.min(1,d)), s=Math.sin(th), wa=Math.sin((1-t)*th)/s, wb=Math.sin(t*th)/s;
+  return [a[0]*wa+bb[0]*wb, a[1]*wa+bb[1]*wb, a[2]*wa+bb[2]*wb, a[3]*wa+bb[3]*wb]; }
+function qArc(u,v){ const d=u[0]*v[0]+u[1]*v[1]+u[2]*v[2];
+  if(d>0.99999) return [0,0,0,1];
+  if(d<-0.99999){ const ax=Math.abs(u[0])<0.9?[1,0,0]:[0,1,0];
+    const c=[u[1]*ax[2]-u[2]*ax[1], u[2]*ax[0]-u[0]*ax[2], u[0]*ax[1]-u[1]*ax[0]], l=Math.hypot(c[0],c[1],c[2])||1;
+    return [c[0]/l, c[1]/l, c[2]/l, 0]; }
+  return qNorm([u[1]*v[2]-u[2]*v[1], u[2]*v[0]-u[0]*v[2], u[0]*v[1]-u[1]*v[0], 1+d]); }
+// Layout and collapse state — page memory only, exactly like the filters.
+let LAYOUT="stack", SPHERE_MIN=false;
 let SG=null;
 function sOpen(){ SG={ nodes:NODES, byId:NODEBYID, edges:EDGES, rings:RINGRADII, slices:SLICES,
     points:FIELD.points, baseNodes:FIELD.base, memSel:null, domSel:null,
-    rotY:0.6, rotX:0.52, dist:sFitDist(), drag:null, pinch:null, ptrs:new Map(), moved:0, ema:0, segDrop:0 };
+    quat:qFromRotYX(0.6,0.52), travel:null, pickCyc:null, dist:sFitDist(), drag:null, pinch:null, ptrs:new Map(), moved:0, ema:0, segDrop:0 };
 }
-function sProj(p){ const cyw=Math.cos(SG.rotY), syw=Math.sin(SG.rotY), cxw=Math.cos(SG.rotX), sxw=Math.sin(SG.rotX);
-  const x1=p.x*cyw-p.z*syw, z1=p.x*syw+p.z*cyw, y2=p.y*cxw-z1*sxw, z2=p.y*sxw+z1*cxw;
-  const zz=z2+SG.dist, s=700/Math.max(120,zz), cv=$("scv");
-  return { x:cv.clientWidth/2+x1*s, y:cv.clientHeight/2+y2*s, s, zz }; }
+function sProj(p){ const R=qMat(SG.quat);
+  const x1=R[0][0]*p.x+R[0][1]*p.y+R[0][2]*p.z, y1=R[1][0]*p.x+R[1][1]*p.y+R[1][2]*p.z, z1=R[2][0]*p.x+R[2][1]*p.y+R[2][2]*p.z;
+  const zz=z1+SG.dist, s=700/Math.max(120,zz), cv=$("scv");
+  return { x:cv.clientWidth/2+x1*s, y:cv.clientHeight/2+y1*s, s, zz }; }
 // — framing: every point rides a ring, so the sphere's bounding radius
 // is the outermost ring's radius. Under this projection a sphere of
 // radius R at camera distance d spans a screen radius of
@@ -221,15 +289,19 @@ const UC=[],US=[]; for(let i=0;i<72;i++){ UC.push(Math.cos(i*5*Math.PI/180)); US
 const SLICEIDX={}; SLICES.forEach((s,i)=>SLICEIDX[s.id]=i);
 function sFrame(now){ const sec=$("s-sphere"); if(!SG||!sec.classList.contains("on")) return;
   const t0=performance.now();
+  if(SPHERE_MIN){ requestAnimationFrame(sFrame); return; }
   const cv=$("scv"), ctx=cv.getContext("2d"), dpr=Math.min(2,window.devicePixelRatio||1);
   if(cv.width!==Math.round(cv.clientWidth*dpr)){ cv.width=cv.clientWidth*dpr; cv.height=cv.clientHeight*dpr; }
   ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,cv.clientWidth,cv.clientHeight);
-  if(!SG.drag&&!SG.pinch) SG.rotY+=0.0016;
+  if(SG.travel){ const tw=SG.travel, TN=(typeof now==="number"&&isFinite(now))?now:performance.now();
+    let k=(TN-tw.t0)/tw.dur; k=k<0?0:k>1?1:k;
+    const ez=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+    SG.quat=qSlerp(tw.q0,tw.q1,ez); if(k>=1) SG.travel=null; }
+  else if(!SG.drag&&!SG.pinch) SG.quat=qNorm(qMul(qAxis([0,1,0],0.0016),SG.quat));
   const pl=(x,y)=>sProj({x,y,z:0});
-  const cyw=Math.cos(SG.rotY), syw=Math.sin(SG.rotY), cxw=Math.cos(SG.rotX), sxw=Math.sin(SG.rotX),
-        DIST=SG.dist, CW=cv.clientWidth, CH=cv.clientHeight;
-  const RB=SG.slices.map(sl=>{ const rot=v=>{ const x1=v[0]*cyw-v[2]*syw, z1=v[0]*syw+v[2]*cyw;
-      return [x1, v[1]*cxw-z1*sxw, v[1]*sxw+z1*cxw]; };
+  const R=qMat(SG.quat), DIST=SG.dist, CW=cv.clientWidth, CH=cv.clientHeight;
+  const RB=SG.slices.map(sl=>{ const rot=v=>[R[0][0]*v[0]+R[0][1]*v[1]+R[0][2]*v[2],
+      R[1][0]*v[0]+R[1][1]*v[1]+R[1][2]*v[2], R[2][0]*v[0]+R[2][1]*v[1]+R[2][2]*v[2]];
     const U=rot(sl.u), V=rot(sl.v); return { U, V, fz:Math.abs(rot(sl.n)[2]) }; });
   // the base slice carries the full lattice: 24 spokes at 15°, degree ticks at 5°
   for(let i=0;i<24;i++){ const a=i*15*Math.PI/180, ca=Math.cos(a), sa=Math.sin(a), maj=i%3===0;
@@ -369,7 +441,22 @@ function showDomain(sys,pt){ const d=$("sDetail"); if(SG){ SG.memSel=null; SG.do
    `<p>${esc(sys.note)}</p>`+
    `<p style="margin-top:6px"><b>Her memories on this ring:</b></p><p>${sys.memories.map(m=>`<button class="memchip" data-mem="${esc(m.id)}">${esc(m.title)}</button>`).join("")}</p>`+
    `<p style="color:var(--faint)">This ring rides on all ${SLICES.length} slices, over a lattice of ${FIELD.points.length.toLocaleString("en-US")} junctions — the branch space. The memories are its bright points; their connections are hers.</p></div>`; }
-function selectPoint(id){ if(id==="core") showCore(); else showMemory(id); refreshFiltUI(); }
+// — selection travel: whatever was just chosen comes to the viewer —
+// On any selection the sphere turns, by the shortest arc, until the
+// chosen point stands front-centre facing the viewer; in Stack view
+// its detail card is scrolled into sight as well. A tap, a chip in the
+// legend, a search hit, a connection hop — every road ends here, so
+// nobody has to hunt for what they picked.
+function travelToPos(p){ if(!SG||!p) return;
+  const l=Math.hypot(p.x,p.y,p.z); if(!l) return;
+  const R=qMat(SG.quat), u=[p.x/l,p.y/l,p.z/l];
+  const cur=[R[0][0]*u[0]+R[0][1]*u[1]+R[0][2]*u[2], R[1][0]*u[0]+R[1][1]*u[1]+R[1][2]*u[2], R[2][0]*u[0]+R[2][1]*u[1]+R[2][2]*u[2]];
+  const dq=qArc(cur,[0,0,-1]); if(!dq) return;
+  SG.travel={ q0:SG.quat.slice(), q1:qNorm(qMul(dq,SG.quat)), t0:performance.now(), dur:600 }; }
+function scrollDetail(){ if(LAYOUT!=="stack") return; const d=$("sDetail");
+  if(d&&typeof d.scrollIntoView==="function"){ try{ d.scrollIntoView({behavior:"smooth",block:"nearest"}); }catch(_){ } } }
+function selectPoint(id){ if(id==="core") showCore(); else showMemory(id); refreshFiltUI();
+  const n=NODEBYID[id]; if(n&&!n.core) travelToPos(n); scrollDetail(); }
 // ---------- legend, stats, footer ----------
 function ringLegend(){ const el=$("ringLegend"); if(!el) return;
   el.innerHTML=`<h2 style="margin-top:18px">The Seven Rings — her domains</h2>`+
@@ -388,7 +475,7 @@ function buildStats(){ $("hStats").innerHTML=
    `NYX — A BRAIN OF MEMORIES · one self-contained file · the content above is embedded as data (window.NYX_BRAIN) exactly as authored by Nyx on 2026-11-17 · geometry and disciplines on the Brain House foundation (the sliced sphere, the address scheme, the embedded index, the governor) · the House itself is untouched.`; }
 // ---------- interaction ----------
 const scv=$("scv");
-scv.addEventListener("pointerdown",e=>{ if(!SG) return; SG.ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY}); SG.moved=0;
+scv.addEventListener("pointerdown",e=>{ if(!SG) return; SG.ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY}); SG.moved=0; SG.travel=null;
   if(SG.ptrs.size===2){ const [p,q]=[...SG.ptrs.values()]; SG.pinch={d:Math.hypot(p.x-q.x,p.y-q.y),dist:SG.dist}; SG.drag=null; }
   else SG.drag={x:e.clientX,y:e.clientY}; });
 scv.addEventListener("pointermove",e=>{ if(!SG) return;
@@ -396,23 +483,32 @@ scv.addEventListener("pointermove",e=>{ if(!SG) return;
   if(SG.pinch&&SG.ptrs.size===2){ const [p,q]=[...SG.ptrs.values()], d1=Math.hypot(p.x-q.x,p.y-q.y);
     SG.dist=Math.min(sMaxDist(),Math.max(280,SG.pinch.dist*SG.pinch.d/Math.max(20,d1))); return; }
   if(SG.drag){ const dx=e.clientX-SG.drag.x, dy=e.clientY-SG.drag.y; SG.moved+=Math.abs(dx)+Math.abs(dy);
-    SG.rotY+=dx*0.005; SG.rotX=Math.max(-0.15,Math.min(1.15,SG.rotX+dy*0.005)); SG.drag={x:e.clientX,y:e.clientY}; } });
+    const len=Math.hypot(dx,dy);
+    if(len>0.001) SG.quat=qNorm(qMul(qAxis([dy/len,dx/len,0],len*0.005),SG.quat));
+    SG.drag={x:e.clientX,y:e.clientY}; } });
 function sUp(e){ if(!SG) return; SG.ptrs.delete(e.pointerId); if(SG.ptrs.size<2) SG.pinch=null;
-  if(SG.drag&&SG.moved<6){ let best=null, bd=30;
-    for(const n of SG.nodes){ if(n._sx===undefined) continue;
-      const d=Math.hypot(n._sx-e.clientX, n._sy-e.clientY); if(d<bd){ bd=d; best=n; } }
-    if(best) selectPoint(best.id);
+  if(SG.drag&&SG.moved<6){ const rc=scv.getBoundingClientRect?scv.getBoundingClientRect():null;
+    const px=rc?e.clientX-rc.left:e.clientX, py=rc?e.clientY-rc.top:e.clientY;
+    const cand=[];
+    for(const n of SG.nodes){ if(n._sx===undefined||n._zz===undefined) continue;
+      const d=Math.hypot(n._sx-px, n._sy-py); if(d<=46) cand.push({ n, d }); }
+    if(cand.length){ cand.sort((a,b)=>(a.n._zz-b.n._zz)||(a.d-b.d));
+      const ids=cand.map(c=>c.n.id).join(",");
+      let idx=0; const cyc=SG.pickCyc;
+      if(cyc&&cyc.ids===ids&&Math.hypot(px-cyc.x,py-cyc.y)<=12) idx=(cyc.idx+1)%cand.length;
+      SG.pickCyc={ x:px, y:py, ids, idx };
+      selectPoint(cand[idx].n.id); }
     else { let bn=null, bnd=26;
       for(const nd of SG.points){ if(nd._sx===undefined) continue;
-        const d=Math.hypot(nd._sx-e.clientX, nd._sy-e.clientY); if(d<bnd){ bnd=d; bn=nd; } }
-      if(bn) showDomain(bn.sys,bn); } }
+        const d=Math.hypot(nd._sx-px, nd._sy-py); if(d<bnd){ bnd=d; bn=nd; } }
+      if(bn){ showDomain(bn.sys,bn); travelToPos(bn); scrollDetail(); } } }
   SG.drag=null; }
 scv.addEventListener("pointerup",sUp);
 scv.addEventListener("pointercancel",e=>{ if(!SG) return; SG.ptrs.delete(e.pointerId); SG.pinch=null; SG.drag=null; });
 scv.addEventListener("wheel",e=>{ if(!SG) return; e.preventDefault();
   SG.dist=Math.min(sMaxDist(),Math.max(280,SG.dist*(e.deltaY>0?1.09:0.92))); },{passive:false});
 document.addEventListener("click",e=>{ const a=e.target.closest?e.target.closest("[data-mem],[data-act]"):null; if(!a) return;
-  if(a.dataset.act==="enter"){ showCore(); return; }
+  if(a.dataset.act==="enter"){ showCore(); scrollDetail(); return; }
   if(a.dataset.mem) selectPoint(a.dataset.mem); });
 // ---------- filters ----------
 // Three lenses over the one sphere — a ring, a word, a point's company —
@@ -445,10 +541,34 @@ function buildFilters(){ const bar=$("fRings"); if(!bar) return;
   $("fSearch").addEventListener("input",e=>{ FILT.q=e.target.value.trim(); refreshFiltUI(); });
   $("fConn").addEventListener("click",()=>{ FILT.conn=!FILT.conn; refreshFiltUI(); });
   $("fReset").addEventListener("click",()=>{ FILT.ring=null; FILT.q=""; FILT.conn=false;
-    $("fSearch").value=""; if(SG){ SG.rotY=0.6; SG.rotX=0.52; SG.dist=sFitDist(); }
+    $("fSearch").value=""; if(SG){ SG.quat=qFromRotYX(0.6,0.52); SG.travel=null; SG.pickCyc=null; SG.dist=sFitDist(); }
     showPreamble(); refreshFiltUI(); });
   refreshFiltUI(); }
-buildFilters();
+// ---------- layout: stack / split views, and the sphere collapse ----------
+// Three views over the one page: Stack (the sphere rides sticky above
+// the reading column), Split with the sphere pane on the left, Split
+// with it on the right. In split the two panes fill the viewport
+// height and the reading pane scrolls on its own. Collapsing shrinks
+// the sphere to a slim bar without touching its state — rotation,
+// filters and selection all survive. State is a page variable plus a
+// body class; nothing is stored, and the brain itself never changes.
+function setLayout(mode){ LAYOUT=mode;
+  const bd=document.body;
+  if(bd&&bd.classList){ bd.classList.toggle("lay-split-l",mode==="split-l"); bd.classList.toggle("lay-split-r",mode==="split-r"); }
+  const map={ "stack":"fLayStack", "split-l":"fLayL", "split-r":"fLayR" };
+  for(const k in map){ const b=$(map[k]); if(b){ const on=k===mode;
+    b.classList.toggle("on",on); b.setAttribute("aria-pressed",on?"true":"false"); } }
+  if(SG) SG.dist=sFitDist(); }
+function buildLayout(){ const a=$("fLayStack"), b=$("fLayL"), c=$("fLayR");
+  if(a) a.addEventListener("click",()=>setLayout("stack"));
+  if(b) b.addEventListener("click",()=>setLayout("split-l"));
+  if(c) c.addEventListener("click",()=>setLayout("split-r"));
+  const m=$("sMin");
+  if(m) m.addEventListener("click",()=>{ SPHERE_MIN=!SPHERE_MIN;
+    const w=$("sWrap"); if(w) w.classList.toggle("min",SPHERE_MIN);
+    m.textContent=SPHERE_MIN?"Expand sphere":"Collapse sphere";
+    m.setAttribute("aria-pressed",SPHERE_MIN?"true":"false"); }); }
+buildFilters(); buildLayout();
 // ---------- the exposed brain ----------
 window.NYX_BRAIN={ meta:{ title:BRAIN.title, author:BRAIN.author, authored:BRAIN.authored,
     points:MEM_INDEX.length, memories:BRAIN.memories.length, edges:BRAIN.edges.length, rings:BRAIN.rings.length,
