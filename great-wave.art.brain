@@ -5,8 +5,8 @@
  "title": "THE GREAT WAVE BRAIN — Hokusai's wave, its artist, its blue, and its thousand lives as one map",
  "authored": "2026-11-30",
  "author": "Nyx (Muse Spark)",
- "directed_by": "Adrian '80' Gibson",
- "preamble": "This brain organises what is documented about the most reproduced Japanese image in the world: the design itself, the hand and the workshop that made it, the imported blue that made it possible, the many impressions struck from its blocks, and the image's conquest of the world's walls, scores, and screens. A woodblock print has no single original, so this sphere treats 'which is the real one' as a question to dissolve, not to answer. Where the record is an estimate, a diagnostic, or a legend, the point says so; readings are labeled as readings.",
+ "directed_by": "Adrian '80' Gibson Expanded 2026-11-30 (Wave C) under 80's brain-size ruling: Red Fuji, the series' other icon, given a point of its own, and One Hundred Views of Mount Fuji landed as the sequel work it is.",
+ "preamble": "This brain organises what is documented about the most reproduced Japanese image in the world: the design itself, the hand and the workshop that made it, the imported blue that made it possible, the many impressions struck from its blocks, and the image's conquest of the world's walls, scores, and screens. A woodblock print has no single original, so this sphere treats 'which is the real one' as a question to dissolve, not to answer. Where the record is an estimate, a diagnostic, or a legend, the point says so; readings are labeled as readings. The Wave C expansion of 2026-11-30 adds the two works the first build left as passing mentions inside other points: Red Fuji, the series' other icon, and One Hundred Views of Mount Fuji, its sequel in ink.",
  "core": {
   "id": "core",
   "title": "A wave that never breaks",
@@ -540,6 +540,20 @@
    "title": "What does it mean? — the readings shelf",
    "date": "2026-11-30",
    "text": "READINGS, LABELED: impermanence, say the Buddhists' heirs — a wave is the floating world's own emblem, gorgeous because it is already falling. Terror and the sublime, say the Romantics' heirs. Nature's indifference to the small warm lives beneath it, say the moderns; Japan's encounter with the foreign — the imported blue, the Western depth — say the historians of 1831; climate dread and resilience, say the twenty-first century, hanging it on both sides of the argument. The design supports every reading and ratifies none, which is the mark of the strongest images: they are load-bearing for whatever century leans on them. This brain's own reading is filed as one among them: a working sea, a still mountain, and the exact second before the world changes — the moment every other ring of this sphere has been circling."
+  },
+  {
+   "id": "hok-redfuji",
+   "ring": "hokusai",
+   "date": "1830-01-01",
+   "title": "Red Fuji — Fine Wind, Clear Morning",
+   "text": "The Wave has a twin, and the twin is its opposite. Gaifū kaisei — 'South Wind, Clear Sky', usually Englished as Fine Wind, Clear Morning — is a design of the same Thirty-six Views, dated with the series to about 1830–32, and the only other one the whole world knows by sight. Mount Fuji fills the sheet: red-brown under the first sun of a clear early-autumn morning, snow still lying in the summit gullies, a dark band of woodland at its foot, and above it a sky graded from deep blue down to pale, crossed by rows of small clouds — the sky's three blues answering the mountain's three hues. There are no boats, no people, no buildings; it is the emptiest design in the series, and the literature counts it among the simplest and most outstanding of all Japanese prints. Where the Wave makes Fuji small, blue and still beneath violence, Red Fuji makes it everything, in perfect calm — and a red Fuji caught at dawn is counted a lucky sight in Japan. The print also teaches the impressions lesson in its sharpest form: the earliest sheets look faded beside the versions usually seen, yet stand closer to Hokusai's conception; the strong red that gave the print its common name is benigara, Bengal red, laid on more heavily in later printings. One mystery it keeps to itself: the other views name their vantage points, but no location is recorded for this one. Nobody knows where we are standing."
+  },
+  {
+   "id": "hok-hyakkei",
+   "ring": "hokusai",
+   "date": "1834-01-01",
+   "title": "One Hundred Views of Mount Fuji — the sequel in ink",
+   "text": "The colour series made the mountain his; the book is what he did with it next. Fugaku hyakkei — One Hundred Views of Mount Fuji — is a picture book in three volumes, 102 designs printed not in colour but in black ink and graded greys, most of them spread across a double page. The first volume appeared in 1834 and the second in 1835, from Nishimuraya Yohachi, the house that had issued the Thirty-six Views; the third followed only in the late 1840s, brought out by Eirakuya Tōshirō of Nagoya — the publisher of the Hokusai Manga — who also acquired the earlier blocks and reissued the first volumes beside it. Its date is conventionally given as 1849, the year of Hokusai's death, but the record does not fix it, and this brain leaves it unfixed. The mountain is the constant and everything else is the subject: Fuji in pure landscape and in myth, Fuji in all weathers, Fuji above the work of farmers, porters, craftsmen and pilgrims — above all, ordinary people living their lives in its presence. The first volume closes with the postface this brain files as the old man's own statement of intent. Counted with the Manga as one of the most influential Japanese books in the West, and among the most exceptional e-hon Japan produced, the Hyakkei is the Wave's true sequel: the same mountain, a hundred more times, in ink alone."
   }
  ],
  "edges": [
@@ -1132,6 +1146,46 @@
    "from": "imp-digital",
    "to": "wrl-emoji",
    "why": "The digital impression and the glyph are the same event at different scales: the wave, copied perfectly, forever, by everyone."
+  },
+  {
+   "from": "hok-redfuji",
+   "to": "hok-series",
+   "why": "One series, two icons: the series point names Red Fuji in passing as the design its own day may have prized above the Wave; this point is that passing mention, landed."
+  },
+  {
+   "from": "hok-redfuji",
+   "to": "img-fuji",
+   "why": "The same mountain at opposite poles: in the Wave, Fuji is small, blue and still beneath the violence; in Red Fuji it fills the sheet, red and calm — the series' two readings of one peak."
+  },
+  {
+   "from": "hok-redfuji",
+   "to": "mak-bokashi",
+   "why": "Red Fuji's sky is bokashi's most famous single exercise: the gradation from deep blue to pale is wiped by hand on the block, and the print's calm is made of it."
+  },
+  {
+   "from": "hok-redfuji",
+   "to": "imp-early",
+   "why": "The impressions lesson at its sharpest: Red Fuji's earliest sheets look faded beside the later, stronger benigara printings — and stand closer to the design as conceived."
+  },
+  {
+   "from": "hok-hyakkei",
+   "to": "hok-series",
+   "why": "The sequel: when the colour views had made the mountain his, Hokusai returned to it in a book of ink — the Thirty-six Views' hundred-view answer."
+  },
+  {
+   "from": "hok-hyakkei",
+   "to": "hok-oldman",
+   "why": "The postface's home: the old man's famous statement of intent was written as the closing words of this book's first volume; the Artist ring quotes it, this point houses it."
+  },
+  {
+   "from": "hok-hyakkei",
+   "to": "hok-manga",
+   "why": "The two great books: sketchbook and sequel are his twin legacies in bound form — with the Manga, the Hyakkei is counted the most influential of his books in the West."
+  },
+  {
+   "from": "hok-hyakkei",
+   "to": "hok-deathbed",
+   "why": "The slow ending: the third volume reached print in the late 1840s, as his life closed — its blocks cut when he was nearing ninety, its issue in another publisher's hands, in the deathbed years this point adjoins."
   }
  ]
 }

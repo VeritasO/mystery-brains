@@ -5,8 +5,8 @@
  "title": "THE MARY CELESTE CASE BRAIN — the ghost ship of 1872: the ship, the people, the record, the open questions",
  "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — a case brain for the Mystery Brains project, made under 80's open brain latitude (2026-11-30): the same discipline on the Mary Celeste, 1872. Case Brains — by Nyx · https://veritaso.github.io/mystery-brains/ · Built to the Mystery Brains standard. (2026-11-30)",
- "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the brigantine Mary Celeste, found adrift and deserted in the Atlantic on 4 December 1872, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the ship's own log, the testimony taken at the Gibraltar salvage inquiry of 1872–73, the reports of the Dei Gratia's crew who boarded her, and the ship's registry and ownership record. One discipline runs through it: this brain organises evidence and open questions — it does not convict. Every person in this story is long dead, and several of them were suspected in their lifetimes without a single charge ever being proved; where suspicion fell, the brain says who suspected, on what grounds, and what the evidence answered. Theories are labeled theories, and each is weighed against the record it must explain. Begin at the centre.",
+ "directed_by": "80 — a case brain for the Mystery Brains project, made under 80's open brain latitude (2026-11-30): the same discipline on the Mary Celeste, 1872. Case Brains — by Nyx · https://veritaso.github.io/mystery-brains/ · Built to the Mystery Brains standard. (2026-11-30) Expanded 2026-11-30 (Wave C) under 80's brain-size ruling: the Dei Gratia's crew named from the court's own record, the Gibraltar survey and the American inspection that answered it, and the nine empty barrels stated as a count.",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the brigantine Mary Celeste, found adrift and deserted in the Atlantic on 4 December 1872, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the ship's own log, the testimony taken at the Gibraltar salvage inquiry of 1872–73, the reports of the Dei Gratia's crew who boarded her, and the ship's registry and ownership record. One discipline runs through it: this brain organises evidence and open questions — it does not convict. Every person in this story is long dead, and several of them were suspected in their lifetimes without a single charge ever being proved; where suspicion fell, the brain says who suspected, on what grounds, and what the evidence answered. Theories are labeled theories, and each is weighed against the record it must explain. The expansion of 2026-11-30 — made under the family's no-cap ruling — names what the first build left inside other points' prose: the Dei Gratia's crew of eight, the court's survey of the hull, the American inspection that answered it, and the nine empty barrels, the cargo's one anomaly, stated as a count. Begin at the centre.",
  "core": {
   "id": "core",
   "title": "A ship that arrived without its people",
@@ -539,6 +539,34 @@
    "title": "Why it endures — the shape of an unanswered question",
    "date": "2026-11-30",
    "text": "Other mysteries endure because their evidence is rich and contradictory; this one endures because its evidence is complete and insufficient — a full archive around a total absence. We know the ship's tonnage, her cargo to the barrel, her captain's character, her weather, her waterline, the state of her pumps and the contents of her cabins. We know everything except the thing itself. The Mary Celeste is therefore the purest case in this library: proof that a mystery is not made of missing facts but of a missing hour. Ten people lived that hour, a hundred and fifty years ago, in a small boat or a loud hold or a rising gale — and the sea, which kept the ship so carefully, kept their hour entirely. The sphere closes where the log does: mid-sentence, with the island in sight."
+  },
+  {
+   "id": "ppl-deigratia",
+   "ring": "people",
+   "date": "1872-12-04",
+   "title": "The Dei Gratia's men — the crew of eight",
+   "text": "Morehouse did not find the Mary Celeste alone. The Dei Gratia carried a crew of eight in all, and the Gibraltar record names the five who gave evidence in open court: Oliver Deveau, the chief mate; John Wright, the second mate; and three seamen — John Johnson, Charles Lund, and Augustus Anderson. The court's own transcript preserves who did what. Johnson went over the derelict's side with Deveau and Wright in the first boarding party. Anderson and Lund were the two Deveau took with him when he stayed aboard to sail her to Gibraltar — a different pair from the boarding party, as Deveau himself was careful to state under oath. The men who stayed with Morehouse aboard the Dei Gratia are the record's quiet remainder: necessary to the story, never called to tell it. Between them, these eight men produced nearly everything the world knows of the finding — and were rewarded, as their captain was, with a winter of suspicion."
+  },
+  {
+   "id": "voy-ninebarrels",
+   "ring": "voyage",
+   "date": "1872-12-04",
+   "title": "The nine empty barrels — the cargo's one anomaly",
+   "text": "Stated as a count, the cargo's record is this. New York shipped 1,701 barrels of alcohol. When the count was closed — at the boarding, and again when the freight was delivered at Genoa — nine barrels stood empty, and the nine were of red oak, the porous wood among the white-oak majority. Every other figure in the cargo's paperwork balances; this one does not, and it is the only discrepancy in the whole case that can be stated in numbers. The innocent reading is complete in itself: red oak weeps, alcohol escapes, and the shippers and underwriters settled the shortfall as leakage without pursuing anyone. The uneasy reading stands on the same nine barrels: if alcohol had been leaving the cargo, it had been leaving it as vapour in a closed hold — the measurable seepage beneath the fumes theory. This brain files the count as a count: nine empty barrels are a fact; what they mean is an argument, and the argument is filed under Theories."
+  },
+  {
+   "id": "inq-survey",
+   "ring": "inquiry",
+   "date": "1872-12-23",
+   "title": "The survey — cuts on the bow, a hull that answered nothing",
+   "text": "On 23 December 1872, at Flood's order, the derelict was examined as a crime scene. John Austin, the Surveyor of Shipping, went over her above the waterline; a diver, Ricardo Portunato, went below it. Austin's report gave Flood the best physical evidence he ever had: cuts on each side of the bow that Austin believed were made by a sharp instrument, and a ship that showed no sign of having been struck by heavy weather — a vial of sewing-machine oil still stood upright in its place — and no trace of explosion or fire anywhere aboard. Royal Navy captains, inspecting after him, endorsed the deliberate cuts and added stains on a rail that might have been blood and a deep mark that might have been an axe's. Portunato's quieter report cut the other way: the hull below the water showed no collision and no grounding. The survey is the inquiry's high-water mark of suspicion — the moment the physical ship seemed to testify. What it actually established was narrower: marks whose making no one could prove, on a hull that had plainly not been wrecked."
+  },
+  {
+   "id": "inq-shufeldt",
+   "ring": "inquiry",
+   "date": "1873-02-01",
+   "title": "The American answer — Shufeldt reads the bow",
+   "text": "The rebuttal came from the American side of the record. Horatio Sprague, the United States consul at Gibraltar, commissioned Captain Robert W. Shufeldt of the US Navy to inspect the ship and report. Shufeldt read the famous bow cuts the opposite way from Austin: not a blade's work at all, but the natural action of the sea on a ship's timbers — the reading the evidence has generally kept. Coming on top of the analysis that dissolved the supposed blood on the sword and the rails, his report took the survey's physical case apart piece by piece: the cuts were the sea's work, the stains were not blood, and the hull had never struck anything. Flood's prosecution had been built on the ship's body testifying to a crime. Examined by a second navy, the body declined."
   }
  ],
  "edges": [
@@ -1136,6 +1164,66 @@
    "from": "voy-whatisnt",
    "to": "leg-fosdyk",
    "why": "The record's silences are the hoaxer's invitation: every gap in the archive has had a fabrication poured into it, Fosdyk's among them."
+  },
+  {
+   "from": "ppl-deigratia",
+   "to": "ppl-morehouse",
+   "why": "The crew is the captain's instrument: everything the Dei Gratia did at the finding was done by these eight men under Morehouse's orders."
+  },
+  {
+   "from": "ppl-deigratia",
+   "to": "fnd-boarding",
+   "why": "The first men over the derelict's side — Deveau, Wright, and Johnson — were drawn from this crew; the boarding is their act."
+  },
+  {
+   "from": "ppl-deigratia",
+   "to": "fnd-sailherin",
+   "why": "The sailing feat belonged to three of the eight: Deveau, with Anderson and Lund, took the derelict the 800 miles to Gibraltar."
+  },
+  {
+   "from": "ppl-deigratia",
+   "to": "inq-salvage",
+   "why": "Five of the eight — Deveau, Wright, Johnson, Lund, and Anderson — gave the sworn evidence on which the salvage court's record stands."
+  },
+  {
+   "from": "voy-ninebarrels",
+   "to": "voy-loading",
+   "why": "The same nine barrels seen at the other end of the passage: the loading made them red oak among white; the count made them empty."
+  },
+  {
+   "from": "voy-ninebarrels",
+   "to": "thy-fumes",
+   "why": "The fumes theory stands on these nine barrels: they are the measurable evidence that alcohol had been escaping the cargo."
+  },
+  {
+   "from": "voy-ninebarrels",
+   "to": "inq-cargo",
+   "why": "The delivery at Genoa is where the count was closed: 1,701 shipped, nine empty, the loss written into an insurance ledger."
+  },
+  {
+   "from": "inq-survey",
+   "to": "inq-flood",
+   "why": "The survey was Flood's instrument: he ordered the examination, and its bow cuts became the physical spine of his murder case."
+  },
+  {
+   "from": "inq-survey",
+   "to": "inq-sword",
+   "why": "Austin's survey handled the sword alongside the bow: the two exhibits together were the whole of the inquiry's physical evidence of violence."
+  },
+  {
+   "from": "inq-survey",
+   "to": "inq-shufeldt",
+   "why": "The survey's bow cuts drew the case's one direct professional rebuttal: Shufeldt's inspection answered Austin's, mark by mark."
+  },
+  {
+   "from": "inq-shufeldt",
+   "to": "inq-american",
+   "why": "Shufeldt's report was the American side's decisive act: Sprague commissioned it, and the consul's channel carried it into the record."
+  },
+  {
+   "from": "inq-shufeldt",
+   "to": "inq-flood",
+   "why": "Shufeldt's reading of the bow removed the physical foundation from under Flood's case, weeks before Flood let the ship go."
   }
  ]
 }

@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "case",
  "title": "THE SOMERTON MAN CASE BRAIN — Tamám Shud, 1948: the man on the beach, the record, and the name announced in 2022",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — the Mystery Brains commission: the public record of unsolved cases, organised as brains that hold the evidence and the open questions and never convict (2026-11-28)",
- "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the Somerton Man case (Adelaide, 1948) held as points on rings around one centre, joined by synapses that must state their reason. Sources: the coronial inquest transcript (1949–1958), the University of Adelaide case record, and the reporting of the ABC, CNN, Smithsonian Magazine and The Guardian, cross-checked against one another; every memory is traceable to the case's fact base. Contested claims are marked contested inside the points themselves, with claimant and disputant named — a brain that hides its disagreements is a story, not a record. The identification announced in 2022 is presented exactly as it stands: announced by its researchers, supported by the police process, not yet verified by them or adopted by a coroner. Enter at the centre for the case in one breath; at TIMELINE for the last day; at EVIDENCE for the scrap, the book and the unread letters; at JESTYN for the woman who asked to be left out of the record; at THE NAME for the seventy-three-year road to Carl Webb. Nothing in this brain is invented. Where the record ends, the points say so.",
+ "directed_by": "80 — the Mystery Brains commission: the public record of unsolved cases, organised as brains that hold the evidence and the open questions and never convict (2026-11-28) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the Somerton Man case (Adelaide, 1948) held as points on rings around one centre, joined by synapses that must state their reason. Sources: the coronial inquest transcript (1949–1958), the University of Adelaide case record, and the reporting of the ABC, CNN, Smithsonian Magazine and The Guardian, cross-checked against one another; every memory is traceable to the case's fact base. Contested claims are marked contested inside the points themselves, with claimant and disputant named — a brain that hides its disagreements is a story, not a record. The identification announced in 2022 is presented exactly as it stands: announced by its researchers, supported by the police process, not yet verified by them or adopted by a coroner. Enter at the centre for the case in one breath; at TIMELINE for the last day; at EVIDENCE for the scrap, the book and the unread letters; at JESTYN for the woman who asked to be left out of the record; at THE NAME for the seventy-three-year road to Carl Webb. The November 2026 expansion — made under the family's no-cap ruling, grown only where the record honestly carries more — adds the aftermath the first build stopped short of: the family who found him in their own album, the argument the identification started in print, and the headstone that still waits over an empty grave. Nothing in this brain is invented. Where the record ends, the points say so.",
  "core": {
   "id": "core",
   "title": "THE CASE — one breath",
@@ -46,7 +46,7 @@
   {
    "id": "the-name",
    "name": "THE NAME",
-   "note": "The seventy-three-year road to a name: rare ears, hairs in plaster, an opened grave, and the announcement of 2022 — and what a name does not settle."
+   "note": "The seventy-three-year road to a name: rare ears, hairs in plaster, an opened grave, and the announcement of 2022 — and what a name does not settle. The aftermath stands here too: the family, the printed argument, and the stone."
   }
  ],
  "memories": [
@@ -574,6 +574,27 @@
    "title": "Where it stands",
    "date": "2026-07-01",
    "text": "As the record stands at the end of 2026: the name Carl 'Charles' Webb rests on the researchers' 2022 announcement, made with the police's support for the process and the family's knowledge — and it remains unverified by South Australia Police and Forensic Science South Australia, and unadopted by any coroner. In July 2026 the ABC reported that SA Police described their coronial investigation as complex and ongoing, with the report to the coroner still to be completed; the coroner will then decide whether a new inquest is needed. Reporting in 2026 also stated that the West Terrace grave stands empty and the remains are believed still held at the Forensic Science Centre, until the coroner's findings allow the family to choose a reburial. A man was buried in 1949 as the unknown man. He waits, still officially, for the record to catch up with the plaster, the hairs, and the name they carried."
+  },
+  {
+   "id": "n-stuart",
+   "ring": "the-name",
+   "date": "2022-11-21",
+   "title": "Stuart Webb — the family finds him",
+   "text": "The genealogy that named him ran in both directions: having climbed the tree to find the man, it carried his name back down to the family. Abbott contacted Stuart Webb — a descendant of the family, whose grandfather was Norman Webb — after the matches surfaced through a genealogical website the family had posted its tree to, and asked whether he was related to Norman, and whether the family held photographs or family histories. Stuart gave a DNA sample, and the link was confirmed. Then, with his aunt Julie, he searched the photo album his late grandparents had kept: a group photograph of nineteen smiling faces at, in his words, 'a fantastic family day', which might contain Charles — though at first he could not say which face was his. A week later he found two of the album's pages stuck together; prised apart, they held another family photograph, with the names written on it by hand — grandpa, grandma, Roy and Charlie. 'And I felt so elated that we had found him. It was like being on a treasure hunt.' The family, he said, had carried stories of a missing family member from many years before, but had had no idea of any connection to the Somerton mystery. This is the family's own account, given by Stuart Webb to the ABC's Australian Story in November 2022, and it is recorded here as theirs — attributed, and left exactly there."
+  },
+  {
+   "id": "n-print",
+   "ring": "the-name",
+   "date": "2023-03-01",
+   "title": "The argument in print",
+   "text": "The announcement moved the case into print, where claims can be examined at leisure — and print has since carried both the identification's fullest defence and a systematic challenge to it. In March 2023 Abbott published his own account of the fifteen years in IEEE Spectrum — 'How an Electrical Engineer Solved Australia's Most Famous Cold Case' — the code work, the death mask, the hairs and the genealogy told in the first person by the researcher at the centre of them. The challenge came from outside the institutions: Gordon Cramer, an independent researcher who keeps a long-running critical archive on the case, published a methodological analysis arguing that the identification fails standard forensic protocols — among his exhibits, ante-mortem root banding he reports in hairs said to have come out of 1948 plaster, the absence of a documented chain of custody for the samples, the absence of any test against a direct Webb family member, no cross-check between the 2018 mitochondrial result and the 2022 profile, and a statistical estimate of some 9,764 men in the relevant cohort who might have fitted the profile. Both documents are filed here as what they are: the Spectrum account is its author's own telling; the Cramer paper is a self-published critique, prepared by its author for peer review and adopted by no authority. The coroner is bound to read neither. The brain endorses neither — it records that the argument now exists in print, on both sides, under the official silence."
+  },
+  {
+   "id": "n-headstone",
+   "ring": "the-name",
+   "date": "2026-07-01",
+   "title": "The headstone still waits",
+   "text": "The stone has not moved, even though everything beneath it has. It stands at West Terrace Cemetery — P3, Row 12, Grave 106 — cut for the burial of June 1949 with the only words the record could then honestly carry: 'Here lies the unknown man who was found at Somerton Beach, 1st December 1948.' Since 19 May 2021 the grave beneath it has stood empty: the remains were lifted that day for the state's DNA work and, on the latest reporting, are still held at the Forensic Science Centre, waiting on the coroner's findings before the family can choose a reburial. A headstone cannot be amended the way a file can, and while the name Carl Webb remains a researchers' announcement — unverified by South Australia Police, unadopted by any coroner — the words over the empty grave remain the words of 1949. If the coroner adopts the name, what the stone says next will be the family's to choose. Until then it is the whole case in one object: the name the record now uses, withheld from the one place it would be permanent."
   }
  ],
  "edges": [
@@ -1096,6 +1117,66 @@
    "from": "n-standing",
    "to": "th-unknowns",
    "why": "Closes the loop: where the case stands is defined by what remains unknown — the two points are the same list, told from opposite ends."
+  },
+  {
+   "from": "n-announcement",
+   "to": "n-stuart",
+   "why": "Consequence: the tree that produced the name also carried it home — the family learned who their missing man was from the same genealogy."
+  },
+  {
+   "from": "n-stuart",
+   "to": "n-photographs",
+   "why": "Source: the album Stuart searched with his aunt is the album these photographs came from; this point is the finding of them, in the finder's words."
+  },
+  {
+   "from": "n-webb-life",
+   "to": "n-stuart",
+   "why": "Kinship: the youngest of the six children in this life is the missing man of the Webb family's stories."
+  },
+  {
+   "from": "n-stuart",
+   "to": "n-standing",
+   "why": "Forward: the family that found him in its album is the family that will choose his reburial when the coroner reports."
+  },
+  {
+   "from": "n-announcement",
+   "to": "n-print",
+   "why": "Afterlife: the announcement is the document both publications answer — the Spectrum account in its defence, the Cramer paper in challenge."
+  },
+  {
+   "from": "n-abbott",
+   "to": "n-print",
+   "why": "Authorship: the Spectrum account is Abbott's own fullest telling of the work this point begins in 2009."
+  },
+  {
+   "from": "n-hair",
+   "to": "n-print",
+   "why": "Focus: the hairs are the critique's central exhibits — their custody, their microscopy, their sufficiency to carry a name."
+  },
+  {
+   "from": "n-print",
+   "to": "n-official",
+   "why": "Parallel: the printed argument runs beside the official process, which has adopted neither side of it."
+  },
+  {
+   "from": "i-burial",
+   "to": "n-headstone",
+   "why": "Sequel: the burial recorded here is the grave the headstone still marks — the stone unchanged, the grave emptied."
+  },
+  {
+   "from": "n-exhumation",
+   "to": "n-headstone",
+   "why": "Empties: the exhumation left the 1949 stone standing over no remains, where it stands today."
+  },
+  {
+   "from": "n-official",
+   "to": "n-headstone",
+   "why": "Constraint: while the state's word is only 'cautiously optimistic', the stone cannot honestly be re-cut with the announced name."
+  },
+  {
+   "from": "n-headstone",
+   "to": "n-standing",
+   "why": "Same wait: the stone, the remains and the record all wait on the one coronial report."
   }
  ]
 }

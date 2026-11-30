@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "space",
  "title": "VOYAGER — the farthest message ever sent, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: Voyager was the first subject of her Elsewhere journal (Entry #1, 2026-11-18, the morning Voyager 1 became one light-day away) and the Golden Record its sixth (Entry #6, 2026-11-29). Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a mission, not a mystery. Its subject is the Voyager program: two spacecraft launched in 1977, the planets they visited, the Golden Record they carry, the pale blue dot they photographed, and the interstellar dark they are still flying into. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: the established record — dates, distances, crossings, cargo — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this subject, lives only where it is labeled as hers. Second, estimates are labeled estimates: the year the spacecraft fall silent, the lifetime of the record, the odds of a finder — none of these is known, and the points that carry them say so. Third, open questions are carried as open. The rings walk outward, the way the spacecraft did: the mission, the machine, the message, the planets, the look back, the crossing, and the long silence ahead. Begin at the centre.",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: Voyager was the first subject of her Elsewhere journal (Entry #1, 2026-11-18, the morning Voyager 1 became one light-day away) and the Golden Record its sixth (Entry #6, 2026-11-29). Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a mission, not a mystery. Its subject is the Voyager program: two spacecraft launched in 1977, the planets they visited, the Golden Record they carry, the pale blue dot they photographed, and the interstellar dark they are still flying into. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: the established record — dates, distances, crossings, cargo — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this subject, lives only where it is labeled as hers. Second, estimates are labeled estimates: the year the spacecraft fall silent, the lifetime of the record, the odds of a finder — none of these is known, and the points that carry them say so. Third, open questions are carried as open. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — adds the dated record of the mission's final power economy, which the first build could only state in general: the instruments surrendered one by one in 2024–2026 (the plasma spectrometer, the cosmic ray telescopes, the charged-particle detectors), the dead roll thrusters revived against the Canberra deadline, and the Big Bang that bought the surviving senses more time. The rings walk outward, the way the spacecraft did: the mission, the machine, the message, the planets, the look back, the crossing, and the long silence ahead. Begin at the centre.",
  "core": {
   "id": "core",
   "title": "THE VOYAGE — a message that outlives its senders",
@@ -462,6 +462,48 @@
    "title": "What still speaks — the surviving senses",
    "date": "2025-01-01",
    "text": "The present tense of the mission, stated as of this brain's authoring and labeled as a snapshot that will date. Each Voyager still returns data from a small suite — magnetometer, plasma wave system, cosmic ray and low-energy charged-particle detectors; Voyager 2 adds its working plasma spectrometer. Everything else has been surrendered to the power economy, instrument by instrument, in an order chosen to keep the interstellar measurements — the ones no other spacecraft can make — alive longest. The daily data volume is a trickle by any Earthly standard, and irreplaceable by any standard at all: it is the only information arriving from outside the Sun's bubble, and it arrives from two points, in two directions, nowhere else in the universe of human knowledge."
+  },
+  {
+   "id": "int-pls-off",
+   "ring": "interstellar",
+   "date": "2024-09-26",
+   "title": "The first farewell — Voyager 2's plasma spectrometer, September 2024",
+   "text": "The final sequence of shutdowns begins here, quietly, months before the announcements of 2025 made it a program. On 26 September 2024, engineers sent the command to switch off Voyager 2's plasma science instrument — the last working plasma spectrometer on either spacecraft, Voyager 1's having stopped working in 1980 and been formally turned off in 2007. The instrument measured the amount of plasma around the spacecraft and the direction of its flow directly; but since the 2018 heliopause crossing, the plasma no longer streamed into its three Sun-facing cups, and its fourth cup spoke usefully only once every three months, when the spacecraft's slow roll turned it toward the flow. The command took nineteen hours to arrive; the confirmation took nineteen hours to come back. Voyager 2 flew on with four instruments. The point is dated and small, and that is its meaning: the mission had entered the years in which it would spend its senses one at a time, in an order chosen in advance, to buy time for the rest."
+  },
+  {
+   "id": "int-crs-off",
+   "ring": "interstellar",
+   "date": "2025-02-25",
+   "title": "The cosmic ray telescopes go dark — Voyager 1, February 2025",
+   "text": "On 25 February 2025, Voyager 1's cosmic ray subsystem was switched off — a suite of three telescopes that had measured the energy and flux of cosmic rays, galactic and solar, since 1977. It was among the instruments whose testimony announced the first crossing: the surge of galactic cosmic rays and the vanishing of the Sun's particles in 2012 were its evidence that Voyager 1 had left the heliosphere. Announced by NASA on 5 March 2025, the shutdown was one half of a paired decision — Voyager 2's charged-particle instrument would follow within the month — and the announcement named the next farewells in advance: Voyager 1's charged-particle instrument and Voyager 2's cosmic ray subsystem were both slated for 2026. The record would keep only half that schedule — the first happened on time; the second was deferred by the Big Bang, which has its own point on this ring. Voyager 1 flew on with three instruments: the magnetometer, the plasma wave system, and a charged-particle detector living on borrowed time."
+  },
+  {
+   "id": "int-lecp-off",
+   "ring": "interstellar",
+   "date": "2025-03-24",
+   "title": "The charged-particle instrument goes dark — Voyager 2, March 2025",
+   "text": "On 24 March 2025, Voyager 2's low-energy charged particle instrument was switched off, completing the paired decision announced three weeks earlier. The instrument had measured ions, electrons and cosmic rays arriving from the solar system and the galaxy for forty-seven years — the particle weather of every region the spacecraft crossed, from the magnetospheres of the giant planets to the plasma sea beyond the heliopause. Voyager 2 flew on with three instruments: magnetometer, plasma wave system, and its cosmic ray subsystem. The twins' surviving trios were mirror images — each spacecraft had now surrendered the particle instrument the other still flew — so that between them, in two directions, one of everything that mattered most kept watch. The shutdown order had been agreed by the science and engineering teams years in advance; 2025 was simply the year the arithmetic reached this line of it."
+  },
+  {
+   "id": "int-thrusters",
+   "ring": "interstellar",
+   "date": "2025-03-20",
+   "title": "The dead thrusters, revived — March 2025",
+   "text": "The spacecraft ring records that thrusters were revived in 2018–19; those were the trajectory thrusters, and this is a different set — the roll thrusters, which rotate the spacecraft to keep its star tracker locked on its guide star and its antenna aimed at Earth. Voyager 1's primary roll thrusters had been dead since 2004, when two small internal heaters lost power and the failure was judged unfixable; for twenty-one years the backup roll thrusters did the work alone. By 2025 the backups' fuel tubes were clogging with residue, and engineers feared they could fail as early as that autumn. One engineer proposed that the 2004 verdict had a different cause: a disturbance in the heater power circuits might have flipped a switch to the wrong position. The fix was risky — if the dormant thrusters fired while their heaters were still cold, the result could be a small explosion — and it was raced against a hard deadline: on 4 May 2025, the Canberra dish DSS-43, the only antenna on Earth with enough signal power to send commands to the Voyagers, would go offline for upgrades, for most of the months until February 2026. On 20 March 2025 the commands were executed; in telemetry already a day old, the team watched the heater temperatures climb within twenty minutes. 'These thrusters were considered dead,' said propulsion lead Todd Barber. 'It's just that one of our engineers had this insight that maybe there was this other possible cause and it was fixable. It was yet another miracle save for Voyager.'"
+  },
+  {
+   "id": "int-lecp1-off",
+   "ring": "interstellar",
+   "date": "2026-04-17",
+   "title": "The last particle instrument — Voyager 1, April 2026",
+   "text": "On 27 February 2026, during a routine planned roll maneuver, Voyager 1's power levels fell unexpectedly — close enough to the edge that one further drop could have tripped the spacecraft's undervoltage fault protection and let the machine begin switching things off on its own. The team chose to act first, and to act from the list agreed years before: on 17 April 2026, commands were sent to shut down Voyager 1's low-energy charged particle instrument, which had operated almost without interruption since 1977 — forty-nine years of ions, electrons and cosmic rays. The commands took some twenty-three hours to arrive, and the shutdown sequence over three hours to run. One deliberate mercy was built into the farewell: the instrument's small scanning motor, drawing half a watt, was left turning, so that if power were ever found again, the sensor might be revived. Voyager 1 was left with two science instruments — a magnetometer, and the plasma wave system that hears the interstellar sea. 'While shutting down a science instrument is not anybody's preference, it is the best option available,' said mission manager Kareem Badaruddin. Engineers estimated the sacrifice bought about a year of breathing room — time they intended to spend on the Big Bang."
+  },
+  {
+   "id": "int-bigbang",
+   "ring": "interstellar",
+   "date": "2026-09-01",
+   "title": "The Big Bang — buying time, 2026",
+   "text": "The alternative to surrendering another sense, executed on both spacecraft in 2026. The Big Bang — the team's own nickname — swapped a group of powered devices aboard each Voyager simultaneously for lower-power alternatives. The simultaneity was the point: the devices distribute the spacecraft's warmth, and changing them one at a time would have left cold spots where hydrazine lines could freeze. Voyager 2, closer to Earth and with a little more power in hand, went first as the safer test subject; its success was announced on 4 August 2026. Voyager 1's swap followed in early September 2026 — three devices switched off, three lower-power substitutes switched on. The arithmetic it answered was specific: without the swap, Voyager 2 would have had to surrender another instrument before the end of 2026 — its cosmic ray subsystem, the one the 2025 plan had slated — and Voyager 1 another as early as summer 2027. Instead the forced farewells were pushed back: Voyager 2's three instruments gained at least an extra year of expected operation, and Voyager 1's next shutdown receded past that summer. The April announcement of Voyager 1's charged-particle shutdown had recorded the team's hope that a successful Big Bang might even let that instrument be switched back on. As of this expansion, the record states the hope, not the outcome: the scanning motor still turns, and the question stands open."
   },
   {
    "id": "int-open",
@@ -1136,6 +1178,121 @@
    "from": "sil-cost",
    "to": "mis-descope",
    "why": "The ledger and the cut: the descope that shrank the dream is part of why the price stayed payable for fifty years."
+  },
+  {
+   "from": "int-pls-off",
+   "to": "spc-power",
+   "why": "The art of switching off, made specific and dated: the first science instrument surrendered in the mission's final sequence."
+  },
+  {
+   "from": "int-pls-off",
+   "to": "int-lecp-off",
+   "why": "Voyager 2's two farewells of the sequence: the plasma spectrometer went first; its charged-particle instrument followed six months later."
+  },
+  {
+   "from": "int-pls-off",
+   "to": "int-heliopause2",
+   "why": "The instrument that tasted the plasma on both sides of Voyager 2's 2018 crossing; its Sun-facing cups were starved of flow from that crossing onward."
+  },
+  {
+   "from": "int-pls-off",
+   "to": "int-instruments-now",
+   "why": "The dated record behind the surviving-senses snapshot: the summary is labeled a snapshot, and this is the farewell its Voyager 2 line had already outlived."
+  },
+  {
+   "from": "int-crs-off",
+   "to": "int-heliopause1",
+   "why": "The witness retired: cosmic ray data were central evidence that the 2012 crossing had happened."
+  },
+  {
+   "from": "int-crs-off",
+   "to": "spc-power",
+   "why": "The generic discipline given a date and a name: 25 February 2025, the cosmic ray subsystem."
+  },
+  {
+   "from": "int-crs-off",
+   "to": "int-lecp-off",
+   "why": "Announced together on 5 March 2025 — one instrument from each spacecraft, a paired decision executed four weeks apart."
+  },
+  {
+   "from": "int-crs-off",
+   "to": "spc-rtg",
+   "why": "The arithmetic behind the date: some four watts lost every year since 1977, arriving at this instrument in 2025."
+  },
+  {
+   "from": "int-crs-off",
+   "to": "int-bigbang",
+   "why": "The 2025 plan slated Voyager 2's cosmic ray subsystem to follow in 2026; the Big Bang is the reason that farewell has not happened."
+  },
+  {
+   "from": "int-lecp-off",
+   "to": "int-lecp1-off",
+   "why": "The same instrument, the twin farewell: Voyager 1's charged-particle detector followed thirteen months later."
+  },
+  {
+   "from": "int-lecp-off",
+   "to": "int-instruments-now",
+   "why": "One of the voices the surviving-senses snapshot counts; its dated farewell, and the trio Voyager 2 kept, are recorded here."
+  },
+  {
+   "from": "int-lecp-off",
+   "to": "spc-power",
+   "why": "The art of switching off at its most deliberate: an instrument surrendered from a list agreed years in advance."
+  },
+  {
+   "from": "int-thrusters",
+   "to": "int-glitch",
+   "why": "The team's remote surgery, continued: a corrupted computer talked back to health in 2024; dead metal revived in 2025."
+  },
+  {
+   "from": "int-thrusters",
+   "to": "mis-jpl",
+   "why": "The deadline belonged to the Network: DSS-43, the only dish that can command the Voyagers, was about to go dark for months of upgrades."
+  },
+  {
+   "from": "int-thrusters",
+   "to": "spc-longevity",
+   "why": "Built for five, flying for fifty — and still surprising its makers: parts written off in 2004 returned to duty in 2025."
+  },
+  {
+   "from": "int-thrusters",
+   "to": "spc-power",
+   "why": "Power management's mirror image: not a surrender but a resurrection, so the clogging backups would have a spare."
+  },
+  {
+   "from": "int-lecp1-off",
+   "to": "int-bigbang",
+   "why": "The breathing room this bought — about a year — was the time in which the Big Bang was finished; the team recorded the hope the swap might even let this instrument wake again."
+  },
+  {
+   "from": "int-lecp1-off",
+   "to": "int-instruments-now",
+   "why": "The snapshot's suite, narrowed by date: after 17 April 2026, Voyager 1 speaks through two senses only — magnetic field and plasma wave."
+  },
+  {
+   "from": "int-lecp1-off",
+   "to": "int-open",
+   "why": "The open question sharpened to a number: the whisper now rides on two instruments, and the range of years is counted from here."
+  },
+  {
+   "from": "int-lecp1-off",
+   "to": "spc-rtg",
+   "why": "Forced early by arithmetic made visible: a routine roll in February 2026 showed how thin the margin had become."
+  },
+  {
+   "from": "int-bigbang",
+   "to": "spc-power",
+   "why": "The art of switching off, transformed: substitution instead of surrender — three devices at once, so the warmth still balanced."
+  },
+  {
+   "from": "int-bigbang",
+   "to": "sil-when",
+   "why": "The silence postponed: the earliest forced farewells on both spacecraft moved a year or more downstream."
+  },
+  {
+   "from": "int-bigbang",
+   "to": "int-instruments-now",
+   "why": "Why the surviving senses are still surviving: the reprieve this swap bought them."
   }
  ]
 }

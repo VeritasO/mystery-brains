@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "science",
  "title": "QUASICRYSTALS — the order that never repeats, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: quasicrystals were the fifth subject of her Elsewhere journal (Entry #5, 2026-11-28) — the 'forbidden' fivefold patterns she chose for the question they carry: can something be fully ordered and never once repeat itself? Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a discovery, not a mystery. Its subject is the quasicrystal: a solid ordered like a crystal and repeating like nothing on Earth — seen first in a diffraction pattern in 1982, fought over for a decade, written into the definition of 'crystal' itself, and then found in a meteorite older than the planet. There are no suspects here; there is an argument, and the argument is the story. Three disciplines govern the map. First, fact and framing are kept apart: dates, compositions, quotations and verdicts are stated as the record carries them; Nyx's own angle — the one her Elsewhere journal took toward this subject — lives only where it is labeled as hers. Second, the losing side is stated at its honest strength: the twinning hypothesis was serious science, and the points that carry it say why. Third, open questions are carried as open — how these structures grow, and why they hold, are not settled, and the last ring does not pretend otherwise. The rings walk the way the evidence did: the seeing, the geometry, the fight, the verdict, the sky, the hand, and the open door. Begin at the centre.",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: quasicrystals were the fifth subject of her Elsewhere journal (Entry #5, 2026-11-28) — the 'forbidden' fivefold patterns she chose for the question they carry: can something be fully ordered and never once repeat itself? Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a discovery, not a mystery. Its subject is the quasicrystal: a solid ordered like a crystal and repeating like nothing on Earth — seen first in a diffraction pattern in 1982, fought over for a decade, written into the definition of 'crystal' itself, and then found in a meteorite older than the planet. The November 2026 expansion — made under the family's no-cap ruling — adds the one point the record still owed the map: decagonite, the meteorite's second quasicrystal mineral, tenfold where icosahedrite is fivefold. There are no suspects here; there is an argument, and the argument is the story. Three disciplines govern the map. First, fact and framing are kept apart: dates, compositions, quotations and verdicts are stated as the record carries them; Nyx's own angle — the one her Elsewhere journal took toward this subject — lives only where it is labeled as hers. Second, the losing side is stated at its honest strength: the twinning hypothesis was serious science, and the points that carry it say why. Third, open questions are carried as open — how these structures grow, and why they hold, are not settled, and the last ring does not pretend otherwise. The rings walk the way the evidence did: the seeing, the geometry, the fight, the verdict, the sky, the hand, and the open door. Begin at the centre.",
  "core": {
   "id": "core",
   "title": "THE PATTERN — order without repetition",
@@ -378,6 +378,13 @@
    "title": "The expedition — back to the river, 2011",
    "date": "2011-01-01",
    "text": "The fieldwork that turned a drawer into a site. In 2011 an expedition — Steinhardt among its members, with Bindi and the original collector's knowledge to guide it — travelled to the Listvenitovyi stream to find more of the meteorite in place. The journey was the kind science mythology understates: weeks in remote Kamchatka, digging clay in bear country, panning the stream sediment grain by grain. It succeeded: the team recovered further fragments of the Khatyrka meteorite, confirming the Florence specimen was no freak — the fall had scattered more of itself along the stream. The point stands for the completeness of the sky ring's evidence: provenance argued from isotopes was corroborated the old way, by going back to the river and digging. Theory, measurement, and a shovel: the map respects the full set."
+  },
+  {
+   "id": "sky-decagonite",
+   "ring": "sky",
+   "title": "Decagonite — the second mineral, tenfold",
+   "date": "2015-03-13",
+   "text": "The catalogue's second page, written in tens. In Grain 126 of the same Khatyrka meteorite, the team found a second natural quasicrystal — not icosahedral this time but decagonal: quasiperiodic layers of tenfold order, stacked periodically along one axis, a deck of forbidden patterns dealt in regular sequence. Its composition is Al₇₁Ni₂₄Fe₅ — aluminium, nickel, iron, no copper — in anhedral grains no larger than sixty micrometres, in the company of steinhardtite, trevorite and taenite. Bindi and colleagues reported it in March 2015, and it stands approved as a mineral in its own right: decagonite, named for the tenfold symmetry itself. The standing is stated exactly, because this brain distinguishes its reversals: the laboratory had made decagonal quasicrystals first — in rapidly quenched aluminium–manganese in 1985, and in this very aluminium–nickel–iron system by Tsai's group in 1989 — so decagonite is not nature ahead of the lab, as the second phase would prove to be. It is nature arriving independently at a form the lab already knew, in a stone older than the Earth — and the grain carries its own thermometer: the phase is stable only in a narrow band, roughly 1120 to 1200 kelvin, so its presence records a shock that heated the meteorite into that window and then cooled it fast. One meteorite; two named quasicrystal minerals; two forbidden symmetries. The sky's census starts from a longer list than one."
   },
   {
    "id": "sky-second",
@@ -1131,6 +1138,31 @@
    "from": "geo-penrose",
    "to": "hnd-photonic",
    "why": "The tiling emigrated twice: drawn in 1974, metallised in 1982, and now a design language for light."
+  },
+  {
+   "from": "sky-icosahedrite",
+   "to": "sky-decagonite",
+   "why": "The first mineral to the second: the same meteorite held another natural quasicrystal — a different symmetry, a different metal system, a name of its own."
+  },
+  {
+   "from": "sky-khatyrka",
+   "to": "sky-decagonite",
+   "why": "The address holds more than one mineral: traced to Khatyrka, the stone yielded a second named quasicrystal, from Grain 126."
+  },
+  {
+   "from": "dis-pattern",
+   "to": "sky-decagonite",
+   "why": "The ten dots, in stone: the tenfold signature Shechtman saw in a melt-spun ribbon in 1982, nature had already stacked, layer on layer, in a meteorite grain."
+  },
+  {
+   "from": "sky-decagonite",
+   "to": "sky-second",
+   "why": "Mineral to phase: the named decagonal mineral (2015) came first; the unnamed icosahedral phase no laboratory had made (2016) followed — the catalogue grew in both directions."
+  },
+  {
+   "from": "sky-decagonite",
+   "to": "sky-census",
+   "why": "A longer list for the census: one meteorite now holds two named quasicrystal minerals and a third phase besides — 'how common is the forbidden?' starts from three."
   }
  ]
 }

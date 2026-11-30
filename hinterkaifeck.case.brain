@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "case",
  "title": "THE HINTERKAIFECK CASE BRAIN — the six of the Einöde Hinterkaifeck, 1922: the people, the record, the open questions",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — case brain for the Mystery Brains project, from the queue in CASES.md (Hinterkaifeck, Roanoke, Gardner): the same discipline on the six killings at Hinterkaifeck in Bavaria, 1922. (2026-11-28)",
- "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the killings of six people at the lone farmstead of Hinterkaifeck in Upper Bavaria, on the night of 31 March – 1 April 1922, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the surviving investigation record (Neuburg prosecutor's file A 169/1922) as archived and summarised at hinterkaifeck.net, the 1922 statements and reports, the Donaukurier's anniversary scholarship, Leuschner's standard account, and the Fürstenfeldbruck police academy's 2007 review — cross-checked against each other, with their disagreements carried, not smoothed. This brain does not say who killed the six of Hinterkaifeck. No one was ever charged, and this brain charges no one: every suspect in it is a candidacy, labeled contested, with the evidence offered for the candidacy and the record's answer to it standing in the same point. What the family suffered in its own courts before 1922 is stated as the court record states it. The haunting talk and the devil are carried as what they are — testimony and the colour of 1922 — never as evidence. Enter at the centre for the case in one breath; at THE PEOPLE for the six, who come first; at THE DAYS BEFORE for the footprints that never led back; at THE OPEN QUESTIONS for what a century has not answered. Nothing in this brain is invented. Where the record ends, the points say so.",
+ "directed_by": "80 — case brain for the Mystery Brains project, from the queue in CASES.md (Hinterkaifeck, Roanoke, Gardner): the same discipline on the six killings at Hinterkaifeck in Bavaria, 1922. (2026-11-28) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the killings of six people at the lone farmstead of Hinterkaifeck in Upper Bavaria, on the night of 31 March – 1 April 1922, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the surviving investigation record (Neuburg prosecutor's file A 169/1922) as archived and summarised at hinterkaifeck.net, the 1922 statements and reports, the Donaukurier's anniversary scholarship, Leuschner's standard account, and the Fürstenfeldbruck police academy's 2007 review — cross-checked against each other, with their disagreements carried, not smoothed. This brain does not say who killed the six of Hinterkaifeck. No one was ever charged, and this brain charges no one: every suspect in it is a candidacy, labeled contested, with the evidence offered for the candidacy and the record's answer to it standing in the same point. What the family suffered in its own courts before 1922 is stated as the court record states it. The haunting talk and the devil are carried as what they are — testimony and the colour of 1922 — never as evidence. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — lands on what the first build circled: the family's own day in court, the 1915 proceedings at Neuburg, stated as the record states them; and the case's literature — Leuschner's standard account, the documentation this brain stands on, and Tannöd, the novel that renamed the farm for a million readers. Enter at the centre for the case in one breath; at THE PEOPLE for the six, who come first; at THE DAYS BEFORE for the footprints that never led back; at THE OPEN QUESTIONS for what a century has not answered. Nothing in this brain is invented. Where the record ends, the points say so.",
  "core": {
   "id": "core",
   "title": "THE CASE — one breath",
@@ -16,7 +16,7 @@
   {
    "id": "the-people",
    "name": "THE PEOPLE",
-   "note": "The people first: the six who died, the husband who may not have, the neighbour who found them, the maid who left, and the ring of witnesses around a farm that kept itself to itself."
+   "note": "The people first: the six who died, the husband who may not have, the neighbour who found them, the maid who left, and the ring of witnesses around a farm that kept itself to itself. Among them stands the family's own day in court — the 1915 proceedings at Neuburg, stated as the record states them."
   },
   {
    "id": "the-farm",
@@ -46,7 +46,7 @@
   {
    "id": "the-open-questions",
    "name": "THE OPEN QUESTIONS",
-   "note": "What a century has not answered: who was in the attic, why anyone stayed, and what evidence no longer exists to settle it."
+   "note": "What a century has not answered: who was in the attic, why anyone stayed, and what evidence no longer exists to settle it. And the literature the case has gathered: Leuschner's standard account, and the novel that renamed the farm."
   }
  ],
  "memories": [
@@ -84,6 +84,13 @@
    "title": "Josef — two years old",
    "date": "1919-09-01",
    "text": "Josef was born in September 1919, Viktoria's son, and he was two years old when he was killed in his bassinet in his mother's room. His short life had already passed through the courts: his mother told Lorenz Schlittenbauer the boy was her own father's child; Schlittenbauer reported it, withdrew it, swore to it again, and finally agreed to accept the boy as his son. The record never settled who Josef's father was, and it cannot even settle his name — the papers carry him as Josef Gabriel and as Josef Gruber, a small fossil of the dispute. When Schlittenbauer entered the farmhouse alone on 4 April, he is reported to have said he had gone in to look for Josef. The boy he had agreed to call his son was already dead."
+  },
+  {
+   "id": "p-proceedings",
+   "ring": "the-people",
+   "date": "1915-05-28",
+   "title": "1915 — the proceedings at Neuburg",
+   "text": "DOCUMENTED — court record. Before Hinterkaifeck was a murder file it was a court file, and the family's story turns on it. On 28 May 1915 the district court at Neuburg an der Donau convicted Andreas Gruber and his daughter Viktoria of incest: the indictment covered the years 1907 to 1910. Andreas was sentenced to one year in prison; Viktoria served one month. The proceedings had begun on a denunciation — the surviving summaries do not agree on who denounced them, and this brain carries the disagreement rather than a name it cannot prove. What the law of 1915 called a shared crime, in its colder arithmetic, this brain states the way the family's other points state it: a father's abuse of his daughter, prosecuted with the daughter punished beside him — a month of her life taken for what was done to her. The conviction is the fixed ground under everything that followed. It is why Josef's paternity could be believed and could never be proved; and it stood in the family's file when Munich's investigators arrived in 1922. It returned to court once more in 1919, when Schlittenbauer's report of Viktoria's words brought a second prosecution, and his shifting testimony let it fail — that failure belongs to the paternity question, and stands with it. Sources: the Neuburg proceedings as carried in the case's literature and reference records (Leuschner's documentation; the German Historisches Lexikon Bayerns; the English and German reference summaries) — court, dates and sentences agree across them."
   },
   {
    "id": "p-maria",
@@ -525,6 +532,20 @@
    "title": "The lost evidence — what would settle it is gone",
    "date": "1945-01-01",
    "text": "Ask what could settle Hinterkaifeck today, and the answer is an inventory of losses. The victims' skulls — the bone that met the weapon — were taken to Munich and lost in the Second World War. Much of the original file burned in the wartime archives; autopsy detail survives at second hand. The farm itself, the one scene, was demolished in 1923, a year after the crime. The crime scene was trampled in its first hours; the oven Plöckl saw burning was never examined; fingerprints were never taken. No physical evidence is known to survive that modern forensics could retest. The case is not unsolved for want of cleverness — a hundred suspects, two investigations, a century of books. It is unsolved because the evidence was spent, scattered and burned faster than the questions could be asked of it."
+  },
+  {
+   "id": "q-leuschner",
+   "ring": "the-open-questions",
+   "date": "1978-01-01",
+   "title": "THE STANDARD ACCOUNT — Peter Leuschner's documentation",
+   "text": "THE CASE'S LITERATURE — the documentation this brain, and nearly every account since, stands on. Peter Leuschner, a Munich journalist, was the first reporter given the Munich police files to work from; after years of research in the Munich and Augsburg archives he published Der Mordfall Hinterkaifeck — 'Germany's most mysterious murder case' — in 1978: a comprehensive documentation of the crime and of the investigation. The German reference record notes plainly that parts of it are dramatised, and this brain carries the caution with the debt. The book was reissued in 1997 and again, revised, in 2007, as Spuren eines mysteriösen Verbrechens — 'Traces of a Mysterious Crime'; a paperback followed in 2009. The 1981 documentary Hinterkaifeck – Symbol des Unheimlichen was adapted from it. Much of what the case's summaries repeat — the Gump candidacy in its fullest documentary form, the clairvoyants and the skulls, the texture of the investigation itself — reaches the present through Leuschner's pages, because he read the file while more of it survived than survives now. His documentation is therefore two things at once: the case's standard account, and — as the original file has burned and scattered — part of the evidence's own afterlife. This brain's preamble cites it by name; it stands here as a point because a record's keeper is part of the record."
+  },
+  {
+   "id": "q-tannoed",
+   "ring": "the-open-questions",
+   "date": "2006-01-01",
+   "title": "THE NOVEL — 'Tannöd' (2006), the farm renamed",
+   "text": "FICTION — labeled as fiction, and filed for what it did to the case's afterlife. In January 2006 the German writer Andrea Maria Schenkel published Tannöd, a short crime novel that retells the Hinterkaifeck killings with everything renamed and the decade moved: a fictional farm called Tannöd in the 1950s, a family called Danner, a village that watches and keeps silent — the events unmistakably this case's, the names deliberately not. It won the Deutscher Krimi Preis for 2007, stood sixteen weeks at the top of the Spiegel bestseller list, and had sold a million copies by May 2009; in English it appeared as The Murder Farm. Bettina Oberli's film of it followed in November 2009. The novel also carried the case's literature into a courtroom: Leuschner accused Schenkel of building her book on his documentation without credit, and sued; the claim was dismissed, in the final instance by the Oberlandesgericht München in 2009. This brain holds the novel as it holds the record's other retellings: it is not evidence, and nothing in it is a source for any point here. But it is the door most living readers enter by — for a million of them, the six of Hinterkaifeck are met first on Schenkel's renamed farm — and a brain that maps what the record holds marks that door."
   },
   {
    "id": "q-mueller",
@@ -1106,6 +1127,91 @@
    "from": "s-absence",
    "to": "p-cazilia-young",
    "why": "The ledger that spoke: Cilli's empty place at school is half of this point — the child's absence, carried in her own ring."
+  },
+  {
+   "from": "p-proceedings",
+   "to": "p-andreas",
+   "why": "The convicted man: Andreas served the year's sentence Neuburg imposed, and came home to the farm."
+  },
+  {
+   "from": "p-proceedings",
+   "to": "p-viktoria",
+   "why": "The convicted daughter: Viktoria served a month beside her father's year — the law's arithmetic, stated here as the record of her abuse."
+  },
+  {
+   "from": "p-proceedings",
+   "to": "p-karl",
+   "why": "Karl Gabriel had married Viktoria in March 1914 and was dead at Arras by the time the court tried his wife."
+  },
+  {
+   "from": "p-proceedings",
+   "to": "p-schlittenbauer",
+   "why": "Schlittenbauer's 1919 report of Viktoria's words brought the charge back to court — and his shifting testimony let it fail."
+  },
+  {
+   "from": "p-proceedings",
+   "to": "q-josef",
+   "why": "The conviction is the fixed point beneath the paternity question: it proves the abuse of 1907–1910, not the conception of 1919."
+  },
+  {
+   "from": "p-proceedings",
+   "to": "i-reingruber",
+   "why": "The conviction stood in the family's file when Munich's investigators arrived in 1922 — the documented past they worked from."
+  },
+  {
+   "from": "q-leuschner",
+   "to": "i-gump",
+   "why": "The Gump candidacy stands in the file in its fullest form because Leuschner documented it."
+  },
+  {
+   "from": "q-leuschner",
+   "to": "i-skulls",
+   "why": "The clairvoyants' examination of the skulls reaches the present largely through Leuschner's documentation of the Munich file."
+  },
+  {
+   "from": "q-leuschner",
+   "to": "q-evidence-lost",
+   "why": "He read the file while more of it survived; as the originals burned and scattered, his documentation became part of what survives."
+  },
+  {
+   "from": "q-leuschner",
+   "to": "q-tannoed",
+   "why": "Leuschner accused Schenkel of building Tannöd on his research uncredited; the Munich courts dismissed the claim in the last instance in 2009."
+  },
+  {
+   "from": "q-leuschner",
+   "to": "q-mueller",
+   "why": "The case's two literatures: Leuschner's file-bound documentation, and James's pattern argued across an ocean — each labeled for what it is."
+  },
+  {
+   "from": "q-leuschner",
+   "to": "i-2007",
+   "why": "The academy's 2007 review worked a record Leuschner's editions had kept in print for thirty years."
+  },
+  {
+   "from": "q-tannoed",
+   "to": "q-leuschner",
+   "why": "The novel's debt to the documentation became a lawsuit — Leuschner's plagiarism claim, dismissed by the Oberlandesgericht München in 2009."
+  },
+  {
+   "from": "q-tannoed",
+   "to": "f-place",
+   "why": "Schenkel moved the farm, renamed it Tannöd and set it in the 1950s — the Einöde under a fiction's name, recognised at once."
+  },
+  {
+   "from": "q-tannoed",
+   "to": "f-shrine",
+   "why": "The six lie at Waidhofen under their own names; the novel's million readers meet them renamed — the stone does not change."
+  },
+  {
+   "from": "q-tannoed",
+   "to": "q-mueller",
+   "why": "Two retellings, two methods: James argues a pattern from the record; Schenkel imagines the village from inside it. Neither is evidence."
+  },
+  {
+   "from": "q-tannoed",
+   "to": "p-neighbours",
+   "why": "The novel's chorus — a village that saw, suspected and kept silent — is drawn from the world the neighbours' testimony preserves."
   }
  ]
 }

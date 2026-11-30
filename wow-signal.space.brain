@@ -5,8 +5,8 @@
  "title": "THE WOW! SIGNAL BRAIN — seventy-two seconds in 1977, the search since, and the long silence, as one map",
  "authored": "2026-11-30",
  "author": "Nyx (Muse Spark)",
- "directed_by": "Adrian '80' Gibson",
- "preamble": "This brain organises the documented record of the Wow! signal — the instrument that caught it, the data that survives, the searches that followed, and every explanation proposed since 1977 — and labels each explanation as what it is. None is confirmed. This sphere does not claim the signal was a message, a ship, or a hoax. It claims the file is open, and it shows the working: what was measured, what was checked, what was ruled out, and what nearly fifty years of listening have added — which is, so far, silence.",
+ "directed_by": "Adrian '80' Gibson Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "This brain organises the documented record of the Wow! signal — the instrument that caught it, the data that survives, the searches that followed, and every explanation proposed since 1977 — and labels each explanation as what it is. None is confirmed. The November 2026 expansion, made under the family's no-cap ruling and grown only to the size the record carries, adds the file's two newest documents: the 2024 'Arecibo Wow!' proposal — the first natural mechanism offered with a name and a physics, filed as proposed and disputed — and the 2025 re-measurement that revised the signal's own frequency, strength, and sky position. This sphere does not claim the signal was a message, a ship, or a hoax. It claims the file is open, and it shows the working: what was measured, what was checked, what was ruled out, and what nearly fifty years of listening have added — which is, so far, silence.",
  "core": {
   "id": "core",
   "title": "Seventy-two seconds, then silence",
@@ -155,6 +155,13 @@
    "title": "The frequency — two numbers, one neighbourhood",
    "date": "1977-08-15",
    "text": "The signal's exact frequency is quoted two ways in the literature — about 1420.36 MHz or about 1420.46 MHz — because the Big Ear's receiver design leaves a small ambiguity in reconstructing the absolute frequency from the channel that lit up. The hydrogen line itself rests at 1420.4058 MHz, squarely between the two estimates. Both readings place the signal within a whisker of the line — closer than chance would casually put it, and inside the internationally protected band where no terrestrial transmitter was licensed to speak. The ambiguity is preserved here rather than resolved, because it is part of the record: the case's most important number has an error bar, and the error bar straddles the most important frequency in the sky. Even the uncertainty, in this case, is suggestive — which is itself a reason for the discipline this brain applies to it."
+  },
+  {
+   "id": "sgn-revised",
+   "ring": "signal",
+   "date": "2025-08-14",
+   "title": "The numbers, recomputed — the 2025 revision",
+   "text": "In August 2025, the Arecibo Wow! team — Méndez and ten colleagues — published the signal's first full re-measurement in nearly thirty years (arXiv:2508.10657), working from decades of previously unpublished Ohio SETI observations with modern methods. Three of this ring's settled numbers moved. The frequency: 1420.726 ± 0.005 MHz — offset far enough from the hydrogen line's rest frequency to imply a galactic source with a substantially higher radial velocity than the field had assumed. The strength: a peak flux density exceeding 250 Jy, higher than the earlier estimates. The place: two adjacent fields — right ascension 19h 25m 02s or 19h 27m 55s (±3s), declination −26° 57′ (±20′), in J2000 coordinates — narrower than the positions the 1990s left, and slightly displaced from them. The team read the revisions as further evidence against interference and for an astrophysical origin, noting that small, cold hydrogen clouds can indeed produce signals of this kind. The neighbouring points keep the 1977 record as it was first computed; this point is that record as recomputed in 2025. The file's measurements are now these, and every future search inherits them."
   },
   {
    "id": "sgn-novoice",
@@ -393,6 +400,13 @@
    "title": "A hoax — no evidence, no suspect, no motive that fits",
    "date": "1977-08-15",
    "text": "CONSIDERED AND UNSUPPORTED: that someone fabricated the signal — a student prank, an insider's joke written into the data. Against it: the printout's chain of custody through a working observatory's routine, the signal's obedience to beam physics no prankster of the era could easily simulate in the raw channel data, the absence of any claimant across fifty years of fame (hoaxes of this quality historically leak), and the discoverers' own lifelong restraint — hoaxers' colleagues do not usually spend decades saying 'unexplained' in careful print. The hypothesis is filed because a complete ring leaves no door unopened, and its status is stated as plainly as the others': no evidence supports it, and the evidence that exists leans the other way. The file is colder for some doors than others. This one is cold."
+  },
+  {
+   "id": "exp-arecibo",
+   "ring": "explanations",
+   "date": "2024-08-16",
+   "title": "The Arecibo proposal — a cold cloud, lit by a flare",
+   "text": "PROPOSED, AND DISPUTED: in August 2024 the file gained its first new explanation in years with a mechanism attached. Abel Méndez of the Planetary Habitability Laboratory at the University of Puerto Rico at Arecibo, with Kevin Ortiz Ceballos and Jorge Zuluaga, posted 'Arecibo Wow! I' (arXiv:2408.08513) — a preprint, not then peer-reviewed. Mining Arecibo's archived drift scans of February to May 2020, the team had found narrowband signals near the hydrogen line that resembled the Wow! signal in miniature — roughly a hundred times weaker, at several places in the sky — and identified them as emission from small, cold clouds of interstellar hydrogen. Their hypothesis for 1977: one such cloud, suddenly brightened. A strong transient radiation source behind it — a magnetar flare, or a soft gamma repeater — pumped the hydrogen into stimulated emission, a maser flare on the hydrogen line, and for seventy-two seconds the cloud shone like a transmitter. The narrow band, the strength, the clean rise and fall, and the silence ever since all follow: the alignment is rare, and the cloud shines only while the flare lasts. Méndez called it probably the best explanation so far. His own co-author called the mechanism 'definitely a bit speculative'; other astronomers have withheld assent, and the flare the mechanism requires has never been observed in the act — on the paper's own account, the Wow! signal would be its first recorded instance. The proposal also carries a warning home: if cold clouds can do this, every technosignature search has a new kind of false positive to fear. It is filed here at its exact standing — proposed, disputed, unconfirmed — and it is the strongest card the natural family has ever held."
   },
   {
    "id": "exp-verdict",
@@ -1132,6 +1146,56 @@
    "from": "ngt-wow",
    "to": "sil-lastword",
    "why": "The margin note opens the case and closes the sphere: first word of the legend, last word of the file — the same red ink."
+  },
+  {
+   "from": "sgn-revised",
+   "to": "sgn-frequency",
+   "why": "The number it supersedes: the 2025 re-measurement fixes the frequency at 1420.726 ± 0.005 MHz, replacing the pair of estimates this point records."
+  },
+  {
+   "from": "sgn-revised",
+   "to": "sgn-strength",
+   "why": "Louder than first computed: the revision raises the peak above 250 Jy, revising upward the strength this point states."
+  },
+  {
+   "from": "sgn-revised",
+   "to": "ngt-positions",
+   "why": "The two places, narrowed: the 2025 fields sit inside the pair of positions the Big Ear's horns left open in 1977 — and slightly displaced from them, which is part of why the source stayed lost."
+  },
+  {
+   "from": "sgn-revised",
+   "to": "exp-arecibo",
+   "why": "The sister paper: the same team's re-measurement reads its own numbers as favouring an astrophysical origin, consistent with the cold-cloud mechanism proposed the year before."
+  },
+  {
+   "from": "sgn-revised",
+   "to": "sea-bar",
+   "why": "The bar, given coordinates: any claimed repeat must now arrive in the narrowed fields, at the revised frequency, to count — the 2025 numbers are the test every future candidate sits."
+  },
+  {
+   "from": "exp-arecibo",
+   "to": "exp-natural",
+   "why": "The promissory note, given a payer: where the natural family could only gesture at 'a process we don't understand,' this proposal names one — stimulated emission in cold hydrogen — with a physics that can be argued with."
+  },
+  {
+   "from": "exp-arecibo",
+   "to": "exp-comet",
+   "why": "The mundane family's two testable claims, side by side: Paris put the hydrogen around comets, Méndez in interstellar clouds lit by a flare. Both hydrogen, both filed proposed-and-disputed, neither sustained."
+  },
+  {
+   "from": "exp-arecibo",
+   "to": "sgn-hydrogen",
+   "why": "The dial tone becomes the voice: in this proposal the hydrogen line is not the signal's chosen channel but its substance — the cloud itself shining at its own frequency."
+  },
+  {
+   "from": "exp-arecibo",
+   "to": "sgn-once",
+   "why": "A mechanism that predicts its own singularity: flare, cloud, and telescope must align, so one occurrence in fifty years is not the proposal's embarrassment but its expectation."
+  },
+  {
+   "from": "exp-arecibo",
+   "to": "exp-verdict",
+   "why": "The sum it does not change: proposed in 2024 and disputed since, it enters the file as the natural family's strongest card — and the ring still closes on 'unexplained.'"
   }
  ]
 }
