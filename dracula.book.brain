@@ -5,7 +5,7 @@
  "title": "DRACULA BOOK BRAIN — Bram Stoker's novel as one map: the letters, the Count, the hunters, and the long afterlife",
  "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — a book brain for the Mystery Brains project, made under 80's open brain latitude (2026-11-30): the same discipline on Bram Stoker's Dracula, 1897. Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30)",
+ "directed_by": "80 — a book brain for the Mystery Brains project, made under 80's open brain latitude (2026-11-30): the same discipline on Bram Stoker's Dracula, 1897. Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
  "preamble": "READ ME FIRST — SPOILER WARNING, PLAINLY STATED: this brain gives away the entire novel, ending included — that is its job. It is a map of Bram Stoker's Dracula (1897): a novel told entirely in documents, in which a Transylvanian count comes to England and is hunted down by a band of letter-writing, diary-keeping, telegram-sending Victorians. One discipline runs through it: the text and its readings are kept apart. What the novel says is stated as the novel's fact; what critics, filmmakers, and folklore have made of it is labeled a reading, a borrowing, or a contest — every time. Where scholarship itself argues — how much of Vlad the Impaler is really in the Count, what the word 'nosferatu' really is — the argument is mapped and labeled contested. Begin at the centre.",
  "core": {
   "id": "core",
@@ -471,6 +471,34 @@
    "text": "CONTESTED: the word nosferatu, which the novel uses as the learned term for the un-dead, came to Stoker from Emily Gerard — but philologists have long doubted it is a genuine Romanian word at all. Romanian's vampire vocabulary runs to strigoi and moroi; nosferatu may be a garbled transmission — perhaps of a Greek-derived word for plague-bearer — dignified by Gerard, canonised by Stoker, and later fixed on film by Murnau's title. The dispute is small and perfect: even the monster's technical name is a document with a doubtful chain of custody. This brain labels it contested and keeps it, because the novel's world is built of such transmissions — folklore is what survives the copying, errors included."
   },
   {
+   "id": "src-guest",
+   "ring": "sources",
+   "date": "1914-01-01",
+   "title": "Dracula's Guest — the episode that reached print late",
+   "text": "In 1914, two years after Stoker's death, his widow Florence published Dracula's Guest and Other Weird Stories, and her preface made a claim this brain files with its answer attached: the title story, she wrote, was an episode from Dracula 'originally excised owing to the length of the book.' It fits the novel's seam — an unnamed Englishman, plainly Harker, spends Walpurgis Night, 30 April, in a ruined Munich graveyard the day before the novel opens with his departure; he finds the tomb of Countess Dolingen of Gratz — 'The dead travel fast' — sleeps under a great wolf's guard, and learns the Count himself had ordered his protection. Florence's word is evidence, but it is not the whole record: Miller and Eighteen-Bisang, reading the surviving notes, hold that the Munich episode grew from the novel's early plans yet was never its intended first chapter, and Leatherdale agrees the famous 'lost chapter' is a legend grown on a widow's preface. What is certain is narrower, and enough: Stoker wrote it, set it aside, and it reached print only as his estate's first act of publication."
+  },
+  {
+   "id": "src-vambery",
+   "ring": "sources",
+   "date": "1890-04-01",
+   "title": "Ármin Vámbéry — the dinner that may have mattered",
+   "text": "CONTESTED: in April 1890 Stoker dined with Ármin Vámbéry — Hungarian traveller, orientalist, professor at Budapest — after a Lyceum performance of The Dead Heart, and Stoker's own reminiscences record the meeting warmly and say nothing of vampires. From that silence a large claim grew: McNally and Florescu credited Vámbéry with turning Stoker toward Transylvania and retailing the historical Dracula's atrocities over dinner. The novel itself keeps a trace — Van Helsing cites 'my friend Arminius, of Buda-Pesth University' as his authority on the Voivode Dracula. But the documents refuse to carry the dinner further: no letter between the men survives, Vámbéry's own books never mention Vlad, and Elizabeth Miller's verdict stands as the record's answer — there is no documented evidence that Vámbéry gave Stoker any information about Vlad Tepes or vampires at all. This brain files the dinner as it files the word 'nosferatu': a real meeting, a real name in the text, and a chain of custody that breaks exactly where the legend needs it to hold."
+  },
+  {
+   "id": "src-irving",
+   "ring": "sources",
+   "date": "1878-01-01",
+   "title": "Henry Irving — the manager's master",
+   "text": "READING, LABELED: from 1878 Stoker ran Henry Irving's Lyceum — business manager, press agent, secretary — and gave the great actor-manager twenty-seven years of devotion that Irving rarely returned. A standing line of biography, argued most fully by Barbara Belford (1996), reads the Count off the employer: tall, saturnine, flamboyant, mesmerising — an egotist whose fascination made being drained by him a pleasure — transplanted into the boyar who keeps a young clerk prisoner and feeds on everyone within reach. Stoker did want Irving to play the part: at the 1897 Lyceum reading of the novel the Count was offered to him, and Irving's whole review was one word — 'Dreadful!' The counter-case is also on the record: Paul Murray (2004) answers that the match rests on height, theatrical hours, and an exploitation Stoker never documented feeling. This brain files Irving where it files the Irish reading: a serious interpretation by serious biographers, resting on a real and documented servitude — and unprovable from the text alone."
+  },
+  {
+   "id": "src-dmitry",
+   "ring": "sources",
+   "date": "1885-10-24",
+   "title": "The Dmitry — the real Demeter",
+   "text": "The Demeter had a real original, and she is documented to the hour. On 24 October 1885 the Russian schooner Dmitry of Narva, 120 tons, in ballast of silver sand, ran for Whitby in a gale; her master Sikki threaded the harbour entrance to cheers from the shore, then she drifted onto Tate Hill Sands and broke up over the following day — photographed in her ruin by Francis Meadow Sutcliffe, and abandoned by a crew who all survived. Five years later Stoker, holidaying in the town, sought the story out from the coastguard boatman William Petherick and carried the wreck home in his notes. The borrowings are exact, and the inventions are the point: Narva becomes Varna, an anagram; the silver sand stays; but the real ship lost nobody, while Stoker's arrives with her captain dead at the wheel and a great dog leaping ashore. This brain keeps the Dmitry among the sources because she is the dossier method in miniature — a true document, faithfully copied where it served, and rewritten precisely where the horror needed it."
+  },
+  {
    "id": "aft-1897",
    "ring": "afterlife",
    "title": "1897 — publication and first notices",
@@ -539,6 +567,41 @@
    "title": "Why he will not die",
    "date": "2026-11-30",
    "text": "The Count was killed at sunset on 6 November 1897, in a paragraph, by two knives — and has been resurrected by every generation since, in every medium invented after his death and several before it. The reasons are in this sphere: a villain built entirely from other people's documents belongs to whoever keeps documents; a rulebook monster can be re-hunted by any age that learns the rules; a story about an old world invading a new one retells itself wherever the centuries rub. Stoker, the theatre manager, built better than he knew: he left no authentic originals, as his last page confesses — only copies, endlessly reprintable. The dossier cannot be closed because it was never sealed. Neither, therefore, can he."
+  },
+  {
+   "id": "aft-florence",
+   "ring": "afterlife",
+   "date": "1922-04-27",
+   "title": "Florence Stoker — the widow who sued",
+   "text": "The Nosferatu lawsuit has a plaintiff, and she earns her own point. Florence Balcombe Stoker — Bram's widow and literary executor, living on shrinking royalties in Knightsbridge — learned of Murnau's film from a Berlin premiere programme mailed to her anonymously, and understood at once that nobody had asked her permission. On 27 April 1922 she joined the Incorporated Society of Authors so that it would sue on her behalf, then wrote her letters by the half-dozen a month for three years, against a defendant already bankrupt and a Society already reluctant. In July 1925 the German court ruled for her and ordered every negative and print of Nosferatu destroyed — a total legal victory that paid her nothing, over a film she had never seen. She pursued it still, against a London Film Society screening that autumn; and then she turned the same tenacity to the lawful afterlife, licensing Deane's stage play and, in 1931, the first Dracula ever filmed with her blessing. The estate won in law and lost in fact — but the losing was done by prints and time. The winning was hers."
+  },
+  {
+   "id": "aft-makt",
+   "ring": "afterlife",
+   "date": "1901-01-01",
+   "title": "Makt Myrkranna — the Icelandic rewrite",
+   "text": "The strangest document in the afterlife is a translation that is not one. Serialised in Reykjavík's Fjallkonan through 1900–01 and published in book form in 1901, Valdimar Ásmundsson's Makt Myrkranna — 'Powers of Darkness' — claims to render Dracula into Icelandic, and instead rewrites it: shorter, earthier, its Count a political conspirator with a cult at his back, worked up from the still earlier Swedish Mörkrets makter of 1899. It carries a preface in Stoker's name presenting the tale as fact and invoking the Ripper murders — noticed in English by Richard Dalby in 1986, then shelved for a generation. In 2014 the Dutch scholar Hans Corneel de Roos finally read the Icelandic against the English and announced the difference to a startled field; his annotated translation, Powers of Darkness: The Lost Version of Dracula, followed in 2017. His boldest claim — that the variants descend from an early draft of Stoker's own — is one of three theories in play and is filed here as contested. The rewrite itself is not in doubt. Iceland read a different Dracula for a hundred and thirteen years, and nobody checked."
+  },
+  {
+   "id": "aft-revival",
+   "ring": "afterlife",
+   "date": "1977-10-20",
+   "title": "The Gorey revival — the Count in black and white",
+   "text": "The stage's second canonical Dracula arrived fifty years after its first. On 20 October 1977 the Deane–Balderston play reopened at Broadway's Martin Beck Theatre in a production designed entire by Edward Gorey: three pen-and-ink tableaux in black and white with a dash of red, bats hidden in the walls and furniture for audiences to hunt. Frank Langella's Count — romantic where Lugosi's was mesmeric — was nominated for a Tony; Gorey won one for his costumes; the production won for Most Innovative Production of a Revival and ran 925 performances, with Raul Julia among Langella's successors in the cape. When Langella carried the role into John Badham's 1979 film, the line back to 1927 closed: the same play, a new century's tailoring. This brain files Gorey's production beside Deane's because it did for the stage what Hammer had done for the screen — it gave a generation its own Dracula to picture, drawn this time in cross-hatching."
+  },
+  {
+   "id": "aft-herzog",
+   "ring": "afterlife",
+   "date": "1979-01-17",
+   "title": "Herzog's Nosferatu — the homage",
+   "text": "In 1979 Werner Herzog did openly what Murnau had done by stealth: he remade Nosferatu — shot for shot in places — as an act of homage to the film he called the greatest ever made in Germany. Klaus Kinski wore Schreck's rat-toothed, bald-headed makeup; Isabelle Adjani played Lucy as the story's centre of will; Bruno Ganz was his Jonathan; Delft stood in for Wismar and Pernštejn Castle for the Count's home, and the film was shot in English and German versions alike. One thing had changed since 1922: the novel was public property now, so the pirate's disguises could come off — Herzog restored Stoker's own names, and the Count is Dracula again. What he kept from Murnau is the weariness: Kinski's Count is a creature tired of his centuries, and the death Lucy engineers for him — holding him feeding past the dawn — is the sunlight rule, the invention the whole culture believes is Stoker's, perfected by its inventors' heirs. The brain files the film as the afterlife's most honest transaction: an unauthorised masterpiece answered, two generations on, by an authorised act of devotion to the theft."
+  },
+  {
+   "id": "aft-coppola",
+   "ring": "afterlife",
+   "date": "1992-11-13",
+   "title": "Coppola — Bram Stoker's Dracula",
+   "text": "Francis Ford Coppola's Bram Stoker's Dracula, released 13 November 1992, put the author's name in the title as a warranty. James V. Hart's script restores what a century of adaptation had cut — the full band of hunters, the Demeter's voyage, the Transylvanian ending — and Coppola shot it with the period's own trickery, in-camera effects under his son Roman's second unit rather than computers. The warranty covers the plot; it does not cover the engine. The film runs on a reincarnation romance — Vlad's wife Elisabeta, dead by her own hand in 1462, returned in Mina — that is Hart's invention entire, marketed under the tagline 'Love Never Dies'; and it fuses the Count with the historical Vlad wholesale, the very join this brain's sources ring files as contested. Gary Oldman's shape-shifting Count, Winona Ryder's Mina, Eiko Ishioka's costumes: the film won three Academy Awards and grossed over $215 million, returning the Count to the centre of the culture. Filed as the afterlife's richest paradox — the most faithful Dracula ever filmed, powered by the one thing Stoker never wrote."
   }
  ],
  "edges": [
@@ -1131,6 +1194,226 @@
    "from": "plc-castle",
    "to": "cnt-death",
    "why": "The castle gate is the death's address: the fortress he bought the century to escape to is where the century catches him."
+  },
+  {
+   "from": "src-guest",
+   "to": "src-notes",
+   "why": "The notes hold the Munich episode in embryo — the cut text is legible because the workshop survives."
+  },
+  {
+   "from": "src-guest",
+   "to": "let-jonathan",
+   "why": "The Guest's unnamed Englishman is Harker the day before his journal opens — the dossier's missing first page."
+  },
+  {
+   "from": "src-guest",
+   "to": "aft-florence",
+   "why": "Florence published it in 1914 under her own preface — the estate's first editorial act, and the source of the 'excised chapter' claim itself."
+  },
+  {
+   "from": "src-guest",
+   "to": "src-carmilla",
+   "why": "A beautiful countess asleep in her tomb, a visitor who cannot look away: scholars note the Guest's Carmilla echoes."
+  },
+  {
+   "from": "src-guest",
+   "to": "pry-jonathan-castle",
+   "why": "The wolf that guards him in Munich is the Count's protection extended ahead of the castle — the guest was claimed property before he was a prisoner."
+  },
+  {
+   "from": "src-vambery",
+   "to": "src-wilkinson",
+   "why": "The rival birth certificates: a dinner that may have talked, against a footnote that demonstrably named him — the documents prefer Wilkinson."
+  },
+  {
+   "from": "src-vambery",
+   "to": "src-vlad",
+   "why": "Vámbéry is the Vlad claim's favourite courier, and Miller's answer to him is her answer to the pamphlets: no document carries it."
+  },
+  {
+   "from": "src-vambery",
+   "to": "hnt-vanhelsing",
+   "why": "Van Helsing cites 'my friend Arminius, of Buda-Pesth University' — the dinner's guest survives inside the novel as the professor's authority."
+  },
+  {
+   "from": "src-vambery",
+   "to": "src-notes",
+   "why": "The notes are the court the dinner is tried in: seven years of papers, and no Vámbéry in them."
+  },
+  {
+   "from": "src-vambery",
+   "to": "aft-scholars",
+   "why": "The argument over the dinner is the scholars' trade in miniature — McNally and Florescu's construction against Miller's collation."
+  },
+  {
+   "from": "src-irving",
+   "to": "aft-stage",
+   "why": "Irving refused the Count at the Lyceum reading with one word — 'Dreadful!' — and the stage made its Dracula without him."
+  },
+  {
+   "from": "src-irving",
+   "to": "cnt-arrival",
+   "why": "The reading's claim in one line: the Count's commanding, mesmeric presence is the employer's, transplanted onto a boyar."
+  },
+  {
+   "from": "src-irving",
+   "to": "src-irish",
+   "why": "Two labeled readings, one discipline: the absentee landlord and the theatrical master both rest on Stoker's real biography, and neither can be proved from the text."
+  },
+  {
+   "from": "src-irving",
+   "to": "let-dossier",
+   "why": "The dossier's compiler was trained among prompt-books and press cuttings: the manager who filed a theatre nightly learned to file a Count to death."
+  },
+  {
+   "from": "src-irving",
+   "to": "hnt-jonathan",
+   "why": "Harker's captivity is the reading's mirror — the clerk who cannot leave the castle, written by the manager who could not leave the Lyceum."
+  },
+  {
+   "from": "src-dmitry",
+   "to": "let-demeter",
+   "why": "The log's original: a real wreck's flat record, whose form Stoker keeps and whose fate he reverses."
+  },
+  {
+   "from": "src-dmitry",
+   "to": "pry-demeter",
+   "why": "The crew who all survived became the crew taken one by one — the invention is measured exactly against the record."
+  },
+  {
+   "from": "src-dmitry",
+   "to": "plc-whitby",
+   "why": "Tate Hill Sands is the address both ships share: the Dmitry broke up there in 1885; the Demeter grounds there in the novel."
+  },
+  {
+   "from": "src-dmitry",
+   "to": "src-wilkinson",
+   "why": "Whitby gave Stoker both gifts in one holiday — the name in the library and the wreck from the coastguard. The town is the novel's true source shelf."
+  },
+  {
+   "from": "src-dmitry",
+   "to": "plc-searoad",
+   "why": "Varna is Narva rearranged: the sea road's first port is the real ship's home port with its letters shuffled."
+  },
+  {
+   "from": "aft-florence",
+   "to": "aft-nosferatu",
+   "why": "The lawsuit is hers: the film's point records the court's order; this one records the woman who spent three years obtaining it."
+  },
+  {
+   "from": "aft-florence",
+   "to": "aft-stage",
+   "why": "Having failed to kill the pirate outright, she licensed the lawful stage Count — Deane's adaptation was commissioned under her authority as part of the same crusade."
+  },
+  {
+   "from": "aft-florence",
+   "to": "aft-lugosi",
+   "why": "Universal's was the first Dracula filmed with her blessing — the crusade's end: the Count on screen legally at last."
+  },
+  {
+   "from": "aft-florence",
+   "to": "aft-1897",
+   "why": "The steady, unspectacular sales of Bram's lifetime became his widow's income — the estate she defended so fiercely was also her living."
+  },
+  {
+   "from": "aft-florence",
+   "to": "aft-scholars",
+   "why": "Her letters to the Society of Authors are among the papers the scholars now collate — the plaintiff became part of the dossier."
+  },
+  {
+   "from": "aft-makt",
+   "to": "src-name",
+   "why": "Two documents with doubtful chains of custody: a word Gerard may have garbled, and a 'translation' Ásmundsson rewrote — the monster travels by copying."
+  },
+  {
+   "from": "aft-makt",
+   "to": "aft-scholars",
+   "why": "De Roos's collation of the Icelandic against the English is the dossier method at its purest — and his early-draft theory is filed, like Miller's cases, to be weighed rather than believed."
+  },
+  {
+   "from": "aft-makt",
+   "to": "aft-undead",
+   "why": "A whole nation read a different Count for a hundred and thirteen years and he lost nothing by it — the copies multiply because there are no authentic originals."
+  },
+  {
+   "from": "aft-makt",
+   "to": "let-dossier",
+   "why": "Even the form forked in transmission: one Swedish strand of Mörkrets makter keeps the dossier whole, the other abandons it after Transylvania."
+  },
+  {
+   "from": "aft-makt",
+   "to": "cnt-plan",
+   "why": "The Icelandic Count's political conspiracy enlarges the plan beyond one colonist's beachhead — a Count who organises, where the English text's Count only acquires."
+  },
+  {
+   "from": "aft-revival",
+   "to": "aft-stage",
+   "why": "The same Deane–Balderston play, fifty years on: the drawing-room Count redrawn in Gorey's cross-hatching."
+  },
+  {
+   "from": "aft-revival",
+   "to": "aft-lugosi",
+   "why": "Langella followed Lugosi's exact road — the stage's Count carried to film, in Badham's 1979 version."
+  },
+  {
+   "from": "aft-revival",
+   "to": "aft-hammer",
+   "why": "The century's second half divides between them: Lee's predator restored appetite on film while Gorey's drawing restored elegance on stage."
+  },
+  {
+   "from": "aft-revival",
+   "to": "aft-florence",
+   "why": "The play existed to be revived because Florence licensed it as a lawful weapon — the widow's strategy still paying out in 1977."
+  },
+  {
+   "from": "aft-herzog",
+   "to": "aft-nosferatu",
+   "why": "The homage is explicit: Herzog rebuilt Murnau's film shot for shot in places, to honour the masterpiece the court tried to burn."
+  },
+  {
+   "from": "aft-herzog",
+   "to": "aft-florence",
+   "why": "By 1979 the copyright Florence defended had lapsed — Herzog restored Stoker's names without asking any widow."
+  },
+  {
+   "from": "aft-herzog",
+   "to": "cnt-death",
+   "why": "Herzog keeps the invented sunlight death but gives it an engineer: Lucy holds him past the dawn. The novel's sunset paragraph becomes a woman's chosen act."
+  },
+  {
+   "from": "aft-herzog",
+   "to": "pry-lucy",
+   "why": "Adjani's Lucy is the film's centre of will — the prey turned the Count's executioner, a Lucy the dossier implies but never stages."
+  },
+  {
+   "from": "aft-herzog",
+   "to": "aft-hammer",
+   "why": "Two postwar European Counts: Lee's appetite at Hammer, Kinski's exhaustion for Herzog — the predator and the penitent."
+  },
+  {
+   "from": "aft-coppola",
+   "to": "cnt-vlad",
+   "why": "The film asserts as biography what the count's ring files as contested: its Dracula simply is Vlad, chapel, curse and all."
+  },
+  {
+   "from": "aft-coppola",
+   "to": "pry-mina",
+   "why": "Hart's Mina is Elisabeta returned; the prey ring records what the novel actually does to her — a curse, not a romance."
+  },
+  {
+   "from": "aft-coppola",
+   "to": "aft-hammer",
+   "why": "Coppola's sumptuous spectacle answers Hammer's Technicolor appetite at ten times the budget — the Count as pageant, again."
+  },
+  {
+   "from": "aft-coppola",
+   "to": "aft-lugosi",
+   "why": "The fidelity warranty is aimed at this point: against the stage-tailored Universal Count, Coppola promised Stoker's own — and mostly delivered Stoker's plot."
+  },
+  {
+   "from": "aft-coppola",
+   "to": "aft-undead",
+   "why": "Three Academy Awards and a generation's definitive images: after 1992 the Count's face is Oldman's gallery of faces — the resurrection continues on schedule."
   }
  ]
 }

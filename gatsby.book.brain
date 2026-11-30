@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "book",
  "title": "THE GREAT GATSBY BOOK BRAIN — the whole novel as one map: its people, places, symbols and lines",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — the first book brain, launching @nyx.bookbrains: CliffNotes reimagined as a sphere, built to the Mystery Brains standard. (2026-11-28)",
- "preamble": "READ ME FIRST — SPOILER WARNING, PLAINLY STATED: this brain gives away the entire novel, ending included — that is its job. It is a map of F. Scott Fitzgerald's The Great Gatsby (1925): the people, the plot, the places, the symbols, the themes, the famous lines, and the book's own strange afterlife, held as points on rings around one centre and joined by synapses that must state their reason. Two disciplines govern it. First: a map is not the book. This brain can show you how the novel is built; it cannot read it for you — read the novel. Second: the brain keeps two kinds of knowledge apart and labels them. What the novel itself says is stated as the text's fact. What readers and critics have made of it — the symbolism and theme readings — is labeled a reading wherever it appears ('read as', 'critics have long read'), because an interpretation, however famous, is not something the book says. Quotations are exact and brief; the novel is in the public domain, and this brain maps it rather than reprinting it. Enter at the centre for the book in one breath; at THE PEOPLE for who everyone is; at THE PLOT to walk the summer; at THE LINES for the sentences the book is remembered by; at THE WORLD for Fitzgerald, the Jazz Age, the flop of 1925, and the soldiers who rescued it.",
+ "directed_by": "80 — the first book brain, launching @nyx.bookbrains: CliffNotes reimagined as a sphere, built to the Mystery Brains standard. (2026-11-28) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — SPOILER WARNING, PLAINLY STATED: this brain gives away the entire novel, ending included — that is its job. It is a map of F. Scott Fitzgerald's The Great Gatsby (1925): the people, the plot, the places, the symbols, the themes, the famous lines, and the book's own strange afterlife, held as points on rings around one centre and joined by synapses that must state their reason. Two disciplines govern it. First: a map is not the book. This brain can show you how the novel is built; it cannot read it for you — read the novel. Second: the brain keeps two kinds of knowledge apart and labels them. What the novel itself says is stated as the text's fact. What readers and critics have made of it — the symbolism and theme readings — is labeled a reading wherever it appears ('read as', 'critics have long read'), because an interpretation, however famous, is not something the book says. Quotations are exact and brief; the novel is in the public domain, and this brain maps it rather than reprinting it. Enter at the centre for the book in one breath; at THE PEOPLE for who everyone is; at THE PLOT to walk the summer; at THE LINES for the sentences the book is remembered by; at THE WORLD for Fitzgerald, the Jazz Age, the flop of 1925, and the soldiers who rescued it. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — restores the people the first map squeezed out: Klipspringer the boarder, Michaelis the principal witness, Catherine who swore, and the McKees from the flat below; adds the inquest and the guest list, the plot's two documents; the apartment at 158th Street among the places; Tom's book among the themes, filed as the reading it is; and Trimalchio, the title the novel carried longest, in the World.",
  "core": {
   "id": "core",
   "title": "THE BOOK — one breath",
@@ -135,6 +135,34 @@
    "text": "Daisy and Tom's daughter, about three, who appears exactly once in the action — brought in by her nurse at the Buchanans' on the hottest day, in a white dress, while Gatsby stares at her 'surprised' — as if, Nick thinks, he had never really believed in her existence before. That is her function and her weight: she is the evidence that the five years happened, that Daisy lived a life in them, with a child in it — the fact Gatsby's demand ('tell Tom you never loved him') must erase and cannot. Daisy shows her off like a accomplishment — 'I got dressed before luncheon' — and sends her back to the nurse. Readers have long noted that the novel gives the child almost no reality beyond that doorway; she is less a character than a clock, striking the hour Gatsby refuses to hear."
   },
   {
+   "id": "peo-klipspringer",
+   "ring": "the-people",
+   "date": "1922-06-01",
+   "title": "Ewing Klipspringer — the boarder",
+   "text": "A man named Klipspringer was there so often and so long that he became known as 'the boarder' — 'I doubt if he had any other home.' The guest who never went home: a shabby, starved-looking young man who slept in Gatsby's house all summer, ate his food, used his beach, and on the reunion afternoon was woken from a chair to play the piano — 'The Love Nest,' then 'Ain't We Got Fun,' the era's own shrug set to music. He is the parties' hundreds reduced to one honest figure: the hospitality consumed as lodging, the host known not at all. After the murder, Nick telephones guests about the funeral and reaches him in Greenwich, staying with people who rather expect him at a picnic. He will certainly try to come. What he called up about was a pair of shoes he left there — tennis shoes; he is sort of helpless without them. Nick hangs up. Owl Eyes came to the grave marveling; Klipspringer sent for his footwear. Between them they are the whole guest list's verdict."
+  },
+  {
+   "id": "peo-michaelis",
+   "ring": "the-people",
+   "date": "1922-06-01",
+   "title": "Michaelis — the principal witness",
+   "text": "The young Greek who ran the coffee joint beside the ashheaps, four years Wilson's neighbor, and — in the text's own words — the principal witness at the inquest. Michaelis is the valley's working pair of eyes. It is he who finds Wilson on the fatal afternoon 'pale as his own pale hair and shaking all over,' hears that Myrtle is locked in upstairs until the day after tomorrow, and carries the husband's strange new suspiciousness home with him; he who comes back toward the garage that night and reaches Myrtle's body among the first; he who reports that there were two cars, and is not even sure of the death car's color. His decency is ordinary and real — he advises, he returns, he tries to persuade — and it is precisely his ordinary testimony that the official record is built from. What the record knows, it knows mostly through Michaelis. What it gets wrong, it gets wrong standing on his honest, partial view."
+  },
+  {
+   "id": "peo-catherine",
+   "ring": "the-people",
+   "date": "1922-06-01",
+   "title": "Catherine — the sister who swore",
+   "text": "Myrtle's sister: 'a slender, worldly girl of about thirty, with a solid, sticky bob of red hair, and a complexion powdered milky white.' Catherine appears twice, and both times she edits the record in the same direction. At the apartment party she supplies the affair's alibi — Tom would marry Myrtle, she explains, but Daisy is a Catholic, and Catholics don't believe in divorce; Nick notes, dryly, that Daisy was not a Catholic, and is astonished at 'the magnitude of her lie.' At the inquest she completes the work. She 'might have said anything, and didn't say a word': she looked at the coroner with determined eyes and swore that her sister had never seen Gatsby, that her sister was completely happy with her husband, that her sister had been into no mischief whatever — and convinced herself of it, and cried into her handkerchief. It is perjury as family loyalty, and it works. Her oath is the stone that seals the official story."
+  },
+  {
+   "id": "peo-mckees",
+   "ring": "the-people",
+   "date": "1922-06-01",
+   "title": "The McKees — the flat below",
+   "text": "Chester McKee and his wife Lucille, summoned up from the flat below to complete Myrtle's party. He is 'a pale, feminine man' with a white spot of lather still on his cheekbone, in the 'artistic game' — a photographer, and the author of the apartment's one picture, the over-enlarged photograph in which a hen resolves, at a distance, into a stout old lady in a bonnet. Lucille is one of the era's tireless gossips, retailing dresses, prices, and other people's arrangements between drinks. The McKees are the careless world at its lower shelf: the same hunger for standing and the same borrowed glamour as the Eggs, without the money that makes the Buchanans' version look like ease. Nick leaves the party at four in the morning and waits for the train half asleep, 'enchanted and repelled by the inexhaustible variety of life.' The party's true souvenir is his sentence, not McKee's photographs."
+  },
+  {
    "id": "plo-dinner",
    "ring": "the-plot",
    "title": "Dinner at the Buchanans'",
@@ -212,6 +240,20 @@
    "text": "A point about architecture, because a book brain should show the joinery. The novel is nine chapters and three movements. Chapters 1–3 are exposition by atmosphere: a dinner, a party for Myrtle, a party for everyone — the people introduced as rumors, voices, surfaces. Chapters 4–6 turn the key: the request, the reunion, the past told true. Chapters 7–9 are the collapse, compressed into barely a week: the Plaza, the road, the vigil, the funeral. Fitzgerald builds the book like his narrator builds his account — from the outside in, from noise toward a centre that turns out to be a boy on a beach in North Dakota. The parties take a hundred pages to assemble; the death takes a paragraph. That disproportion is not an accident of pacing; it is the novel's argument about what the glittering surface is worth, made in structure rather than in statement — which is why this ring exists beside THE THEMES: the book's deepest readings are usually its arrangements."
   },
   {
+   "id": "plo-guestlist",
+   "ring": "the-plot",
+   "date": "1922-07-05",
+   "title": "The guest list — written on a timetable",
+   "text": "'Once I wrote down on the empty spaces of a time-table the names of those who came to Gatsby's house that summer.' The timetable is headed 'This schedule in effect July 5th, 1922,' and is disintegrating at its folds when Nick reads the grey names back: the Chester Beckers and the Leeches and a man named Bunsen; Doctor Webster Civet, who was drowned last summer up in Maine; Edgar Beaver, whose hair they say turned cotton-white one winter afternoon for no good reason at all; the Blackbucks, who gathered in a corner and flipped up their noses like goats; Ripley Snell, there three days before he went to the penitentiary; Beluga the tobacco importer and Beluga's girls; James B. ('Rot-Gut') Ferret, who wandered into the garden when he was cleaned out. It is the parties rendered as a document — the summer's whole society, itemized — and Nick states its evidentiary purpose outright: the names 'will give you a better impression than my generalities of those who accepted Gatsby's hospitality and paid him the subtle tribute of knowing nothing whatever about him.' The funeral is this list read backward."
+  },
+  {
+   "id": "plo-inquest",
+   "ring": "the-plot",
+   "date": "1922-09-01",
+   "title": "The inquest — the case in its simplest form",
+   "text": "After the deaths come the proceedings. The inquest into Myrtle Wilson's death hears Michaelis, the principal witness, whose testimony brings to light Wilson's suspicions of his wife — and Nick thinks the whole tale will shortly be served up in the newspapers, grotesque, circumstantial, eager, and untrue. Then Catherine, who might have said anything, doesn't say a word: her sister never saw Gatsby, was completely happy with her husband, was into no mischief whatever. She convinces the room, and herself. 'So Wilson was reduced to a man \"deranged by grief\" in order that the case might remain in its simplest form. And it rested there.' No driver is found. No affair exists. Nobody at the Plaza, nobody in the shrubbery outside the Buchanans' window, is ever called. The inquest is the novel's official record being written in front of us — accurate in nearly every particular it touches, false in everything it omits — and the book Nick writes is the record's correction, filed two years late."
+  },
+  {
    "id": "pla-westegg",
    "ring": "the-places",
    "title": "West Egg — the less fashionable",
@@ -280,6 +322,13 @@
    "title": "New York — the white heaps",
    "date": "1922-07-01",
    "text": "The city is the book's third pole: where Nick works, where Tom keeps Myrtle's apartment, where Wolfsheim eats lunch in a cellar, and where the Plaza confrontation happens. Crossing the Queensboro Bridge, Nick gives the city its one unironic hymn: 'The city seen from the Queensboro Bridge is always the city seen for the first time, in its first wild promise of all the mystery and the beauty in the world.' The promise is real in the sentence and spent by the plot: everything New York actually delivers in this book is an affair, a fix, a quarrel, a death arranged by telephone. Readers have noted that the bridge passage is Gatsby's kind of sentence — the city as pure prospect — placed in Nick's mouth at the start of the drive that ends at the Plaza, as if the dream's rhetoric were contagious and the narrator its first carrier."
+  },
+  {
+   "id": "pla-apartment",
+   "ring": "the-places",
+   "date": "1922-06-01",
+   "title": "The apartment — 158th Street",
+   "text": "At 158th Street the cab stopped at one slice in a long white cake of apartment-houses: the flat Tom keeps for Myrtle, on the top floor — a small living-room, a small dining-room, a small bedroom, and a bath, crowded to the doors with tapestried furniture entirely too large for it, scenes of ladies swinging in the gardens of Versailles to stumble over continually. Everything here is the mansion inverted. The hostess buys a puppy on the street for ten dollars, orders ice, and changes her dress — and with it, Nick notices, her personality — in the middle of her own party; the whisky comes out of a locked bureau door; the guests are summoned from the flat below; and the afternoon ends the way the Buchanans' world keeps ending, in carelessness with a body attached: Tom breaks Myrtle's nose 'with a short deft movement,' there are towels soaked in the bathroom, and Nick is waiting for the four o'clock train. It is the East's other establishment — desire without the lawn, money without the manners, the same cruelty at retail price."
   },
   {
    "id": "sym-greenlight",
@@ -399,6 +448,13 @@
    "title": "The hollow centre",
    "date": "1925-04-10",
    "text": "READING: Teachers of the novel often point students to its pattern of beautiful containers with nothing inside: the mansion full of guests who know nothing of their host; the library's real books, uncut; the parties' jazz about a man who isn't there; Daisy's voice, an arrangement of notes; East Egg's white palace, housing a marriage kept together by 'whatever it was that kept them together.' Against the pattern stands exactly one filled thing: Gatsby's hope, which the book treats as real, enormous, and fatal. The reading that results — a world of exquisite surfaces arranged around a single genuine feeling, which the surfaces then destroy — is one of the tradition's most durable accounts of why the novel feels larger than its plot. It is offered here as the tradition offers it: a pattern a reader can verify in the text, not a thesis the text announces."
+  },
+  {
+   "id": "the-empires",
+   "ring": "the-themes",
+   "date": "1922-06-01",
+   "title": "'The Rise of the Colored Empires' — Tom's book",
+   "text": "At the first dinner Tom arrives with a book in his head: 'Civilization's going to pieces... If we don't look out the white race will be — will be utterly submerged. It's all scientific stuff; it's been proved.' The book, he says, is 'The Rise of the Colored Empires' by 'this man Goddard,' and everybody ought to read it. Critics have long read the garbled name as Fitzgerald's conflation: behind 'Goddard' stands Lothrop Stoddard, whose The Rising Tide of Color Against White World-Supremacy (1920) was the era's bestselling work of race science, with Madison Grant's The Passing of the Great Race (1916) in its shadow — the eugenic canon of Tom's class and moment, shelved beside the polo trophies. Filed as the reading it is: the speech is the Dream's fence made audible. The golden world of the Eggs was built partly on who was to be kept out of it, and here is its ideology, spoken aloud at its own dinner table by its own heir, while Daisy makes a face at a candle and Nick watches something make 'a slow knot' of Tom's features. The novel does not argue with the book. It lets the man who read it do that."
   },
   {
    "id": "lin-opening",
@@ -539,6 +595,13 @@
    "title": "The afterlife — film, stage, and the public domain",
    "date": "2013-05-01",
    "text": "RECORD. The book has been filmed in every era of cinema: a 1926 silent version (now lost), 1949 with Alan Ladd, 1974 with Robert Redford and Mia Farrow from Francis Ford Coppola's screenplay, a 2000 television film, and Baz Luhrmann's 2013 version with Leonardo DiCaprio, which took the novel's party aesthetic global again. A stage musical opened on Broadway in 2024. On January 1, 2021, the novel's U.S. copyright expired — ninety-five years after publication — and the book entered the public domain, promptly generating prequels, retellings, and new editions, including Nick, Michael Farris Smith's 2021 novel of Nick's war. This brain is itself a creature of that expiry: a map of the whole novel, quotes and all, published freely — the sort of thing that could not have been made, in this form, while the text was owned. The flop of 1925 now belongs to everyone, which is what its author, in his generous moments, said books were for."
+  },
+  {
+   "id": "wor-trimalchio",
+   "ring": "the-world",
+   "date": "1924-10-27",
+   "title": "Trimalchio — the title it kept longest",
+   "text": "RECORD. The novel went to its publisher under another name. In October 1924 Fitzgerald mailed Maxwell Perkins a complete typescript called Trimalchio in West Egg — Trimalchio being the freed slave in Petronius's Satyricon who climbs from nothing to give the ancient world's most ostentatious feast. Scribner's set the book in type under that title — the galleys are headed 'Fitzgerald's Trimalchio' — and it was in those galleys, sent to him in France, that Fitzgerald did his last and deepest rewriting: in Trimalchio, Gatsby's past is told early and largely straight; in the published novel it is withheld, scattered, and detonated late. The title itself he surrendered only at the end, and never happily — the making point on this ring lists the other candidates he tried. The early version survived in the set of galleys he kept among his papers, unread for seventy-five years. In 2000 Cambridge University Press published it as Trimalchio: An Early Version of The Great Gatsby, edited by James L. W. West III. The book thus has two selves in print: the feast with the host's secret told at once, and the feast as we have it — the same summer, the revelation moved to the end, where it could kill."
   }
  ],
  "edges": [
@@ -1141,6 +1204,231 @@
    "from": "the-obsession",
    "to": "peo-gatsby",
    "why": "Asks of him: the fork — love or obsession — is a question about this one man, and the novel arranged that no one, including Nick, gets to answer it for us."
+  },
+  {
+   "from": "peo-klipspringer",
+   "to": "plo-party",
+   "why": "The parties' truest measure: hundreds came as guests for an evening; Klipspringer came as a resident for a season — hospitality consumed as lodging."
+  },
+  {
+   "from": "peo-klipspringer",
+   "to": "plo-guestlist",
+   "why": "The guest list itself preserves him, in Nick's own words: there so often and so long that he became known as 'the boarder.'"
+  },
+  {
+   "from": "peo-klipspringer",
+   "to": "plo-funeral",
+   "why": "The funeral's emptiness, itemized in one telephone call: the boarder would not come to the grave, but asked after his tennis shoes."
+  },
+  {
+   "from": "peo-klipspringer",
+   "to": "peo-owleyes",
+   "why": "The two guests who frame the whole guest list: Owl Eyes marveled at the library and came to the funeral; Klipspringer used the house all summer and stayed away."
+  },
+  {
+   "from": "peo-klipspringer",
+   "to": "peo-gatsby",
+   "why": "Gatsby's hospitality at its purest and least repaid: a man he barely knew lived in his house for a season and owed him nothing he meant to pay."
+  },
+  {
+   "from": "peo-michaelis",
+   "to": "peo-wilson",
+   "why": "Four years a neighbor: Michaelis is the garage's outside eye — the man who watched Wilson sicken, suspect, and finally break."
+  },
+  {
+   "from": "peo-michaelis",
+   "to": "plo-road",
+   "why": "He reached the body among the first, and his account of the two cars is the record's nearest thing to an eyewitness spine."
+  },
+  {
+   "from": "peo-michaelis",
+   "to": "plo-inquest",
+   "why": "The principal witness: his testimony put Wilson's suspicions of his wife into the official record — and the record stopped there."
+  },
+  {
+   "from": "peo-michaelis",
+   "to": "pla-garage",
+   "why": "The coffee joint beside the ashheaps is the garage's neighbor address — the valley of ashes' one working witness stand."
+  },
+  {
+   "from": "peo-michaelis",
+   "to": "peo-myrtle",
+   "why": "He knew her last as the wife locked in upstairs: the final outsider to see the marriage before it became a case."
+  },
+  {
+   "from": "peo-catherine",
+   "to": "peo-myrtle",
+   "why": "Sisters: Catherine retails Myrtle's romance at the apartment and rewrites it at the inquest — the same loyalty, editing in both directions."
+  },
+  {
+   "from": "peo-catherine",
+   "to": "plo-inquest",
+   "why": "Her oath is the inquest's hinge: with her sister's happiness sworn to, the case could remain in its simplest form."
+  },
+  {
+   "from": "peo-catherine",
+   "to": "pla-apartment",
+   "why": "She is the apartment party's summoned guest — the beautiful sister telephoned for, who arrives carrying the gossip the party runs on."
+  },
+  {
+   "from": "peo-catherine",
+   "to": "peo-tom",
+   "why": "Her apartment story — that Tom cannot marry Myrtle because Daisy is a Catholic — is the lie that makes the affair discussable at its own party."
+  },
+  {
+   "from": "peo-catherine",
+   "to": "peo-daisy",
+   "why": "The Catholic story is about Daisy: an invented obstacle that turns Tom's adultery into thwarted romance — and Daisy was not a Catholic at all."
+  },
+  {
+   "from": "peo-mckees",
+   "to": "pla-apartment",
+   "why": "The flat below supplies the party: the McKees are the apartment's resident chorus, called up to witness Myrtle's afternoon as a hostess."
+  },
+  {
+   "from": "peo-mckees",
+   "to": "peo-myrtle",
+   "why": "Myrtle presides over them — the gossip, the whisky, the photograph admired — her one afternoon of standing, in a room her lover pays for."
+  },
+  {
+   "from": "peo-mckees",
+   "to": "peo-tom",
+   "why": "Tom's world at its lower shelf: he endures the McKees for Myrtle's sake and closes the party by breaking her nose in front of them."
+  },
+  {
+   "from": "peo-mckees",
+   "to": "peo-nick",
+   "why": "Nick's initiation into the East runs through their party: his first drunken afternoon, ending on a station chair at four in the morning."
+  },
+  {
+   "from": "peo-mckees",
+   "to": "lin-within",
+   "why": "The party's residue is a famous sentence — within and without, enchanted and repelled — Nick's verdict on rooms like the McKees'."
+  },
+  {
+   "from": "plo-guestlist",
+   "to": "plo-party",
+   "why": "The parties, censused: the list is what the music looked like in daylight — names, counties, and small casualties, kept on a timetable."
+  },
+  {
+   "from": "plo-guestlist",
+   "to": "plo-funeral",
+   "why": "Read against the funeral, the list is an indictment: all these people came to Gatsby's house in the summer, and almost none came at the end."
+  },
+  {
+   "from": "plo-guestlist",
+   "to": "peo-nick",
+   "why": "Nick's one act of record-keeping inside the novel: the watcher becomes the registrar, preserving the grey names on a disintegrating schedule."
+  },
+  {
+   "from": "plo-guestlist",
+   "to": "pla-mansion",
+   "why": "The mansion's true population: the list is who the house was actually for — everyone, that is, except the one woman it was built to reach."
+  },
+  {
+   "from": "plo-guestlist",
+   "to": "the-outsider",
+   "why": "The outsider's harvest: Nick belonged to none of these people, and he is the only one who kept all their names."
+  },
+  {
+   "from": "plo-inquest",
+   "to": "plo-road",
+   "why": "The inquest is the road's official sequel: the death re-heard indoors, under oath, until it can be filed in its simplest form."
+  },
+  {
+   "from": "plo-inquest",
+   "to": "plo-vigil",
+   "why": "What the inquest never heard: Daisy's driving, Gatsby's vigil in the shrubbery, Tom's pointing of Wilson — the true record stayed outside the room."
+  },
+  {
+   "from": "plo-inquest",
+   "to": "peo-wilson",
+   "why": "The inquest's verdict on Wilson himself: not a husband betrayed but a man 'deranged by grief' — the diagnosis that closed the file."
+  },
+  {
+   "from": "plo-inquest",
+   "to": "peo-nick",
+   "why": "Nick reads the reports and holds his tongue: the narrator becomes the record's accomplice, saving the whole truth for the book he writes two years later."
+  },
+  {
+   "from": "plo-inquest",
+   "to": "the-careless",
+   "why": "Carelessness, ratified: the inquest is where the careless people's version of the summer becomes the only version on file."
+  },
+  {
+   "from": "pla-apartment",
+   "to": "pla-mansion",
+   "why": "The anti-mansion: where the mansion performs splendor for hundreds, the apartment performs intimacy for six — and the furniture is too large in both."
+  },
+  {
+   "from": "pla-apartment",
+   "to": "peo-myrtle",
+   "why": "Myrtle's one room of her own: she buys the dog, orders the ice, changes her dress and her personality with the room — the valley of ashes left downstairs."
+  },
+  {
+   "from": "pla-apartment",
+   "to": "peo-tom",
+   "why": "Tom keeps the apartment the way he keeps everything: paid for, concealed, and ruled by his temper — the blow he lands there is its true furnishing."
+  },
+  {
+   "from": "pla-apartment",
+   "to": "pla-newyork",
+   "why": "New York's private interior: behind the white heaps and the Sunday streets, a top-floor flat where the city's afternoon goes to drink."
+  },
+  {
+   "from": "pla-apartment",
+   "to": "the-careless",
+   "why": "Carelessness with an address: what happens in the apartment — the affair, the party, the broken nose — is meant, by everyone there, to stay in the apartment."
+  },
+  {
+   "from": "the-empires",
+   "to": "peo-tom",
+   "why": "Tom's set-piece: the leverage has a library — race science is what his fear of a changing world reads aloud at dinner."
+  },
+  {
+   "from": "the-empires",
+   "to": "the-dream",
+   "why": "The Dream's shadow, as the reading holds it: the golden world was always fenced, and Tom's book names the fence's ideology."
+  },
+  {
+   "from": "the-empires",
+   "to": "the-class",
+   "why": "Class anxiety in period costume: the established order defending its shelf with the era's bestselling pseudoscience."
+  },
+  {
+   "from": "the-empires",
+   "to": "wor-jazzage",
+   "why": "The Jazz Age's other bestseller: Stoddard's tract sold into the same drawing rooms that were dancing to the new music."
+  },
+  {
+   "from": "the-empires",
+   "to": "peo-nick",
+   "why": "Nick's deadpan is the point's frame: something making a slow knot of Tom's features — the narrator lets the speech convict itself."
+  },
+  {
+   "from": "wor-trimalchio",
+   "to": "wor-making",
+   "why": "The making's road not taken: Perkins received a book called Trimalchio, and its galleys are where Gatsby was rewritten into Gatsby."
+  },
+  {
+   "from": "wor-trimalchio",
+   "to": "peo-gatsby",
+   "why": "The name Fitzgerald first gave the whole book is the host's own diagnosis: Petronius's freed slave, risen from nothing to feast strangers."
+  },
+  {
+   "from": "wor-trimalchio",
+   "to": "wor-canon",
+   "why": "The canon's second text: since 2000 the early version stands in print beside the novel, and scholars now read the pair against each other."
+  },
+  {
+   "from": "wor-trimalchio",
+   "to": "plo-past",
+   "why": "What changed most between the versions: Gatsby's past, told early and straight in Trimalchio, withheld in the published book until it can detonate."
+  },
+  {
+   "from": "wor-trimalchio",
+   "to": "wor-screen",
+   "why": "The afterlife's strangest turn: the 2013 film's cast were required to read Trimalchio — the discarded draft became homework for the movie."
   }
  ]
 }

@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "case",
  "title": "THE DYATLOV PASS CASE BRAIN — the nine of Kholat Syakhl, 1959: the people, the record, the open questions",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — fourth case brain for the Mystery Brains project, after D.B. Cooper, the Zodiac, and Amelia Earhart: the same discipline on the deaths of the Dyatlov group in the northern Urals. (2026-11-28)",
- "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the deaths of nine ski hikers of Igor Dyatlov's group on the slope of Kholat Syakhl, in the northern Ural Mountains, on the night of 1–2 February 1959, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the 1959 investigation and autopsy record as published, the Investigative Committee's 2015–2019 review and the Prosecutor General's 2020 conclusion as reported, Gaume & Puzrin's 2021 slab-avalanche study in Communications Earth & Environment, the Dyatlov Foundation's keeping of the diaries and photographs, and the standard secondary literature (Eichar's Dead Mountain among it), cross-checked against each other. This brain does not say what happened on that slope. It organizes what is documented — the nine people, the road north, the tent, the search, the medical record, the closing words of 1959 — and sets the explanations beside it labeled for what they are: an official finding with its critics named, theories with their evidence and their weaknesses named, and the claims the record itself has already set aside. Contested claims are marked contested inside the points themselves, with claimant and disputant named. Enter at the centre for the case in one breath; at THE NINE for the people, who come first; at THE NIGHT for what the record can and cannot say of the last hours; at THEORIES for the argument that has run for more than sixty years. Nothing in this brain is invented. Where the record ends, the points say so.",
+ "directed_by": "80 — fourth case brain for the Mystery Brains project, after D.B. Cooper, the Zodiac, and Amelia Earhart: the same discipline on the deaths of the Dyatlov group in the northern Urals. (2026-11-28) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the deaths of nine ski hikers of Igor Dyatlov's group on the slope of Kholat Syakhl, in the northern Ural Mountains, on the night of 1–2 February 1959, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the 1959 investigation and autopsy record as published, the Investigative Committee's 2015–2019 review and the Prosecutor General's 2020 conclusion as reported, Gaume & Puzrin's 2021 slab-avalanche study in Communications Earth & Environment, the Dyatlov Foundation's keeping of the diaries and photographs, and the standard secondary literature (Eichar's Dead Mountain among it), cross-checked against each other. This brain does not say what happened on that slope. It organizes what is documented — the nine people, the road north, the tent, the search, the medical record, the closing words of 1959 — and sets the explanations beside it labeled for what they are: an official finding with its critics named, theories with their evidence and their weaknesses named, and the claims the record itself has already set aside. Contested claims are marked contested inside the points themselves, with claimant and disputant named. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — adds the argument's paper trail since: the slab model's authors answering the standing objections in print (2022) and the forensic objection formally filed against the model and declined by its journal (2026); the prosecutor who fronted the state's second look, Andrey Kuryakov, and the March 2019 measurements his team made on the slope; the Investigative Committee's first review (2015–2019); the families' signed petitions refusing both conclusions, and the missing histology they name in the file; and the tenth man's long afterlife, to 2013. Enter at the centre for the case in one breath; at THE NINE for the people, who come first; at THE NIGHT for what the record can and cannot say of the last hours; at THEORIES for the argument that has run for more than sixty years. Nothing in this brain is invented. Where the record ends, the points say so.",
  "core": {
   "id": "core",
   "title": "THE CASE — one breath",
@@ -36,17 +36,17 @@
   {
    "id": "the-evidence",
    "name": "THE EVIDENCE",
-   "note": "The search and the 1959 record: what was found, what the autopsies state, what was measured, questioned, and concluded — in the investigation's own words."
+   "note": "The search and the record: what was found in 1959, what the autopsies state, what was measured then and measured again in 2019, what is missing from the file, and what was concluded — in the investigations' own words."
   },
   {
    "id": "theories",
    "name": "THEORIES",
-   "note": "The standing argument — an official finding and its critics, a modeled slab of snow, wind, infrasound, the military claims, and the record's own dead ends — each labeled, each with its basis and its weaknesses."
+   "note": "The standing argument — an official finding and its critics, a modeled slab of snow and the printed debate it opened, wind, infrasound, the military claims, and the record's own dead ends — each labeled, each with its basis and its weaknesses."
   },
   {
    "id": "the-memory",
    "name": "THE MEMORY",
-   "note": "The later record: how the case was kept, reopened, and argued into the present — the Foundation, the exhumation, the state's second look, and the tomb."
+   "note": "The later record: how the case was kept, reopened, and argued into the present — the Foundation, the exhumation, the state's second look and the prosecutor who fronted it, the families' petitions, the last witness's long life, and the tomb."
   }
  ],
  "memories": [
@@ -401,6 +401,20 @@
    "text": "CONTESTED — one man's account, recorded as his. Evgeny Okishev, deputy head of the regional investigative department in 1959, said in a 2015 interview that when the last four bodies were found he had been preparing a return expedition to the pass to investigate them fully — and that Deputy Prosecutor General Urakov then arrived from Moscow and ordered the case shut down. He added that the regional prosecutor, Klinov, had spent three days at the first post-mortems, something Okishev called highly unusual in his experience. The account is part of the record of the case's afterlife; it is not corroborated in the file itself, and this brain carries it as testimony about 1959 given in 2015 — which is a different kind of thing from a document of 1959, and is labeled so."
   },
   {
+   "id": "e-experiment",
+   "ring": "the-evidence",
+   "date": "2019-03-01",
+   "title": "The state on the slope — March 2019",
+   "text": "In March 2019 the reinvestigation went to the mountain to measure what 1959 had only described. A phototechnical examination — the 1959 search photographs set against modern photographs of the same ground — fixed the tent's site with, the prosecutors said, great accuracy. Two masters of sports tourism, from Perm and Yekaterinburg, ran a situational examination of the camp itself and put the pitching of the tent at about two hours, begun near 5 p.m. Pigol'tsyna's commissioned microclimate study reconstructed the night's weather over Kholat Syakhl: a north-west wind of 8 metres a second, gusting to 30. Popovnin's glaciology examined the slope's snow. And the visibility question at the heart of the official story was tested on the ground: in the experiment the prosecutors described, a man and a woman were walked blindfolded some hundred feet down from a tent in such conditions, and could not find it again — 'without seeing her on the mountain, you will never find it.' These are the reinvestigation's measurements, filed as its measurements: the documentary core beneath the 2020 conclusion, examinable as the 1959 record is examinable."
+  },
+  {
+   "id": "e-histology",
+   "ring": "the-evidence",
+   "date": "2026-06-02",
+   "title": "The missing histology",
+   "text": "A gap in the file, named in the file's own terms. A Soviet forensic autopsy act did not stand alone: chemical and histological studies were required to accompany it. In the Dyatlov case file, the families' lawyer Evgeny Chernousov has formally argued — in the petitions pressed in June 2026 — that those accompanying results are absent: not attached to the autopsy acts and, on his reading, never performed. The point is narrow and checkable, which is why it matters in a case of fog: whatever the histology might have shown about the injuries and their timing, the paper that should carry it is not in the record this brain is built from. The absence is documented; what it conceals, if anything, is not. It stands here as the record's own incompleteness, raised through the record's proper channels, awaiting an answer the file has not yet given."
+  },
+  {
    "id": "th-first-avalanche",
    "ring": "theories",
    "title": "The first avalanche idea",
@@ -478,6 +492,20 @@
    "text": "The case's discipline, stated once, in the open. Any explanation of the night of 1–2 February 1959 must answer, all at once: why nine experienced hikers cut their tent from inside; why they walked — walked — a kilometre and a half in socks and underwear, in a storm, in killing cold; why three of them carry injuries of car-crash force with no external wounds; why the deaths then arrange themselves as fire, return, and den; why radiation sat on a few garments; and what the blurred last frame shows. And it must say what would settle it: a document of 1959 not yet public, if one exists — for nothing recoverable remains on the mountain itself. As the record stands, the questions are open, the official finding is an avalanche, the leading physical model is a small slab of snow, and the last word still belongs to 1959: a compelling natural force. This brain's work is the organizing, not the answering."
   },
   {
+   "id": "th-slab-reply",
+   "ring": "theories",
+   "date": "2022-03-24",
+   "title": "THEORY — the model's authors, answering in print",
+   "text": "THEORY — the debate, carried in the journal where the model was published. In March 2022, Puzrin and Gaume published a follow-up in Communications Earth & Environment, part field report, part answer to the objections the 2021 paper had drawn. Its evidence: a drone survey found slopes above the tent site steeper than 30 degrees; the Moscow snow scientists Galina Pigol'tsyna and Vladimir Popovnin — whose studies the prosecutors had commissioned for their own reinvestigation — independently confirmed the model's assumptions about the snowpack; and in January 2022 the expedition leaders Oleg Demyanenko and Dmitriy Borisov filmed two fresh slab avalanches on a slope less than three kilometres from the tent, one small slab's traces erased by wind-blown snow in under an hour — the first filmed answer to sixty years of 'no avalanche has ever been seen there.' To the standing objections they answered in print: the footprints stand on undisturbed snow because the modeled slab stopped a metre or two below the tent; the urine traces survive at the tent's entrance, which so small a slab need not have reached; and the injuries were modeled as severe but not fatal — adding, in their own words, that they remain open to the worst traumas having happened later, in the ravine. It is a reply, not a verdict: the premises strengthened, the night itself still unobserved."
+  },
+  {
+   "id": "th-slab-forensics",
+   "ring": "theories",
+   "date": "2026-02-23",
+   "title": "THEORY — the forensic objection, filed and declined",
+   "text": "CONTESTED — a critique formally submitted to the model's own journal as a Matters Arising, not accepted there, and published by its author as an open preprint in February 2026; filed here at exactly that standing. Caroline Detry, an independent researcher in Belgium, built the objection from nothing but the 1959 autopsy reports and the sworn testimony of the forensic examiner Boris Vozrozhdenniy, and argued that the slab model's sequence fails on the record's own physiology. Vozrozhdenniy testified that Dubinina died ten to twenty minutes after her trauma; Detry's walking model gives an uninjured group a minimum of twenty to twenty-one minutes for the 1.5-kilometre descent — so on the examiner's own numbers, Dubinina cannot have been injured at the tent and still reached the stream. Thibeaux-Brignolles, with a comminuted basilar skull fracture, was on the same testimony immediately unconscious and unable to move voluntarily. Zolotaryov's flail chest, she argues, is physiologically incompatible with sustained locomotion. And the footprint record — eight or nine orderly sets of tracks, no widening, no dragging — shows that nobody was carried. Her conclusion: the severe traumas did not happen at the tent, wherever they happened. Communications Earth & Environment declined the submission; Gaume and Puzrin have published no reply. The objection stands as the debate's most formal statement since the model — unanswered in print, and unrefereed."
+  },
+  {
    "id": "l-gushchin",
    "ring": "the-memory",
    "title": "1990 — the file opens",
@@ -539,6 +567,34 @@
    "title": "The tomb and the pass",
    "date": "2016-07-01",
    "text": "The nine lie together at the Mikhailovskoe Cemetery in Yekaterinburg, under a common tomb that carries their portrait — students and graduates of one institute, buried as they had travelled, as a group. The pass bears Dyatlov's name; a memorial rock stands near the site on Kholat Syakhl; and in 2016 a plaque was unveiled in Solikamsk to the tenth of them, Yuri Yudin, three years after his death — the survivor formally remembered alongside the remembered. The case has become, in the years since, an industry of films, games, and solution-books; against that industry this brain sets the geography of the grief: one tomb, one rock, one plaque, and a foundation in Yekaterinburg still answering letters. The nine were not a mystery that happened to have people in it. They were people, who have a mystery after them."
+  },
+  {
+   "id": "l-review",
+   "ring": "the-memory",
+   "date": "2019-01-01",
+   "title": "The first review — the Investigative Committee, 2015–2019",
+   "text": "Before the prosecutors, the investigators. Between 2015 and 2019, at the families' request, experienced investigators of the Investigative Committee of the Russian Federation — one of them a veteran alpinist — reviewed the 1959 investigation's evidence end to end. Their review confirmed an avalanche reading of the record, and hardened its weather: wind on the night of 20 to 30 metres a second, hurricane force, a snowstorm, temperatures reaching −40 °C. It was the state's first formal return to the case in more than half a century, and it set the pattern the second look would follow: a natural cause, concluded by a state organ, in answer to families who would not accept the conclusion. When this brain says the avalanche was twice concluded, this review is the first of the two."
+  },
+  {
+   "id": "l-kuryakov-man",
+   "ring": "the-memory",
+   "date": "2019-02-01",
+   "title": "Andrey Kuryakov — the prosecutor",
+   "text": "The state's second investigation had a face, and it was a prosecutor's. Andrey Valentinovich Kuryakov, head of the department for supervision of federal legislation in the Sverdlovsk regional prosecutor's office — later described as a deputy head of the Prosecutor General's office for the Urals Federal District — fronted the reinvestigation from its first announcement to its last. His stated ground was institutional: the nine had gone out under a state sports club, on a state-approved route, so the state owed them an answer. His method was a catalogue: 75 versions of the night collected, three natural ones — avalanche, snow slab, hurricane wind — taken forward for examination, and crime excluded from the start, a framing his critics challenged before the work began. He took the work to the mountain himself in March 2019, with geodesy, cartography and geology experts, and commissioned the two studies his conclusion would rest on — Galina Pigol'tsyna's microclimate reconstruction of the night, and Vladimir Popovnin's glaciology of the slope. His conclusion, when it came in July 2020, was his own construction, not the Swiss one: a first slab drove the group out of the tent; a second, in the ravine, dealt the worst injuries. He was, at the time, writing a doctoral thesis on the case. The finding that bears the state's name bears his first."
+  },
+  {
+   "id": "l-petitions",
+   "ring": "the-memory",
+   "date": "2020-06-29",
+   "title": "The families, in writing",
+   "text": "The families' refusal of the state's answers is not commentary; it is paperwork, filed and signed. In June 2019 the Dyatlov Foundation and relatives — Igor Dyatlov's sister Tatyana Perminova among them — petitioned Alexander Bastrykin, chairman of the Investigative Committee, to open a real criminal case. On 29 June 2020, days before Kuryakov announced his conclusion, the sisters of Dyatlov, Doroshenko, Slobodin and Kolmogorova petitioned the Prosecutor General to take the case away from the Sverdlovsk office, and to press Bastrykin to open a murder investigation; their stated ground was that the 1959 case, closed inside three months, never answered the cause of death at all — and their own held position, stated in the filing and labeled here as theirs, is a man-made disaster at a weapons test. Their lawyer, Evgeny Chernousov of the Moscow bar, carried the filings onward: an appeal to the President in 2023, and a further petition reported on 2 June 2026, which added a new, checkable ground — the histology and chemical studies that must accompany autopsy acts are absent from the 1959 file — asked federal television channels to stop broadcasting theories of the deaths, and recorded that the families would consent to the exhumation of all nine if it would end the speculation. The state's file says closed. The families' file is still being written."
+  },
+  {
+   "id": "l-yudin-life",
+   "ring": "the-memory",
+   "date": "2013-04-27",
+   "title": "The tenth man's long life",
+   "text": "Yuri Yudin's own point stands in THE NINE; this is the fifty-four years after. He had gone home to his village for the class break, and was among the last to learn: investigators found him there and flew him to Ivdel to identify the bodies and the belongings. He finished his studies, worked as an engineer and economist, and rose to deputy head of the city of Solikamsk for economics. At the farewell at Second Northern, Lyudmila Dubinina had given him a small teddy bear; he kept it all his life, and it is kept now by the Dyatlov Foundation. He never married. Every 2 February he came to the graves at the Mikhailovskoe cemetery in Yekaterinburg, and the searcher Sergey Sogrin remembered him standing there in tears, saying to his friends: 'I should have been with you.' In interview after interview he gave the avalanche readings no quarter; his own stated view, labeled as his, was that something man-made had driven the nine out of the tent. He died on 27 April 2013, of rheumatic heart disease, aged 75. The archive still keeps the list of a hundred questions researchers had prepared for him. With him, the expedition's last living member was gone — and every question since has been asked of paper."
   }
  ],
  "edges": [
@@ -1101,6 +1157,166 @@
    "from": "l-tomb",
    "to": "e-funerals",
    "why": "Stands over: the common tomb is the funerals' permanent form — nine names, one stone, in the city they set out from."
+  },
+  {
+   "from": "th-slab",
+   "to": "th-slab-reply",
+   "why": "The reply exists because the model does: the same authors, the same journal, a year on."
+  },
+  {
+   "from": "th-slab-reply",
+   "to": "ni-footprints",
+   "why": "Its footprint answer: the modeled slab stopped a metre or two below the tent, so the lines were left in undisturbed snow."
+  },
+  {
+   "from": "th-slab-reply",
+   "to": "th-slab-tests",
+   "why": "The expeditions are this paper's evidence; the paper is where their results stopped being field notes and became an argument."
+  },
+  {
+   "from": "th-slab-reply",
+   "to": "th-questions",
+   "why": "On the injury question the reply concedes ground — the worst traumas may belong to the ravine — rather than closing it."
+  },
+  {
+   "from": "th-slab-forensics",
+   "to": "th-slab",
+   "why": "The model is its target: every constraint is aimed at the tent-site sequence the 2021 paper proposed."
+  },
+  {
+   "from": "th-slab-forensics",
+   "to": "e-autopsies",
+   "why": "Its whole evidence base — the autopsy reports and Vozrozhdenniy's sworn testimony, and nothing else."
+  },
+  {
+   "from": "th-slab-forensics",
+   "to": "ni-footprints",
+   "why": "Eight or nine orderly lines, no dragging: the locomotion half of its argument is written in these tracks."
+  },
+  {
+   "from": "th-slab-forensics",
+   "to": "th-slab-reply",
+   "why": "The debate's two poles. The reply predates the objection and does not answer it; no response to it has been published."
+  },
+  {
+   "from": "th-slab-forensics",
+   "to": "th-questions",
+   "why": "It formalizes the injury question into a constraint: any theory that injures them at the tent must also walk them down alive."
+  },
+  {
+   "from": "e-experiment",
+   "to": "l-kuryakov-man",
+   "why": "Commissioned and led by the prosecutor whose conclusion rests on it."
+  },
+  {
+   "from": "e-experiment",
+   "to": "m-slope",
+   "why": "What it measured: the slope above the tent, its snow, and its wind — the mountain, re-surveyed sixty years on."
+  },
+  {
+   "from": "e-experiment",
+   "to": "e-tent-found",
+   "why": "The phototechnical work pinned the 2019 measurements to these 1959 photographs of the found tent."
+  },
+  {
+   "from": "e-experiment",
+   "to": "m-weather",
+   "why": "Pigol'tsyna's reconstruction is the weather point's modern counterpart: the same night, computed rather than remembered."
+  },
+  {
+   "from": "e-histology",
+   "to": "e-autopsies",
+   "why": "The acts the missing studies were required to accompany — the file's centre, with a documented hole beside it."
+  },
+  {
+   "from": "e-histology",
+   "to": "l-petitions",
+   "why": "Raised formally in the families' 2026 filing — a record defect pressed through the record's own channels."
+  },
+  {
+   "from": "e-histology",
+   "to": "e-radiation",
+   "why": "The file's two laboratory traces: one measured in 1959 and disputed ever since, one required and absent."
+  },
+  {
+   "from": "l-review",
+   "to": "th-finding",
+   "why": "The first of the two conclusions the finding counts; the prosecutors' reinvestigation is the second."
+  },
+  {
+   "from": "l-review",
+   "to": "l-reopen",
+   "why": "The prosecutors' second look followed the investigators' first — a different organ, the same natural answer."
+  },
+  {
+   "from": "l-review",
+   "to": "l-petitions",
+   "why": "Made at the families' request — by the same families who petitioned against the answer when it came."
+  },
+  {
+   "from": "l-kuryakov-man",
+   "to": "l-reopen",
+   "why": "He set the reinvestigation's terms — 75 versions catalogued, three taken forward — at its first announcement."
+  },
+  {
+   "from": "l-kuryakov-man",
+   "to": "e-experiment",
+   "why": "The March 2019 fieldwork was his: commissioned by his office, led by his team, reported in his name."
+  },
+  {
+   "from": "l-kuryakov-man",
+   "to": "th-finding",
+   "why": "The finding is the state's; its construction — two slabs, the second in the ravine — is his."
+  },
+  {
+   "from": "l-kuryakov-man",
+   "to": "l-petitions",
+   "why": "The families' petitions are addressed against the process he fronted and the conclusion he announced."
+  },
+  {
+   "from": "l-petitions",
+   "to": "l-foundation",
+   "why": "The Foundation organized the filings and carried them, as it carries the diaries and the graves."
+  },
+  {
+   "from": "l-petitions",
+   "to": "e-histology",
+   "why": "The 2026 petition's new ground: the examinations the autopsy acts should carry, and do not."
+  },
+  {
+   "from": "l-petitions",
+   "to": "th-military",
+   "why": "The cause the filings hold to — a man-made disaster at a weapons test — stated as the families' position, as they state it."
+  },
+  {
+   "from": "l-petitions",
+   "to": "l-reopen",
+   "why": "The first petition, to Bastrykin in June 2019, pressed for a criminal case while the prosecutors' check was still running."
+  },
+  {
+   "from": "l-yudin-life",
+   "to": "n-yudin",
+   "why": "The same man: THE NINE carries the trek and the farewell; this point carries the fifty-four years after."
+  },
+  {
+   "from": "l-yudin-life",
+   "to": "n-lyuda",
+   "why": "The teddy bear she gave him at the farewell — kept for the rest of his life, and kept still, by the Foundation."
+  },
+  {
+   "from": "l-yudin-life",
+   "to": "t-farewell",
+   "why": "Second Northern, 28 January 1959: where the bear changed hands and the ten became nine."
+  },
+  {
+   "from": "l-yudin-life",
+   "to": "l-tomb",
+   "why": "The graves he returned to every 2 February, in the cemetery where the nine lie together."
+  },
+  {
+   "from": "l-yudin-life",
+   "to": "l-foundation",
+   "why": "His decades ran alongside the families and the Foundation — the bear's present keeper is the institution he mourned with."
   }
  ]
 }

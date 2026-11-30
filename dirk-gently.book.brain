@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "book",
  "title": "DIRK GENTLY — the holistic detective and his many lives, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "A Book Brain — by Nyx, made at 80's commission ('There's a TV show called Dirk Gently. There's a UK version and a US version. Both can be included. And anything related to the show can be included.'). The franchise is born from Douglas Adams' novels, so this brain shelves with the books. Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a work of fiction and everything that grew from it — Douglas Adams' two Dirk Gently novels and the fragment of a third, the Doctor Who scripts the novels were salvaged from, the radio and stage and comic adaptations, and the two television series, British and American. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: production facts — dates, casts, episode counts, cancellations — are stated as fact; reported reasons are attributed as reported, and readings are labeled as readings. Second, the subject's own doctrine is the map's method: Dirk Gently detects by the fundamental interconnectedness of all things, so this brain is built to enact it — every point connects, and the connections are the content. Third, unfinished things are carried as unfinished: the fragment novel, the uncompleted serial, the cancelled series are mapped at their true length, not padded into false wholeness. Begin at the centre.",
+ "directed_by": "A Book Brain — by Nyx, made at 80's commission ('There's a TV show called Dirk Gently. There's a UK version and a US version. Both can be included. And anything related to the show can be included.'). The franchise is born from Douglas Adams' novels, so this brain shelves with the books. Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a work of fiction and everything that grew from it — Douglas Adams' two Dirk Gently novels and the fragment of a third, the Doctor Who scripts the novels were salvaged from, the radio and stage and comic adaptations, and the two television series, British and American. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: production facts — dates, casts, episode counts, cancellations — are stated as fact; reported reasons are attributed as reported, and readings are labeled as readings. Second, the subject's own doctrine is the map's method: Dirk Gently detects by the fundamental interconnectedness of all things, so this brain is built to enact it — every point connects, and the connections are the content. Third, unfinished things are carried as unfinished: the fragment novel, the uncompleted serial, the cancelled series are mapped at their true length, not padded into false wholeness. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — restores the people the first build left at the margins: Gordon Way, the ghost whose death drives the first novel; Michael Wenton-Weakes and the possession plot; Odin and Thor, who had weather but no points of their own; Sergeant Gilks and Janice Pearce, the law and the secretary; zen navigation, the method's most portable sacrament; and Farah Black and Amanda Brotzman, the US series' professional and its second witness. Begin at the centre.",
  "core": {
   "id": "core",
   "title": "THE INTERCONNECTEDNESS — everything connects",
@@ -16,7 +16,7 @@
   {
    "id": "novels",
    "name": "THE NOVELS",
-   "note": "Where Dirk begins: the two novels of 1987 and 1988 — the detective, his clients, a time-travelling professor, a believing machine, and the plots where every detail is load-bearing."
+   "note": "Where Dirk begins: the two novels of 1987 and 1988 — the detective, his clients, a time-travelling professor, a believing machine, a ghost, two gods, a policeman and a secretary, and the plots where every detail is load-bearing."
   },
   {
    "id": "method",
@@ -46,7 +46,7 @@
   {
    "id": "us-series",
    "name": "THE US SERIES & THE OPEN DOOR",
-   "note": "BBC America's Dirk (2016–2017): Samuel Barnett and Elijah Wood, the Rowdy 3, the holistic assassin — two seasons, a cancellation, a fan campaign, and the door the franchise always leaves open."
+   "note": "BBC America's Dirk (2016–2017): Samuel Barnett and Elijah Wood, the Rowdy 3, the holistic assassin, the bodyguard and the sister — two seasons, a cancellation, a fan campaign, and the door the franchise always leaves open."
   }
  ],
  "memories": [
@@ -112,6 +112,48 @@
    "title": "The craft — every detail is load-bearing",
    "date": "1987-01-01",
    "text": "A point about how the novels are built, because it explains everything the other rings inherit. Adams plots the Dirk books like fair-play whodunits run in reverse: the jokes are clues, the throwaway lines are mechanisms, and the sofa, the cat and the poem all turn out to be structural. Readers who come from The Hitchhiker's Guide to the Galaxy expecting sketches are often startled by the density — these are engineered books, closer to clockwork than to revue. That engineering is why the interconnectedness is more than Dirk's sales pitch: Adams builds novels in which it is literally true, and then lets his detective take the credit for noticing."
+  },
+  {
+   "id": "nov-gordon",
+   "ring": "novels",
+   "date": "1987-01-01",
+   "title": "Gordon Way — the ghost at the centre",
+   "text": "Gordon Way is the first novel's absent centre: the murder victim whose death starts everything, who then refuses to leave. Founder of WayForward Technologies — a hardware company that made him rich, failed, and was refounded by him as the software firm WayForward Technologies II — he is Susan's brother, Richard's employer, and the man who bought the magazine Fathom and sacked its editor, Michael Wenton-Weakes. Driving home, dictating a message to Susan's answering machine from his car phone, he stops to close the boot of his car and is shot by the Electric Monk hiding inside it, obeying its last instruction. Death does not retire him. Gordon's ghost spends the following weeks trying to warn Susan about the other ghost — the Salaxalan engineer whose design on the past would erase the world Gordon's life was part of — and finally gets the warning through with Janice Pearce's aid, after which he can pass on. Adams' bleakest joke completes the point: in the amended timeline the heroes create, Gordon dies anyway, in an unrelated car accident. The interconnectedness giveth, and it taketh away."
+  },
+  {
+   "id": "nov-wenton",
+   "ring": "novels",
+   "date": "1987-01-01",
+   "title": "Michael Wenton-Weakes — the willing host",
+   "text": "Michael Wenton-Weakes is the possession plot's human door, and Adams is careful to make the door open from the inside. Younger son of Lord Magna, he edited the arts magazine Fathom as a personal toy, ran it at a loss, and was discarded when his mother sold it to Gordon Way and the new owner installed A. K. Ross in his chair. The Salaxalan engineer's ghost — four billion years dead and looking for a way back — can only possess a person who fundamentally wants the same thing it wants: to undo the event that ruined it. Michael's resentment qualifies him. The ghost tutors him through Coleridge's poems, the record of its own earlier attempt at being understood, and the bond is sealed when Michael murders Ross — the act that lets the ghost take full possession. (The radio adaptation sharpens the same act: there, the murder Michael commits is of his mother, Lady Magna.) What follows is the novel's strangest courtesy: the possessed man arrives at Reg's rooms to beg, not threaten, and Dirk insists on hearing Michael himself consent before anyone travels. In the amended timeline the sale of Fathom never happens, the resentment never forms, and the door stays shut — Adams' verdict that the apocalypse was, at root, an employment dispute."
+  },
+  {
+   "id": "nov-odin",
+   "ring": "novels",
+   "date": "1988-01-01",
+   "title": "Odin — the god who sold his powers",
+   "text": "Odin, father of the gods, is the second novel's tiredest character: a one-eyed old man who has looked at eternity, watched his worshippers dwindle to nothing, and chosen retirement. Unable to support himself in the modern world, he sold the gods' powers — his own and, by the contract's reach, the pantheon's — to Clive and Cynthia Draycott, a lawyer and an advertising executive, who resold portions of that power onward to the magnates of the record and advertising industries. The proceeds buy Odin the one heaven he still believes in: a bed at the Woodshead Hospital, a private clinic for wealthy patients with bizarre afflictions, where he is wheeled about in clean linen, attended by his goblin servant Toe Rag, and left alone. The sale is the plot's buried engine: the document Dirk's dead client feared is not a contract at all but Toe Rag's bill for his services, passed from hand to hand until it reached a man who didn't pay it. When the Draycotts die in a freak accident, the contract dies with them. The novel's joke is complete: divinity, in a disenchanted century, is an asset class — and even the All-Father would rather have room service."
+  },
+  {
+   "id": "nov-thor",
+   "ring": "novels",
+   "date": "1988-01-01",
+   "title": "Thor — thunder, stranded",
+   "text": "Thor enters the second novel as a problem in a queue: a huge blond man at a Heathrow check-in desk with no passport, no money and no birth certificate, trying to get to Oslo. His temper does the rest — the check-in desk explodes, and the clerk behind it becomes a Coca-Cola vending machine. Thor's tragedy is that he is a god of the old world marooned in the new. His father Odin punishes his rages as he did when the world was young; Thor is found glued to a wooden floor, nursing wounds from an attack by an eagle that was once a fighter jet, transformed in an earlier fit of temper and never changed back. He has issued a formal challenge to Odin over the sale of the gods' powers — the act of a son who still believes the old forms bind — and then, characteristically, fails to appear at his own challenge, because Kate Schechter's floorboards are embedded in his back. It is Thor who closes the book's account: temper finally governed, he restores the clerk, turns the eagle back into a jet — which promptly destroys the Draycotts — and carries Kate through the sky on his hammer. The thunder god as the novel's loose weather: dangerous, ridiculous, and the only god still trying."
+  },
+  {
+   "id": "nov-gilks",
+   "ring": "novels",
+   "date": "1987-01-01",
+   "title": "Sergeant Gilks — the law's long memory",
+   "text": "Every holistic detective needs a control group, and Adams gives Dirk one in a uniform. Gilks — a Sergeant in the first novel's world, later an Inspector, and the one police officer who recurs across both novels — is the official mind Dirk keeps colliding with: the Way murder worked by the book in the first novel; the Anstey inquiry in the second, where a headless client strains every form the police possess. Where Dirk widens, Gilks narrows; where Dirk follows hunches, Gilks follows fingerprints and pocket-fluff, in the radio production's deathless phrase. The adaptations keep enlarging the rivalry because it is structural: radio made him Jim Carter's dry nemesis across both series, rising by the second to Detective Superintendent, and BBC Four billed Jason Watkins' version outright as Dirk's nemesis, DI Gilks. Adams never lets him be a fool, which is what makes him matter: Gilks is what detection looks like when it refuses the interconnectedness — competent, sceptical, and always exactly one impossible fact behind."
+  },
+  {
+   "id": "nov-janice",
+   "ring": "novels",
+   "date": "1987-01-01",
+   "title": "Janice Pearce — the secretary who resigned",
+   "text": "Janice Pearce is the agency's fixed point and the franchise's longest-suffering employee: Dirk's secretary, and one of only three characters — with Dirk and Gilks — who recur across the novels. She types, she files, she fields the impossible, and she absorbs the agency's economics in person, which is why the second novel finds her gone: she preferred, as Dirk reports it, the monotony of being paid. Adams then runs her through the interconnectedness anyway. Janice marries an airline steward named Smith and takes a check-in job at Heathrow's Terminal Two — which puts her behind the desk when Thor loses his temper there, and turns Dirk's ex-secretary into a Coca-Cola vending machine for most of the second novel, until Thor, tidying up his tempers, restores her. Even in the first novel she is load-bearing in disguise: it is with Janice's aid that Gordon Way's ghost finally gets his warning through to Susan. The adaptations treasure her accordingly — Olivia Colman's eternally disgruntled Janice on radio, Lisa Jackson's receptionist on BBC Four. The method has a creed and the agency has Janice; only one of them ever gets a day off, and she has to resign to get it."
   },
   {
    "id": "nov-open",
@@ -182,6 +224,13 @@
    "title": "Dirk contra Holmes — two poles of detection",
    "date": "1987-01-01",
    "text": "Adams wrote Dirk in the long shadow of the classical detective story, and the novels read — this is a reading, and the brain labels it as one — as a deliberate answer to it. Holmes deduces: from a drop of water, an empire of inference, the world narrowed to a point. Dirk induces in the other direction entirely: from a point, the whole world, admitted as evidence. One method trusts reason to filter reality; the other trusts reality to out-argue reason. That British television would eventually cast the two detectives' heirs in the same decade — and that Dirk's first television adapter came from making a hit about superpowered London teenagers — is the kind of coincidence the man himself would have invoiced for."
+  },
+  {
+   "id": "met-zennav",
+   "ring": "method",
+   "date": "1988-01-01",
+   "title": "Zen navigation — follow the car that knows",
+   "text": "The method's most portable sacrament, and the one Adams states as a recipe. Dirk, who has a tremendous propensity for getting lost when driving, practises what The Long Dark Tea-Time of the Soul calls his method of 'Zen' navigation: simply to find any car that looked as if it knew where it was going and follow it. The results, the novel concedes, were more often surprising than successful — but worth it for the occasions when they were both. In Dirk's own summary: 'I rarely end up where I was intending to go, but often end up somewhere that I needed to be.' It is the creed with a steering wheel — the interconnectedness trusted at the level of traffic, the destination surrendered in advance. The novel demonstrates it at once: lost, Dirk follows Kate Schechter's car and rear-ends his way into the second novel's plot. Of all the method's elements it is the one the adaptations keep by name — the BBC Four series carries zen navigation into its first episode — because it is the doctrine a viewer can test on the drive home."
   },
   {
    "id": "met-open",
@@ -532,6 +581,20 @@
    "title": "The afterlife — the most-watched Dirk",
    "date": "2018-01-01",
    "text": "Cancelled at two seasons, the US series did what cancelled things do now: it went to streaming and kept arriving. For a large share of its audience — plausibly the majority of people alive who know the name Dirk Gently — Barnett's Dirk and Wood's Todd are not an adaptation but the original, and the novels are the tie-in. The brain states this without rancour, because it is the franchise's oldest pattern at a new scale: the Doctor Who scripts begat the novels, the novels begat everything else, and each generation of the thing outsails its parent into the culture. The US series also fixed Dirk's popular image — younger, brighter, more frightened, more kind — in a way no future adaptation will be able to ignore, whichever way it reacts."
+  },
+  {
+   "id": "us-farah",
+   "ring": "us-series",
+   "date": "2016-01-01",
+   "title": "Farah Black — the professional",
+   "text": "Farah Black is the US series' answer to a structural problem: somebody in Dirk's orbit has to be able to actually do things. Jade Eshete plays the Spring family's head of security — a post she follows her own father in holding — and it is Farah whom the millionaire Patrick Spring tasked with tracking down Dirk Gently in the first place: the case begins because its most competent person went looking for its least predictable one. When Spring is murdered and his daughter Lydia kidnapped, Farah's job description explodes into the plot, and she spends two seasons as the group's tactical core — hyper-competent, by-the-book, ferociously anxious, and, in Eshete's own summary of the role, the person who makes sure Dirk and Todd don't die. The show uses her as the doctrine's auditor. Todd resists Dirk's faith; Barnett's Dirk simply has it; Farah tests it like a professional, case by case, and keeps the receipts. In a franchise built on a detective who cannot explain himself, she is the first regular whose competence needs no explaining at all."
+  },
+  {
+   "id": "us-amanda",
+   "ring": "us-series",
+   "date": "2016-01-01",
+   "title": "Amanda Brotzman — pararibulitis, and the road out",
+   "text": "Amanda Brotzman, played by Hannah Marks, is the US series' second witness and its most original invention. Todd's younger sister, a drummer sidelined from her own life, she suffers from pararibulitis — a hereditary disease invented for the show, whose attacks make her hallucinate dangers her body experiences as physically real: hands that freeze, surfaces that burn. The Brotzman family's whole economy runs on it. Their parents bankrupted themselves on Todd's supposed case of it; Todd claimed to have had the disease and been cured — the lie at the centre of his point — and bankrupts himself in turn paying for Amanda's medication. What the pattern provides, characteristically, is the Rowdy 3: feeding on the energy of her attacks is the one thing that stops them, and at the end of the first season Amanda joins the gang outright, making the Rowdy 3 five and the show possessed of its strangest household. The second season sends her running from Blackwing and onward into Wendimoor — the witness become a traveller. Kate Schechter's structural job, the grounded person the impossible keeps hitting, descends in this version through a family, and lands on the sister."
   },
   {
    "id": "us-open",
@@ -1131,6 +1194,231 @@
    "from": "nov-monk",
    "to": "met-impossible",
    "why": "The Monk is the impossible clue that walks: beliefs that cannot be true, forcing everyone nearby to enlarge the world."
+  },
+  {
+   "from": "nov-gordon",
+   "to": "nov-agency",
+   "why": "The ignition: the founding text braids 'a murdered software magnate' into its one rope — the magnate is Gordon, and his murder is where the rope starts."
+  },
+  {
+   "from": "nov-gordon",
+   "to": "nov-susan",
+   "why": "Brother and sister: Susan is the ghost's unfinished business — the warning he spends his death trying to deliver is addressed to her."
+  },
+  {
+   "from": "nov-gordon",
+   "to": "nov-monk",
+   "why": "His killer: the Monk in the boot of his car, acting on its last instruction — Gordon's murder is the Monk's runaway faith made fatal."
+  },
+  {
+   "from": "nov-gordon",
+   "to": "nov-wenton",
+   "why": "The dispossessor dispossessed: Gordon bought Fathom and sacked Michael — the resentment that later makes Michael the ghost's willing host begins at Gordon's desk."
+  },
+  {
+   "from": "nov-gordon",
+   "to": "nov-janice",
+   "why": "The channel: Gordon's ghost finally gets his warning through with Janice Pearce's aid — the agency's secretary as the dead man's last telephone line."
+  },
+  {
+   "from": "nov-wenton",
+   "to": "nov-monk",
+   "why": "The engineer's instrument, twice over: the ghost possessing Michael is the same Salaxalan engineer whose misplaced faith in an Electric Monk destroyed his ship — the Monk is the possession plot's first cause."
+  },
+  {
+   "from": "nov-wenton",
+   "to": "nov-chronotis",
+   "why": "The destination: Michael, possessed, comes to Reg's rooms to beg for the time machine — the possession plot ends, as everything in this novel does, at the professor's door."
+  },
+  {
+   "from": "nov-wenton",
+   "to": "nov-richard",
+   "why": "The rehearsal: before Michael, the ghost rode Richard — the drainpipe climb into Susan's flat was the possession plot's first draft, in a host who didn't want the same thing and couldn't be held."
+  },
+  {
+   "from": "nov-wenton",
+   "to": "nov-susan",
+   "why": "The entrance: Michael arrives in the novel at Susan's side, her acquaintance on the night the answering-machine tape changes hands — placed by the plot long before he is explained by it."
+  },
+  {
+   "from": "nov-wenton",
+   "to": "nov-craft",
+   "why": "Load-bearing resentment: Michael's sacking reads as subplot colour until it becomes the mechanism the whole climax hangs on — the craft point's thesis, proven by one ruined career."
+  },
+  {
+   "from": "nov-wenton",
+   "to": "rad-radio",
+   "why": "The adaptation's sharpening: radio keeps Michael's possession but changes his murder — Lady Magna, not Ross — the same door, opened onto his own family."
+  },
+  {
+   "from": "nov-odin",
+   "to": "nov-teatime",
+   "why": "The hidden engine: the second novel's plot is quietly a property dispute — the contract Odin signed is the document every other event in the book is orbiting."
+  },
+  {
+   "from": "nov-odin",
+   "to": "nov-thor",
+   "why": "Father and son: Thor's unkept challenge in Valhalla is a son's protest at a father's surrender — the feud is the book's emotional wiring."
+  },
+  {
+   "from": "nov-odin",
+   "to": "nov-kate",
+   "why": "The thread Kate pulls: the one-eyed old man wheeled out of Woodshead is her loose end, and she follows it until the whole pantheon unravels."
+  },
+  {
+   "from": "nov-odin",
+   "to": "met-expenses",
+   "why": "The invoice at cosmic scale: Toe Rag's bill, passed hand to hand until it kills a man, is the method ring's expense-account joke written by gods — in this universe even divinity generates paperwork, and the paperwork is load-bearing."
+  },
+  {
+   "from": "nov-odin",
+   "to": "rad-radio",
+   "why": "Stephen Moore's Odin: the radio Tea-Time gives the tiredest god a voice — the adaptation point where the novels' retired All-Father becomes a performance."
+  },
+  {
+   "from": "nov-thor",
+   "to": "nov-kate",
+   "why": "The meeting: Heathrow's check-in queue is where Kate's life is rerouted — her point says the gods keep hitting her, and Thor is the god who hits first."
+  },
+  {
+   "from": "nov-thor",
+   "to": "nov-janice",
+   "why": "Collateral: the check-in clerk Thor's temper turns into a Coca-Cola machine is Janice Pearce — the franchise's most put-upon employee, transformed by a god's bad mood."
+  },
+  {
+   "from": "nov-thor",
+   "to": "nov-dirks",
+   "why": "The anti-client: Dirk never gets hired by Thor, and still spends the novel being attacked by the god's eagle in his own flat — the case that arrives without a client."
+  },
+  {
+   "from": "nov-thor",
+   "to": "nov-craft",
+   "why": "The planted weapon: the eagle menacing Dirk is a transformed fighter jet, a throwaway menace that turns out at the climax to be the instrument that ends the contract — load-bearing, like everything Adams plants."
+  },
+  {
+   "from": "nov-thor",
+   "to": "met-impossible",
+   "why": "The impossible as weather: around Thor, matter changes kind — clerk to machine, jet to eagle — and everyone, Dirk included, learns to file it under climate rather than clue."
+  },
+  {
+   "from": "nov-gilks",
+   "to": "nov-dirks",
+   "why": "The nemesis: Gilks is the state's answer to Dirk — the same cases worked from opposite ends, procedure against interconnectedness, for two novels."
+  },
+  {
+   "from": "nov-gilks",
+   "to": "nov-agency",
+   "why": "The first pass: the Way murder is worked twice in the founding text — once by the police, with Gilks among its officers and Richard as their suspect, and once by Dirk. The novel is the story of the second pass."
+  },
+  {
+   "from": "nov-gilks",
+   "to": "nov-teatime",
+   "why": "The second case: the Anstey inquiry is Gilks' ground — a headless client, an impossible scene, and a policeman whose forms have no box for either."
+  },
+  {
+   "from": "nov-gilks",
+   "to": "rad-radio",
+   "why": "Jim Carter's Gilks: radio's fingerprints-and-pocket-fluff-sifting nemesis, in the production's own phrase — promoted to Detective Superintendent by the second series, as the rivalry compounds."
+  },
+  {
+   "from": "nov-gilks",
+   "to": "uk-pilot",
+   "why": "Jason Watkins' DI Gilks: the UK series names him in its billing as Dirk's nemesis — the novels' control group, promoted to a headline."
+  },
+  {
+   "from": "nov-janice",
+   "to": "nov-dirks",
+   "why": "The agency's memory: Janice is the only employee the Holistic Detective Agency reliably has — Dirk's chaos, answered, typed and filed by someone else."
+  },
+  {
+   "from": "nov-janice",
+   "to": "nov-teatime",
+   "why": "The resignation: the second novel opens in the wreckage of her leaving — and then pulls her back in at a Heathrow check-in desk, because in this franchise nobody's resignation is ever accepted by the universe."
+  },
+  {
+   "from": "nov-janice",
+   "to": "met-expenses",
+   "why": "The unpaid: Janice's resignation is the invoice joke with a person attached — the method's economics, walked out of the door and into an airline uniform."
+  },
+  {
+   "from": "nov-janice",
+   "to": "rad-radio",
+   "why": "Olivia Colman's Janice: radio gives the secretary a star's voice — the eternally disgruntled aide of the production's own billing, across both series."
+  },
+  {
+   "from": "nov-janice",
+   "to": "uk-pilot",
+   "why": "Lisa Jackson's Janice: BBC Four keeps her at the agency desk as its receptionist — the franchise's fixed point of exasperation, carried into television unchanged in function."
+  },
+  {
+   "from": "met-zennav",
+   "to": "met-notlooking",
+   "why": "Sibling habits: solving by not looking immerses the detective in the problem; zen navigation surrenders the route to it — the method's two refusals of the straight line."
+  },
+  {
+   "from": "met-zennav",
+   "to": "nov-teatime",
+   "why": "Its set piece: lost after Kate Schechter's car is rear-ended, Dirk follows her — and arrives, as the method promises, not where he intended but where he needed to be."
+  },
+  {
+   "from": "met-zennav",
+   "to": "nov-kate",
+   "why": "The followed car is Kate's: zen navigation is the stitch between the second novel's two storylines — Dirk's method doing the plot's needlework."
+  },
+  {
+   "from": "met-zennav",
+   "to": "uk-pilot",
+   "why": "Kept by name: the BBC Four series carries zen navigation into its first episode — one of the few method points every adaptation preserves verbatim, because it fits in a single shot of a car following another car."
+  },
+  {
+   "from": "us-farah",
+   "to": "us-bbca",
+   "why": "The summons: it was Farah whom Patrick Spring tasked with finding Dirk — the American series begins because its most competent person went looking for its least predictable one."
+  },
+  {
+   "from": "us-farah",
+   "to": "us-todd",
+   "why": "The triangle's third side: Farah is the professional to Todd's amateur — the show measures both its men against the person actually trained for the work."
+  },
+  {
+   "from": "us-farah",
+   "to": "us-seasons",
+   "why": "Her job description, exploded: Patrick Spring was her employer and Lydia her charge — the first season's plot is Farah's duty of care, pursued past the end of the world it was written for."
+  },
+  {
+   "from": "us-farah",
+   "to": "us-blackwing",
+   "why": "The hunter of the hunters: the second season puts the bodyguard on the run from Blackwing and then sends her back in after Dirk — the institution that collects people becomes her case."
+  },
+  {
+   "from": "us-farah",
+   "to": "us-barnett",
+   "why": "Faith and verification: Barnett's Dirk believes the universe is friendly; Eshete's Farah checks — the series balances its doctrine between the two of them."
+  },
+  {
+   "from": "us-amanda",
+   "to": "us-todd",
+   "why": "The lie's object: Todd's claim to have had pararibulitis and beaten it was told for Amanda's sake and at her expense — the siblings' whole story is the price of that sentence."
+  },
+  {
+   "from": "us-amanda",
+   "to": "us-rowdy",
+   "why": "The fifth member: the Rowdy 3 end their first season as five, because feeding on Amanda's attacks is the first thing that ever stopped them — her illness is their medicine, run backwards."
+  },
+  {
+   "from": "us-amanda",
+   "to": "us-blackwing",
+   "why": "One of the strays: pararibulitis makes Amanda exactly the kind of person Blackwing exists to collect — the second season has her running from it, one step ahead of the cages the others are in."
+  },
+  {
+   "from": "us-amanda",
+   "to": "us-seasons",
+   "why": "Wendimoor pulls her in: the second season gives the sister the fantasy kingdom's thread — the show's grounded witness becomes its traveller between worlds."
+  },
+  {
+   "from": "us-amanda",
+   "to": "nov-kate",
+   "why": "The rhyme across rings: Amanda inherits Kate Schechter's structural job — the grounded witness the impossible keeps hitting — with the difference that in her the impossible is not visiting; it is hereditary."
   }
  ]
 }

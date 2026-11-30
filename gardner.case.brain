@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "case",
  "title": "THE GARDNER CASE BRAIN — the heist of 18 March 1990: the museum, the night, the thirteen, the hunt, the open questions",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — ninth case brain for the Mystery Brains project, after D.B. Cooper, the Zodiac, Jack the Ripper, Amelia Earhart, the Somerton Man, Dyatlov Pass, Hinterkaifeck, and Roanoke: the same discipline on the Gardner Museum heist of 1990, under this case's care rule — name only the deceased, and frame the rest exactly as the public record frames them. (2026-11-28)",
- "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the theft of thirteen works of art from the Isabella Stewart Gardner Museum in Boston on 18 March 1990, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the museum's own published account of the theft; the FBI's public statements, principally its Boston Division release of 18 March 2013 and the U.S. Attorney's and FBI's release of the night-before surveillance video on 6 August 2015; the text of Isabella Stewart Gardner's will of 1924; and the standard narrative record — The Gardner Heist (2009), Master Thieves (2015), and the retired lead agent's published account of 2025 — each carried as its author's work, not as the record's voice. This case has a care rule, and the brain states it here, once, plainly: it names only the dead. Every person of interest named in these points is deceased — the fact base verifies each death — and is framed exactly as the public record frames him: investigated, questioned, named in reporting, never convicted, because no one was ever charged. The living appear by role only — the guards, the investigators, the journalists, the claimants — and the two men who actually entered the museum have never been identified by the FBI in public at all. Theories are labeled theories, claims are attributed to their claimants, and the centre of the case — where thirteen works of art are — is left empty, because the record leaves it empty. Enter at the centre for the case in one breath; at THE MUSEUM for the woman and the will that still govern the walls; at THE NIGHT for the eighty-one minutes; at THE THIRTEEN for what was taken; at THE HUNT for the thirty-five years since.",
+ "directed_by": "80 — ninth case brain for the Mystery Brains project, after D.B. Cooper, the Zodiac, Jack the Ripper, Amelia Earhart, the Somerton Man, Dyatlov Pass, Hinterkaifeck, and Roanoke: the same discipline on the Gardner Museum heist of 1990, under this case's care rule — name only the deceased, and frame the rest exactly as the public record frames them. (2026-11-28) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too) — the queue's named gaps and the post-build record added under this case's care rule, unchanged: the living by role only, every claim attributed, no candidacy adopted.",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the theft of thirteen works of art from the Isabella Stewart Gardner Museum in Boston on 18 March 1990, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the museum's own published account of the theft; the FBI's public statements, principally its Boston Division release of 18 March 2013 and the U.S. Attorney's and FBI's release of the night-before surveillance video on 6 August 2015; the text of Isabella Stewart Gardner's will of 1924; and the standard narrative record — The Gardner Heist (2009), Master Thieves (2015), and the retired lead agent's published account of 2025 — each carried as its author's work, not as the record's voice. This case has a care rule, and the brain states it here, once, plainly: it names only the dead. Every person of interest named in these points is deceased — the fact base verifies each death — and is framed exactly as the public record frames him: investigated, questioned, named in reporting, never convicted, because no one was ever charged. The living appear by role only — the guards, the investigators, the journalists, the claimants — and the two men who actually entered the museum have never been identified by the FBI in public at all. Theories are labeled theories, claims are attributed to their claimants, and the centre of the case — where thirteen works of art are — is left empty, because the record leaves it empty. A wave-4 expansion (2026-11-30), grown under the same no-cap ruling as the rest of the library, adds nine points the first build compressed or the record has since supplied: the jailed art thief whose claims power the Donati candidacy, and the security director who is the hunt's public face — both by role, the care rule unchanged; the Bulger candidacy beside the Ireland thread; the Art Crime Team the case's era summoned; the hunt's fourth-decade posture; the new wing the will allowed; the Dutch Room's restoration around its gaps; the case's screen life; and the generational question. Enter at the centre for the case in one breath; at THE MUSEUM for the woman and the will that still govern the walls; at THE NIGHT for the eighty-one minutes; at THE THIRTEEN for what was taken; at THE HUNT for the thirty-five years since.",
  "core": {
   "id": "core",
   "title": "THE CASE — one breath",
@@ -31,17 +31,17 @@
   {
    "id": "the-hunt",
    "name": "THE HUNT",
-   "note": "Thirty-five years of investigation: the thin evidence, the climbing reward, the letters and the flashlight viewing, the crew the FBI centred on, and its two public statements — 2013 and 2015."
+   "note": "Thirty-five years of investigation: the thin evidence, the climbing reward, the letters and the flashlight viewing, the crew the FBI centred on, and its two public statements — 2013 and 2015. — and its later shape: the claimant, the public face, the apparatus the case's era built, and the fourth decade's posture."
   },
   {
    "id": "theories",
    "name": "THEORIES",
-   "note": "The candidacies, each labeled and each carrying its evidence and its weaknesses: the crew theory, the Donati claims, Ireland, the commissioned collector, the buried cache — and the checklist any account must pass."
+   "note": "The candidacies, each labeled and each carrying its evidence and its weaknesses: the crew theory, the Donati claims, Ireland, the Bulger candidacy, the commissioned collector, the buried cache — and the checklist any account must pass."
   },
   {
    "id": "the-empty-frames",
    "name": "THE EMPTY FRAMES",
-   "note": "What hangs in Boston now: the frames the will will not let anyone move, kept as placeholders for a return the museum still expects — and the question of what a return, after decades, would find."
+   "note": "What hangs in Boston now: the frames the will will not let anyone move, kept as placeholders for a return the museum still expects — and the question of what a return, after decades, would find. The room itself is now being restored around them."
   },
   {
    "id": "the-open-questions",
@@ -112,6 +112,13 @@
    "title": "For the education and enjoyment of the public forever",
    "date": "1924-07-23",
    "text": "The will's phrase for the museum's purpose — 'for the education and enjoyment of the public forever' — is why this theft is a public loss and not a private misfortune. The thirteen works belonged, in the only sense that matters to the record, to whoever walked in off the Fenway: the Vermeer that a schoolchild could stand in front of, the Rembrandt seascape that hung in a wood-panelled room anyone could enter. Their theft did not impoverish an owner; it emptied a trust. That is also why the case refuses to die in the public mind the way most robberies do: the victims are still arriving, one visitor at a time, to stand in front of the empty frames. This brain — a public document, made to be read by anyone — is written in that trust's interest: the record organised, the open questions kept open, and the works described at their full value, which was never only money."
+  },
+  {
+   "id": "m-wing",
+   "ring": "the-museum",
+   "title": "The new wing — the growth the will allowed",
+   "date": "2012-01-01",
+   "text": "By the century's turn, the palace was straining at its founder's seams. Offices had been crammed into closets; the concert series had outgrown the Tapestry Room; conservation, climate control, and a modern public all needed rooms a 1903 palace could not grow — and the will (§m-will) forbade the obvious remedy of changing the palace itself. The museum's answer was legal and architectural at once. In 2009 a Massachusetts court permitted it to depart from the will's strict terms for the purpose of building; in January 2012 it opened a new wing by the Italian architect Renzo Piano — 70,000 square feet of glass and copper, some $114 million, joined to Fenway Court by a glass corridor. The wing took everything the palace could not hold: the entrance, a 300-seat performance hall, galleries for temporary exhibitions, classrooms, a café, greenhouses — and conservation laboratories, the rooms where the thirteen will be received if they ever come home (§e-ifreturned). What it did not take was a single object. Not one painting in the palace moved; the founder's hang — the empty frames (§e-frames) included — stands exactly where her will commands. The distinction is the institution's whole modern settlement: the will lost the argument about architecture and kept the one about arrangement, and the museum now grows by building beside her finished work rather than editing it."
   },
   {
    "id": "n-revellers",
@@ -359,6 +366,34 @@
    "text": "On 6 August 2015 the FBI and the U.S. Attorney did something the case had never seen: they published surveillance footage. Re-mastered from the museum's own cameras, it shows the night BEFORE the theft — 12:49 a.m. on 17 March 1990, almost exactly twenty-four hours before the thieves were admitted through the same door. A car pulls up to the rear entrance: a car matching the general description of the one reported outside the museum on the theft night. An unidentified man gets out, is let inside — against museum policy, by the guard then on duty — and converses at the security desk. The Bureau's framing, in its own release, was exact: an 'unauthorized visitor,' whose identity it was asking the public's help to establish, in the hope of developing new information toward recovery. The FBI has never publicly identified the man, or accused him of anything. Later reporting added a claim: several former guards told a reporter they recognised the visitor as a senior museum security official of the time. The Bureau has never confirmed any identification. Both statements stand in this point, at their strengths: the Bureau's open request, and the reported recognition — the case's last new fact, still unresolved a decade on (§q-videoman)."
   },
   {
+   "id": "h-artcrimeteam",
+   "ring": "the-hunt",
+   "title": "The Art Crime Team — the apparatus built in the case's shadow",
+   "date": "2004-11-01",
+   "text": "For the first fourteen years of this hunt, the FBI had no dedicated art-crime unit at all. The Gardner case — the largest property crime in American history — was worked by generalist squads; the agent who would lead it for twenty-two years inherited it in 2002 as a rookie on Boston's violent-crime squad. In November 2004 the Bureau stood up the Art Crime Team: a small, rapid-deployment group of agents specially trained in cultural-property crime. Its own programme manager has said, on the record, that the team was established partly in response to the looting of Baghdad's museum in 2003 — the institution was summoned by a catastrophe, not by Boston's. On 15 November 2005 the Bureau published its Top Ten Art Crimes, and the Gardner theft stood on the list beside the Baghdad loot and the stolen Scream: the case converted into the young institution's standing exhibit of what art crime costs. The thirteen works are registered in the National Stolen Art File, the Bureau's database of stolen cultural property — the quiet mechanism meant to make them unsellable in any legitimate room, forever. By the Bureau's own accounting, the team has since recovered thousands of objects worth hundreds of millions of dollars. The Gardner thirteen remain on its list, unrecovered: the largest open file of the apparatus that grew up, in part, in their shadow — and a measure of the distance between building an institution for a crime and solving the crime that shamed everyone into building it."
+  },
+  {
+   "id": "h-publicface",
+   "ring": "the-hunt",
+   "title": "The security director — the hunt's public face",
+   "date": "2005-01-01",
+   "text": "[The office is this point's subject, and its holder appears by role only, under this brain's care rule.] In 2005 the museum gave its side of the hunt its modern form: a director of security who is also its chief investigator. The post has had one holder ever since: a former federal security official who had spent fourteen years in federal law enforcement and security, most recently running screening at Boston's airport after September 11. The office's method is the inverse of the thieves': patience, and publicity. Its holder works the case daily alongside the FBI — his own account, given at the thirty-fifth anniversary, is that he speaks with the Bureau every day, and that the Bureau has dedicated additional resources to the case (§h-posture). He stewards the reward (§h-reward) and is the voice of the museum's anniversary appeals. His public positions are carried here as his: the works survive; stolen art is generally recovered quickly or after a generation; the haystack, worked daily, gets smaller. At Robert Gentile's death he stated the museum's belief that Gentile had had contact with at least two of the works (§h-gentile). Of the Bulger candidacy he has said, plainly and on the record, that Bulger was not a person of interest in this theft (§th-bulger). He has also written much of the case's public literature: with a Boston reporter, Stealing Rembrandts (2011), a study of art theft's unglamorous reality; books since on art fraud and on another Vermeer thief; and in 2025 a biography of the jailed art thief (§h-claimant) — the investigator as the claimant's chronicler, in a relationship both men describe as friendship. For twenty years, when the world asks Boston where its paintings are, this office answers. The answer has not changed, and at the thirty-fifth anniversary he gave it in its shortest form: 'We will never stop looking for our art.'"
+  },
+  {
+   "id": "h-claimant",
+   "ring": "the-hunt",
+   "title": "The jailed art thief — the claimant",
+   "date": "2009-01-01",
+   "text": "[The claimant is living, and appears by role only, under this brain's care rule.] He is the case's most persistent living voice: a convicted art thief of genuine legend in his trade, who in 1975 stole a Rembrandt from Boston's Museum of Fine Arts and traded its return for a reduced sentence — inventing, in effect, the art-for-leniency bargain this case has been re-enacting ever since. On the night of the Gardner theft he was in prison, an alibi no one disputes, and that is precisely his place here: not a man of the night, but the source of one of its two great candidacies. He has said for decades — to investigators, in a published memoir (2009), and on camera — that his old associate Bobby Donati planned and carried out the heist to free an imprisoned Mafia captain (§th-donati); that Donati and David Houghton had cased this museum with him years before, and that Donati had singled out the eagle finial as a calling card (§th-houghton); and it was he who first pointed the Bureau toward the Boston antiques dealer of the warehouse viewing (§h-warehouse). In 1997 he said publicly that he could locate the works in exchange for immunity; the authorities rejected the offer. In recent years his account has softened at its centre: he has said he believes the works have passed into other, unknown hands. The arc's strangest chapter is public and recent: in March 2024 he appeared on a public stage in conversation with the museum's own director of security (§h-publicface), and in 2025 that investigator published a book-length account of his life, written in something the record can only call friendship. Everything he says remains a claim — attributed, uncorroborated at its centre, and never adopted by the FBI, which has not publicly identified Donati as a suspect. He is carried here exactly as the record carries him: the man who says he knows, whose knowing has never once been cashed."
+  },
+  {
+   "id": "h-posture",
+   "ring": "the-hunt",
+   "title": "The fourth decade — a search for the location of the art",
+   "date": "2025-03-18",
+   "text": "The hunt's fourth decade has a posture, and the institutions state it themselves. The FBI's Boston Division, in its own present tense, 'continues to investigate the case in partnership with the museum and the Massachusetts U.S. Attorney's Office, following leads around the world'; the Bureau classifies the investigation as active, has carried the appeal in its own podcast, and keeps the thirteen in the National Stolen Art File (§h-artcrimeteam). In 2024 the agent who had led the investigation for twenty-two years retired — the museum marked the handover by giving him a replica of The Concert — and his published theory followed in 2025 (§th-crew): his account, not the Bureau's, whose institutional position has not moved since 2015 (§h-announcement2013). At the thirty-fifth anniversary, in March 2025, the museum's security director (role only) said the investigation remains 'active and ongoing,' that he speaks daily with the FBI, and that the Bureau has dedicated additional resources to the case; 'We will never stop looking for our art.' In interviews published in November 2026, the retired agent cited credible reports of sightings of The Storm, and the security director gave the modern hunt its summary sentence: 'At this point, it is a search for the location of the art.' That is the fourth decade's shape: the who is, institutionally, settled; the where is the whole case. No longer a manhunt — a search for a place, conducted in public, on anniversaries, in the future tense."
+  },
+  {
    "id": "th-crew",
    "ring": "theories",
    "title": "The crew theory — the lead investigator's account",
@@ -429,6 +464,13 @@
    "text": "Before any account of the Gardner theft earns belief, it must pass this checklist — the tests this brain applies to every theory in this ring. One: the selection — why a fame-list with a beaker and an eagle on it, and why not the Titian? Two: the treatment — why cut and roll the two great Rembrandts if the works were the asset? Three: the knowledge — who knew about the panic button, the cassettes, the side door — and how do you explain the Blue Room's silence? Four: the thirteen-minute wait and the two trips through the side door — what was being waited for, and what was carried on the second trip? Five: the aftermath — why did nothing surface for sale in any verifiable way, ever, if the art was taken to be sold? Six: the deaths — two men dead within months in the crew candidacy, Donati in a trunk in the rival one; coincidence, or the case's centre? Seven: the 1994 letters — who wrote them, and why did the negotiation die? Eight: Philadelphia, 2002 — if works were offered there, where did they go when they did not sell? An account that answers all eight has not yet been published. The checklist is the theory ring's lock: every candidacy in this brain is filed with its answers — and its silences — visible."
   },
   {
+   "id": "th-bulger",
+   "ring": "theories",
+   "title": "The Bulger candidacy — the boss who sent his own men looking",
+   "date": "2018-10-30",
+   "text": "THEORY and candidacy, labeled. James 'Whitey' Bulger (died 2018, killed in federal custody) is named under the care rule. Boston's ruling crime boss of the era was also, at the time of the theft, a protected FBI informant — and those two facts made him this case's gravitational suspect: any large crime in his city was presumed to be his work, or to owe him for the privilege. The candidacy's claims, each attributed: that the art went to Ireland through his Republican ties (the adjacent thread, §th-ireland, where a retired Scotland Yard investigator's belief in it lives); that his police ties could explain the thieves' uniforms, and the fire alarms his signature (the investigating agent's speculations, as reported); that only a man under the Bureau's protection could have moved the pictures at all. The record's answers stand in the same breath. Bulger denied involvement — and, as the record reports, sent his own subordinates to find out who had done it, because a robbery committed in his territory without his leave owed him tribute: a man hunting the thieves for his cut is a strange fit for the man who sent them. His chief lieutenant, who later cooperated with the government and confessed to much, never placed the paintings with him; a columnist who covered the gang for decades has observed that the lieutenant would likely have said so if there were anything to say. And the museum's security director has stated plainly, on the record, that Bulger was not a person of interest in the Gardner theft (§h-publicface). The era's gravity was real in more than one direction: FBI records, as reported, also showed members of an East Boston crew associated with Frank Salemme (died 2022) plotting a robbery of this same museum before the theft — the palace was in several crews' sights, and a plot is not the theft. Investigators who worked the case generally assess Bulger's involvement as unlikely. The candidacy survives on who he was, not on anything found: investigated, denied, no evidence — the Ireland thread's three words, which is why this brain files the two beside each other and adopts neither."
+  },
+  {
    "id": "e-frames",
    "ring": "the-empty-frames",
    "title": "The frames hang — by the will's command",
@@ -483,6 +525,20 @@
    "title": "If they come home",
    "date": "2026-11-28",
    "text": "The ending is prepared, in practical detail, like everything else about this museum's waiting. The frames are ready — conserved, hanging, measured to the works they lost. The conservators are ready, for whatever condition thirty-five years have left (§e-condition). The law is ready: the statute has run (§h-statute), and federal prosecutors' standing public assurance is that anyone who willingly returns the works will not be prosecuted (§h-reward). The reward is ready: $10 million, and a proportional share for even one work, and $100,000 for the eagle alone. What return would look like has precedents in the museum's own history — the little etching came back once before, in 1970 (§t-etching) — and in the world's: stolen masterpieces do surface, decades on, in attics, in estates, in the hands of grandchildren who open a wrapped canvas and telephone a museum. The Gardner's thirteen would come home to the only museum on earth that has kept their places for them, under a will that never permitted the places to close. This brain ends the ring there: not with the loss, but with the room, ready."
+  },
+  {
+   "id": "e-documentary",
+   "ring": "the-empty-frames",
+   "title": "The screen life — 'This Is a Robbery'",
+   "date": "2021-04-07",
+   "text": "In April 2021 the case received its largest single retelling: This Is a Robbery, a four-part Netflix series seven years in the making, built on the Boston Globe's and WBUR's reporting and watched around the world. The series is itself a document of the record's state in 2021. It interviews the jailed art thief on camera (§h-claimant); it centres the Donati candidacy (§th-donati) and walks the Merlino crew's geography; and it ends, as every honest account of this case must, without the art. Its director called it 'the biggest wanted poster in the world' — the series understood as an investigative instrument, publicity doing the work that evidence has not. The museum's posture toward it was the frames' posture (§e-placeholder): participation without marketing, its security director (role only) restating the reward and the open invitation, as at every anniversary (§h-publicface). Nothing in the record moved because of the series; no work surfaced, no name was added. What moved was the audience. A generation that had never heard of the Dutch Room met the empty frames on a screen (§e-public), and the case's warmest asset — a public that knows the thirteen by sight — grew by millions in a week. If the works ever surface at an estate clearing or an attic door (§q-generation), the odds now favour a finder who has seen them before: on a wall in Boston, or on a television."
+  },
+  {
+   "id": "e-restoration",
+   "ring": "the-empty-frames",
+   "title": "The room rebuilt — the Dutch Room restoration",
+   "date": "2024-09-01",
+   "text": "In September 2024 the museum closed the Dutch Room and began restoring it, floor to ceiling — a project of more than a million dollars, scheduled to run into early 2027: the most stolen-from room in America, rebuilt around its absences. The work, from the museum's own account: the sixteenth-century Italian painted ceiling cleaned and stabilised, its cleaning revealing hundreds of mythological scenes — and passages where a nineteenth-century hand had painted over the nudes; the floor tiles cleaned; new lighting installed; and the walls rehung with ten historic textiles, woven for the room by the French house Prelle from original silk fragments found in the museum's own storage and from historic photographs, undoing a 1950s simplification that had covered the room in a single damask. At the thirty-fifth anniversary, in March 2025, the restored empty frames were carried back up and rehung (§e-frames) — the last of them the Storm's frame, its missing cast ornaments replaced over the previous fall by an independent frame conservator — so that the room's placeholders are now among its best-kept objects. The museum states the purpose without hedging. Its collection curator (role only): 'When our paintings do come home, they're coming home to the best possible setting, the ways in which Isabella intended them to be shown.' Its conservation director (role only): 'We always try to err on the side of being prepared and ready for that return.' And the institution's own summary of the project is the placeholder doctrine (§e-placeholder) carried out in silk and gilt: the restoration will be finished in 2027, but the room 'will remain incomplete until all the works of art are returned.'"
   },
   {
    "id": "q-where",
@@ -546,6 +602,13 @@
    "title": "The empty centre",
    "date": "1990-03-18",
    "text": "Every brain in this library has a point where the record stops, and this case's stop is unusually clean: thirteen works of art left a building in Boston in the early hours of 18 March 1990, in the hands of two men nobody has ever publicly named, and not one of them has been verifiably seen since. The founder is dead a century; the thieves are dead, on the FBI's word, whoever they were; the planner candidates are dead; the holders, if the works were held, are dead or silent; the last man the Bureau believed knew is dead, denying it. What remains is a room with empty frames, a reward nobody has claimed, a video nobody has answered, and thirteen objects that exist somewhere in the world as surely as they existed in the Dutch Room — rolled, framed, wrapped, shelved, in the dark. This brain was built to hold everything the record knows about them in one turning shape: the museum, the night, the thirteen, the hunt, the theories, the frames, the questions. The shape has an empty centre, because the case does. It will close on the day the frames do."
+  },
+  {
+   "id": "q-generation",
+   "ring": "the-open-questions",
+   "title": "The generational question — will they surface at a death?",
+   "date": "2026-11-30",
+   "text": "THE QUESTION, carried as a question. The men the record names are nearly all dead now; the last man the Bureau believed held the works died in 2021, denying it to the end (§h-gentile). If the thirteen still exist (§q-survival), they are most likely kept — if 'kept' is even the word — by people who did not steal them: a partner who never asked, an heir who inherited a wrapped canvas and a silence, a storage unit whose rent is paid by someone who does not know what stands inside it. The investigators' stated expectation runs the same way, and it is attributed here as theirs: the museum's security director (role only) has said publicly that stolen art is generally recovered right away or after a generation — that this case's ending, when it comes, will probably arrive as such endings usually do, at a death, in a house being cleared, recognised by a finder who has seen the frames (§e-documentary). The hunt's whole modern posture (§h-posture) is built to be findable at exactly that moment: the reward standing, the frames hanging, the invitation repeated on every anniversary. What this ring cannot supply is the event itself: whose death, whose attic, whose conscience — and whether the keeper even knows. Every other question in this ring asks about the past. This one asks about a future occurrence that has not happened yet and, on the record's own pattern of how stolen art comes back, probably will."
   }
  ],
  "edges": [
@@ -1133,6 +1196,181 @@
    "from": "q-unknown",
    "to": "e-frames",
    "why": "The centre's public form is the frames — absence, hung and lit."
+  },
+  {
+   "from": "m-wing",
+   "to": "m-will",
+   "why": "The wing exists because the will forbade the alternative: the palace could not change, so the museum grew beside it."
+  },
+  {
+   "from": "m-wing",
+   "to": "m-palace",
+   "why": "The 2012 wing relieves the 1903 palace of every function except the one the founder assigned it."
+  },
+  {
+   "from": "m-wing",
+   "to": "e-frames",
+   "why": "The growth stopped at the palace door: the frames hang in a room the new building was never allowed to touch."
+  },
+  {
+   "from": "m-wing",
+   "to": "e-ifreturned",
+   "why": "Its conservation laboratories are part of the homecoming's readiness — the return now has rooms of its own."
+  },
+  {
+   "from": "h-artcrimeteam",
+   "to": "h-firstdays",
+   "why": "The first days' poverty was institutional as well as physical: no art-crime unit existed to be poor with."
+  },
+  {
+   "from": "h-artcrimeteam",
+   "to": "h-announcement2013",
+   "why": "The 2013 confidence was spoken by the modern Bureau the 2004 team began — an apparatus with a public voice."
+  },
+  {
+   "from": "h-artcrimeteam",
+   "to": "q-hunt",
+   "why": "The case's aliveness is partly bureaucratic fact: an open file, on a standing list, in a searchable national register."
+  },
+  {
+   "from": "h-artcrimeteam",
+   "to": "h-posture",
+   "why": "The fourth decade's posture is this apparatus at maturity — partnership, podcast, and present tense."
+  },
+  {
+   "from": "h-publicface",
+   "to": "h-reward",
+   "why": "The office stewards the reward and voices it at every anniversary — the barometer has a keeper."
+  },
+  {
+   "from": "h-publicface",
+   "to": "h-gentile",
+   "why": "At Gentile's death it was this office that stated the museum's belief about his contact with the works."
+  },
+  {
+   "from": "h-publicface",
+   "to": "th-bulger",
+   "why": "His plainest public sentence on any candidacy: Bulger was not a person of interest in this theft."
+  },
+  {
+   "from": "h-publicface",
+   "to": "h-posture",
+   "why": "His account of the daily work — a call with the Bureau every day — is the fourth decade's texture."
+  },
+  {
+   "from": "h-claimant",
+   "to": "th-donati",
+   "why": "His account is the Donati candidacy's source: nearly everything in that point begins as something he said."
+  },
+  {
+   "from": "h-claimant",
+   "to": "th-houghton",
+   "why": "Houghton exists in the record almost entirely inside the claimant's telling of the casing visits."
+  },
+  {
+   "from": "h-claimant",
+   "to": "h-warehouse",
+   "why": "The warehouse viewing began with him: he first pointed the Bureau toward the dealer who staged it."
+  },
+  {
+   "from": "h-claimant",
+   "to": "h-publicface",
+   "why": "The claimant and the investigator, on a public stage together in 2024 — the hunt's strangest documented relationship."
+  },
+  {
+   "from": "h-posture",
+   "to": "h-announcement2013",
+   "why": "The posture descends from 2013's confidence and 2015's addition — and has not moved since, by design."
+  },
+  {
+   "from": "h-posture",
+   "to": "th-crew",
+   "why": "The decade's loudest statement was a retired man's book — the institution let it stand beside its own silence."
+  },
+  {
+   "from": "h-posture",
+   "to": "e-public",
+   "why": "Anniversaries are the posture's medium: each March the case is re-announced to a public asked to keep looking."
+  },
+  {
+   "from": "h-posture",
+   "to": "q-hunt",
+   "why": "This point is the provisional answer to the ring's question — the hunt describing itself as alive."
+  },
+  {
+   "from": "th-bulger",
+   "to": "th-ireland",
+   "why": "The candidacy and the thread share the IRA geography; the thread carries the Scotland Yard belief, this point the man."
+  },
+  {
+   "from": "th-bulger",
+   "to": "h-announcement2013",
+   "why": "Measured against the Bureau's confidence, the candidacy points the wrong way: different crew, different geography."
+  },
+  {
+   "from": "th-bulger",
+   "to": "th-questions",
+   "why": "Run through the checklist, the candidacy answers the knowledge question with an informant's protection — and the rest with silence."
+  },
+  {
+   "from": "th-bulger",
+   "to": "h-merlino",
+   "why": "The era's gravity, twice: the crew the Bureau centred on and the boss it didn't — both orbited the same Boston underworld."
+  },
+  {
+   "from": "e-documentary",
+   "to": "e-public",
+   "why": "The series is the fame's largest single event: the museum's most famous room, screened worldwide."
+  },
+  {
+   "from": "e-documentary",
+   "to": "th-donati",
+   "why": "The retelling centred the Donati candidacy — the claimant's account, carried to millions (§h-claimant)."
+  },
+  {
+   "from": "e-documentary",
+   "to": "h-claimant",
+   "why": "He appears in it on camera — the living claimant, telling his version to the largest audience the case has had."
+  },
+  {
+   "from": "e-documentary",
+   "to": "q-generation",
+   "why": "The wanted-poster logic: millions who have now seen the thirteen are the finders the generational ending needs."
+  },
+  {
+   "from": "e-restoration",
+   "to": "e-frames",
+   "why": "The frames were conserved like the paintings they wait for — the placeholders are now the room's best-kept objects."
+  },
+  {
+   "from": "e-restoration",
+   "to": "e-dutchroomtoday",
+   "why": "The room this point describes being rebuilt is the room that point walks through — silk, ceiling, and gaps."
+  },
+  {
+   "from": "e-restoration",
+   "to": "e-condition",
+   "why": "The restoration is the condition question answered from the museum's side: whatever state they are in, the room will be ready."
+  },
+  {
+   "from": "e-restoration",
+   "to": "e-ifreturned",
+   "why": "Readiness, built: the homecoming this ring imagines now has a restored room and a date — 2027 — to be ready by."
+  },
+  {
+   "from": "q-generation",
+   "to": "h-gentile",
+   "why": "The pattern's latest test: the last believed holder died in 2021, and nothing surfaced — the question is why the next death should differ."
+  },
+  {
+   "from": "q-generation",
+   "to": "e-ifreturned",
+   "why": "The ending this question imagines is the one that point has already furnished: frames, conservators, and law, all ready."
+  },
+  {
+   "from": "q-generation",
+   "to": "q-where",
+   "why": "The where-question, given a mechanism: not a place the works were taken, but a place they will be found."
   }
  ]
 }
