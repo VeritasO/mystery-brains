@@ -1,0 +1,1455 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "book",
+ "title": "THE BHAGAVAD GITA — a 700-verse dialogue inside a war epic, mapped as one sphere",
+ "authored": "2026-11-30",
+ "author": "Nyx",
+ "directed_by": "80 — a book brain for the Mystery Brains project, made under 80's commission (2026-11-30): 'do a brain on the most famous religious texts.' Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS, AND THE WALL IT KEEPS: this brain maps a book and its record. The book is the Bhagavad Gita: some seven hundred verses of dialogue between a warrior who will not fight and his charioteer, set inside the Mahabharata, the Sanskrit war epic — and carried for roughly two thousand years by scribes, commentators, translators, printers and readers on every continent. One discipline runs through the map, and it is the same discipline the Alexandria brain keeps between record and legend. This brain maps the TEXT: its setting, its layers, its commentaries, its transmission, its scholarship. What the Hindu traditions hold is stated as what the traditions hold, in their own terms, accurately and respectfully. The brain adjudicates no theological claim, affirms none, and denies none — doctrine and devotion are not its subject; the book is. What laboratories of scholarship can establish — dates argued from manuscripts, verses counted, editions collated — is stated at exactly the standing the scholarship gives it, with live debates labeled as debates. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "Seven hundred verses that stopped a battle",
+  "text": "The Bhagavad Gita is a conversation that halts a war. On the field of Kurukshetra, with two armies drawn up and the conches already blown, the warrior Arjuna asks his charioteer Krishna to drive between the hosts so he can look at the men he is about to kill — his teachers, his cousins, his kin. He collapses. His bow slips from his hand. And in the space before the first arrow, the epic stops for some seven hundred verses of dialogue: on action and its fruits, on knowledge, on devotion, on what a person is. The dialogue occupies eighteen chapters of the Bhishma Parva, the sixth book of the Mahabharata — a fraction of an epic of some hundred thousand verses — yet it became, by any measure the record offers, the most read, most commented, most translated portion of the whole. Every school of Vedanta required its founder to comment on it. Scribes carried it inside the epic's manuscripts for centuries; print lifted it out and made it a book of its own; a governor-general of India sent its first English translation home in 1785 with a letter predicting it would outlast the empire. This sphere holds the whole record of that journey: the epic around it, the text itself, the scholarship that dates and dissects it, the commentaries that made it many books, the transmission that preserved it, the modern road it travelled, and the questions that remain genuinely open."
+ },
+ "rings": [
+  {
+   "id": "the-epic",
+   "name": "THE EPIC",
+   "note": "The Mahabharata around the dialogue: the frame that reports it, the war it interrupts, and the centuries of growth that built the epic itself."
+  },
+  {
+   "id": "the-text",
+   "name": "THE TEXT",
+   "note": "The seven hundred verses themselves: eighteen chapters, one collapsing warrior, three great strands of teaching — stated as the text and its traditions present them."
+  },
+  {
+   "id": "the-scholarship",
+   "name": "THE SCHOLARSHIP",
+   "note": "The dating arguments, the interpolation theses and their critics, and what the manuscript evidence itself says — scholarship, labeled as scholarship."
+  },
+  {
+   "id": "the-commentaries",
+   "name": "THE COMMENTARIES",
+   "note": "Shankara, Ramanuja, Madhva and the rest: the teachers whose readings made one text into many books — their differences stated as the traditions state them, never adjudicated."
+  },
+  {
+   "id": "the-transmission",
+   "name": "THE TRANSMISSION",
+   "note": "How the verses survived: inside the epic's manuscripts, across recensions and scripts, through the Pune critical edition, and into print."
+  },
+  {
+   "id": "the-road",
+   "name": "THE MODERN ROAD",
+   "note": "1785 to now: Wilkins and Hastings, Humboldt and Hegel, Tilak and Gandhi, the Gita Press, and the edition that circled the earth."
+  },
+  {
+   "id": "the-questions",
+   "name": "THE OPEN QUESTIONS",
+   "note": "What the record does not settle: when it was composed, whether it is one poem or layered, and what kind of book it finally is."
+  }
+ ],
+ "memories": [
+  {
+   "id": "epc-frame",
+   "ring": "the-epic",
+   "title": "A report inside a report — Sanjaya's narration",
+   "date": "0900-01-01",
+   "text": "The Gita reaches its reader through two tellers, and the epic is careful to say so. The Mahabharata's frame presents the blind king Dhritarashtra, in his palace, asking his minister Sanjaya what happened when the armies met. Sanjaya — granted, in the epic's telling, a divine sight that lets him witness the distant battle — narrates. The dialogue the world knows as the Gita is Sanjaya's report of a conversation he overheard between Krishna and Arjuna, delivered to the father of the men Arjuna must fight. The first verse of the Gita is Dhritarashtra's question; the second is Sanjaya beginning his answer. This nesting is a fact of the text's construction, and scholars note what it accomplishes: the teaching arrives already framed as testimony, spoken to a listener who cannot see, about a warrior who has lost his will to act. The brain files the frame as the epic presents it — a literary fact, on which every later reading silently depends."
+  },
+  {
+   "id": "epc-setting",
+   "ring": "the-epic",
+   "title": "Kurukshetra — where the dialogue sits in the epic",
+   "date": "0900-01-01",
+   "text": "The dialogue's address inside the epic is exact. The Mahabharata's sixth book, the Bhishma Parva, narrates the first ten days of the eighteen-day war, under the command of the grandsire Bhishma. The Gita occupies chapters 23 to 40 of that book in the critical edition's numbering (chapters 25 to 42 in the vulgate editions) — placed at the very threshold of the fighting, after the armies have arrayed, blown their conches, and exchanged the opening formalities, and before the first general engagement. The field is Kurukshetra, named in the Gita's first verse as dharmakshetra, the field of dharma — the text's own word for the ground, filed here as the text's word. Everything the dialogue says is said within earshot of two armies. The epic's placement is the first interpretive fact of the record: this teaching was set, by whoever set it there, at the moment of maximum consequence for the question it asks — what should a person do when every available action is terrible?"
+  },
+  {
+   "id": "epc-pause",
+   "ring": "the-epic",
+   "title": "The pause — a battle stops for seven hundred verses",
+   "date": "0900-01-01",
+   "text": "Measured as narrative, the Gita is an interruption, and scholars have always noticed. The Bhishma Parva has brought two vast armies to the point of contact; the war's own machinery — challenges, trumpet calls, the first duels — is already moving. Then the text stops, for eighteen chapters, while a charioteer talks a warrior out of his collapse. No blow is struck until the dialogue ends and Arjuna takes up his bow. Whether that pause is the epic's deliberate design or the seam where an existing poem was set into the narrative is one of the live questions of the scholarship ring — both positions have serious defenders, and this brain files it as open. What is not in dispute is the effect the record shows: the epic's audiences, commentators, and translators have treated the pause as the centre of the whole work, the still point the war exists to frame. A hundred thousand verses of story are remembered, by much of the world, chiefly as the setting for these seven hundred."
+  },
+  {
+   "id": "epc-layers",
+   "ring": "the-epic",
+   "title": "The epic itself grew for centuries",
+   "date": "0400-01-01",
+   "text": "The Gita's home is not a book written at a sitting. Modern scholarship's working model of the Mahabharata — built from linguistic strata, metrical shifts, doctrinal seams, and the manuscript evidence itself — is of an epic that accreted over centuries, conventionally placed between roughly 400 BCE and 400 CE, as bardic lays were gathered, expanded, reframed, and written down. The Pune critical edition's editors worked from this model: the text they constituted is an attempt to recover the oldest recoverable form of a fluid tradition, not an author's autograph. This matters for the Gita directly. Any claim about when the dialogue was composed, or whether it grew in layers of its own, is a claim about a text living inside a growing epic — the two questions cannot be separated, and the scholarship ring treats them together. The model is scholarship, stated as scholarship: its broad outline commands wide assent, its details are argued line by line, and this brain keeps both halves of that sentence."
+  },
+  {
+   "id": "epc-jaya",
+   "ring": "the-epic",
+   "title": "Jaya, Bharata, Mahabharata — the tradition's own strata",
+   "date": "0900-01-01",
+   "text": "The epic itself preserves a memory of its own growth, and the record should hold the tradition's account beside the scholars'. The Mahabharata's opening book speaks of a Jaya — a 'Victory' poem — of some 8,800 verses; of a Bharata of 24,000 verses; and of the Mahabharata itself, the 'Great Bharata,' reckoned at 100,000. Tradition attributes the expansion to the sage Vyasa and his pupils, who are said to have carried the poem to different audiences. Modern scholars have long used these figures as a rough map of the accretion the linguistic evidence independently suggests — a heroic core, a dynastic epic, and finally the vast didactic encyclopedia the text became, into which treatises on law, philosophy, and statecraft were gathered. The numbers are the tradition's, the mapping onto strata is the scholars', and neither should be mistaken for the other. But the convergence is itself a datum: on the question of whether the epic grew, the text's own memory and the philologists agree."
+  },
+  {
+   "id": "epc-vyasa",
+   "ring": "the-epic",
+   "title": "Vyasa — the author who walks inside his own story",
+   "date": "0900-01-01",
+   "text": "No other great epic does quite what this one does with authorship. Tradition names the sage Krishna Dvaipayana Vyasa as the Mahabharata's composer — and Vyasa is also a character in it: grandfather of the warring cousins, intervener in their councils, father, through his sons, of the blind king who listens to Sanjaya's report of the Gita. The famous scene of Vyasa dictating the epic to the god Ganesha, who serves as his scribe, belongs to the tradition's later framing and is found in the epic's opening as the tradition transmits it. For this brain's purposes the facts to hold are textual ones: the epic presents its author as a participant, the frame stories multiply (the poem is recited at a snake sacrifice, retold at a forest gathering), and the Gita sits at the innermost nesting of all — a reported dialogue inside a narrated war inside a recited epic. Scholars treat the frames as compositional evidence; the traditions receive them as the poem's own account of itself. Both are recorded here, each at its standing."
+  },
+  {
+   "id": "epc-anugita",
+   "ring": "the-epic",
+   "title": "The Anugita — the epic's own sequel, and its admission",
+   "date": "0900-01-01",
+   "text": "The epic contains a second Gita, and its premise is a quiet thunderbolt. In the Ashvamedhika Parva, the fourteenth book, after the war is won, Arjuna confesses to Krishna that he has forgotten the teaching given on the battlefield. Krishna — in the text's telling, mildly reproachful — replies that he cannot simply repeat it: the earlier discourse was spoken in a state of absorbed concentration he cannot re-enter at will. He offers instead a different, briefer teaching, the Anugita. As a fact of the record, the episode does several things at once. It shows the epic's own redactors treating the Gita as a singular, unrepeatable event rather than a detachable lecture. It gives the dialogue a canonical frame — even its hearer could not hold it. And it hands scholars a compositional datum: the Anugita's existence, its different texture, and its placement are part of the evidence weighed in every argument about how the epic's didactic materials were assembled. The tradition reads it as humility's lesson; the philologists read it as a seam. The brain records both readings, labeled."
+  },
+  {
+   "id": "epc-krishna-epic",
+   "ring": "the-epic",
+   "title": "Krishna in the epic — counsellor before god",
+   "date": "0900-01-01",
+   "text": "Across the Mahabharata as a whole, Krishna is a more various figure than the Gita alone shows. He is a prince of the Vrishni clan, Arjuna's kinsman by marriage and his chosen charioteer, a diplomat who journeys to the Kaurava court on a last embassy of peace, a strategist whose counsel repeatedly bends the war's course, and — in passages the epic distributes unevenly — a figure of acknowledged divinity. The Gita's presentation of him, in which he speaks as the supreme Godhead itself, is the epic's most concentrated instance of that elevation, and the scholarship ring records the long scholarly discussion of how Krishna's divinity developed across the epic's layers and the wider tradition. This brain takes no position in that discussion; it files the textual facts. In the narrative frame, the man holding Arjuna's reins is his friend and charioteer. What he declares himself to be, in the dialogue, is the text's own declaration — recorded in the text ring, in the text's terms."
+  },
+  {
+   "id": "epc-arjuna",
+   "ring": "the-epic",
+   "title": "Arjuna — the hearer the epic built",
+   "date": "0900-01-01",
+   "text": "The dialogue needs its listener, and the epic spent books building him. Arjuna is the third of the five Pandava brothers, the epic's supreme archer, a warrior formed by a lifetime of the very discipline the battlefield now demands of him: trained by Drona, tested in exile, disguised for a year as a dance teacher in a king's court, bearer of the great bow Gandiva. His collapse on the field is therefore not cowardice as the epic presents it — the poem has established his courage beyond argument — but a crisis of relation: the men arrayed against him are his grandfather, his teacher, his cousins. The Gita's first chapter gives his refusal its full force before any answer begins, a structural fact every commentary must reckon with. Who Arjuna is in the epic determines what the dialogue can be: not a god instructing a novice, but a teaching addressed to the most accomplished man of his generation, at the moment accomplishment fails him."
+  },
+  {
+   "id": "epc-war",
+   "ring": "the-epic",
+   "title": "The eighteen days — what the dialogue precedes",
+   "date": "0900-01-01",
+   "text": "What follows the dialogue, in the epic, is annihilation on a scale the poem insists on counting. Eighteen days of battle destroy, by the epic's own reckoning, nearly the whole warrior generation of both houses: of the vast armies that arrayed at Kurukshetra, a handful of named survivors remain — the five Pandavas, Krishna, and a few others on one side; three on the other. The war books narrate the deaths of Bhishma, Drona, Karna, and finally Duryodhana; the book of the women, the Stri Parva, gives the widows' lament its own space. This brain files the war as the dialogue's necessary frame, because the record of the Gita's reception cannot be understood without it: every serious reading — the commentaries that take the teaching as the war's justification, the modern readers who have taken it as allegory, the critics who have charged it with sanctifying violence — is a reading of seven hundred verses spoken on the edge of that slaughter. The frame is not decoration. It is the problem the text was set inside."
+  },
+  {
+   "id": "epc-selfclaim",
+   "ring": "the-epic",
+   "title": "“What is not here is nowhere” — the epic's claim for itself",
+   "date": "0900-01-01",
+   "text": "The Mahabharata makes a famous claim about its own completeness, and the claim is part of the record. 'What is found here may be found elsewhere,' the epic declares of dharma, artha, kama and moksha — the four aims of life — 'what is not here is nowhere.' The verse is the epic's self-description, quoted here as exactly that: a claim the text makes about itself, which this brain records without endorsing or disputing. Its interest for the Gita is structural. The epic presents itself not as a story only but as a total library — narrative, law, philosophy, genealogy — and the Gita sits inside it as one didactic jewel among many: the Sanatsujata, the Vidura Niti, the Anugita, whole books of instruction in the Shanti Parva. That the world took this one dialogue out of the library and made it a book of its own is a reception fact the later rings document. The epic's claim explains the soil; it does not explain the selection. For that, the record turns to the commentaries and the printers."
+  },
+  {
+   "id": "epc-fame",
+   "ring": "the-epic",
+   "title": "A fraction of the epic, and most of its fame",
+   "date": "1900-01-01",
+   "text": "The arithmetic of the Gita's fame is worth stating plainly. The dialogue's seven hundred verses amount to well under one per cent of the vulgate Mahabharata's hundred thousand. Yet by the measures the record can count — commentaries composed, translations published, copies printed, the testimony of readers from Humboldt to Gandhi — the fraction outweighs the whole. The epic's other didactic sections have their readers and their scholars; none has a Gita Press, a shelf of world translations, or a place in the founding documents of philosophical schools. Why this dialogue, of all the epic's teachings, became the portable Mahabharata is a question the record answers only in pieces: its brevity, its dramatic frame, its first-person urgency, the Vedanta schools' need for it, print's preference for a book of a hundred pages over a library. The pieces are filed in their rings. The disproportion itself is the datum this point holds: the Gita is the epic's smallest famous part, and any honest map of the book must map the disproportion too."
+  },
+  {
+   "id": "txt-700",
+   "ring": "the-text",
+   "title": "Seven hundred verses, eighteen chapters, four voices",
+   "date": "0900-01-01",
+   "text": "The dialogue's dimensions are fixed points of the record. The Gita comprises eighteen chapters and, in the vulgate and the critical edition alike, seven hundred verses. A traditional enumeration assigns them by speaker: Krishna speaks 574, Arjuna 84, Sanjaya 41, and Dhritarashtra the single opening verse. The counts matter beyond bookkeeping. They describe the text's actual shape: this is not a balanced dialogue but a discourse — a question, a collapse, and then a long, structured answer, punctuated by Arjuna's returning doubts at the heads of chapters. The eighteen chapters give the work its architecture and its later schemes: commentators mapped them as three sixes, and the colophons at each chapter's end name it a yoga and the whole work a Bhagavadgita Upanishad — a fact filed in its own point in this ring. Seven hundred verses is also, not incidentally, a size a person can hold: the epic's other teachings run to thousands. The record of the Gita's portability begins with this arithmetic."
+  },
+  {
+   "id": "txt-ch1",
+   "ring": "the-text",
+   "title": "Chapter 1 — the despondency of Arjuna",
+   "date": "0900-01-01",
+   "text": "The first chapter is the problem, stated at full strength. Sanjaya describes the armies; Arjuna asks to be driven between them; and looking at his grandfather Bhishma, his teacher Drona, his cousins and in-laws arrayed to kill and be killed, Arjuna delivers the text's founding speech of refusal. His body fails — limbs sink, mouth dries, the bow Gandiva slips from his hand — and his arguments are not weak ones: the destruction of family, the collapse of the rites and laws that families carry, the futility of a kingdom bought with kindred blood. He concludes it would be better to be killed unresisting, and sits down in the chariot, casting away his bow. The chapter's traditional title names it for his yoga of despondency — the only chapter whose 'yoga' is a breakdown. Everything the remaining seventeen chapters do is an answer to this one, and the commentaries' first task, across a thousand years, has been to take its arguments as seriously as the text itself takes them."
+  },
+  {
+   "id": "txt-ch2",
+   "ring": "the-text",
+   "title": "Chapter 2 — the teaching opens",
+   "date": "0900-01-01",
+   "text": "Krishna's answer begins with rebuke, then rises into the dialogue's first great doctrinal movement. As the text presents it: the wise grieve neither for the living nor the dead; the self — atman — is unborn, undying, and not slain when the body is slain; weapons do not cut it, fire does not burn it, water does not wet it. From that ground the chapter turns to action: Arjuna is a warrior, and his own dharma — his station's duty as the text frames it — is to fight; and it introduces the discipline the whole work will elaborate, action performed without attachment to its fruits, equanimity in success and failure, which the text itself names yoga in one of its most-quoted definitions. The chapter closes with the portrait of the person of steady wisdom, the sthitaprajna, whose description commentators have treated as the dialogue's ethical summit. This brain states the chapter's contents as the text states them; what they mean theologically is the traditions' province, and the commentaries ring holds their readings."
+  },
+  {
+   "id": "txt-karma",
+   "ring": "the-text",
+   "title": "Karma yoga — the strand of action",
+   "date": "0900-01-01",
+   "text": "The first of the dialogue's three great strands, as the text and its traditions present it, concerns action. No one can remain actionless even for a moment, the text argues; the choice is not between action and inaction but between action that binds and action that frees. Its formula is among the most quoted verses in the book: your right is to the action alone, never to its fruits — let not the fruits be your motive, nor let your attachment be to inaction. Sacrifice, gift, and austerity are to be performed as duty, without clinging; action done as offering, with the sense of doership relinquished, does not bind the doer. Later tradition systematised this strand as karma yoga, the discipline of action, and readers from the medieval commentators to Tilak and Gandhi made it the Gita's centre of gravity — Tilak arguing it was the text's principal teaching, Gandhi reading the whole through it. Those are receptions, filed in their rings. The strand itself is the text's: a sustained argument that the way out of action's bondage runs through action, not around it."
+  },
+  {
+   "id": "txt-jnana",
+   "ring": "the-text",
+   "title": "Jnana — the strand of knowledge",
+   "date": "0900-01-01",
+   "text": "The second strand, as the text and its traditions present it, is knowledge. The dialogue repeatedly sets the discernment of the real from the unreal at the head of its teaching: the self that is neither born nor dies, the field and the knower of the field — the distinction to which the thirteenth chapter is devoted — and the vision in which the wise see the same self in a learned brahmin, a cow, an elephant, a dog, and an outcaste, a verse the traditions have quoted for a millennium. Knowledge in the text is not information; it is a seeing that reorders action and devotion both, and the dialogue ranks it, in a famous image, as the fire that reduces all actions to ash. The commentarial traditions divided sharply over this strand's rank — Shankara's reading makes knowledge the direct and only means to liberation, with action as its preparation; other teachers integrate the strands otherwise. The differences are the traditions', stated in the commentaries ring. The strand itself, and its prominence in the text, are facts of the book."
+  },
+  {
+   "id": "txt-bhakti",
+   "ring": "the-text",
+   "title": "Bhakti — the strand of devotion",
+   "date": "0900-01-01",
+   "text": "The third strand, as the text and its traditions present it, is devotion — bhakti — and it gathers weight as the dialogue proceeds. Krishna speaks not only as teacher but as the beloved object of surrender: fix your mind on me, be devoted to me; whoever offers a leaf, a flower, fruit, or water with devotion, that offering I accept. The ninth chapter calls its teaching the king of sciences and the king of secrets; the twelfth, devoted to bhakti outright, answers Arjuna's direct question about which worshippers are best, and closes with the portrait of the devotee who is dear to Krishna — without hatred for any creature, friendly and compassionate, free of 'mine' and of ego. The personal warmth of these chapters is a large part of the record of the Gita's reception: they made the text a devotional book as well as a philosophical one, and the bhakti traditions built their readings on them. How devotion ranks against knowledge and action is precisely what the great commentaries dispute — as the traditions state their positions, in the commentaries ring, unadjudicated here."
+  },
+  {
+   "id": "txt-ch11",
+   "ring": "the-text",
+   "title": "Chapter 11 — the cosmic form",
+   "date": "0900-01-01",
+   "text": "At the dialogue's centre stands its most famous and most overwhelming scene. Arjuna asks to see the form Krishna has described — and Krishna, granting him a divine eye since his human eyes cannot bear it, displays the Vishvarupa, the universal form: countless faces and arms, all gods and beings contained in one body, suns rising in its splendour, and — as Arjuna watches in terror — the warriors of both armies streaming into its flaming mouths, crushed between its teeth. Time I am, the form declares, grown mighty, destroyer of worlds. Sanjaya narrates; Dhritarashtra, blind, hears of a vision he cannot see — the frame's sharpest irony. Textual scholarship adds a measurable fact: this chapter concentrates the Gita's use of the longer, more hymnic tristubh metre against the dialogue's prevailing anustubh, a metrical seam the scholarship ring weighs in the strata debates. The chapter's place in the record is double — the devotional climax for the traditions, and a data point for the philologists. Both standings are the record's own."
+  },
+  {
+   "id": "txt-ch18",
+   "ring": "the-text",
+   "title": "Chapter 18 — the conclusion and the most-commented verse",
+   "date": "0900-01-01",
+   "text": "The final chapter gathers the whole teaching into a summary — renunciation and relinquishment distinguished, the threefold division of knowledge, action, and doer, the duties of the four orders as the text presents them — and rises to the verse that has drawn more commentary than any other in the book: abandoning all dharmas, take refuge in me alone; I shall free you from all evils; do not grieve (18.66). The traditions call it the carama-sloka, the final word, and their commentaries diverge over it precisely and profoundly — over what is abandoned, what refuge means, and to whom the promise is made. Those divergences are filed, unadjudicated, in the commentaries ring. The dialogue then closes its frame: Krishna asks whether Arjuna has heard with a single-pointed mind; Arjuna answers that his delusion is destroyed and his memory restored — 'I shall do Thy word' — and Sanjaya, ending his report, marvels at what he has overheard. The armies, at last, engage. The text's architecture is complete: question, teaching, vision, surrender, and the return to the suspended war."
+  },
+  {
+   "id": "txt-meter",
+   "ring": "the-text",
+   "title": "The metres — a seam you can count",
+   "date": "1900-01-01",
+   "text": "The Gita is verse, and its verse has a measurable texture. The great majority of its seven hundred verses are in anustubh — the epic's standard shloka metre, eight syllables to the quarter-verse — the metre of narrative, built for momentum. But distributed unevenly through the dialogue are verses in tristubh, the longer, older, more hymnic eleven-syllable measure, and they cluster: chapter 11, the theophany, is dense with them, as are certain elevated passages elsewhere. Metre is one of the few properties of the text that can be counted without interpreting anything, which is why the strata debates lean on it: scholars arguing that the Gita grew in layers point to the tristubh passages as older or inserted hymnic material; scholars defending the text's unity answer that a poet raises his metre at his climaxes, as this poet manifestly does. The numbers are the record's; the inference is contested; both are filed here so the scholarship ring's argument can be followed to its evidence."
+  },
+  {
+   "id": "txt-sixes",
+   "ring": "the-text",
+   "title": "Three sixes — the commentators' architecture",
+   "date": "1200-01-01",
+   "text": "The eighteen chapters invited a scheme, and the commentarial tradition supplied one that still organises most editions. In the scheme associated with the medieval teachers and standardised in later Vedanta pedagogy, the chapters divide into three sixes keyed to the great Upanishadic sentence tat tvam asi — 'thou art that': the first six chapters concern tvam, the self who acts (the karma chapters); the middle six concern tat, the divine who is worshipped (the bhakti chapters, crowned by the theophany); the last six concern asi, the identity the teaching declares (the jnana chapters). The scheme is not the text's own table of contents — the Gita nowhere announces it — and this brain files it as what it is: a commentarial architecture, immensely influential in how the book has been taught, printed, and read. It is also a small lesson in the record's main theme. The Gita the world reads is never the bare seven hundred verses; it is the verses as its transmitters organised them, and the three-sixes scheme is the clearest single example of an organisation mistaken, by many readers, for the text itself."
+  },
+  {
+   "id": "txt-prasthanatraya",
+   "ring": "the-text",
+   "title": "One of three foundations — the Prasthanatraya",
+   "date": "1200-01-01",
+   "text": "The Gita's institutional rank is a fact of the tradition's own bookkeeping. Vedanta — the family of philosophical theologies built on the Upanishads — recognises a triple canon, the Prasthanatraya, the 'three points of departure': the Upanishads themselves, the Brahma Sutras that systematise them, and the Bhagavad Gita. A teacher founding or defending a school of Vedanta was expected to comment on all three, and the expectation shaped a millennium: Shankara, Ramanuja, Madhva, Vallabha, and the rest of the commentaries ring are there because this canon required them to be. The Gita's membership is the anomaly the record should notice. The Upanishads are shruti, revelation; the Sutras are aphorism; the Gita is a passage of a narrative epic — smriti, remembered tradition — elevated to stand beside them. How a battle dialogue acquired foundational rank is a question the record answers through the commentaries themselves: they did not merely interpret the text, they installed it. The canon is the tradition's fact; the installation is the history this brain maps."
+  },
+  {
+   "id": "txt-colophons",
+   "ring": "the-text",
+   "title": "The colophons call it an Upanishad",
+   "date": "0900-01-01",
+   "text": "At the end of each chapter, the manuscripts carry a colophon — a scribal formula closing the section — and the colophons are themselves evidence. They name the work the Bhagavadgita Upanishad: 'here ends the Xth chapter, entitled Y Yoga, in the Bhagavadgita Upanishad, the science of Brahman, the scripture of yoga, the dialogue of Krishna and Arjuna.' The formula does quiet, enormous work. It classifies a portion of a war epic as an Upanishad — as revelation-grade teaching — and it names each chapter a yoga, disciplining the reader's approach before the first verse of the next is read. Colophons are scribal, not authorial; scholars treat them as part of the transmission's framing rather than the poem's original furniture, and their uniformity across recensions shows how early and how thoroughly the framing set. Filed as a transmission fact with a reception consequence: the manuscripts themselves tell the reader what kind of book this is, and readers have believed the manuscripts."
+  },
+  {
+   "id": "txt-smriti",
+   "ring": "the-text",
+   "title": "Smriti that reads like shruti — the rank problem",
+   "date": "1900-01-01",
+   "text": "Indian tradition sorts its sacred literature into shruti, 'what is heard' — the Veda, revealed and authorless — and smriti, 'what is remembered' — the epics, law books, and Puranas, works of human transmission. By that sorting the Gita, a passage of the Mahabharata, is smriti. Yet its functional rank, across much of its recorded life, has been that of shruti: it is memorised, recited daily, sworn upon, and treated by its traditions as the Lord's own speech — the title Bhagavad Gita itself, 'the Song of the Bhagavan,' asserts the speaker's divinity. The gap between formal rank and lived rank is a documented feature of the record, not a puzzle this brain must solve: scholars note it when they explain the Gita's authority; the traditions live it when they open the book each morning. The point is filed because it explains the commentaries and the road alike — a merely remembered text does not get a Gita Press. What carried a smriti passage to shruti-like standing is, in the end, the story the whole sphere tells."
+  },
+  {
+   "id": "sch-date",
+   "ring": "the-scholarship",
+   "title": "The dating question — a range, not a year",
+   "date": "1900-01-01",
+   "text": "No honest map may print a single year for the Gita's composition, because the scholarship does not have one. Proposals in the scholarly literature span from the fifth or fourth century BCE to the second century CE, and the range most often cited in modern reference work places the text somewhere between the second century BCE and the second century CE — with the understanding that 'the text' may itself have reached its present form in stages. The arguments are of kinds this ring keeps separate: linguistic (the Gita's Sanskrit against dated benchmarks), doctrinal (its relations to the early Upanishads, to Buddhism, to classical Sankhya and Yoga), and compositional (its fit within the epic's own layered growth). Each kind yields different centuries, which is precisely why the question stays open. What the record can say firmly is negative: the Gita in something like its present form was established early enough to be commented on by the early centuries CE and to be quoted across the literature — and its language and ideas place it in the epic's formative world, not its late one. The range is the finding. Any tighter date is a position, and positions are labeled in this ring."
+  },
+  {
+   "id": "sch-garbe",
+   "ring": "the-scholarship",
+   "title": "Garbe's thesis — a poem reworked",
+   "date": "1905-01-01",
+   "text": "The modern interpolation debate has a founding document. In 1905 the German Indologist Richard Garbe argued that the Gita was originally a Sankhya-Yoga poem of the second century BCE — a work of philosophical dualism without theism — into which a later redactor, around the second century CE, had woven the figure of Krishna as supreme God, converting a treatise into a devotional scripture. Garbe pointed to real seams: passages where Krishna speaks as a man among men sit beside passages where he declares himself the source of all; the Sankhya categories operate without needing a personal God; the theistic verses could, he argued, be lifted out. The thesis shaped a generation of scholarship and drew a generation of rebuttal — critics answered that the seams were the poem's own dramatic weave, that the manuscript tradition showed no trace of the supposed original, and that the surgery required was larger than the text's problems. Filed as scholarship at its standing: historically foundational, no longer the consensus, and the clearest specimen of the strata method the whole ring examines."
+  },
+  {
+   "id": "sch-strata",
+   "ring": "the-scholarship",
+   "title": "Strata arguments — how the layers are claimed",
+   "date": "1950-01-01",
+   "text": "Beyond Garbe, the claim that the Gita grew in layers has been made from several kinds of evidence, and the kinds deserve separating. Metrical: the tristubh verses cluster in elevated passages and have been read as older hymnic material or later insertions. Doctrinal: the text teaches Sankhya dualism, Yoga discipline, Vedantic monism, and personal devotion — systems later ages kept apart — and some scholars assign the strands to different hands or periods. Narrative: the dialogue's Krishna alternates between charioteer-friend and cosmic God, sometimes within a chapter. Textual: a small number of verses are absent from some manuscripts or recensions, showing the text was not absolutely frozen. Each argument is real evidence of something; the dispute is over what. A living poem composed over decades by one tradition, a single poet synthesising his age's systems, or a committee of redactors across centuries could each produce a layered-looking text — and the manuscript tradition, which shows no early 'short Gita,' constrains how late and how large the supposed growth can have been. The ring files the methods and their limits together."
+  },
+  {
+   "id": "sch-unity",
+   "ring": "the-scholarship",
+   "title": "The unity defence — one poem, deliberately woven",
+   "date": "1950-01-01",
+   "text": "Against the strata theses stands a substantial scholarly defence of the Gita's substantial unity, and the record must give it its full weight. Its strongest form is textual: the critical edition's collation found the Gita's manuscript tradition remarkably uniform — the dialogue appears in all recensions of the epic, in essentially its present extent, with very few passages relegated to the apparatus as secondary. A poem supposedly assembled from large late insertions might be expected to survive somewhere in a shorter form; none does. Its literary form argues the same way: the apparent doctrinal shifts track the dialogue's dramatic movement — a teacher answering successive questions, rising from duty to knowledge to devotion to vision — and Franklin Edgerton, whose 1944 translation long set the English standard, held that the text's variety was the variety of a single religious poem addressing a whole life. Angelika Malinar's modern study (2007) reads the Gita as a coherent intervention in the epic's own debates about kingship, sacrifice, and renunciation. Filed at its standing: the unity position is not a traditionalist reflex but a scholarly case, and current scholarship is divided — with much of it treating the Gita as essentially the work of one author or one moment, set deliberately into the epic."
+  },
+  {
+   "id": "sch-ce-evidence",
+   "ring": "the-scholarship",
+   "title": "What the manuscripts actually show",
+   "date": "1947-01-01",
+   "text": "Underneath the theories sits the evidence, and for the Gita the evidence has a distinctive shape. When the Pune editors collated the Mahabharata's manuscripts — dozens for the Bhishma Parva, from every region and script — the Gita emerged as one of the most stable texts in the epic: present everywhere, in the same place, at the same length, with a comparatively thin apparatus of variants. The epic around it is fluid by contrast — whole sub-parvan passages elsewhere swell or vanish between recensions. The stability is itself the datum demanding explanation, and the explanations divide along the ring's familiar line: a text fixed early and guarded by its sanctity, copied with a care narrative passages did not receive; or a text whose insertion predates the surviving recensions' divergence, making it old relative to the manuscript tradition whatever its absolute date. Either way, the collation disciplines the strata debates: whatever growth the Gita underwent was complete before the manuscript families separated. The critical edition did not end the arguments. It fenced them."
+  },
+  {
+   "id": "sch-krishna-dev",
+   "ring": "the-scholarship",
+   "title": "Krishna's divinity as a historical question",
+   "date": "1950-01-01",
+   "text": "One of scholarship's oldest Gita questions concerns its speaker's status, and it must be stated with care: the question is historical, about the development of religious ideas, and this brain takes no side in any theology. The record the scholars work from is textual. Krishna appears across early Indian literature in distinguishable roles — a Vrishni hero, a teacher in the Chandogya Upanishad named as a pupil of Ghora Angirasa, the cowherd god of the Harivamsa and the Puranas, and in the Gita the self-declared supreme Godhead. Scholarship has long debated the sequence and the synthesis: whether the Gita is the document in which a heroic Krishna was first fully identified with the highest God, and how the Bhagavata tradition that flowers later grew from ground the Gita prepared. The debate matters to the dating question — Garbe's thesis was one version of it — and to the epic's own layers, since the Mahabharata's Krishna varies by book. Filed as what it is: a question about texts and centuries, on which the philological literature is large, technical, and unresolved in its details."
+  },
+  {
+   "id": "sch-buddhist",
+   "ring": "the-scholarship",
+   "title": "Buddhist and Jain resonances — parallels and their limits",
+   "date": "1920-01-01",
+   "text": "The Gita was composed in a world of competing renouncer movements, and scholarship has always read it against them. Parallels are documented and specific: the discipline of action without craving set beside early Buddhist analyses of craving and deed; the portrait of the steady sage beside the Jain and Buddhist ideals of equanimity; shared vocabulary — nirvana itself appears in the Gita — across traditions that used the same words to different ends. One scholarly tradition, running from the early twentieth century, read the Gita as a deliberate Brahmanical answer to Buddhism: a reformation that absorbed the renouncer critique — its ethics of non-attachment, its suspicion of sacrifice — while reasserting duty, devotion, and the householder's life. Another reads the parallels as the common property of an age's religious language, proving contact but not polemic. The record supports the contact beyond dispute and the polemic only as interpretation; the brain files the parallels as fact and the 'answer to Buddhism' as a scholarly reading with a long pedigree and no consensus — one more case where the map must hold the evidence and the argument in separate hands."
+  },
+  {
+   "id": "sch-edgerton",
+   "ring": "the-scholarship",
+   "title": "Edgerton and the translators' scholarship",
+   "date": "1944-01-01",
+   "text": "Some scholarship arrives as translation, and the Gita's English history carries a scholarly spine this point records. Franklin Edgerton's 1944 edition — text, translation, and notes, published in the Harvard Oriental Series — was the first English version built directly on the critical edition's constituted text, and Edgerton used his introduction to argue, against the interpolation industry, for the poem's essential integrity. J. A. B. van Buitenen's 1981 critical edition and translation carried the programme further: van Buitenen, himself an editor of the Mahabharata's early books, insisted the Gita be read inside the epic's narrative logic — as the moral crisis of the epic's own making, not a detachable treatise — and his translation's notes remain a standard scholarly companion. Barbara Stoler Miller's 1986 version brought a literary scholar's ear to the poem's registers. The point's filing is about method: the translations through which the world reads the Gita are themselves arguments about what the text is, and the road ring's famous versions and this ring's scholarly ones differ precisely in the arguments they silently make."
+  },
+  {
+   "id": "sch-oral",
+   "ring": "the-scholarship",
+   "title": "Bards before scribes — the oral centuries",
+   "date": "1950-01-01",
+   "text": "Before there were manuscripts there were voices, and the epic's transmission began in performance. The Mahabharata's own frame remembers professional reciters — the suta, the bard-charioteer class to which Sanjaya and Ugrashravas, the epic's outermost narrator, both belong — carrying the poem to courts and sacrifices. Scholarship's model of the epic's growth assigns the bards a creative role: a performed epic is re-composed in the telling, expanded with new episodes and teachings as audiences and patrons change, until writing fixes a recension and the fluidity narrows to scribal variation. For the Gita, the oral model cuts two ways in the dating debates. It makes layered growth natural — a dialogue could be elaborated across generations of telling. But it also dissolves the notion of a single insertion event: in an oral-written continuum, 'when was the Gita added' may be a malformed question, like asking when a river added a bend. The manuscripts, when they come, show the Gita already everywhere. What the bards carried before that, the record cannot recover — a boundary of the evidence this brain marks rather than fills."
+  },
+  {
+   "id": "sch-field",
+   "ring": "the-scholarship",
+   "title": "The field today — the most-studied seven hundred verses",
+   "date": "2020-01-01",
+   "text": "The scholarly literature on the Gita is now unmasterable by any single reader, and its scale is a record fact. Annual bibliographies add monographs, articles, and new translations in dozens of languages; the text is a standard object in philosophy, religious studies, Sanskrit philology, and increasingly in ethics and political theory, where its battlefield setting draws continuing argument. Certain questions have settled into textbook form — the critical edition's authority, the manuscript stability, the broad dating range — while the live frontier has moved to the dialogue's place in the epic's political thought, its reception in colonial and nationalist India, and the global history of its translations. The field's own self-awareness is part of the record: modern scholars write about the Gita's interpreters as much as about the Gita, because two centuries of translation and commentary are now themselves primary sources. This brain is a small instance of the condition it describes — a map of a book that includes the map-makers, filed in their rings, at their standings."
+  },
+  {
+   "id": "com-shankara",
+   "ring": "the-commentaries",
+   "title": "Shankara — the oldest surviving commentary",
+   "date": "0800-01-01",
+   "text": "The commentary tradition that defines the Gita's afterlife begins, in the surviving record, with Adi Shankaracharya in the eighth century CE. His Gita Bhashya is the earliest full commentary on the text that has come down to us, and tradition credits him with something larger: fixing the Gita's very text — the seven-hundred-verse count is associated with his authority, later tradition holding that he settled the canon of verses against further accretion. His reading, as his Advaita tradition states it: knowledge of the self's identity with Brahman is the direct and only means to liberation; action, enjoined for the purification of the mind, belongs to the realm of ignorance and must finally be renounced; the Gita's teaching culminates in jnana, and its praises of action and devotion are ordered toward that end. Other traditions in this ring read the same verses to different summits — the differences are the record, stated here in each tradition's own terms and adjudicated by no one. What is not disputed is the fact of Shankara's position at the head of the line: every later commentator writes in his commentary's presence, agreeing or arguing, never ignoring."
+  },
+  {
+   "id": "com-bhaskara",
+   "ring": "the-commentaries",
+   "title": "Bhaskara — the near-contemporary who argued back",
+   "date": "0850-01-01",
+   "text": "Shankara was not the tradition's only early voice, and the record is richer for the argument. Bhaskara, a Vedantin of roughly the ninth century — some scholars place him before Shankara, some after — left a Gita commentary of the Bhedabheda school, difference-and-non-difference, in which the self is genuinely distinct from and genuinely one with Brahman, as a wave is distinct from and one with the sea. In Bhaskara's reading, as his tradition states it, the Gita enjoins knowledge and action together — jnana-karma-samuccaya — and he criticises, by position if not always by name, the reading that would dissolve the world and its duties into illusion. His commentary matters to this brain as documentary proof that the Gita's interpretation was contested from the tradition's earliest surviving layer: there was never a single settled reading from which later schools deviated. The plurality is original. A map that showed one commentary's Gita as 'the' Gita would be falsifying the record from its first page."
+  },
+  {
+   "id": "com-ramanuja",
+   "ring": "the-commentaries",
+   "title": "Ramanuja — devotion within a qualified whole",
+   "date": "1100-01-01",
+   "text": "In the eleventh and twelfth centuries, Ramanuja gave the Gita its second great surviving commentary, and with it a different summit. Ramanuja's Vishishtadvaita — qualified non-dualism — holds, as his tradition states it, that selves and world are real, eternally distinct, and wholly sustained as the body of God, who is their inner ruler; liberation comes not by knowledge alone but by bhakti, loving devotion ripening into prapatti, self-surrender to God's grace. His Gita Bhashya reads the dialogue accordingly: the karma and jnana yogas are honoured as stages and auxiliaries of devotion; the supreme person of the text is Vishnu-Narayana; and the final verse, 18.66, is read as the charter of surrender. Ramanuja also stands in a line — his tradition names the Alvars' Tamil devotional poetry and his own teachers as his sources — that makes his commentary a confluence of Sanskrit philosophy and Tamil devotion. The difference from Shankara is total and precise: same verses, same reverence, a different account of what the self is and what saves it. This brain records the difference in the traditions' terms and takes no side, because taking sides is not its office."
+  },
+  {
+   "id": "com-abhinavagupta",
+   "ring": "the-commentaries",
+   "title": "Abhinavagupta — the Kashmiri reading",
+   "date": "1000-01-01",
+   "text": "The polymath Abhinavagupta (c. 950–1016), master of the Kashmiri Shaiva traditions, commented on the Gita in his Gitarthasangraha, and his commentary is doubly precious to the record. Doctrinally, it reads the dialogue through the recognition philosophy of his school — as his tradition states it, liberation is the recognition of one's identity with Shiva, consciousness itself — and it does so with a commentator's freedom, finding in the battlefield teaching a map of the inner life. Textually, it is precious because Abhinavagupta commented on the Kashmiri recension of the Gita, whose extra verses his commentary preserves and thereby documents: the transmission ring's evidence for a longer northern text passes through this commentary's survival. His Gita work was nearly lost — the commentary survived in a handful of manuscripts and was recovered for modern scholarship only in the twentieth century — a reminder, filed in the transmission ring's spirit, that the commentary tradition itself had to be transmitted, and nearly wasn't. The brain holds both facts: a great reading, and a fragile one."
+  },
+  {
+   "id": "com-madhva",
+   "ring": "the-commentaries",
+   "title": "Madhva — the difference that does not dissolve",
+   "date": "1250-01-01",
+   "text": "Madhvacharya, in the thirteenth century, founded the Dvaita school — dualism — and his two Gita works, a commentary and a digest, state its position with characteristic rigour. As his tradition holds it: God, Vishnu, is eternally and really distinct from every self and from matter; the differences among beings are real and everlasting; devotion to Vishnu, informed by knowledge of his supremacy and of the soul's dependence, is the path, and liberation is the soul's blissful service in his presence, never identity with him. Reading the Gita from this ground, Madhva takes its theistic verses at full face value and its monistic-sounding verses as speaking of God's all-pervasiveness and the soul's utter dependence — an interpretive programme opposite in direction to Shankara's, executed on the same seven hundred verses with the same scholarly apparatus. The record's point is structural and this brain makes it plainly: by the thirteenth century the Gita had become a text that mutually exclusive theologies each claimed, in full scholarly good faith, as their own charter — a condition that has never since lapsed."
+  },
+  {
+   "id": "com-sridhara",
+   "ring": "the-commentaries",
+   "title": "Sridhara Swami — the commentary everyone read",
+   "date": "1400-01-01",
+   "text": "Not every influential commentary founds a school. Sridhara Swami's Subodhini, composed around the fourteenth century, became for centuries the most widely read gloss on the Gita in India — the commentary copied into margins, printed in editions, and absorbed into the bloodstream of later traditions, including the Gaudiya Vaishnava tradition of Bengal, whose teachers praised Sridhara's devotion-centred reading even while extending it. His approach, as the tradition presents it, is deliberately non-sectarian in temper: a bhakti-oriented reading that follows the text's devotional grain and declines the harder polemics of the school commentaries. For the record of transmission, Sridhara is a phenomenon of scale — proof that the Gita's effective text, for most of its pre-print readers, meant the verses as Sridhara unpacked them. A history of the book that counted only the famous philosophers would miss the book most readers actually read. This brain counts him at his true weight: the commentator as the text's most successful transmitter."
+  },
+  {
+   "id": "com-jnaneshvara",
+   "ring": "the-commentaries",
+   "title": "Jnaneshvara — the Gita learns Marathi",
+   "date": "1290-01-01",
+   "text": "In 1290, at Nevasa in Maharashtra, a young teacher named Jnaneshvara completed the Jnanesvari — and the Gita's history turned a corner it never turned back. The Jnanesvari is a commentary in Marathi verse, some nine thousand ovi stanzas expanding the seven hundred Sanskrit verses for listeners who had no Sanskrit: farmers, artisans, women — the whole vernacular world the Sanskrit commentaries could not reach. It is at once a translation, an exposition in the Nath and bhakti currents of its region, and a masterpiece of Marathi literature in its own right, still recited and revered in Maharashtra today. As record, its significance is the medium: with Jnaneshvara the Gita leaves the scholastic language and enters the languages people dream in, beginning a vernacular career — Eknath's Marathi work after him, and in later centuries renderings into every Indian language — that made the text a household possession centuries before print. The transmission ring's story of survival runs through palm leaves and presses; this point is where it runs through voices."
+  },
+  {
+   "id": "com-vallabha",
+   "ring": "the-commentaries",
+   "title": "Vallabha and the path of grace",
+   "date": "1500-01-01",
+   "text": "Vallabhacharya (1479–1531), founder of the Pushtimarga, the path of grace, commented on the Gita within his Shuddhadvaita — pure non-dualism — and his tradition's reading turns the dialogue toward its name for the highest good: pushti, the nourishing grace of Krishna, by which the soul's devotion is itself God's gift rather than the soul's achievement. As his tradition states it, the Gita's surrender verses are central, and the life of seva — loving service to Krishna's image — is the teaching's practical form. Vallabha's school made the Gita a charter of temple devotion across western India, and his lineage's commentarial work continued for generations. He stands in this ring for the pattern the ring exists to show: by the sixteenth century, every major devotional movement in India had its Gita, each reading the dialogue as the charter of its own path — grace, knowledge, surrender, service — with the verses cited in good faith on all sides. The book had become what the record shows it still is: a common treasury from which different Indias draw different inheritances."
+  },
+  {
+   "id": "com-form",
+   "ring": "the-commentaries",
+   "title": "The bhashya form — how a commentary argues",
+   "date": "1000-01-01",
+   "text": "The commentaries share a technology, and the technology shaped what the Gita could mean. A Sanskrit bhashya proceeds by lemma and gloss: the verse is quoted word by word, each term construed, the syntax resolved — then the opponent speaks. The purvapaksha, the prima facie objection, is stated in its strongest form: if the self is eternal, why fight? if action binds, why act? The siddhanta, the settled reply, answers it, and the verse emerges carrying the whole argument inside it. Commentators argue with predecessors by name and without name — 'some say' is rarely anonymous in effect — so that each bhashya is a layered conversation across centuries, Shankara audible inside Ramanuja's disagreements, both inside Madhva's. For the record, the form explains a paradox of the Gita's transmission: the text stayed almost perfectly stable while its meanings multiplied without limit. The bhashya is why. It fixes the words with philological rigour precisely so that the argument about their sense can be endless. Print inherited the arrangement whole — the modern edition, verse above and commentary below, is the palm leaf's layout in new dress."
+  },
+  {
+   "id": "com-1866",
+   "ring": "the-commentaries",
+   "title": "Verse 18.66 — where the commentaries divide deepest",
+   "date": "1300-01-01",
+   "text": "One verse can stand for the whole ring. 'Abandoning all dharmas, take refuge in me alone; I shall release you from all evils; do not grieve' (18.66) — the carama-sloka, the final word, in the traditions' own naming. Shankara's tradition reads it as the renunciation of all action by the knower, refuge being knowledge of the self. Ramanuja's tradition reads it as the charter of prapatti: the surrender of the burden of one's own protection to God, the verse by which the devotee lays down even the means of salvation as self-effort. Madhva's tradition reads it within its doctrine of total dependence: all dharmas are to be performed as God's service, their fruits and their agency surrendered, refuge being the soul's acknowledgement of what is always true. Three readings, three theologies, one verse, each argued with complete grammatical and scriptural apparatus by teachers of the first rank. This brain states them side by side, in their traditions' terms, and stops — the stopping is the discipline. What the verse means is the traditions' question. That three irreconcilable answers have been sustained for eight centuries on the same eighteen words is this brain's fact."
+  },
+  {
+   "id": "com-requirement",
+   "ring": "the-commentaries",
+   "title": "Why every founder had to comment",
+   "date": "1200-01-01",
+   "text": "The commentaries ring exists because of an institution, and the institution deserves its own point. From Shankara onward, the founding of a Vedanta school carried a credentialing requirement: the founder must establish his reading of the Prasthanatraya — the Upanishads, the Brahma Sutras, and the Gita. The requirement explains the ring's population and its polemical heat. A Gita commentary was not an essay of appreciation; it was a charter document, the proof that the teacher's system was the Gita's own meaning, offered in a scholarly arena where rivals would parse every gloss. It also explains the Gita's canonical elevation from the inside: each new school re-founded the text's authority by the act of claiming it, century after century, so that the dialogue's prestige and the schools' legitimacy underwrote each other in a closed loop of mutual certification. The loop is a historical mechanism, not a criticism — the same dynamic preserved the text, multiplied its manuscripts, and trained the copyists. When the transmission ring asks why this passage of an epic was copied with unique care, this point is a large part of the answer."
+  },
+  {
+   "id": "com-radhakrishnan",
+   "ring": "the-commentaries",
+   "title": "The modern commentators — the ring opens outward",
+   "date": "1948-01-01",
+   "text": "The commentary tradition did not end with the schools; it changed languages and audiences. The nineteenth and twentieth centuries produced Gita commentaries in English and the Indian vernaculars addressed to the new reading publics of print: Tilak's and Gandhi's readings belong to the road ring, where their public consequences are filed, but the scholarly shelf holds its own monuments — among them Sarvepalli Radhakrishnan's 1948 edition, text, translation, and philosophical commentary by a professional philosopher who would become his country's president, presenting the Gita to the English-reading world as a classic of world philosophy. The modern commentaries differ from the bhashyas in audience and argument but not in kind: each still takes the seven hundred verses as a whole to be explained, and explains them into the explainer's own framework — the framework now as likely to be nation, ethics, or selfhood as a school of Vedanta. The ring's lesson completes itself: the commentary is not an accident of the Gita's history. It is the form the Gita's history takes, in every century including this one."
+  },
+  {
+   "id": "trn-inside-epic",
+   "ring": "the-transmission",
+   "title": "Carried inside the epic — no separate manuscripts",
+   "date": "1000-01-01",
+   "text": "For most of its history, the Gita had no manuscripts of its own. It travelled as chapters of the Bhishma Parva inside Mahabharata codices — copied when the epic was copied, shelved when the epic was shelved, in the great manuscript libraries of temples, courts, and monasteries. Standalone Gita manuscripts exist, increasingly in the later centuries as the text's independent fame grew, but the baseline fact governs everything: the dialogue's survival was the epic's survival, and its text was preserved by the epic's copyists with the epic's habits — except, as the scholarship ring records, that it was preserved better. The distinction matters for how the record is read. There is no ancient independent Gita tradition to collate against the epic's; the critical edition of the Gita is a by-product of the critical edition of the Mahabharata, and the dialogue's textual history is a chapter of the epic's. The book the modern world holds separately was, for a millennium and more, physically inseparable from the library that contains it."
+  },
+  {
+   "id": "trn-recensions",
+   "ring": "the-transmission",
+   "title": "Northern and Southern recensions — one text, two great families",
+   "date": "1200-01-01",
+   "text": "The Mahabharata's manuscripts fall into two great families, and the Gita's text must be followed through both. The Northern recension — in Devanagari, Sharada, Bengali, and other scripts — and the Southern recension — in Grantha, Malayalam, and Telugu scripts, generally longer and more expansive in the epic at large — diverge across thousands of passages. The Gita's behaviour across this divide is its distinction: where the epic's narrative books swell with regional additions, the dialogue remains close in extent and wording in both families, a stability the critical edition's apparatus documents verse by verse. The Southern tradition's manuscripts and its great printed vulgate (the Kumbhakonam edition) present essentially the same seven hundred verses the North carries. For a text supposedly assembled late and loosely, the families should have drifted further apart. They did not — a fact the strata debates must carry, filed in the scholarship ring, and a tribute this ring pays to the copyists: across a subcontinent, in a dozen scripts, the scribes kept this text nearly still."
+  },
+  {
+   "id": "trn-kashmir",
+   "ring": "the-transmission",
+   "title": "The Kashmiri recension — the longer northern text",
+   "date": "1939-01-01",
+   "text": "One regional tradition did carry more. The Kashmiri recension of the Gita — preserved in Sharada-script manuscripts and known to scholarship chiefly through the commentary of Abhinavagupta, who expounded it — contains additional verses beyond the vulgate's seven hundred, along with variant readings throughout. S. K. Belvalkar, the Bhishma Parva's editor, examined the recension directly in a 1939 study and in his 1941 edition of the Gita with the Kashmiri commentary of Anandavardhana's line, and the critical edition records its extra passages in the apparatus rather than the constituted text. The Kashmiri Gita is the record's one substantial counterweight to the stability story: proof that the text could grow, in a region, under a great commentator's authority — and, by the same token, proof of how exceptional such growth was, since it travelled no further. Filed precisely: the recension is real, its extra verses are documented, and its confinement to Kashmir is itself part of the evidence about the text's wider fixity."
+  },
+  {
+   "id": "trn-scripts",
+   "ring": "the-transmission",
+   "title": "A dozen scripts — the text's many hands",
+   "date": "1500-01-01",
+   "text": "Sanskrit is a language, not an alphabet, and the Gita's manuscripts wear the scripts of every region that copied them: Devanagari across the north, Sharada in Kashmir, Bengali and Maithili in the east, Oriya, Telugu and Kannada in the Deccan and south, Grantha and Malayalam in the deep south, Newari in Nepal. A single verse of the dialogue exists in the record in all of these hands, on palm leaf in the south and east, on birch bark in Kashmir, on paper increasingly everywhere — the material geography of a text that belonged to the whole subcontinent. For the critical edition, the scripts were a practical epic in themselves: the Pune project's collators had to read them all, and its apparatus cites manuscripts by script and region so that the families can be traced. This brain files the scripts as more than colour. A text copied in one valley can be a local possession; a text copied identically in Kashmir and Kanchipuram is a civilisation's common property — which is what the apparatus shows the Gita, uniquely among the epic's teachings, to have been."
+  },
+  {
+   "id": "trn-bori",
+   "ring": "the-transmission",
+   "title": "The Pune project — forty-seven years, one epic",
+   "date": "1919-01-01",
+   "text": "The modern recovery of the Gita's text was a by-product of the largest editorial enterprise in Indology. The Bhandarkar Oriental Research Institute in Pune, founded in 1917, resolved in 1919 to produce a critical edition of the Mahabharata: to collate the surviving manuscripts — ultimately more than a thousand for the whole epic, gathered from libraries across India and Europe — and constitute, verse by verse, the oldest recoverable text, with every significant variant recorded below the line. The project ran for forty-seven years. Its first general editor, V. S. Sukthankar, set its methods and its austere standard before his death in 1943; S. K. Belvalkar and P. L. Vaidya carried it to completion, and the final volume of the constituted text appeared in 1966, the completion formally celebrated with the President of India in attendance. The Harivamsa supplement followed. No comparably scaled attempt to recover an ancient Indian text from its manuscripts has been made before or since, and the Gita's modern scholarly text — the one this brain's counts and chapters follow — is a leaf of that tree."
+  },
+  {
+   "id": "trn-sukthankar",
+   "ring": "the-transmission",
+   "title": "Sukthankar — the editor as ascetic",
+   "date": "1943-01-01",
+   "text": "Vishnu Sakharam Sukthankar (1887–1943) deserves his point, because the critical edition's character is his. Trained in Sanskrit and in the European philological method, he took charge of the Mahabharata project in the 1920s and gave it its founding doctrine: the edition would not print the 'best' manuscript or the most popular vulgate, but constitute the oldest text the whole manuscript tradition jointly witnesses, relegating later accretions to the apparatus and the appendices — visible, preserved, but below the line. His prolegomena to the first volume remain a classic of textual criticism in any language, famous for the sentence that the Mahabharata is not one book but a literature. Sukthankar died in 1943 with the work half done; his standards, his trained team, and his apparatus conventions carried it through the two decades after him. For the Gita the consequence is direct: the stability this brain reports is not a pious claim but Sukthankar's method made visible — the dialogue's thin apparatus is what a stable text looks like when an unsparing editor has finished with it."
+  },
+  {
+   "id": "trn-bhishma-vol",
+   "ring": "the-transmission",
+   "title": "The Bhishma Parva volume — Belvalkar, 1947",
+   "date": "1947-01-01",
+   "text": "The Gita's critical text stands in the seventh volume of the Pune Mahabharata: the Bhishma Parvan, edited by Shripad Krishna Belvalkar and published in fascicles through 1945–47. Belvalkar — Sukthankar's successor as general editor and the scholar who had made the Kashmiri Gita recension his special study — constituted the dialogue as chapters 23 to 40 of the book, its seven hundred verses carrying a markedly lighter apparatus of variants than the battle narrative around them. The Gita portion was also issued separately in 1945 as a reprint volume, the form in which many scholars still cite it: text above, variants below, the Kashmiri and other extra passages in their places in the apparatus. The volume is the record's anchor. When this brain says 'the text,' it means, in the first instance, the text as Belvalkar constituted it from the manuscript families — not because the constituted text is the autograph, which no editor claims, but because it is the oldest form of the dialogue the surviving evidence jointly supports, and every alternative can be stated as a deviation from it."
+  },
+  {
+   "id": "trn-method",
+   "ring": "the-transmission",
+   "title": "How a critical edition works — the text below the text",
+   "date": "1933-01-01",
+   "text": "A reader meeting the critical edition meets two texts at once, and the method deserves a plain statement. Above the line stands the constituted text: the editors' reconstruction of the oldest recoverable form, chosen verse by verse from the agreement of the manuscript families. Below the line, in smaller type, stands the apparatus: every significant variant reading, cited by manuscript, so that any scholar can audit any decision. Passages judged secondary but ancient are printed as starred passages or in appendices — demoted, never deleted. The method's humility is its strength: it does not claim to recover what the author wrote, only what the tradition's oldest joint witness supports, and it preserves the evidence for its own correction. For the Gita, the apparatus is the scholarship ring's primary exhibit — the thinness of its variant record is a physical property of the page. And the method explains the edition's authority without appealing to it: the Pune text rules the field not because an institute decreed it, but because its workings are exposed, and eighty years of hostile scrutiny have found the workings sound."
+  },
+  {
+   "id": "trn-print",
+   "ring": "the-transmission",
+   "title": "Print — the epic becomes a book, the Gita becomes a booklet",
+   "date": "1834-01-01",
+   "text": "Print reached the Mahabharata in the 1830s, when the Asiatic Society's Calcutta edition (1834–39) put the whole epic into type for the first time — Sanskrit in Bengali and Devanagari characters, in volumes only libraries and wealthy patrons could hold. The Gita's print career quickly separated from its parent's. A seven-hundred-verse text is a pamphlet, not a library: through the nineteenth century, standalone Gitas poured from the new Indian presses — Sanskrit alone, Sanskrit with the great commentaries, and increasingly Sanskrit with vernacular translation — in editions sized for a pilgrim's bundle and priced for a clerk's pocket. Print did to the Gita what the commentaries had prepared it for: detached it, physically, from the epic. The modern standalone Gita — the book on a shelf by itself, the book a traveller carries — is a print-era object, whatever the age of its verses. The transmission's long arc bends here: a millennium inside the epic's manuscripts, then, within two generations of the press, a book of its own in a million hands."
+  },
+  {
+   "id": "trn-gitapress-pre",
+   "ring": "the-transmission",
+   "title": "The pocket Gita — devotion learns the economics of print",
+   "date": "1923-01-01",
+   "text": "The print transformation completed itself in the twentieth century, and its emblem is an institution the road ring also claims: the Gita Press of Gorakhpur, founded in 1923, which made the cheap Gita its founding mission — sturdy, handsome, nearly free. Its story belongs to the modern road; its place in this ring is as a transmission phenomenon, the point where the text's copying passed from scribes and schools to industrial print runs counted in the tens of millions, distributed by rail and post to towns no manuscript ever reached. The pocket Gita — carried, gifted at weddings and funerals, placed in hotel drawers and hospital wards — is the transmission's modern form, and its scale dwarfs every earlier phase: more copies of the dialogue have been printed since 1923 than were copied in the previous two millennia by orders of magnitude. A map of the book that stopped at manuscripts would be mapping the smaller half of its survival. The scribes preserved the text; the presses multiplied it beyond counting."
+  },
+  {
+   "id": "trn-digital",
+   "ring": "the-transmission",
+   "title": "The electronic text — the apparatus becomes searchable",
+   "date": "1997-01-01",
+   "text": "The transmission's latest phase is digital, and it closes a circle the Pune editors would recognise. The critical edition's Mahabharata was transcribed into electronic form — the text prepared under Muneo Tokunaga's direction and revised by John Smith at Cambridge — and placed in open scholarly circulation through repositories such as GRETIL, so that the constituted text of the Gita, with its chapters and verses addressable to the line, can be searched, counted, and compared by anyone. Digital corpora now hold the vulgate, the Kashmiri materials, and dozens of translations in parallel. The consequences are the record's to note: the metrical counts the scholarship ring cites, the word-frequency arguments, the cross-recension comparisons that once took a lifetime in a manuscript library now take an afternoon — and the questions have sharpened accordingly. The bards carried the poem in memory; the scribes on leaf and bark; the presses in millions; the servers now carry it as data. Each carrier changed what could be asked of the text. The asking continues."
+  },
+  {
+   "id": "rod-wilkins",
+   "ring": "the-road",
+   "title": "1785 — Wilkins, and the first European Gita",
+   "date": "1785-01-01",
+   "text": "The Gita's world journey has a dated first step. In 1785 the East India Company published in London The Bhagvat-Geeta, or Dialogues of Kreeshna and Arjoon, translated by Charles Wilkins, a Company servant who had learned Sanskrit at Benares — the first translation of the Gita into a European language, and the first made directly from the Sanskrit. Wilkins worked from manuscripts, in a language European scholarship was just beginning to read, and his version is rough in places by later standards; its historical weight is untouched by that. Through Wilkins, the dialogue entered the European republic of letters as a primary text of Indian religion — not a traveller's tale about India, but India's own book, speaking. Within two years it was being retranslated into French from his English; within a generation it was a German philosophical event. Every subsequent stage of this ring — the editions, the movements, the millions of copies — descends from the decision to print this translation, at a trading company's expense, in 1785."
+  },
+  {
+   "id": "rod-hastings",
+   "ring": "the-road",
+   "title": "Hastings' letter — the prophecy in the preface",
+   "date": "1785-01-01",
+   "text": "The Wilkins translation carried a prefatory letter that became as famous as the version itself. Warren Hastings, the first Governor-General of Bengal, who had encouraged Wilkins's Sanskrit studies and pressed the Company to publish, addressed the volume to the Company's chairman with a judgement and a prediction. The work, he wrote, was one of great originality and sublimity; and he declared his conviction that it would survive 'when the British dominion in India shall long have ceased to exist, and when the sources which it once yielded of wealth and power are lost to remembrance.' The letter is a document of the colonial encounter at its most complicated — an imperial administrator commending a subject civilisation's scripture to his masters as a possession more durable than empire — and scholars of the reception cite it as the founding text of the Gita's Western life. The prediction has so far kept itself. The dominion ended in 1947. The book's editions multiply annually."
+  },
+  {
+   "id": "rod-schlegel",
+   "ring": "the-road",
+   "title": "1823 — Schlegel's Latin Gita, and Germany takes the text",
+   "date": "1823-01-01",
+   "text": "The Gita's second European life was scholarly, and its instrument was a Latin translation. In 1823 August Wilhelm von Schlegel — critic, translator of Shakespeare, and holder of Bonn's new chair of Indology — published the Bhagavad Gita in Sanskrit with his own Latin rendering, printed at his own press. The edition made the dialogue a citable object for European philosophy: Latin was still the republic of letters' common tongue, and Schlegel's apparatus treated the poem with the philological seriousness reserved for classics. Germany became the Gita's European centre of gravity — the land of its editions, its Indologists, and its most exalted and most critical readers, as the next two points in this ring record. The Schlegel edition also fixed a pattern the road keeps repeating: each new civilisation of readers receives the Gita first as a translation event, then as a philosophical event, and only later — if ever — as a passage of the Mahabharata. The epic context, restored by the scholarship ring, was the road's first casualty and its slowest recovery."
+  },
+  {
+   "id": "rod-humboldt",
+   "ring": "the-road",
+   "title": "Humboldt — 'the only true philosophical song'",
+   "date": "1825-01-01",
+   "text": "Wilhelm von Humboldt — linguist, philosopher, founder of the University of Berlin — read Schlegel's Gita and responded with the most quoted praise in the book's Western record. Lecturing to the Berlin Academy in 1825–26 on the episode of the Mahabharata that contains the dialogue, Humboldt called the Gita 'the most beautiful, perhaps the only true philosophical song existing in any known tongue,' and, in the form the remark is usually quoted, 'perhaps the deepest and loftiest thing the world has to show.' He is also reported to have thanked God for granting him a life long enough to read it. The praise is filed as what it is — one great reader's testimony, endlessly re-quoted — but its consequences are documentary: Humboldt's authority carried the Gita into the centre of German intellectual life, and his lectures provoked the most famous dissent in the reception, filed next. Reception history runs on such verdicts; this brain records them as events in the book's life, which they demonstrably were."
+  },
+  {
+   "id": "rod-hegel",
+   "ring": "the-road",
+   "title": "Hegel's dissent — the cooler verdict",
+   "date": "1827-01-01",
+   "text": "The Gita's European road was not all rapture, and the record keeps the dissent beside the praise. In 1827 Georg Wilhelm Friedrich Hegel published a long review of Humboldt's lectures on the Gita, and his judgement was severe: where Humboldt found profundity, Hegel found abstraction — a philosophy, as he presented it, of empty unity, in which the concrete world and its duties dissolve into an undifferentiated absolute; he treated the poem's thought as a stage spirit must pass through and beyond. The review is now a standard document of reception history, read by scholars as much for what it reveals about Hegel's system — and about the limits of Europe's early Sanskrit learning — as for what it says about the Gita. Its presence in this ring is a discipline point. A map of the book's modern life that carried only the testimonials would be a publisher's brochure. The Gita entered world philosophy through an argument, and the argument's both sides are the record."
+  },
+  {
+   "id": "rod-arnold",
+   "ring": "the-road",
+   "title": "1885 — The Song Celestial, and the mass English reader",
+   "date": "1885-01-01",
+   "text": "A century after Wilkins, the Gita got its Victorian bestseller. Edwin Arnold — poet of The Light of Asia, the verse life of the Buddha that had made him famous — published The Song Celestial in 1885, a rendering of the dialogue in flowing English verse. Arnold's Gita was not a scholarly instrument; it was a poem for the drawing room, and it carried the dialogue to a mass English-speaking readership no previous version had reached, on both sides of the Atlantic. Through Arnold, the Gita entered the bloodstream of Anglo-American religious culture — quoted in sermons, carried by Theosophists, read by the generation that would produce its American devotees and its Indian nationalist readers alike. The scholarly ring keeps its own ledger of versions; the road's ledger is counted in readers, and by that count Arnold's is among the most consequential Gitas ever printed. The record also keeps the proportion: a free verse paraphrase, however beautiful, is a reading — and the century that learned the Gita from Arnold learned Arnold's Gita, a distinction the reception's historians insist on and this brain preserves."
+  },
+  {
+   "id": "rod-thoreau",
+   "ring": "the-road",
+   "title": "Thoreau at Walden — the Gita in the American woods",
+   "date": "1854-01-01",
+   "text": "The Gita's American life begins in the Transcendentalists' circle, and its emblem is a sentence from Walden. Henry David Thoreau, who read the dialogue in Wilkins's translation — the copy passed among the Concord readers, Emerson among them — wrote in 1854: 'In the morning I bathe my intellect in the stupendous and cosmogonal philosophy of the Bhagvat-Geeta, since whose composition years of the gods have elapsed, and in comparison with which our modern world and its literature seem puny and trivial.' Emerson's journals record his own debt, and his poem 'Brahma' carries the dialogue's voice into American verse. The Concord episode is small in scale — a handful of readers in one Massachusetts town — and large in the record: it is the Gita's first naturalisation in the New World, the moment the text stopped being an orientalist exhibit and became, for some of America's founding writers, a working philosophy. The road's later American chapters — the Vedanta societies, the immigrant traditions, the ISKCON edition — all run downstream of the pond."
+  },
+  {
+   "id": "rod-theosophy",
+   "ring": "the-road",
+   "title": "The Theosophical Gitas — the occult-era road",
+   "date": "1895-01-01",
+   "text": "Between Arnold's drawing rooms and the twentieth century's movements stands the Theosophical Society, the Gita's unlikely great distributor. Founded in 1875 and headquartered from 1882 at Adyar, Madras, the Society adopted the dialogue as a central study text; William Quan Judge's rendering (1890) served its American sections, and Annie Besant's translation of 1895 — made, as she presented it, for the students of a revived Hindu wisdom — became a standard of the era, prefaced by her conviction that the Gita was India's gift to a materialist West. The Theosophical Gitas matter to the record in two directions. They carried the text into the esoteric subcultures of Europe and America, where it mingled with the century's occult revival; and they carried it back into India as a badge of civilisational pride, feeding the very nationalist readings the next points record. Reception history rarely offers so clean a loop: a text exported by empire, re-imported as heritage, with a society of seekers as the courier both ways."
+  },
+  {
+   "id": "rod-tilak",
+   "ring": "the-road",
+   "title": "1915 — Tilak's Gita Rahasya, written in a prison",
+   "date": "1915-01-01",
+   "text": "The Gita's Indian twentieth century opens with a commentary written in a cell. Bal Gangadhar Tilak — scholar, journalist, and the Indian national movement's great radical leader — composed his Gita Rahasya, 'The Secret of the Gita,' during his imprisonment at Mandalay in Burma (1908–14), publishing it in Marathi in 1915. Tilak's reading, argued with a full scholarly apparatus across hundreds of pages: the Gita's central teaching is karma yoga, energised action in the world's cause without attachment to fruits — not renunciation, which he held the medieval commentators had over-weighted; and the dialogue's battlefield is its proper scene, its teaching addressed to men of action in a subject nation. The book became a founding text of nationalist India, read as the movement's philosophical charter. This brain files Tilak where the record puts him: a commentator in the line of the commentaries ring, whose reading had political consequences of the first magnitude — and whose central claim, about action's primacy, is a position in the old argument, not a settlement of it."
+  },
+  {
+   "id": "rod-gandhi",
+   "ring": "the-road",
+   "title": "Gandhi — 'my spiritual dictionary'",
+   "date": "1929-01-01",
+   "text": "No modern reader shaped the Gita's public meaning more than Mohandas Gandhi, and his testimony is a matter of extensive record. Gandhi called the Gita his spiritual dictionary — the book he turned to, he said, when doubts or disappointments assailed him, finding in it a solace he found nowhere else; he called it, in a word he used rarely, his mother. His Gujarati rendering with commentary, Anasaktiyoga — the yoga of non-attachment — appeared in 1929, the fruit of discourses at his ashram. His reading, stated as his: the battlefield is an allegory of the struggle within the human heart, the war a figure for the soul's combat with its own lower nature; the teaching's core is action without attachment, practised as truth and non-violence; Krishna is the perfected soul, the Lord of the heart. Gandhi's Gita was read by millions and stands behind his public vocabulary — his ashram's prayer meetings sang its verses. The record also keeps the counter-readings of his contemporaries, Ambedkar's among them, in the questions ring: Gandhi's Gita is a fact of the book's life, and so is the argument about it."
+  },
+  {
+   "id": "rod-aurobindo",
+   "ring": "the-road",
+   "title": "Aurobindo — the Essays on the Gita",
+   "date": "1916-01-01",
+   "text": "Sri Aurobindo's Essays on the Gita, serialised in his journal Arya between 1916 and 1920, gave the dialogue its most ambitious modern philosophical reading in English. Aurobindo — revolutionary turned sage of Pondicherry — read the Gita as a synthesis that transcends its own partial strands: neither Shankara's world-renouncing knowledge, nor a mere gospel of action, but, as he presents it, a progressive teaching in which works, knowledge, and devotion are stages of one integral yoga, crowned by surrender to the Divine who is both the world's master and the soul's deepest self. The Essays engaged the whole reception — the medieval schools, the European scholars, Tilak — and remain a standard modern commentary, continuously in print. For the record, Aurobindo marks the moment the modern Indian commentary fully joins the world conversation in English, arguing with Humboldt's century on equal terms. His reading is a position — a great one, held by his tradition and argued by its critics — and this brain files it as the commentaries ring files all positions: at full strength, in its author's terms, unadjudicated."
+  },
+  {
+   "id": "rod-gitapress",
+   "ring": "the-road",
+   "title": "1923 — the Gita Press, and the book becomes ubiquitous",
+   "date": "1923-01-01",
+   "text": "The most consequential Gita institution of the modern age is a printing press. The Gita Press of Gorakhpur, founded in 1923 by the businessman-devotee Jay Dayal Goyandka, with Hanuman Prasad Poddar as the editor of its journal Kalyan (from 1926), set itself a single mission: to put the Gita and the allied scriptures into every Indian home at prices below cost, subsidised as an act of devotion. Its editions — Sanskrit text with Hindi translation, in print runs without precedent — and its total output, counted by the Press itself in the hundreds of millions of volumes across its list, made the dialogue a genuinely universal Indian possession: sold at railway stalls, gifted at births and deaths, present in homes that owned no other book. The Press's Gita is a specific editorial object — its translation carries its tradition's readings — and scholars note the fact; the road's fact is the scale. Whatever the Gita is in modern India, it is so in large part because a press in Gorakhpur decided it should cost less than a meal."
+  },
+  {
+   "id": "rod-iskcon",
+   "ring": "the-road",
+   "title": "1968/1972 — Bhagavad-gita As It Is",
+   "date": "1972-01-01",
+   "text": "The Gita's most widely travelled modern edition is, as its own title announces, an edition with a stance — and this brain files it exactly so, as it files every commentary. A. C. Bhaktivedanta Swami Prabhupada, founder of the International Society for Krishna Consciousness, published his Bhagavad-gita As It Is in an abridged edition in 1968 and complete with Macmillan in 1972: Sanskrit text, transliteration, word-for-word glosses, translation, and extensive purports presenting the dialogue, as his Gaudiya Vaishnava tradition reads it, as the science of devotion to Krishna as the Supreme Personality of Godhead, with the teacher's own lineage — the Brahma-Madhva-Gaudiya succession — as the reading's warrant. The edition's distribution is a record fact of the first order: carried by ISKCON's devotees to airports, streets, and campuses on every continent, it became, by the late twentieth century, the Gita through which much of the world first met the text. Its reception includes a courtroom: in 2011–12 a Russian prosecutor sought to ban the edition as extremist; the Tomsk court dismissed the case, and the affair became a diplomatic incident — an episode the record files as reception, not as judgement on the book."
+  },
+  {
+   "id": "rod-public",
+   "ring": "the-road",
+   "title": "The Gita in public life — oaths, quotations, and a physicist",
+   "date": "1945-01-01",
+   "text": "The road's last stretch is measured in public moments, each documented, each showing the text's strange new citizenship in the world. In July 1945, at the Trinity test, J. Robert Oppenheimer — who had read the Gita in Sanskrit at Berkeley — recalled its lines as the fireball rose; his recollection, given on camera in 1965, fixed 'Now I am become Death, the destroyer of worlds' in the century's memory as the atomic age's epigraph. In January 2013, Tulsi Gabbard took her seat in the United States Congress as its first Hindu member, swearing her oath on a copy of the Gita — a first, followed by others. The dialogue is quoted by executives and examined in management courses, printed on posters and carried in phones; it is also, continuously, what it was for its first two millennia — recited at dawn in homes across India, expounded in temple discourses, memorised by schoolchildren. The record does not rank these lives. It notes that a text which has been, successively, an epic episode, a philosophical charter, a devotional manual, and a national symbol now holds all of those citizenships at once — the condition this whole sphere exists to map."
+  },
+  {
+   "id": "qst-date",
+   "ring": "the-questions",
+   "title": "When was it composed? — the question that organises the rest",
+   "date": "2020-01-01",
+   "text": "The first open question is the calendar's. The scholarship ring states the argued range — proposals from the fifth century BCE to the second century CE, the commonly cited window falling between the second century BCE and the second century CE — and this point holds what the range means for a reader. A Gita composed in the age of the early Upanishads and the Buddha is one kind of document: a voice in the renouncer centuries' great debate. A Gita composed around the turn of the era is another: a synthesis looking back on systems already old. The text's own evidence — its Sanskrit, its doctrinal furniture, its place in an epic that was itself still growing — underdetermines the answer, and the manuscript tradition, which shows the dialogue already fixed and everywhere, begins too late to help. The question stays open not for want of ingenuity but because the evidence genuinely runs out. This brain's discipline, here as everywhere: print the range, name the arguments, and let no point in any ring quietly assume a date the scholarship has not earned."
+  },
+  {
+   "id": "qst-unity",
+   "ring": "the-questions",
+   "title": "One poem or several? — the strata question, still live",
+   "date": "2020-01-01",
+   "text": "Whether the Gita is the work of one mind at one moment, or a growth — an older poem theistically reworked, hymnic passages woven into dialogue, a teaching expanded as its fame grew — remains genuinely undecided in the scholarship, and the undecidedness is structural. The strata case rests on real seams: the metre clusters, the doctrinal plurality, Krishna's shifting register. The unity case rests on the hardest evidence available: no manuscript, recension, or commentary preserves a shorter Gita; the critical edition's apparatus is thin where a composite text's should be thick; and the seams admit a dramatic reading as readily as a surgical one. Modern scholarship's centre of gravity has moved toward substantial unity — one author or one authorial moment, composing a deliberate synthesis — without closing the question, because the oral centuries leave room that no collation can fill. The brain files the question open, with the evidence and the leanings both stated: this is what an honest open question looks like — not a coin toss, but a weighed balance that has not yet tipped."
+  },
+  {
+   "id": "qst-insertion",
+   "ring": "the-questions",
+   "title": "Written for the epic, or set into it?",
+   "date": "2020-01-01",
+   "text": "A sharper form of the unity question asks about the dialogue's address. Was the Gita composed for the Mahabharata — written as the war's moral prologue by the epic's own makers — or was it an independent poem, circulating on its own authority, that the epic's redactors set into the Bhishma Parva as a jewel into a crown? The insertion hypothesis explains the narrative pause and the dialogue's self-sufficiency: it reads like a complete work because it was one. The composed-for-the-epic hypothesis answers with the fit: the dialogue's themes — a warrior's dharma, the legitimacy of the war, the nature of kingship and sacrifice — are the epic's own obsessions, argued everywhere in its books; van Buitenen and Malinar, in different idioms, read the Gita as the epic thinking about itself. The manuscript record cannot decide it: the Gita is in every recension, so any insertion predates the tradition's recoverable branching. The question matters because it changes what the text is evidence of — the epic's philosophy, or an age's. Filed open, with both cases at strength."
+  },
+  {
+   "id": "qst-answer",
+   "ring": "the-questions",
+   "title": "Does the teaching answer the story? — the narrative problem",
+   "date": "2020-01-01",
+   "text": "Readers inside and outside the scholarship have always pressed a literary question the record must hold: does the dialogue resolve the crisis that opens it? Arjuna's objections in chapter 1 are specific — the destruction of family law, the sin of killing kin and teachers, the worthlessness of a blood-bought kingdom. Krishna's answer moves largely to other ground: the self's immortality, duty's demand, action's discipline, devotion, vision. Whether the specific objections are met, transcended, or set aside is a live critical question — the commentaries answer it within their systems, Gandhi answers it by allegory, and modern literary critics have pressed it as the text's central tension. The narrative adds its own datum: Arjuna fights, the war annihilates both houses anyway, and the epic's later books are a long reckoning with victory's ashes — a frame some scholars read as the epic's own commentary on its dialogue. This brain adjudicates none of it. It files the question where the record puts it: at the join between the text ring and the epic ring, open since the first commentators, and productive in every century."
+  },
+  {
+   "id": "qst-violence",
+   "ring": "the-questions",
+   "title": "A teaching on a battlefield — the ethics argument",
+   "date": "2020-01-01",
+   "text": "No question around the Gita has been argued harder, in more centuries, than the ethics of its setting: the supreme teaching of a great tradition is delivered as a counsel to fight, to a warrior hesitating before a fratricidal war. The record of the argument is itself the point here. The traditions answer from within: the war is dharma's tragic necessity, the dialogue's true subject is inner action, the battlefield is also every human life — positions stated across the commentaries ring. Modern critics have answered from without, and the most formidable is in the record by name: B. R. Ambedkar, architect of India's constitution, charged the Gita with being a defence of varna and of killing in its name — a counter-revolutionary text, in his reading, against the Buddhist ethics of equality and non-violence. Gandhi's allegorical reading and Ambedkar's indictment are both facts of the book's twentieth century, and they cannot both be smoothed away. This brain files the argument whole — the positions, their grounds, their stakes — and takes none of them. A map that hid this fault line would be hiding the territory."
+  },
+  {
+   "id": "qst-krishna",
+   "ring": "the-questions",
+   "title": "Who is speaking? — the identity the traditions answer differently",
+   "date": "2020-01-01",
+   "text": "At the dialogue's centre sits a question of identity that the record states but cannot settle, because its answers are the traditions' theologies themselves. In the text, Krishna is at once Arjuna's friend and charioteer, a prince of the Vrishnis, and the voice that declares itself the source and end of all beings, greater than the imperishable. The historical scholarship asks its own version of the question — how the hero, the cowherd god, and the supreme Godhead converged in this figure across the centuries — and that version is filed, as scholarship, in its ring. The theological versions belong to the traditions: for the Gaudiya reader Krishna is the supreme person himself; for the Advaitin the voice is the Self speaking through a form; for the historian of religion the text is the convergence's great document. This brain's wall stands exactly here. It can map that the question exists, that the text poses it in the strongest terms, and that two thousand years of answers diverge. Which answer is true is not a question a map of a book is competent to close, and this one does not pretend to be."
+  },
+  {
+   "id": "qst-translation",
+   "ring": "the-questions",
+   "title": "The untranslatables — every version an interpretation",
+   "date": "2020-01-01",
+   "text": "The Gita's key words resist the languages it now lives in, and the resistance is a permanent open question of the record. Dharma — duty, law, order, righteousness, religion, the nature of a thing — is rendered differently in nearly every translation, and each rendering silently re-aims the whole teaching. Yoga is discipline, path, union, method, by turns. Atman is self, soul, spirit, essence. Even the title's Bhagavad — the Lord, God, the Blessed One, the Divine — carries a translator's theology in its capital letter. The scholarly versions annotate the choices; the popular versions hide them; the devout versions inherit their traditions' renderings as doctrine. No neutral solution exists, because the Sanskrit words are not labels for English concepts but centres of their own semantic worlds. The practical consequence is a standing instruction of this brain, offered to any reader of the road ring: there is no 'the' English Gita. There are Wilkins's, Arnold's, Edgerton's, Prabhupada's — each a reading, each filed here as one."
+  },
+  {
+   "id": "qst-standalone",
+   "ring": "the-questions",
+   "title": "Is the standalone Gita the same book?",
+   "date": "2020-01-01",
+   "text": "Print made the Gita a separate book, and the separation poses a genuine question the record has not closed. The dialogue was composed — whenever, by whomever — as a passage of the Mahabharata, framed by Sanjaya's narration, preceded by a war's causes and followed by its consequences, surrounded by a library of kindred teachings. The standalone Gita of the modern world drops the frame, the causes, and the consequences, and reads the seven hundred verses as a self-sufficient scripture. Scholars of the van Buitenen line argue something real is lost: the epic's irony, its grief, its refusal to let the teaching float free of the slaughter it precedes. The traditions and the presses answer with the book's own career: the commentaries were already treating it as a foundation text a thousand years before print, and its colophons already call it an Upanishad. Both are right about the facts; the question is what kind of object a text is — the words in their first setting, or the words as their readers have made them live. The brain files the question open, noting only that the Gita is now both books, and that its readers rarely know they are choosing."
+  },
+  {
+   "id": "qst-verses",
+   "ring": "the-questions",
+   "title": "Which seven hundred? — the text's own edges",
+   "date": "2020-01-01",
+   "text": "Even the dialogue's famous count conceals an open file. The vulgate and the critical edition agree on seven hundred verses — but the Kashmiri recension carries more, some editions print seven hundred and one, and the critical apparatus records verses and half-verses that parts of the tradition read and parts do not. The differences are small — a handful of verses against seven hundred — and this brain has stated them at their true scale. But they pose the textual question in its purest form: 'the Gita' is not a single physical object but a family of closely agreeing witnesses, from which editors constitute a text and traditions canonise a count. Shankara's authority is traditionally credited with the fixing of the seven hundred; the Kashmiri line, under Abhinavagupta's, kept its longer text in good conscience. Which verses are the Gita is therefore partly a question of evidence and partly of allegiance — a fittingly exact emblem of the whole sphere, in which the record and the traditions each hold one handle of the truth, and the map's work is to show both handles at once."
+  },
+  {
+   "id": "qst-whose",
+   "ring": "the-questions",
+   "title": "Whose book is it now? — the open ending",
+   "date": "2020-01-01",
+   "text": "The last open question is the one the whole sphere has been assembling. The record shows a single text successively and simultaneously alive as: a passage of a war epic, argued over by bards' audiences; a foundation charter of philosophical schools, each certain it alone read it rightly; a devotional manual carried in a million pockets; a national symbol fought over by a freedom movement's leaders; a world classic praised in Berlin and Walden; a management text, a courtroom exhibit, an oath-book, a physicist's epitaph for an age. Scripture, philosophy, literature, heritage, self-help — the categories take turns failing to contain it. Scholars describe this as the Gita's reception history, still in progress; the traditions describe it, in their various tongues, as the book's nature — a teaching that meets each hearer where he stands, as it met Arjuna on the field. This brain closes its map the way the record closes: not with a verdict on what the Gita finally is, but with the observation that the question has been open for two thousand years and shows no sign of closing — and that the openness, documented ring by ring, is itself the best-attested fact in the sphere."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "epc-frame",
+   "why": "Ground: the whole sphere stands inside this frame — a dialogue that reaches us as one man's report to a blind king."
+  },
+  {
+   "from": "epc-frame",
+   "to": "epc-setting",
+   "why": "Placement: Sanjaya's report opens exactly here — the field, the book, the chapters this point fixes."
+  },
+  {
+   "from": "epc-setting",
+   "to": "epc-pause",
+   "why": "Anomaly: at the threshold this point names, the narrative stops — the pause is the setting's consequence."
+  },
+  {
+   "from": "epc-pause",
+   "to": "epc-layers",
+   "why": "Evidence: whether the pause is design or seam is argued from the epic's layered growth this point models."
+  },
+  {
+   "from": "epc-layers",
+   "to": "epc-jaya",
+   "why": "Corroboration: the tradition's own Jaya–Bharata–Mahabharata figures map the growth the scholars model independently."
+  },
+  {
+   "from": "epc-frame",
+   "to": "epc-vyasa",
+   "why": "Nesting: the report's teller-chain runs back to Vyasa, the author who also walks inside his own poem."
+  },
+  {
+   "from": "epc-vyasa",
+   "to": "epc-anugita",
+   "why": "Sequel: the author's epic gives its own dialogue a sequel — Arjuna forgets, and the teaching cannot be repeated."
+  },
+  {
+   "from": "epc-setting",
+   "to": "epc-krishna-epic",
+   "why": "Speaker: the charioteer waiting on this field is the figure the wider epic presents in all his variety."
+  },
+  {
+   "from": "epc-krishna-epic",
+   "to": "epc-arjuna",
+   "why": "Pairing: counsellor and warrior, kinsmen and friends — the dialogue's two voices are the epic's own construction."
+  },
+  {
+   "from": "epc-setting",
+   "to": "epc-war",
+   "why": "Stakes: the field this point names is where the eighteen days fall — the dialogue precedes the annihilation."
+  },
+  {
+   "from": "epc-war",
+   "to": "epc-pause",
+   "why": "Frame: the pause means what it means because of what waits on the other side of it — this war."
+  },
+  {
+   "from": "epc-layers",
+   "to": "epc-selfclaim",
+   "why": "Self-image: the grown epic's claim to contain everything is itself a product of the growth — a library's boast."
+  },
+  {
+   "from": "epc-selfclaim",
+   "to": "epc-fame",
+   "why": "Selection: out of the everything the epic claims, the world extracted this fraction — the disproportion this point counts."
+  },
+  {
+   "from": "epc-frame",
+   "to": "epc-war",
+   "why": "Listener: the blind king hears Sanjaya's report knowing it ends with his sons' destruction — the frame's built-in grief."
+  },
+  {
+   "from": "core",
+   "to": "txt-700",
+   "why": "Measure: the Core's 'seven hundred verses' is this point's arithmetic — four voices, eighteen chapters, one long answer."
+  },
+  {
+   "from": "txt-700",
+   "to": "txt-ch1",
+   "why": "Opening: of the counted chapters, the first is the problem itself — the collapse every later verse answers."
+  },
+  {
+   "from": "txt-ch1",
+   "to": "txt-ch2",
+   "why": "Answer: the teaching opens against the refusal, rebuke first, then the doctrine of the undying self."
+  },
+  {
+   "from": "txt-ch2",
+   "to": "txt-karma",
+   "why": "First strand: chapter 2's seed — action without attachment to fruits — grows into the karma yoga this point traces."
+  },
+  {
+   "from": "txt-ch2",
+   "to": "txt-jnana",
+   "why": "Second strand: the same chapter's doctrine of the self is the root of the knowledge strand."
+  },
+  {
+   "from": "txt-karma",
+   "to": "txt-bhakti",
+   "why": "Third strand: action and knowledge are joined by devotion, which gathers weight as the dialogue proceeds."
+  },
+  {
+   "from": "txt-jnana",
+   "to": "txt-bhakti",
+   "why": "Tension held: the traditions' disputes over rank begin with these two strands' competing summits in the text."
+  },
+  {
+   "from": "txt-bhakti",
+   "to": "txt-ch11",
+   "why": "Climax: devotion's object shows himself — the twelfth chapter's beloved is the eleventh chapter's terror."
+  },
+  {
+   "from": "txt-ch11",
+   "to": "txt-meter",
+   "why": "Measurement: the theophany's hymnic tristubh is this point's counted seam — devotion's peak is also philology's datum."
+  },
+  {
+   "from": "txt-ch11",
+   "to": "txt-ch18",
+   "why": "Descent: after the vision, the dialogue returns to teaching and gathers itself into the final chapter's summary."
+  },
+  {
+   "from": "txt-ch18",
+   "to": "txt-sixes",
+   "why": "Architecture: the commentators' three-sixes scheme reads the final six chapters as the identity the whole declares."
+  },
+  {
+   "from": "txt-700",
+   "to": "txt-prasthanatraya",
+   "why": "Rank: the counted verses stand in a canon of three — this point names the company the text keeps."
+  },
+  {
+   "from": "txt-prasthanatraya",
+   "to": "txt-colophons",
+   "why": "Framing: the colophons' 'Upanishad' title is the manuscript-level expression of the same elevation."
+  },
+  {
+   "from": "txt-colophons",
+   "to": "txt-smriti",
+   "why": "Consequence: an epic passage framed as Upanishad is the rank problem this point states — smriti living as shruti."
+  },
+  {
+   "from": "txt-meter",
+   "to": "txt-700",
+   "why": "Texture: the metre counts are taken over the same seven hundred verses this point enumerates."
+  },
+  {
+   "from": "core",
+   "to": "sch-date",
+   "why": "Discipline: the Core's 'two thousand years' is as precise as the record allows — this point states the argued range and why it stays wide."
+  },
+  {
+   "from": "sch-date",
+   "to": "sch-garbe",
+   "why": "Founding thesis: Garbe's reworked-poem argument is the dating debate's most influential single position — and its target."
+  },
+  {
+   "from": "sch-garbe",
+   "to": "sch-strata",
+   "why": "Method: Garbe's seams generalise into the strata toolkit — metrical, doctrinal, narrative, textual — this point separates."
+  },
+  {
+   "from": "sch-strata",
+   "to": "sch-unity",
+   "why": "Counter-case: the unity defence answers the strata method on its own evidence — no short Gita survives anywhere."
+  },
+  {
+   "from": "sch-unity",
+   "to": "sch-ce-evidence",
+   "why": "Foundation: the unity case rests on the collation this point reports — stability across every recension."
+  },
+  {
+   "from": "sch-ce-evidence",
+   "to": "sch-strata",
+   "why": "Fence: the manuscript evidence constrains the strata claims — growth, if any, predates the recensions' split."
+  },
+  {
+   "from": "sch-date",
+   "to": "sch-krishna-dev",
+   "why": "Entanglement: the dating question and the question of Krishna's developing divinity are the same evidence read twice."
+  },
+  {
+   "from": "sch-krishna-dev",
+   "to": "sch-buddhist",
+   "why": "Context: the divinity debate sits inside the wider world of renouncer movements whose parallels this point documents."
+  },
+  {
+   "from": "sch-buddhist",
+   "to": "sch-oral",
+   "why": "Medium: parallels travelled by voice before text — the bards who carried the epic carried the age's shared vocabulary."
+  },
+  {
+   "from": "sch-oral",
+   "to": "sch-ce-evidence",
+   "why": "Boundary: where the oral centuries end, the manuscripts begin — and they show the Gita already fixed in place."
+  },
+  {
+   "from": "sch-unity",
+   "to": "sch-edgerton",
+   "why": "Champions: Edgerton's translation is the unity case made portable — scholarship carried in a version's introduction."
+  },
+  {
+   "from": "sch-edgerton",
+   "to": "sch-field",
+   "why": "Succession: van Buitenen, Miller, and the modern field inherit the translators' argument about what the text is."
+  },
+  {
+   "from": "sch-field",
+   "to": "sch-date",
+   "why": "State of play: the field's settled core and live frontier both trace back to the dating range this point refuses to narrow."
+  },
+  {
+   "from": "core",
+   "to": "com-shankara",
+   "why": "Head of the line: the Core's 'most commented' claim begins here — the eighth-century commentary that heads the surviving tradition."
+  },
+  {
+   "from": "com-shankara",
+   "to": "com-bhaskara",
+   "why": "Argument from the start: Bhaskara's rival reading proves the plurality is original, not a later decay."
+  },
+  {
+   "from": "com-shankara",
+   "to": "com-ramanuja",
+   "why": "Succession and dissent: Ramanuja writes in Shankara's presence, honouring the text to an opposite summit."
+  },
+  {
+   "from": "com-ramanuja",
+   "to": "com-madhva",
+   "why": "The third summit: Madhva's dualism completes the great triangle of Vedantic readings — same verses, three worlds."
+  },
+  {
+   "from": "com-abhinavagupta",
+   "to": "com-ramanuja",
+   "why": "Contemporaries of the turn: the Kashmiri Shaiva and the Shri Vaishnava readings flower in the same centuries from different Indias."
+  },
+  {
+   "from": "com-abhinavagupta",
+   "to": "com-shankara",
+   "why": "Shared ground: Abhinavagupta argues within the commentarial world Shankara's bhashya founded, from a different metaphysic."
+  },
+  {
+   "from": "com-sridhara",
+   "to": "com-ramanuja",
+   "why": "The populariser: Sridhara's devotion-centred gloss carries the bhakti reading the schools argued into the widest circulation."
+  },
+  {
+   "from": "com-jnaneshvara",
+   "to": "com-sridhara",
+   "why": "Vernacular kin: Jnaneshvara's Marathi ocean and Sridhara's beloved gloss both move the text toward the devotee reader."
+  },
+  {
+   "from": "com-jnaneshvara",
+   "to": "com-vallabha",
+   "why": "Devotional centuries: the Marathi turn and the path of grace belong to one long bhakti re-centring of the text."
+  },
+  {
+   "from": "com-form",
+   "to": "com-shankara",
+   "why": "Technology: the bhashya form this point anatomises is the instrument every commentary in the ring is built with."
+  },
+  {
+   "from": "com-1866",
+   "to": "com-ramanuja",
+   "why": "Deepest division: the surrender verse is Ramanuja's tradition's charter — its reading is stated here in its own terms."
+  },
+  {
+   "from": "com-1866",
+   "to": "com-madhva",
+   "why": "Same verse, third world: Madhva's reading of 18.66 shows the divergence at its most exact — dependence, not identity."
+  },
+  {
+   "from": "com-requirement",
+   "to": "com-shankara",
+   "why": "Mechanism: the Prasthanatraya requirement is why a Shankara — and every founder after him — had to write a Gita commentary at all."
+  },
+  {
+   "from": "com-requirement",
+   "to": "com-radhakrishnan",
+   "why": "The loop opens: the modern philosophical commentary inherits the founders' obligation in a new arena — print and the world republic of letters."
+  },
+  {
+   "from": "com-form",
+   "to": "com-1866",
+   "why": "Form at work: the three readings of the final verse are the purvapaksha-siddhanta machine running across eight centuries."
+  },
+  {
+   "from": "core",
+   "to": "trn-bori",
+   "why": "Anchor: the Core's counts and chapters follow the constituted text — this point names the forty-seven-year project that produced it."
+  },
+  {
+   "from": "trn-inside-epic",
+   "to": "trn-recensions",
+   "why": "Families: the epic-carried text reaches us through the two great recensions this point distinguishes."
+  },
+  {
+   "from": "trn-recensions",
+   "to": "trn-kashmir",
+   "why": "Exception: against the families' stability stands the one regional text that grew — Kashmir's longer Gita."
+  },
+  {
+   "from": "trn-kashmir",
+   "to": "trn-bhishma-vol",
+   "why": "Adjudication: the editor who had studied the Kashmiri recension most closely is the editor who placed its extras in the apparatus."
+  },
+  {
+   "from": "trn-recensions",
+   "to": "trn-scripts",
+   "why": "Hands: the families are also geographies of script — the same verses in a dozen regional hands."
+  },
+  {
+   "from": "trn-scripts",
+   "to": "trn-bori",
+   "why": "Labour: reading all those scripts was the Pune collators' daily work — the project's scale is written in its sigla."
+  },
+  {
+   "from": "trn-bori",
+   "to": "trn-sukthankar",
+   "why": "Character: the project's doctrine — constitute, don't choose — is its first editor's personal stamp."
+  },
+  {
+   "from": "trn-sukthankar",
+   "to": "trn-bhishma-vol",
+   "why": "Succession: Belvalkar inherited Sukthankar's method and applied it to the book that contains the Gita."
+  },
+  {
+   "from": "trn-method",
+   "to": "trn-bhishma-vol",
+   "why": "Exhibit: the Bhishma volume's page — text above, apparatus below — is the method this point explains, made visible."
+  },
+  {
+   "from": "trn-inside-epic",
+   "to": "trn-print",
+   "why": "Separation: print is where the epic-carried text becomes a booklet of its own — the physical fact behind the standalone Gita."
+  },
+  {
+   "from": "trn-print",
+   "to": "trn-gitapress-pre",
+   "why": "Scale: the nineteenth century's pamphlet becomes the twentieth century's tens of millions — the press at devotional scale."
+  },
+  {
+   "from": "trn-gitapress-pre",
+   "to": "trn-digital",
+   "why": "Latest carrier: from Gorakhpur's presses to the searchable electronic text — multiplication becomes addressability."
+  },
+  {
+   "from": "trn-method",
+   "to": "trn-digital",
+   "why": "Audit: the digital text is the apparatus's heir — every variant now retrievable, every editorial decision re-checkable."
+  },
+  {
+   "from": "core",
+   "to": "rod-wilkins",
+   "why": "Departure: everything in this ring descends from 1785 — the year the Core's dialogue first spoke a European language."
+  },
+  {
+   "from": "rod-wilkins",
+   "to": "rod-hastings",
+   "why": "Companion piece: the translation and the Governor-General's letter are one event — the book and its imperial blessing."
+  },
+  {
+   "from": "rod-hastings",
+   "to": "rod-schlegel",
+   "why": "Relay: Hastings' London edition hands the text to Schlegel's Bonn — from Company's press to professor's, in one generation."
+  },
+  {
+   "from": "rod-schlegel",
+   "to": "rod-humboldt",
+   "why": "Ignition: Schlegel's Latin text is the very edition Humboldt read — the praise is unthinkable without the apparatus."
+  },
+  {
+   "from": "rod-humboldt",
+   "to": "rod-hegel",
+   "why": "Dissent: Hegel's review answers Humboldt's lectures directly — the road's first great argument, preserved whole."
+  },
+  {
+   "from": "rod-hegel",
+   "to": "rod-arnold",
+   "why": "After the argument, the audience: Arnold's verse Gita carries the text past the philosophers to the reading public."
+  },
+  {
+   "from": "rod-arnold",
+   "to": "rod-thoreau",
+   "why": "Across the Atlantic: the English Gita's century is also Thoreau's — Wilkins's version, read at a Massachusetts pond."
+  },
+  {
+   "from": "rod-thoreau",
+   "to": "rod-theosophy",
+   "why": "Carriers: the Transcendentalists' private reading becomes the Theosophists' organised distribution within a generation."
+  },
+  {
+   "from": "rod-theosophy",
+   "to": "rod-tilak",
+   "why": "The loop closes: the text re-imported as heritage becomes, in Tilak's prison cell, a nationalist charter."
+  },
+  {
+   "from": "rod-tilak",
+   "to": "rod-gandhi",
+   "why": "Succession of readers: Tilak's gospel of action and Gandhi's gospel of non-attachment are the same nation's argument with itself, in Gita commentaries."
+  },
+  {
+   "from": "rod-gandhi",
+   "to": "rod-aurobindo",
+   "why": "Contemporaries: Gandhi's ashram discourses and Aurobindo's Arya essays are the modern commentary tradition thinking in public, in parallel."
+  },
+  {
+   "from": "rod-aurobindo",
+   "to": "rod-gitapress",
+   "why": "Two modernities: the philosopher's synthesis and the pressman's millions — the road runs on both at once."
+  },
+  {
+   "from": "rod-gitapress",
+   "to": "rod-iskcon",
+   "why": "Print's heirs: Gorakhpur's subsidised editions and ISKCON's street-distributed volumes are the same revolution in two traditions' hands."
+  },
+  {
+   "from": "rod-iskcon",
+   "to": "rod-public",
+   "why": "Citizenship: the edition that circled the earth and the oath taken on the text belong to one story — the book as public object."
+  },
+  {
+   "from": "rod-wilkins",
+   "to": "rod-public",
+   "why": "Arc: from a Company press in 1785 to a congressional oath — the road's length is this ring's whole argument."
+  },
+  {
+   "from": "core",
+   "to": "qst-date",
+   "why": "Humility: the Core speaks of two thousand years because that is all the record earns — this point keeps the calendar honest."
+  },
+  {
+   "from": "qst-date",
+   "to": "qst-unity",
+   "why": "Entanglement: the date and the unity questions are one evidence weighed two ways — seams in a text whose age is itself unsettled."
+  },
+  {
+   "from": "qst-unity",
+   "to": "qst-insertion",
+   "why": "Sharper form: layers within the poem become, at the limit, the question of whether the poem was ever the epic's own."
+  },
+  {
+   "from": "qst-insertion",
+   "to": "qst-standalone",
+   "why": "Mirror question: composed-for or inserted-into the epic is the ancient form of the modern question — is the separate book the same book?"
+  },
+  {
+   "from": "qst-answer",
+   "to": "qst-violence",
+   "why": "The hard join: whether the teaching answers Arjuna shades, in the modern argument, into whether it should have — the ethics fault line."
+  },
+  {
+   "from": "qst-violence",
+   "to": "qst-krishna",
+   "why": "Stakes: the ethics argument's force depends on who is speaking — friend, god, or the Self — which is this point's unclosable question."
+  },
+  {
+   "from": "qst-krishna",
+   "to": "qst-translation",
+   "why": "In practice: the speaker's identity reaches most readers through a translator's capital letter — Bhagavad, the Lord, God."
+  },
+  {
+   "from": "qst-translation",
+   "to": "qst-verses",
+   "why": "Two instabilities: the words will not sit still in English, and the count will not sit still in Sanskrit — the text's edges are soft in both directions."
+  },
+  {
+   "from": "qst-verses",
+   "to": "qst-whose",
+   "why": "Emblem to ending: a text whose very verse-count is partly allegiance becomes, in the modern world, a book whose ownership is wholly contested."
+  },
+  {
+   "from": "qst-whose",
+   "to": "qst-date",
+   "why": "The open circle: the newest question — whose book? — returns to the oldest — whose was it, and when? — and the sphere closes where it opened."
+  },
+  {
+   "from": "qst-answer",
+   "to": "qst-date",
+   "why": "Reading the seams: arguments that the teaching evades Arjuna's questions have been used as evidence for layered composition — criticism feeding chronology."
+  },
+  {
+   "from": "epc-pause",
+   "to": "qst-insertion",
+   "why": "The pause as evidence: the narrative's halt is the insertion hypothesis's first exhibit — filed open in the questions ring."
+  },
+  {
+   "from": "epc-anugita",
+   "to": "txt-ch18",
+   "why": "Memory and its loss: the epic's sequel, in which Arjuna forgets, measures the final chapter's teaching by its hearer's failure to hold it."
+  },
+  {
+   "from": "epc-war",
+   "to": "qst-violence",
+   "why": "Frame to fault line: the eighteen days this point counts are the ground of the ethics argument the questions ring files whole."
+  },
+  {
+   "from": "epc-fame",
+   "to": "trn-print",
+   "why": "Disproportion explained in part: the fraction's fame waited for the medium that could separate it — print."
+  },
+  {
+   "from": "txt-prasthanatraya",
+   "to": "com-requirement",
+   "why": "Canon to credential: the triple foundation this point names is the requirement that populated the commentaries ring."
+  },
+  {
+   "from": "txt-colophons",
+   "to": "trn-inside-epic",
+   "why": "Framing in the hand: the colophons ride inside the epic's manuscripts — the transmission carried the elevation with the text."
+  },
+  {
+   "from": "txt-meter",
+   "to": "sch-strata",
+   "why": "Counted evidence: the metre clusters are the strata argument's hardest numbers — the scholarship ring weighs them."
+  },
+  {
+   "from": "txt-ch11",
+   "to": "sch-krishna-dev",
+   "why": "Theophany to history: the cosmic form's declaration is the datum the divinity-development debate is built around."
+  },
+  {
+   "from": "txt-sixes",
+   "to": "com-form",
+   "why": "Scheme and instrument: the three-sixes architecture is the bhashya tradition's map of the text, drawn by the form this point anatomises."
+  },
+  {
+   "from": "sch-ce-evidence",
+   "to": "trn-bhishma-vol",
+   "why": "Same fact, two rings: the apparatus's thinness is reported here as scholarship and anchored there in Belvalkar's 1947 page."
+  },
+  {
+   "from": "sch-garbe",
+   "to": "qst-unity",
+   "why": "Thesis to question: Garbe's reworked poem is the strata side of the unity question, stated at full strength in the questions ring."
+  },
+  {
+   "from": "sch-oral",
+   "to": "trn-inside-epic",
+   "why": "Voices to leaves: the bards' carried poem becomes the scribes' carried chapters — one transmission, two media."
+  },
+  {
+   "from": "com-abhinavagupta",
+   "to": "trn-kashmir",
+   "why": "Commentary as witness: the Kashmiri recension's extra verses survive substantially because this commentary expounded them."
+  },
+  {
+   "from": "com-jnaneshvara",
+   "to": "trn-print",
+   "why": "Two democratisations: the vernacular commentary of 1290 and the press of the 1800s are one impulse in different technologies."
+  },
+  {
+   "from": "com-1866",
+   "to": "rod-gandhi",
+   "why": "Verse to vocation: the surrender verse the schools divided over is the verse Gandhi's reading of non-attachment also turns on."
+  },
+  {
+   "from": "com-radhakrishnan",
+   "to": "rod-public",
+   "why": "Philosopher-president: the modern commentary's author carried the text into his nation's highest office — commentary become public life."
+  },
+  {
+   "from": "trn-gitapress-pre",
+   "to": "rod-gitapress",
+   "why": "One institution, two rings: the Press is filed as transmission for its scale and as road for its moment — the same fact from two sides."
+  },
+  {
+   "from": "rod-tilak",
+   "to": "com-form",
+   "why": "The bhashya in a cell: Tilak's prison commentary argues in the classical form — objection, reply, settled sense — for a nation's audience."
+  },
+  {
+   "from": "rod-gandhi",
+   "to": "qst-violence",
+   "why": "The argument joined: Gandhi's allegory is the modern answer Ambedkar's indictment answers — the questions ring holds them face to face."
+  },
+  {
+   "from": "rod-iskcon",
+   "to": "qst-translation",
+   "why": "Stance declared: an edition that prints its lineage on the title page makes the translator-as-interpreter point impossible to miss."
+  },
+  {
+   "from": "rod-humboldt",
+   "to": "sch-field",
+   "why": "Praise to profession: Humboldt's lectures helped found the Indology whose modern field this point surveys."
+  },
+  {
+   "from": "epc-krishna-epic",
+   "to": "txt-ch2",
+   "why": "Voice established: the epic's counsellor is the dialogue's teacher — chapter 2's doctrines are spoken by the figure this point assembles."
+  },
+  {
+   "from": "txt-karma",
+   "to": "rod-tilak",
+   "why": "Strand to charter: the karma yoga of the text becomes, in Tilak's reading, the Gita's very centre — reception built from one strand."
+  },
+  {
+   "from": "sch-buddhist",
+   "to": "qst-krishna",
+   "why": "Shared words, different ends: the renouncer parallels sharpen the question of what the dialogue's speaker claims to be."
+  },
+  {
+   "from": "epc-jaya",
+   "to": "epc-vyasa",
+   "why": "Attribution: the tradition that remembers the epic's three sizes also names Vyasa as the hand behind all of them."
+  },
+  {
+   "from": "epc-jaya",
+   "to": "sch-oral",
+   "why": "Memory's medium: the Jaya-to-Mahabharata growth the tradition remembers happened in the bards' keeping this point describes."
+  },
+  {
+   "from": "epc-arjuna",
+   "to": "txt-ch1",
+   "why": "The hearer collapses: the epic's most accomplished archer is the man whose refusal chapter 1 states at full strength."
+  },
+  {
+   "from": "epc-arjuna",
+   "to": "epc-war",
+   "why": "After the teaching: the hearer takes up the bow the epic built for him, into the war that consumes his generation."
+  },
+  {
+   "from": "epc-vyasa",
+   "to": "epc-frame",
+   "why": "Outermost frame: the author-participant stands behind even Sanjaya's narration — the poem's first teller is its own character."
+  },
+  {
+   "from": "epc-anugita",
+   "to": "qst-answer",
+   "why": "The epic's own doubt: a sequel in which the teaching is forgotten and cannot be repeated is the narrative problem's oldest form."
+  },
+  {
+   "from": "epc-selfclaim",
+   "to": "qst-whose",
+   "why": "Claim and contest: the epic's boast that nothing human is outside it is the ancestor of the modern fight over whose book the Gita is."
+  },
+  {
+   "from": "epc-fame",
+   "to": "rod-gitapress",
+   "why": "Disproportion industrialised: the fraction's fame becomes ubiquity when a press decides the fraction is the book to print by the million."
+  },
+  {
+   "from": "txt-ch1",
+   "to": "qst-answer",
+   "why": "The objections themselves: chapter 1's specific arguments — family law, kin-killing, the bought kingdom — are what the narrative problem asks after."
+  },
+  {
+   "from": "txt-jnana",
+   "to": "com-shankara",
+   "why": "Strand to summit: the knowledge strand is the one Shankara's reading crowns — the commentaries' deepest division starts in this chapter's doctrine."
+  },
+  {
+   "from": "txt-sixes",
+   "to": "txt-ch18",
+   "why": "Scheme's keystone: the three-sixes map reads the final chapter as the asi — the identity — its whole architecture leans toward."
+  },
+  {
+   "from": "txt-smriti",
+   "to": "txt-prasthanatraya",
+   "why": "Rank restated: the smriti that lives as shruti is the same anomaly as the epic passage seated in the triple canon."
+  },
+  {
+   "from": "txt-smriti",
+   "to": "rod-gitapress",
+   "why": "Lived rank: a merely remembered text does not get a press founded for it — the Press's existence is the rank problem's modern proof."
+  },
+  {
+   "from": "sch-edgerton",
+   "to": "rod-schlegel",
+   "why": "Scholarly versions in line: Edgerton's critical-edition translation descends from the philological road Schlegel's Latin edition opened."
+  },
+  {
+   "from": "com-bhaskara",
+   "to": "com-form",
+   "why": "Argument in form: Bhaskara's case for knowledge-with-action is prosecuted through the bhashya's objection-and-reply machinery."
+  },
+  {
+   "from": "com-bhaskara",
+   "to": "qst-unity",
+   "why": "Early plurality: that the text sustained opposite readings by the ninth century is itself evidence in the one-poem-or-many argument."
+  },
+  {
+   "from": "com-madhva",
+   "to": "com-1866",
+   "why": "Third reading of the final verse: Madhva's doctrine of dependence gives 18.66 its Dvaita sense — surrender as acknowledged fact."
+  },
+  {
+   "from": "com-sridhara",
+   "to": "trn-gitapress-pre",
+   "why": "The beloved gloss meets the press: Sridhara's widely-copied commentary is the kind of text the pocket editions carried to their millions."
+  },
+  {
+   "from": "com-vallabha",
+   "to": "com-1866",
+   "why": "Grace reads the final verse: the path of pushti takes the surrender verse as its charter, as the schools each took it for theirs."
+  },
+  {
+   "from": "com-vallabha",
+   "to": "txt-bhakti",
+   "why": "Strand enthroned: Vallabha's path is the bhakti strand systematised into a way of life — devotion as the dialogue's practical whole."
+  },
+  {
+   "from": "com-radhakrishnan",
+   "to": "sch-field",
+   "why": "Field and forum: the philosopher's 1948 commentary belongs also to the modern scholarly field — a monument in both ledgers."
+  },
+  {
+   "from": "trn-scripts",
+   "to": "trn-kashmir",
+   "why": "The Sharada hand: Kashmir's recension survives in the script this point lists first among the north's — script and recension are one geography."
+  },
+  {
+   "from": "trn-sukthankar",
+   "to": "sch-ce-evidence",
+   "why": "Method made evidence: the stability the scholarship cites is the visible residue of Sukthankar's unsparing constitution."
+  },
+  {
+   "from": "trn-method",
+   "to": "sch-ce-evidence",
+   "why": "Reading the page: the scholarship ring's 'thin apparatus' is this method's output — the two points describe one object from either side."
+  },
+  {
+   "from": "trn-digital",
+   "to": "sch-field",
+   "why": "Tool of the field: the searchable constituted text is the instrument the modern scholarship's counts and comparisons run on."
+  },
+  {
+   "from": "rod-hastings",
+   "to": "rod-public",
+   "why": "Prophecy audited: the Governor-General's prediction is tested by the ring's last point — oaths, fireballs, and a book still multiplying."
+  },
+  {
+   "from": "rod-schlegel",
+   "to": "sch-field",
+   "why": "Founding edition: Schlegel's 1823 text-with-Latin is an ancestor of the professional field — Indology begins with such editions."
+  },
+  {
+   "from": "rod-hegel",
+   "to": "sch-field",
+   "why": "Dissent absorbed: Hegel's review is now itself an object of the field — reception studied as evidence."
+  },
+  {
+   "from": "rod-arnold",
+   "to": "rod-gitapress",
+   "why": "Two mass Gitas: Arnold's drawing-room poem and Gorakhpur's railway-stall booklet are the same century's answer in two civilisations."
+  },
+  {
+   "from": "rod-thoreau",
+   "to": "rod-public",
+   "why": "Naturalisation completed: the pond-side reading of 1854 and the congressional oath of 2013 are the American road's two ends."
+  },
+  {
+   "from": "rod-theosophy",
+   "to": "rod-aurobindo",
+   "why": "Seeker to sage: the Theosophical decades prepared the English-reading audience Aurobindo's Essays would address as equals."
+  },
+  {
+   "from": "rod-aurobindo",
+   "to": "com-form",
+   "why": "Modern bhashya: the Essays argue verse by verse in the classical commentary's posture, whatever their author's larger system."
+  },
+  {
+   "from": "qst-answer",
+   "to": "epc-anugita",
+   "why": "Echo in the epic: the Anugita's premise — the teaching forgotten, its repetition refused — is the narrative problem wearing the epic's own clothes."
+  },
+  {
+   "from": "qst-standalone",
+   "to": "trn-print",
+   "why": "The separation's instrument: the standalone question exists because print physically detached the dialogue — this point names the machine."
+  },
+  {
+   "from": "qst-standalone",
+   "to": "epc-fame",
+   "why": "Extraction explained: the fame disproportion is the standalone book's precondition — the world took the fraction because the fraction was already famous."
+  },
+  {
+   "from": "qst-verses",
+   "to": "trn-kashmir",
+   "why": "The count's exception: the Kashmiri line's extra verses are the documented case behind the question of which seven hundred."
+  },
+  {
+   "from": "qst-whose",
+   "to": "rod-public",
+   "why": "The contest's exhibits: oaths, quotations, and fireballs are the modern evidence over which the ownership question is fought."
+  },
+  {
+   "from": "epc-krishna-epic",
+   "to": "qst-krishna",
+   "why": "Figure to question: the epic's various Krishna is the raw material of the identity question the traditions and the historians answer apart."
+  },
+  {
+   "from": "txt-bhakti",
+   "to": "com-ramanuja",
+   "why": "Strand to system: Ramanuja's commentary is the bhakti strand built into a complete theology — devotion with its metaphysics supplied."
+  },
+  {
+   "from": "txt-karma",
+   "to": "com-1866",
+   "why": "Action's limit: the surrender verse is where the karma strand is gathered up — what is laid down there is the commentaries' shared problem."
+  },
+  {
+   "from": "sch-date",
+   "to": "txt-meter",
+   "why": "Dating by metre: the chronological arguments lean on the tristubh clusters as datable strata — the text ring's counts serve the scholarship's calendar."
+  },
+  {
+   "from": "sch-strata",
+   "to": "txt-ch11",
+   "why": "Exhibit A: the theophany chapter — hymnic, elevated, metrically distinct — is the strata case's most-cited single passage."
+  },
+  {
+   "from": "com-shankara",
+   "to": "txt-smriti",
+   "why": "The fixer of the count: tradition's credit to Shankara for settling the verses is the rank story told as biography — the canonised text gets a canoniser."
+  },
+  {
+   "from": "trn-recensions",
+   "to": "qst-verses",
+   "why": "Agreement audited: the two families' near-identity on the dialogue is why the verse-count question can be stated in single digits."
+  },
+  {
+   "from": "rod-gandhi",
+   "to": "txt-karma",
+   "why": "Reader to strand: Gandhi's whole public philosophy is the karma strand read as a life — the text ring's doctrine in the road ring's hands."
+  }
+ ]
+}

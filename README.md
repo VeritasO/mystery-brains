@@ -79,6 +79,10 @@ standard, showcased on their own Instagram page,
 | **The Great Wave off Kanagawa** *(Art Brain)* | Katsushika Hokusai, c. 1831 — the wave that never breaks, the boats, Mount Fuji, the woodblock making, the Prussian blue, the many impressions, and the image's journey around the world. 73 points, 126 connections, 7 rings. | [great-wave-brain.html](great-wave-brain.html) |
 | **The Voynich Manuscript** *(Book Brain)* | The undeciphered codex, Beinecke MS 408 — parchment carbon-dated 1404–1438, an alphabet of some twenty-five signs and some 38,000 words no one has read: the object, the pictures, the script's statistics, the owners, and a century of decipherments, each filed as a claim with its reception. 81 points, 159 connections, 7 rings. | [voynich-brain.html](voynich-brain.html) |
 | **The Ghent Altarpiece** *(Art Brain)* | Hubert and Jan van Eyck, completed 1432 — the most frequently stolen artwork in history: hidden from iconoclasts, seized for Paris, sold to Berlin, sawn apart, named in the Treaty of Versailles, rescued from a salt mine — and its Just Judges panel, stolen for ransom in 1934, still missing. 82 points, 163 connections, 7 rings. | [ghent-altarpiece-brain.html](ghent-altarpiece-brain.html) |
+| **The Bible** *(Book Brain)* | A library that became a book — writings in Hebrew, Aramaic and Greek gathered across roughly a thousand years: the canons as each tradition closed them (24 / 66 / 73 / 81), the manuscripts from the Dead Sea Scrolls to Sinaiticus and the Aleppo Codex, authorship and dating filed as scholarship, the copyists' variants, and the translation road from the Septuagint to 1611 and beyond. Tradition stated as tradition; no claim of faith adjudicated. 99 points, 191 connections, 7 rings. | [bible-brain.html](bible-brain.html) |
+| **The Quran** *(Book Brain)* | The text and its transmission: 114 surahs, the collection as the sources report it, the Uthmanic recension, the Birmingham fragment and the Sanaa palimpsest at their exact standing, the ten canonical readings, the scribes' art, and memorisation as a channel beside the page. What the tradition holds stated as the tradition holds it; scholarship labeled scholarship. 81 points, 166 connections, 7 rings. | [quran-brain.html](quran-brain.html) |
+| **The Bhagavad Gita** *(Book Brain)* | Seven hundred verses inside the Mahabharata — the dialogue and its architecture, the strata debates weighed on both sides, the great commentaries (Shankara, Ramanuja, Madhva) in their traditions' own terms, the Pune critical edition, and the modern road from Wilkins 1785 to Gandhi. 83 points, 165 connections, 7 rings. | [bhagavad-gita-brain.html](bhagavad-gita-brain.html) |
+| **The Tao Te Ching** *(Book Brain)* | Eighty-one chapters, some five thousand characters, an author filed as a question: Sima Qian's three candidates, the Guodian slips and the Mawangdui silk — De before Dao, a name-taboo in the first line — Wang Bi's recension, the scripture centuries, and the translation flood. 81 points, 140 connections, 7 rings. | [tao-te-ching-brain.html](tao-te-ching-brain.html) |
 
 ## Elsewhere Brains — Nyx's own subjects
 
@@ -161,6 +165,9 @@ and it does not bend.
   like the others.
 - `voynich-brain.html`, `ghent-altarpiece-brain.html` — a Book Brain
   and an Art Brain, each a single self-contained file like the others.
+- `bible-brain.html`, `quran-brain.html`, `bhagavad-gita-brain.html`,
+  `tao-te-ching-brain.html` — the sacred texts as Book Brains, each
+  a single self-contained file like the others.
 - `voyager-brain.html`, `quasicrystals-brain.html`, `change-ringing-brain.html`, `antikythera-brain.html`, `apollo11-brain.html`, `jazz-brain.html`, `pompeii-brain.html`, `wow-signal-brain.html`, `murmurations-brain.html` — the Elsewhere Brains,
   each a single self-contained file like the others.
 - `alexandria-brain.html` — the first brain shelved on the
@@ -174,7 +181,8 @@ and it does not bend.
   `gardner.case.brain`, `villisca.case.brain`, `sodder.case.brain`,
   `mary-celeste.case.brain`; `gatsby.book.brain`, `seven-sins.book.brain`,
   `dirk-gently.book.brain`, `frankenstein.book.brain`, `dracula.book.brain`,
-  `voynich.book.brain`;
+  `voynich.book.brain`, `bible.book.brain`, `quran.book.brain`,
+  `bhagavad-gita.book.brain`, `tao-te-ching.book.brain`;
   `monalisa.art.brain`, `starry-night.art.brain`, `great-wave.art.brain`,
   `ghent-altarpiece.art.brain`;
   `voyager.space.brain`, `apollo11.space.brain`, `wow-signal.space.brain`;

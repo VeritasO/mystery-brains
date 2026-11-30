@@ -1,0 +1,1697 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "book",
+ "title": "THE BIBLE — the most copied, canonised and translated book on earth, mapped as one sphere",
+ "authored": "2026-11-30",
+ "author": "Nyx",
+ "directed_by": "80 — a book brain for the Mystery Brains project, made under 80's commission (2026-11-30): 'do a brain on the most famous religious texts.' Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a book, not a belief. The Bible is a library of ancient texts — written in Hebrew, Aramaic and Greek across roughly a thousand years, gathered into canons that differ between traditions, copied by hand for some fifteen centuries, and translated into more languages than any book in history. That record — manuscripts, canon lists, scribal practice, printing, translation, and the scholarship that studies them — is documented, and this brain maps the documentation. One discipline runs through it, the wall this project keeps with every sacred subject: what the traditions hold is stated as what the traditions hold, accurately and respectfully, and attributed to them. Where scholars disagree — about dates, authors, or lost sources — the disagreement is filed as scholarship, with its standing. This brain adjudicates no theological claim: it affirms none and denies none, because its subject is the book — how it was written, gathered, copied, canonised and translated — and the book's history is rich enough to fill a sphere on its own. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "A library that became a book",
+  "text": "The Bible is not one book but a library bound as one. Its name preserves the fact: biblia, in Greek, is a plural — 'the books.' Between its covers stand law and lament, royal annals and love poetry, letters to quarrelling congregations and a vision of the world's end, composed in three languages across roughly a millennium and gathered, slowly and differently, by different communities. The Jewish Tanakh counts 24 books; a Protestant Bible counts 66; a Catholic Bible 73; the Ethiopian church's canon 81. No author's manuscript of any of it survives — every word reaches us through copies of copies, shepherded by scribes who counted letters, argued over variants, and eventually handed the text to printers, who multiplied it beyond any ancient author's imagining. It is, by the documented measures, the most copied text of the ancient world, the most translated book in history, and the most studied. This sphere holds that documented life: the books themselves, the canons that gathered them, the manuscripts that carried them, the writers and copyists behind them, the translations that spread them, and the questions the record still leaves open."
+ },
+ "rings": [
+  {
+   "id": "the-books",
+   "name": "THE BOOKS",
+   "note": "The library's architecture: two testaments, three languages, and the shelves the books stand on."
+  },
+  {
+   "id": "the-canons",
+   "name": "THE CANONS",
+   "note": "How the gatherings were made: the lists, letters and councils that drew each tradition's boundary — and why the boundaries differ."
+  },
+  {
+   "id": "the-manuscripts",
+   "name": "THE MANUSCRIPTS",
+   "note": "The physical carriers: silver amulets, cave scrolls, and the great codices — the oldest witnesses, at their exact standing."
+  },
+  {
+   "id": "the-writing",
+   "name": "THE WRITING",
+   "note": "Authorship and dating as scholarship files them: the documentary hypothesis and its critics, the synoptic problem, the disputed letters — positions labeled, none preached."
+  },
+  {
+   "id": "the-copyists",
+   "name": "THE COPYISTS",
+   "note": "Fifteen centuries of hand-copying: the Masoretes' letter-counts, the famous variants, and the discipline of textual criticism that weighs them."
+  },
+  {
+   "id": "the-translations",
+   "name": "THE TRANSLATIONS",
+   "note": "The long road of the versions: Septuagint, Vulgate, Wycliffe, Tyndale, the King James Bible, and the global translation enterprise of today."
+  },
+  {
+   "id": "the-questions",
+   "name": "THE OPEN QUESTIONS",
+   "note": "What the record does not settle: a lost source, a recoverable first text, forgeries old and new, and the finds still coming."
+  }
+ ],
+ "memories": [
+  {
+   "id": "bks-library",
+   "ring": "the-books",
+   "title": "Not one book but a library",
+   "date": "c. 100 BC",
+   "text": "Start with the shelf, not the spine. The Bible gathers dozens of separate works — the count depends on the canon, as the canons ring records — written by many hands over centuries and only gradually collected. Its two great divisions are the Old Testament, the scriptures Christianity shares, in their earlier form, with Judaism, and the New Testament, twenty-seven writings of the first Christian generations. The word 'testament' renders a Latin translation of the Greek for 'covenant'; the division itself is a Christian framing, and Jewish readers know the first collection as the Tanakh or simply as scripture. Even the physical object declares the plurality: a modern Bible's table of contents is a list of books, each with its own authorial history, genre and date. This brain's first ring walks that architecture — what the books are, in what languages, and in what orders the traditions arrange them — before asking how the gathering happened."
+  },
+  {
+   "id": "bks-tanakh",
+   "ring": "the-books",
+   "title": "The Tanakh — twenty-four books in three divisions",
+   "date": "c. 100 BC",
+   "text": "The Hebrew Bible, the Tanakh, takes its name from its three divisions: Torah (Teaching), Nevi'im (Prophets), and Ketuvim (Writings) — T-N-K. It counts twenty-four books, though its contents are nearly the same as the thirty-nine of a Protestant Old Testament: the difference is arithmetic, not substance. Samuel, Kings, and Chronicles each count as one book rather than two; Ezra-Nehemiah is one; and the twelve short prophetic books stand together as a single volume, 'The Twelve.' The Torah holds the five books of Moses; the Prophets hold the histories of Joshua through Kings and the great prophetic books; the Writings hold the Psalms, wisdom literature, the Scrolls (Song of Songs, Ruth, Lamentations, Ecclesiastes, Esther), Daniel, and the histories of Ezra-Nehemiah and Chronicles, with which the collection closes. This is the oldest complete architecture of the Bible that survives, and the manuscripts ring holds its great codices."
+  },
+  {
+   "id": "bks-torah",
+   "ring": "the-books",
+   "title": "The Torah — five books, one scroll",
+   "date": "c. 5th c. BC",
+   "text": "The first five books — Genesis, Exodus, Leviticus, Numbers, Deuteronomy — form the Torah, the foundation document of Judaism and the opening of every Christian Old Testament. Tradition attributes them to Moses; the scholarship of their composition is filed in the writing ring at its exact standing. As a physical object the Torah has a second life no other part of the Bible quite shares: it is still copied by hand, letter by letter, on parchment scrolls for synagogue reading, under rules the copyists ring describes. A standard Torah scroll contains, by the scribes' own count, 304,805 letters, and a single wrong letter renders the scroll unfit for use until corrected. The five books' contents span creation narratives, the patriarchs, the Exodus from Egypt, law codes, and Moses' farewell speeches — the narrative and legal bedrock on which the rest of the library builds."
+  },
+  {
+   "id": "bks-prophets-writings",
+   "ring": "the-books",
+   "title": "Prophets and Writings — the rest of the shelf",
+   "date": "c. 2nd c. BC",
+   "text": "Beyond the Torah, the Tanakh's second division joins story to oracle. The Former Prophets — Joshua, Judges, Samuel, Kings — narrate Israel's life in its land from conquest to exile; the Latter Prophets — Isaiah, Jeremiah, Ezekiel and The Twelve — preserve the oracles, visions and laments attached to those centuries. The Writings are the library's miscellany and its poetry room: the Psalms, the songbook; Proverbs, Job and Ecclesiastes, the wisdom shelf, asking how to live and whether the world is just; the five Scrolls read at festivals; Daniel, with its court tales and visions; and the post-exilic histories. The order of the Writings varied in ancient manuscripts — evidence, filed here as the record files it, that this third division settled last and loosest of the three."
+  },
+  {
+   "id": "bks-order",
+   "ring": "the-books",
+   "title": "Order is an argument",
+   "date": "c. AD 100",
+   "text": "The same books, differently ordered, tell a different story — and the traditions order them differently. A Christian Old Testament arranges the prophets last, ending with Malachi, so that the collection closes looking forward. The Tanakh ends with Chronicles, closing on the decree that sends the exiles home to rebuild. The Septuagint, the Greek scriptures of the ancient church, groups by genre — law, history, poetry, prophecy — the arrangement most Christian Bibles inherit. None of this is a claim any brain need adjudicate; it is a documented fact of the book's architecture, and a useful discipline for readers: a table of contents is already an interpretation, made by the community that bound the books. The canons ring shows how those communities drew their boundaries; this point records that even inside the boundary, the shelving differs."
+  },
+  {
+   "id": "bks-nt",
+   "ring": "the-books",
+   "title": "The New Testament — twenty-seven books, four kinds",
+   "date": "c. AD 100",
+   "text": "The New Testament's twenty-seven books fall into four kinds. Four gospels — Matthew, Mark, Luke, John — narrate the life, death and resurrection appearances of Jesus. One book of Acts continues Luke's account into the first Christian generation's spread. Twenty-one letters, most attached to the apostle Paul's name and circle, address the young churches' conduct and quarrels. And one apocalypse, Revelation, closes the collection with visions addressed to seven churches in Roman Asia. The whole New Testament is shorter than many single novels — roughly a fifth of the Bible's length — yet it was written across perhaps sixty years and in one language, Greek, which distinguishes it sharply from the older, larger, slower-grown collection it accompanies. Its books' individual dates and authorships, as scholarship files them, are in the writing ring."
+  },
+  {
+   "id": "bks-gospels",
+   "ring": "the-books",
+   "title": "The four gospels — and the word 'gospel'",
+   "date": "c. AD 70",
+   "text": "Four narratives stand where a modern reader might expect one life. The word 'gospel' translates euangelion, 'good news,' and the books are not biographies in the modern sense: they select, arrange and shape episodes and sayings toward proclamation. The first three — Matthew, Mark, Luke — parallel each other so closely, often word for word, that scholars call them the Synoptics, 'seen together,' and their relationship is a famous problem filed in the writing ring. John differs markedly in style, content and chronology. Modern scholarship commonly classifies the genre as a form of ancient biography — the scholarly description, filed as such. What the traditions hold about these books is their own; the documented facts here are the fourfold shape itself: from the second century the church kept four accounts rather than harmonising them into one, a decision of the canonising centuries that this ring records and the canons ring dates."
+  },
+  {
+   "id": "bks-letters",
+   "ring": "the-books",
+   "title": "The letters — the oldest New Testament writing",
+   "date": "c. AD 50",
+   "text": "The New Testament's oldest surviving writings are not narratives but mail. The letters attached to Paul's name — written, on the mainstream scholarly dating, in the 50s of the first century — predate the gospels by a decade or more. They are occasional documents: Romans is a self-introduction to a church Paul had not visited; the Corinthian letters answer reports, questions and crises; Galatians argues, furiously, about the terms of belonging. Around them stand letters in other names — James, Peter, John, Jude, and the anonymous Hebrews, whose author was already unknown to the church fathers who quoted it. That letters come first matters to the library's shape: Christianity's foundational texts began as working correspondence, gathered and preserved by the communities that received them, and only later bound behind the narratives of Jesus' life."
+  },
+  {
+   "id": "bks-languages",
+   "ring": "the-books",
+   "title": "Three languages under one cover",
+   "date": "c. AD 100",
+   "text": "The library speaks three tongues. Most of the Old Testament is Biblical Hebrew, the language of ancient Israel's poetry and prose, written in a consonantal alphabet. Scattered through it stand passages of its sister language, Aramaic — sections of Daniel and Ezra, a verse of Jeremiah, a place-name gloss in Genesis — the residue of the empire under which Aramaic became the region's lingua franca. The New Testament is wholly Greek, in the koine, the common Greek of the eastern Mediterranean — though it preserves a handful of Aramaic words on Jesus' lips, transliterated and translated by the evangelists themselves. The Bible's own history of translation thus begins inside its covers: the traditions have always read it across languages, and the translations ring follows that road from the Septuagint onward."
+  },
+  {
+   "id": "bks-genres",
+   "ring": "the-books",
+   "title": "A shelf of genres",
+   "date": "c. AD 100",
+   "text": "Read across, the library is an anthology of nearly every genre the ancient world practised. Law codes and covenant stipulations. Royal annals and folk tale. War songs among the oldest strata scholars identify. Love poetry in the Song of Songs, which names no god at all. Wisdom instruction and wisdom's sceptical counter-voice in Ecclesiastes. Prophetic oracle, lament, and the strange visionary literature called apocalyptic. Genealogies — the ancient world's identity documents. Letters, sermons, hymns, parables. The generic variety is a documented feature of the collection, and it disciplines reading: a psalm and a chronicle do not make their statements the same way, a fact every tradition's interpreters have had to reckon with. This brain takes no side in how they should be read; it files the shelf as the shelf stands."
+  },
+  {
+   "id": "bks-psalms",
+   "ring": "the-books",
+   "title": "The Psalter — a hymnbook in five books",
+   "date": "c. 3rd c. BC",
+   "text": "The Psalms are the library's songbook: one hundred and fifty poems, of lament and praise, kingship and pilgrimage, arranged — the manuscripts show the seams — in five sub-books, each closing with a doxology, a structure readers have long compared to the five books of the Torah. Superscriptions attach many to David's name; the collection as a whole grew over centuries, and psalms turn up among the Dead Sea Scrolls in orders and company that differ from the received book — evidence of a hymnbook still fluid near the turn of the era. Numbering itself varies by tradition: the Greek and Latin churches merge and split two psalms differently from the Hebrew count, so that the same poem carries different numbers in different Bibles — a small, documented instance of the library's larger pattern, in which even the furniture is arranged per tradition."
+  },
+  {
+   "id": "bks-deutero",
+   "ring": "the-books",
+   "title": "The deuterocanonical books — the shelf between",
+   "date": "c. 2nd c. BC",
+   "text": "Between the testaments, in some Bibles, stands a shelf of books whose status differs by tradition: Tobit, Judith, the Wisdom of Solomon, Sirach, Baruch, First and Second Maccabees, and additions woven into Esther and Daniel. Catholic usage calls them deuterocanonical — 'second canon,' a sixteenth-century term for books whose place was settled later; Orthodox canons receive most of them and more; Protestant tradition, since the Reformation, calls them the Apocrypha and prints them, if at all, as an appendix 'for example of life' but not 'to establish any doctrine,' in the words of the Anglican articles. The books themselves are ancient Jewish writings, mostly of the last two centuries BC, preserved in Greek. Their contested shelf is not a modern muddle but the visible trace of the canon histories the next ring maps — the same Greek collection carried books the Hebrew collection, as it settled, did not."
+  },
+  {
+   "id": "bks-span",
+   "ring": "the-books",
+   "title": "A thousand years in the making",
+   "date": "c. 100 BC",
+   "text": "The library took its time. On the mainstream scholarly account — filed here as scholarship, with its debates in the writing ring — the oldest poems and laws within the Hebrew Bible reach back toward the early first millennium BC, while its youngest books, such as Daniel in its final form, belong to the second century BC. The New Testament was then composed within roughly two generations of the first century AD. A single bound Bible therefore spans about a thousand years of writing: older than the library of Alexandria when its first books were new, still growing when Rome ruled the Mediterranean. That span explains the shelf's variety of language, genre and world. It also explains the transmission problem the rest of this brain maps: a text copied by hand across fifteen further centuries accumulates a history as layered as the one that composed it."
+  },
+  {
+   "id": "bks-scale",
+   "ring": "the-books",
+   "title": "The book by numbers",
+   "date": "AD 1611",
+   "text": "The library's dimensions, in the form English readers know best: the King James Version contains 783,137 words, in 31,102 verses and 1,189 chapters — counts that shift slightly between editions and translations, and are filed here as the conventional figures for that version. Jeremiah is the longest book by word count; Psalms has the most chapters; the shortest books are letters of a page. The middle of the book, by chapter count, falls in the Psalms. Such numbers are trivia only on the surface: they measure the labour the copyists ring describes, for every one of those words was written out by hand, one manuscript at a time, for most of the book's history — and they measure what the printers changed when a single press run could out-copy a century of scribes."
+  },
+  {
+   "id": "can-word",
+   "ring": "the-canons",
+   "title": "'Canon' — the measuring rod",
+   "date": "4th c. AD",
+   "text": "The word itself is a tool. Kanōn in Greek is a reed, then a ruler, then any standard of measure; the church took it up for the list of books acknowledged as scripture, a usage established by the fourth century. A canon is therefore, by its own etymology, a boundary drawn with a measuring rod — a list. The history this ring maps is the drawing of several such lists, at different times, by different communities, from a shared and growing pool of revered texts. The process was slower and less centralised than later imagination suggests: no single council of the ancient church sat down and voted the Bible into existence. Local usage, episcopal letters, lectionaries and controversy did the work over centuries, and the traditions' lists still differ at the edges, as the shelf between the testaments already showed."
+  },
+  {
+   "id": "can-closure",
+   "ring": "the-canons",
+   "title": "The Hebrew canon — and the council that wasn't",
+   "date": "c. AD 100",
+   "text": "How and when the Tanakh's boundary closed was long told through a tidy story: a council at Jamnia (Yavneh) around AD 90, where rabbis fixed the canon. Modern scholarship has largely retired that story — the sources describe discussions about particular books, not a canon council, and the 'Council of Jamnia' as a canonising event is now filed by historians as a scholarly hypothesis that did not survive its evidence. The record instead shows a gradient: the Torah's authority settled earliest, the Prophets by the second century BC — a prologue to Sirach, from about 130 BC, already speaks of 'the law, the prophets, and the other books' — and the Writings' edges debated longest, with rabbinic argument over Ecclesiastes and the Song of Songs preserved in the Mishnah itself. The boundary firmed by usage and teaching, not by decree."
+  },
+  {
+   "id": "can-lxx-canon",
+   "ring": "the-canons",
+   "title": "The wider Greek shelf",
+   "date": "c. AD 100",
+   "text": "Greek-speaking Judaism read a wider collection than the one that settled in Hebrew. The Septuagint — the Greek translation whose making the translations ring tells — circulated with books composed in Greek or preserved only in Greek: Wisdom, Sirach in its Greek form, Tobit, Judith, the Maccabees. The early church, reading its scriptures in Greek, received this wider shelf as its Old Testament, and the great Christian codices of the fourth and fifth centuries — in the manuscripts ring — bind those books in without distinction. The later divergence of the canons begins here, in a documented difference of inheritance: the churches' Old Testament came down the Greek road, while the synagogue's canon firmed around the Hebrew collection. Neither road was a decision made in a day; both were centuries of usage hardening into lists."
+  },
+  {
+   "id": "can-muratorian",
+   "ring": "the-canons",
+   "title": "The Muratorian fragment — the first surviving list",
+   "date": "c. AD 200",
+   "text": "The earliest surviving Christian canon list is a damaged Latin text known as the Muratorian fragment, after the scholar who published it in 1740 from a Milanese manuscript. It names most of the New Testament's books — four gospels, Acts, Paul's letters, Jude, Revelation — while noting disputes: it accepts the Apocalypse of Peter 'though some will not have it read in church,' and excludes writings it calls recent forgeries. Its own date is itself debated by scholars, most placing it in the late second century, some in the fourth. Filed at that standing, it shows the canon mid-formation: a working list, argued at the edges, already recognisable in outline. The fragment's battered Latin is a fitting emblem for the whole process — the canon's early paperwork survives the way the canon formed, piecemeal and incomplete."
+  },
+  {
+   "id": "can-athanasius",
+   "ring": "the-canons",
+   "title": "Athanasius, 367 — the first exact list",
+   "date": "AD 367",
+   "text": "In AD 367 Athanasius, bishop of Alexandria, sent his churches the annual festal letter announcing Easter's date — and included in it the first surviving list of exactly the twenty-seven books of the present New Testament, no more and no fewer. 'In these alone the teaching of godliness is proclaimed,' he wrote; 'let no man add to these, neither let him take ought from these.' His Old Testament list likewise matches the later Catholic canon in most respects, deuterocanonical books included, though he sets Baruch and the Letter of Jeremiah within Jeremiah and commends Esther's exclusion from the strict list while allowing its reading. The letter is a landmark, not a fiat: a influential bishop's list, in one great see, stating what centuries of usage had converged upon in his region. Other regions' lists still varied, and the convergence the letter records took generations more to generalise."
+  },
+  {
+   "id": "can-councils",
+   "ring": "the-canons",
+   "title": "Hippo and Carthage — regional councils ratify",
+   "date": "AD 397",
+   "text": "The first church councils to issue a canon list were regional, North African, and close in time to Athanasius' letter: the Synod of Hippo in 393 and the Council of Carthage in 397, the latter attended by Augustine. Their list — including the deuterocanonical books — ratified the usage of the Latin West and was repeatedly re-affirmed at Carthage in the following decades. The record's shape matters more than any single date: the canon in the West was confirmed by local councils reflecting settled practice, not created by an empire-wide decree, and the East settled its usage by its own slower consensus. When later centuries imagined a single moment of decision, they were tidying a process the documents show as distributed, gradual, and — at the edges — never perfectly synchronised between regions."
+  },
+  {
+   "id": "can-protestant",
+   "ring": "the-canons",
+   "title": "The Protestant canon — sixty-six books",
+   "date": "16th c. AD",
+   "text": "The Reformation redrew the boundary along the Hebrew line. Luther's Bible of 1534 gathered the deuterocanonical books into an appendix between the testaments, headed with the judgment that they are 'not held equal to the Holy Scriptures, but are useful and good to read'; within the New Testament he ranked Hebrews, James, Jude and Revelation last, and famously called James an 'epistle of straw' in his 1522 preface — a phrase he later dropped, while keeping the ranking. Reformed confessions settled the matter as lists: the Westminster Confession of 1646 names sixty-six books and assigns the apocryphal books no more authority than 'other human writings.' The Protestant canon thus matches the Tanakh's contents for its Old Testament — in the Christian order and numbering — a documented act of boundary-drawing whose instrument was partly scholarly: the Reformers knew the Hebrew canon differed from their inherited Greek-Latin one, and chose the Hebrew."
+  },
+  {
+   "id": "can-trent",
+   "ring": "the-canons",
+   "title": "Trent, 1546 — the Catholic canon defined",
+   "date": "AD 1546",
+   "text": "Answering the Reformation, the Council of Trent in 1546 issued the Catholic Church's first dogmatic definition of the canon: a list of seventy-three books — forty-six Old Testament, twenty-seven New — including the deuterocanonical books, received 'with an equal compliance of devotion and reverence,' with an anathema on rejecting them. The decree closed, for Catholicism, questions that usage had left ajar for a millennium, and it named the Latin Vulgate as the edition to be used in public teaching — a translation ruling filed in the translations ring. Trent's list followed the ancient Latin church's usage as ratified at Hippo and Carthage; its novelty was not the contents but the form — a boundary that had firmed by custom now stood as defined doctrine, drawn in direct response to its redrawing elsewhere."
+  },
+  {
+   "id": "can-orthodox",
+   "ring": "the-canons",
+   "title": "The Orthodox canon — the wider shelf, softly bounded",
+   "date": "17th c. AD",
+   "text": "The Orthodox churches receive the widest Old Testament of the ancient churches — the full Greek shelf: the deuterocanonical books plus First Esdras, Third Maccabees, the Prayer of Manasseh, and Psalm 151, with Fourth Maccabees in an appendix in Greek Bibles. Yet Orthodoxy never held an ecumenical council to define the list with Trent's precision; its canon rests on the usage of the Greek church and the authority of the great codices, in which these books simply stand. Confessional statements of the seventeenth century, such as the Synod of Jerusalem in 1672, affirmed the deuterocanonical books against Protestant rejection, but the boundary has remained, by Western standards, deliberately soft — a difference of kind, not just of count, in how a canon can be held. The same scriptures, three disciplines of boundary: defined, confessed, and customary."
+  },
+  {
+   "id": "can-ethiopian",
+   "ring": "the-canons",
+   "title": "The Ethiopian canon — eighty-one books",
+   "date": "c. AD 500",
+   "text": "The broadest canon in continuous Christian use is Ethiopia's: eighty-one books, in the traditional count. Its Old Testament includes the whole Greek shelf and beyond — most famously the Book of Enoch entire, and Jubilees, books lost in their original languages and preserved complete only in Ge'ez, the classical language of Ethiopian Christianity. Its New Testament adds early church-order writings to the twenty-seven. The Ethiopian canon is not an eccentricity at the margin of the story; it is the story's widest surviving branch, preserved by a church whose isolation guarded texts the rest of the world lost — including, as the manuscripts ring shows, the only complete copy of a book quoted in the New Testament itself. Canon history written from Europe alone misses how various the gathering was."
+  },
+  {
+   "id": "can-samaritan",
+   "ring": "the-canons",
+   "title": "The Samaritan canon — the Torah alone",
+   "date": "c. 2nd c. BC",
+   "text": "At the boundary's narrowest stands the Samaritan community, whose scripture is the Torah alone — the five books, in their own recension, the Samaritan Pentateuch, written in the old Hebrew script and centred on Mount Gerizim, which their text names as the chosen place where Jerusalem's text names Jerusalem. The Samaritans' canon is the Torah-only position made permanent: no Prophets, no Writings, no later books. Their Pentateuch differs from the Masoretic text in some six thousand places, most trivial, some theologically pointed — and, as textual critics note, its agreements with the Septuagint and with Dead Sea Scrolls manuscripts against the Masoretic text make it a genuine witness to the Torah's ancient textual variety. The narrowest canon thus preserves one of the widest windows onto the text's early state."
+  },
+  {
+   "id": "can-enoch",
+   "ring": "the-canons",
+   "title": "Enoch — the book that fell out of the canon",
+   "date": "c. 2nd c. BC",
+   "text": "First Enoch is the canon's most famous casualty. An ancient Jewish apocalypse, composed in stages across the last centuries BC, it was quoted as prophecy in the New Testament's letter of Jude and read as scripture by several early church writers — then fell out of every canon but Ethiopia's, and out of existence in its original Aramaic and its Greek alike, surviving complete only in Ge'ez translation. The Dead Sea Scrolls restored its beginning: Aramaic fragments of Enoch stand among the oldest biblical-era manuscripts known. Its career is the cleanest documented proof that canonicity and survival are different things, decided by communities, not by a book's antiquity or influence: Enoch shaped the world of the New Testament, was scripture to some churches, and is a classic of the 'pseudepigrapha' shelf in modern editions — the same text, three standings, each a matter of record."
+  },
+  {
+   "id": "can-criteria",
+   "ring": "the-canons",
+   "title": "The criteria — how historians describe the sifting",
+   "date": "20th c. AD",
+   "text": "Asked how books came to be inside or outside, historians of the canon describe the tests the ancient churches are seen applying in their writings: apostolicity — connection to an apostle or an apostle's circle; antiquity — closeness to the founding generation; orthodoxy — consonance with the rule of faith as each church held it; and catholicity of use — being read, publicly and continuously, in the churches' worship across regions. The criteria are a scholarly reconstruction, filed as such: no ancient document lays them out as a checklist, and books were more often recognised than admitted, the lists ratifying usage already old. Borderline cases show the tests at work in the record — Hebrews doubted in the West for its anonymity, Revelation doubted in the East for its millennialism, both finally received; the Shepherd of Hermas read in churches, bound into a great codex, and finally left outside."
+  },
+  {
+   "id": "can-table",
+   "ring": "the-canons",
+   "title": "The canons today — one library, several boundaries",
+   "date": "21st c. AD",
+   "text": "The outcome of two thousand years is a table, not a single list. The Tanakh: 24 books. The Samaritan scripture: 5. A Protestant Bible: 66. A Catholic Bible: 73. Orthodox Bibles: upward of 76, varying by edition. The Ethiopian canon: 81. Every tradition's Bible contains the Torah, the Prophets, the Writings in some order, the four gospels, Acts, the letters and Revelation; the differences stand at the deuterocanonical shelf and a handful of further books. This brain states the table as it stands, because the table is the record: the most famous book in the world exists, and has always existed, in several authorised shapes — a fact about its history that no tradition's own account of itself contradicts, since each canon was drawn, as this ring has shown, by a real community through a documented process."
+  },
+  {
+   "id": "man-none",
+   "ring": "the-manuscripts",
+   "title": "No originals — copies of copies",
+   "date": "21st c. AD",
+   "text": "The first fact of the manuscript record is an absence: no autograph — no original author's copy — of any biblical book survives, or was expected to. Ancient books were perishable, and these were copied because they were used; the copies were used in their turn, and what survives is the chain's later links: for the Hebrew Bible, complete manuscripts are medieval; for the New Testament, fragments reach back to within generations of composition, and complete books to within two or three centuries. Everything this brain says about the text therefore rests on the discipline of the copyists ring — the comparison of witnesses to reconstruct what the chain carried. The absence is not a scandal invented by critics; it is the ordinary condition of ancient literature, and the Bible's chain of copies is, by ancient standards, unusually dense and unusually early."
+  },
+  {
+   "id": "man-ketef",
+   "ring": "the-manuscripts",
+   "title": "Ketef Hinnom — the oldest words, on silver",
+   "date": "c. 600 BC",
+   "text": "The oldest surviving fragment of a biblical text is not on parchment but on silver. In 1979, excavating a burial cave at Ketef Hinnom, southwest of Jerusalem's old city, archaeologists found two tiny rolled silver amulets; unrolled with great difficulty, they proved to bear, in ancient Hebrew script, a version of the priestly blessing of Numbers 6 — 'The LORD bless you and keep you' — dated by their context and script to around 600 BC, before Jerusalem's fall. The standing of the find, stated exactly: these are the oldest surviving artifacts carrying words that also stand in the Bible, older than any manuscript in this ring by four centuries. They are amulets, not a Bible; what they prove is the blessing's antiquity, and they are filed here as the record's first physical page."
+  },
+  {
+   "id": "man-dss",
+   "ring": "the-manuscripts",
+   "title": "The Dead Sea Scrolls — the cave library",
+   "date": "AD 1947",
+   "text": "In 1946 or 1947, shepherds found clay jars in a cave above the Dead Sea's northwest shore, at Qumran, holding scrolls; eleven caves eventually yielded the remains of some nine hundred manuscripts, hidden, on the prevailing scholarly view, around AD 68. Roughly a quarter are biblical: among them stand copies of every book of the Hebrew Bible except Esther — Nehemiah's presence was long debated and is now generally affirmed from a fragment — some two centuries older than any Hebrew manuscripts previously known, and older by a millennium than the great medieval codices. With them came the community's own writings and the library of Second Temple Judaism in the raw: multiple text-forms of the same books side by side, showing the scriptures still pluriform in the centuries when the canon was firming. No single discovery has changed the Bible's documentary record more."
+  },
+  {
+   "id": "man-isaiah",
+   "ring": "the-manuscripts",
+   "title": "The Great Isaiah Scroll — a thousand years closer",
+   "date": "c. 125 BC",
+   "text": "The first cave's prize was a complete book: the Great Isaiah Scroll, seven metres of parchment holding all sixty-six chapters of Isaiah, copied around 125 BC. Before 1947, the oldest complete Hebrew Isaiah was medieval; the scroll moved the witness back a thousand years at a stroke. Its testimony cut two ways, and both are the record. Against fears of wholesale corruption, the scroll's text stands remarkably close to the medieval Masoretic Isaiah — a millennium of copying had preserved the book with care. Against any claim of letter-perfect transmission, it differs in hundreds of details — spelling, small words, occasional lines — the ordinary weather of hand-copying. Textual critics use it daily in both directions: as the anchor proving the chain's fidelity, and as the evidence that the chain was human."
+  },
+  {
+   "id": "man-nash",
+   "ring": "the-manuscripts",
+   "title": "The Nash Papyrus — a liturgy leaf",
+   "date": "2nd c. BC",
+   "text": "Before the scrolls, the oldest known Hebrew biblical fragment was a single sheet: the Nash Papyrus, acquired in Egypt in 1902 and published by its purchaser, W. L. Nash. It carries the Ten Commandments in a harmonised form and the opening of the Shema, Judaism's central confession — not a Bible portion, most scholars judge, but a liturgical leaf, a prayer text for use. Its date, settled by palaeography in the mid-twentieth century to the second century BC, made it for decades the solitary bridge between the Bible's composition and its medieval codices. It now stands in this ring as the record's marker of how thin the evidence once was: within living scholarly memory, the entire Hebrew Bible's manuscript history between antiquity and the Middle Ages hung on fragments like this one leaf."
+  },
+  {
+   "id": "man-aleppo",
+   "ring": "the-manuscripts",
+   "title": "The Aleppo Codex — the crown, half lost",
+   "date": "c. AD 920",
+   "text": "Around AD 920, in Tiberias, the scribe Shlomo ben Buya'a wrote out the most authoritative Hebrew Bible of the Middle Ages, vocalised and annotated by Aaron ben Moses ben Asher, master of the Masoretic school that fixed the received text. The Aleppo Codex — the 'Crown of Aleppo,' Keter Aram Tzova — was the manuscript Maimonides declared he relied on for his own Torah scroll, the standard of standards. Kept for centuries in Aleppo's synagogue, it was damaged in the riots of 1947 that destroyed the synagogue; about two-fifths of it, including most of the Torah, was lost, and the surviving leaves reached Jerusalem in 1958, smuggled out page by page in the telling of those who carried them. It remains, even wounded, the most precise witness to the Masoretic text — the codex against which editions still check their work."
+  },
+  {
+   "id": "man-leningrad",
+   "ring": "the-manuscripts",
+   "title": "The Leningrad Codex — the oldest complete Bible",
+   "date": "AD 1008",
+   "text": "The oldest surviving complete Hebrew Bible is dated by its own colophon: the Leningrad Codex was copied in Cairo in AD 1008 by Samuel ben Jacob, working, its notes say, from corrected books of Aaron ben Asher himself. It holds the whole Tanakh — text, vowels, accents and Masoretic notes — between decorated carpet pages, and it came to rest in St Petersburg's national library, whose name it keeps. Its completeness made it the working base of modern scholarship: the great critical editions, Biblia Hebraica Stuttgartensia and its successor Biblia Hebraica Quinta, print its text as their foundation, correcting it from the scrolls, the versions and the Aleppo Codex where the evidence leads. Every modern scholarly Old Testament therefore stands, visibly, on one medieval Cairene book — the chain of copies made legible in a single artifact."
+  },
+  {
+   "id": "man-sassoon",
+   "ring": "the-manuscripts",
+   "title": "Codex Sassoon — the near-complete elder",
+   "date": "AD 2023",
+   "text": "In May 2023 a Hebrew Bible older than the Leningrad Codex came to auction and became, at $38.1 million, the most valuable manuscript ever sold. Codex Sassoon, named for its twentieth-century owner, the collector David Solomon Sassoon, was written around AD 900, probably in the Levant; it lacks only about eight leaves of the whole Bible. Its journey traces the manuscript age's geography — surfacing in a synagogue in Makisin, in today's Syria, destroyed in the fourteenth century, vanishing, reappearing in Frankfurt in 1929 — and its purchase for the ANU Museum in Tel Aviv returned it to public keeping. Filed here for what it is in the record: the oldest near-complete Hebrew Bible known, and the market's measure of what such witnesses are now worth."
+  },
+  {
+   "id": "man-p52",
+   "ring": "the-manuscripts",
+   "title": "P52 — a credit card of John",
+   "date": "c. AD 150",
+   "text": "The New Testament's oldest surviving fragment is the size of a credit card. Papyrus 52, in Manchester's John Rylands Library, holds a few lines of John's gospel — part of Jesus' trial before Pilate, recto and verso — bought in Egypt in 1920 and published in 1935. Its fame is its date: palaeographers placed its hand in the first half or middle of the second century, within living memory's reach of the gospel's composition; later scholarship has widened the range, and dates from about 125 to about 200 are argued, the honest standing being 'second century, early within it on the classic view.' Even at its latest defensible date, the fragment shows John's gospel copied and circulating in provincial Egypt within decades of its writing — the documentary floor under the New Testament's transmission."
+  },
+  {
+   "id": "man-papyri",
+   "ring": "the-manuscripts",
+   "title": "The Chester Beatty and Bodmer papyri — books before codices of state",
+   "date": "3rd c. AD",
+   "text": "Beneath the great parchment codices lie the papyrus books of the second and third centuries, recovered from Egypt's dry sand. The Chester Beatty papyri, acquired in the 1930s, include the oldest substantial Pauline letter-collection and the oldest near-complete Revelation; the Bodmer papyri, published from the 1950s, gave the oldest near-complete Luke and John — Papyrus 75, dated around 200, whose text of Luke stands strikingly close to the much later Codex Vaticanus, evidence that careful copies ran early. These were working books, modest in format, some already in the codex form the copyists ring describes. They are the New Testament's childhood portraits: not monuments but the everyday vehicles by which the texts actually travelled."
+  },
+  {
+   "id": "man-sinaiticus",
+   "ring": "the-manuscripts",
+   "title": "Codex Sinaiticus — the Bible from the mountain",
+   "date": "c. AD 350",
+   "text": "Around AD 330–360, four scribes — their hands distinguished by modern scholarship — produced one of the two oldest near-complete Bibles: Codex Sinaiticus, more than seven hundred surviving leaves of fine vellum holding most of the Greek Old Testament, the whole New Testament, and, bound in as scripture, the Epistle of Barnabas and part of the Shepherd of Hermas. The Constantin von Tischendorf story of its removal from St Catherine's Monastery in Sinai — leaves rescued, in his telling, from a wastebasket in 1844, the bulk obtained in 1859 — is contested by the monastery to this day, and is filed here as contested. The leaves were scattered between London, Leipzig, St Petersburg and Sinai; in 2009 the Codex Sinaiticus Project reunified the book digitally, page by page, online — the scattered codex made whole in the only medium that could hold it."
+  },
+  {
+   "id": "man-vaticanus",
+   "ring": "the-manuscripts",
+   "title": "Codex Vaticanus — the quiet twin",
+   "date": "c. AD 325",
+   "text": "Sinaiticus' twin is quieter and, in the New Testament, generally the weightier witness. Codex Vaticanus, written in Egypt around AD 300–325, survives nearly complete — some 759 leaves — and has been in the Vatican Library since before its first catalogue of 1475, its earlier home unknown. Its text of the New Testament, terse and early, is the principal foundation of modern critical editions: where Vaticanus and the early papyri agree, editors have learned to trust the reading as very old. The codex is also a palimpsest of the transmission story — retraced by a later hand, corrected, its margins carrying a famous rebuke from one corrector to another: 'Fool and knave, leave the old reading, don't change it.' The copyists, too, argued about the text; the argument is part of the record."
+  },
+  {
+   "id": "man-alexandrinus",
+   "ring": "the-manuscripts",
+   "title": "Codex Alexandrinus — the royal gift",
+   "date": "5th c. AD",
+   "text": "The third of the great Greek Bibles came to England as a king's gift: Codex Alexandrinus, written in the fifth century, was presented to Charles I in 1627 by Cyril Lucar, Patriarch of Constantinople, who had brought it from Alexandria — the journey its name records. It holds nearly the whole Bible in Greek, and after the New Testament it binds First and Second Clement, letters of the Roman church of the first century — another fossil of the canon's fluid edges, like Sinaiticus' Barnabas and Hermas. Its text is mixed, earlier in the gospels' later chapters and Byzantine in character elsewhere, which is itself a lesson of the manuscripts ring: the great codices are not a single witness but libraries of witnesses, differing book by book."
+  },
+  {
+   "id": "man-teldan",
+   "ring": "the-manuscripts",
+   "title": "Tel Dan — 'House of David' in stone",
+   "date": "9th c. BC",
+   "text": "Archaeology touches the Bible's record at points that must be stated exactly, and this is the most famous. In 1993–94, excavators at Tel Dan in northern Israel recovered fragments of a ninth-century BC Aramaic victory stele whose text, as most epigraphers read it, names the 'House of David' — bytdwd — the earliest extra-biblical reference to David's dynasty. The reading has been debated at the edges — alternative construals were proposed and are a minority position — and the stele says nothing about David himself, only that a dynasty bore his name a century and a half after his conventional dates. Filed at exactly that standing, it is the kind of evidence archaeology actually gives this brain: not verdicts on the text's truth, but fixed points where the text's world and the ground's record intersect."
+  },
+  {
+   "id": "man-count",
+   "ring": "the-manuscripts",
+   "title": "Five thousand eight hundred — the count of witnesses",
+   "date": "21st c. AD",
+   "text": "The New Testament's manuscript attestation outnumbers that of any other ancient text by orders of magnitude: more than 5,800 Greek manuscripts are catalogued at Münster's institute, the INTF, from fragments to full Bibles, with some ten thousand Latin manuscripts and thousands more in Syriac, Coptic and other versions — against, for comparison, a few hundred manuscripts of Homer spread over a far longer gap from composition. The Hebrew Bible's witnesses are fewer and later in bulk, but anchored by the scrolls and the Masoretic codices. The figures, commonly cited by textual scholars, cut in the discipline's characteristic double direction: abundance gives the critic material to reconstruct the text with confidence in most places, and guarantees, in the same stroke, the hundreds of thousands of variants the copyists ring must weigh."
+  },
+  {
+   "id": "wrt-dating",
+   "ring": "the-writing",
+   "title": "Dating the books — the scholarly ranges",
+   "date": "21st c. AD",
+   "text": "This ring files authorship and dating as scholarship holds them — positions with standings, not doctrines of this brain. The mainstream academic ranges, in brief: the Hebrew Bible's sources and books span, in critical scholarship, from early first-millennium traditions to second-century BC completions, with the Torah reaching something like its present form in the Persian period, the fifth to fourth centuries BC. The New Testament is dated with more confidence: Paul's undisputed letters to the 50s AD, Mark around 70, Matthew and Luke to the 80s or 90s, John to the 90s or after, Revelation to about 95. These ranges are the working consensus of the academic field, argued at their edges in every generation; traditional attributions and datings, held by the traditions themselves, stand alongside them in the record. The ring that follows walks the famous cases one by one."
+  },
+  {
+   "id": "wrt-documentary",
+   "ring": "the-writing",
+   "title": "The documentary hypothesis — JEDP",
+   "date": "AD 1878",
+   "text": "The most famous theory of the Torah's making was given classic form by Julius Wellhausen in his Prolegomena of 1878, building on a century of predecessors: the Pentateuch, he argued, was woven from four originally independent documents — J, the Yahwist; E, the Elohist; D, the Deuteronomist; and P, the Priestly source — each with its own vocabulary, style and theology, combined by editors across the centuries. The evidence marshalled was literary: doublets (two creation accounts, two flood strands), divine names alternating by passage, contradictions of law and narrative. For a hundred years the hypothesis organised the field's teaching, and its four letters remain the vocabulary in which even its critics argue. Its standing today is the next point's subject: the weave is still widely affirmed; the neatness of the four documents is not."
+  },
+  {
+   "id": "wrt-doc-critics",
+   "ring": "the-writing",
+   "title": "The hypothesis revised — a plural field",
+   "date": "AD 1977",
+   "text": "From the 1970s the classic model was challenged from several directions at once: Rolf Rendtorff argued the Pentateuch grew from independent tradition-blocks rather than continuous documents; John Van Seters re-dated the Yahwist to the exile and made him a historian rather than a source among sources; R. N. Whybray proposed a single author-editor working over fragments. European and American scholarship diverged — supplementary and fragmentary models gaining ground in Europe, modified documentary models holding in much American and Israeli work. The present standing, stated as the field states it: that the Torah is composite, assembled from sources and traditions across centuries, commands broad scholarly assent; any single map of the seams does not. The hypothesis is filed here neither as settled fact nor as refuted — it is a living research programme, and this brain's wall requires exactly that label."
+  },
+  {
+   "id": "wrt-oral",
+   "ring": "the-writing",
+   "title": "Before the books — oral tradition and scribes",
+   "date": "20th c. AD",
+   "text": "Behind the written sources, scholarship reconstructs a world of telling. Ancient Israel's literature grew in a culture where writing was a specialist's craft and memory the common medium: laws were proclaimed, psalms sung, tales told at gates and festivals, and scribes — trained in a curriculum whose exercises survive from the wider Near East — gave some of it durable form. Epigraphy gives the process hard edges: Hebrew inscriptions, from the Gezer calendar to the Lachish letters written during Babylon's siege, show the language and hand of the Bible's world in everyday use. How much of any given book was oral before it was written, and for how long, are questions the evidence answers only in general — the honest scholarly position, and this brain's: the books have prehistories, and the prehistories are partly, permanently, dark."
+  },
+  {
+   "id": "wrt-synoptic",
+   "ring": "the-writing",
+   "title": "The synoptic problem — who copied whom",
+   "date": "19th c. AD",
+   "text": "Matthew, Mark and Luke share hundreds of verses, often in identical Greek, and just as often diverge in order and wording — a pattern demanding explanation, since independent witnesses do not coincide verbatim. The majority scholarly solution, held since the nineteenth century, is the two-source hypothesis: Mark was written first and used by both Matthew and Luke; and Matthew and Luke independently drew a second source, now lost, for the sayings they share that Mark lacks. The hypothesis explains the pattern's main lines — the triple tradition, the double tradition, the alternating agreement of Matthew and Luke against Mark. It is a hypothesis about documents no one has seen, resting on the internal evidence of documents everyone can check; its majority standing in the field is a fact of the record, and its chief rival stands in the next point."
+  },
+  {
+   "id": "wrt-q",
+   "ring": "the-writing",
+   "title": "Q — the lost gospel that may not exist",
+   "date": "20th c. AD",
+   "text": "The shared sayings source of the two-source hypothesis has a name — Q, from the German Quelle, 'source' — and no manuscript: no copy, fragment or unambiguous ancient mention of it exists. Its text is reconstructed, verse by verse, from Matthew and Luke's overlap, and a critical edition of the reconstruction was published in 2000. The rival Farrer hypothesis — defended in modern form by Mark Goodacre and others — dispenses with Q: Mark first, Matthew using Mark, Luke using both, the shared sayings explained by Luke's borrowing from Matthew directly. The debate is live, technical and unresolved, and this brain files it exactly so: Q is the majority's lost book, the minority's unnecessary one, and in either case the cleanest example in this ring of scholarship reasoning about a text that survives, if it survives at all, only inside other texts."
+  },
+  {
+   "id": "wrt-paul-genuine",
+   "ring": "the-writing",
+   "title": "The undisputed Paul — seven letters",
+   "date": "AD 50",
+   "text": "Of the thirteen letters bearing Paul's name, seven are classed by critical scholarship as undisputed — Romans, First and Second Corinthians, Galatians, Philippians, First Thessalonians and Philemon — written by Paul himself in the 50s AD and accepted as his across the scholarly spectrum, the fixed points of New Testament chronology. The grounds are cumulative: style, vocabulary, theology and the letters' own self-presentation cohere, and no serious ancient or modern doubt attaches to them. First Thessalonians, usually dated about AD 50, is on this reckoning the oldest book in the New Testament and among the oldest Christian documents of any kind. The classification is a scholarly one, filed as such; the traditions receive all thirteen as Paul's, and the next point files the disputed six at their exact scholarly standing."
+  },
+  {
+   "id": "wrt-paul-disputed",
+   "ring": "the-writing",
+   "title": "The disputed letters — standing, stated plainly",
+   "date": "20th c. AD",
+   "text": "Six Pauline letters are classed by much critical scholarship as disputed or deutero-Pauline — written, on that view, by followers in Paul's name and manner after his death: Ephesians, Colossians and Second Thessalonians are debated, with substantial minorities defending authenticity; First and Second Timothy and Titus, the Pastorals, are assigned by the majority of critical scholars to a later hand. The arguments are statistical and theological — vocabulary counts, church structures, doctrinal development — and they are contested by scholars of standing on the other side, a fact this brain records with the same care. Pseudepigraphy, writing in a revered teacher's name, was a known ancient practice whose ethics scholars debate. Filed as the record stands: a majority scholarly position, a real minority dissent, and no verdict from this brain."
+  },
+  {
+   "id": "wrt-gospel-authors",
+   "ring": "the-writing",
+   "title": "The gospels' names — tradition and anonymity",
+   "date": "2nd c. AD",
+   "text": "The four gospels, as texts, are anonymous: none names its author, and the titles 'according to Matthew' and the rest are headings the manuscripts carry from the second century. The attributions — Matthew the tax collector, Mark Peter's interpreter, Luke Paul's companion, John the beloved disciple — rest on the testimony of early church writers, Papias as quoted by Eusebius foremost, and are received by the traditions as the books' authorship. Critical scholarship, noting the anonymity and the Greek literary character of the texts, generally treats the attributions as traditional rather than demonstrable, and dates the books between about 65 and 110 on internal grounds — Mark's knowledge of the Temple's fall foremost among them. Both statements stand in this brain side by side, each attributed: what the tradition hands down, and what the critical field concludes. The wall holds: the brain files the paperwork, not the verdict."
+  },
+  {
+   "id": "wrt-daniel",
+   "ring": "the-writing",
+   "title": "Daniel — two halves, two standings",
+   "date": "2nd c. BC",
+   "text": "Daniel is the Hebrew Bible's test case for dating. Its first half tells court tales of a Judean exile in Babylon and Persia; its second half gives dated visions of empires rising and falling, culminating in a detailed sequence that matches the wars of Alexander's successors and the persecution of Antiochus IV in the 160s BC — and then, at the climax, a prediction of the persecutor's end that does not match how he actually died. Critical scholarship concludes, from this and from the book's language and its late place in the canon, that the visions were composed in the 160s BC — prophecy written as history, vaticinium ex eventu — over older court tales. The traditional standing, that Daniel is a sixth-century book whose visions foresee the second, is held by the traditions and recorded here beside the critical one. The evidence for the scholarly dating is unusually concrete, which is why the case anchors this ring; the conclusion remains, formally, scholarship's."
+  },
+  {
+   "id": "wrt-isaiah",
+   "ring": "the-writing",
+   "title": "Isaiah — one name, several centuries",
+   "date": "8th c. BC",
+   "text": "The book of Isaiah speaks in two worlds. Its first thirty-nine chapters address the eighth-century BC kingdom of Judah, Isaiah of Jerusalem's own age; its fortieth chapter opens, without transition, among the exiles in Babylon two centuries later — 'Comfort, comfort my people' — and names Cyrus of Persia, the exiles' deliverer, as a contemporary. Critical scholarship since the eighteenth century has concluded that the book gathers more than one age's prophecy: First Isaiah, of the eighth century; Deutero-Isaiah, chapters 40–55, of the exile; and Trito-Isaiah, 56–66, of the return. The seams are marked by history itself — the named king, the changed address, the new style. The unity of the book as the traditions receive it, and the plurality of its composition as scholarship reconstructs it, are both in the record; the Great Isaiah Scroll in the manuscripts ring, which binds all sixty-six chapters in one ancient roll, shows the gathering was complete by about 125 BC."
+  },
+  {
+   "id": "wrt-revelation",
+   "ring": "the-writing",
+   "title": "Revelation — John of Patmos, c. 95",
+   "date": "c. AD 95",
+   "text": "The New Testament's last book names its author — John, on the island of Patmos — and critical scholarship takes him at his word while distinguishing him from the apostle John: a Christian prophet of Roman Asia, writing, on the majority dating, about AD 95, in the reign of Domitian, though a minority argues for the late 60s. Its genre is the point on which scholarship is firmest: Revelation is an apocalypse, a recognised ancient form — vision report, symbolic beasts, angelic interpreter, numbered judgments — sharing its grammar with Daniel and Enoch, which stand elsewhere in this brain. Even its place in the canon was the East's longest argument, as the canons ring recorded. Filed here as the field files it: the most genre-marked book in the library, written by a John who says where he was, in a style that says what kind of book he meant to write."
+  },
+  {
+   "id": "wrt-pseudepigraphy",
+   "ring": "the-writing",
+   "title": "Names on books — the ancient practice",
+   "date": "20th c. AD",
+   "text": "A thread runs through this ring and must be named plainly: the ancient world attached great names to books more freely than the modern one does. Jewish and Christian literature of the period includes whole shelves written in the names of Enoch, Moses, Solomon, Ezra and the apostles, by authors whose own names are lost — the pseudepigrapha, 'false-ascribed writings,' a library catalogue term, not a verdict of fraud. How the practice was understood by its practitioners — as homage, as school tradition, as a claim to stand in the master's line, or as simple attribution by communities that believed the teaching his — is debated by scholars, with positions across the range. Within the canon itself, the disputed letters and the gospels' headings raise the same questions in their own forms. This brain files the practice as the record shows it: common, ancient, and argued about — then and now."
+  },
+  {
+   "id": "wrt-histjesus",
+   "ring": "the-writing",
+   "title": "The historical Jesus — a field, stated as a field",
+   "date": "20th c. AD",
+   "text": "Around the New Testament's central figure stands an academic field of its own — the historical study of Jesus — running since the eighteenth century in successive 'quests,' as the field's own historiography calls them. Its documentary base is the gospels read alongside the period's other witnesses: Josephus, the Jewish historian of the first century, whose two references to Jesus — one of them partly interpolated in transmission, as most scholars hold — are the principal non-Christian attestations; Tacitus' brief notice of the execution under Pilate; the letters of Paul, earliest of all. What the field agrees on is narrow and documented — a Galilean preacher, baptised by John, crucified under Pontius Pilate about AD 30 — and what it debates is nearly everything else. This brain files the field's existence, sources and standing, and nothing beyond: the wall, again, holds."
+  },
+  {
+   "id": "cpy-codex",
+   "ring": "the-copyists",
+   "title": "Scroll to codex — the book changes shape",
+   "date": "2nd c. AD",
+   "text": "For its first centuries the Bible was a set of scrolls; by the fourth it was a book. The codex — leaves bound at one edge, the ancestor of every modern book — spread through the Roman world in the first centuries AD, and the Christians adopted it with a completeness scholars still remark: while pagan literature remained mostly on rolls, Christian scriptures appear overwhelmingly in codices from our earliest evidence. The reasons debated — economy, portability, ease of reference, the prestige of a founding example — are filed as debate. The consequences are fact: a codex could hold all four gospels, then a whole Bible, between two covers; the great codices of the manuscripts ring are the technology's monuments; and the library of this brain's first ring became, physically, one book because the binding allowed it."
+  },
+  {
+   "id": "cpy-masoretes",
+   "ring": "the-copyists",
+   "title": "The Masoretes — guardians by counting",
+   "date": "c. AD 800",
+   "text": "The Hebrew Bible's survival in its received form is the work of one profession: the Masoretes, Jewish scholar-scribes of Tiberias, Babylon and Jerusalem, active roughly from the sixth to the tenth centuries AD. The ben Asher family of Tiberias, five generations of them, produced the standard: the text's consonants fixed by exemplar, its vowels and accents supplied by their pointing, its margins filled with the Masora — notes guarding the text's every oddity. Their masterstroke was suspicion made systematic: they treated every unusual spelling, every rare form, as a feature to be preserved and flagged rather than an error to be smoothed, so that the oddities of a millennium of copying were carried forward, labelled, into the textus receptus of Judaism. The Aleppo and Leningrad codices are their monuments; the received Hebrew text is their name made good — Masoretic, the text of the masora, the tradition."
+  },
+  {
+   "id": "cpy-vowels",
+   "ring": "the-copyists",
+   "title": "The vowel points — a soundtrack added late",
+   "date": "c. AD 700",
+   "text": "Ancient Hebrew was written in consonants alone, its vowels carried in the reader's memory and tradition. Between roughly the sixth and tenth centuries AD, the Masoretic schools devised systems of dots and dashes — the Tiberian system won — to record the received pronunciation above, below and within the consonantal line, together with cantillation marks guiding the chanting. The addition transformed the text's stability: pronunciation, previously a tradition parallel to the scroll, was now inscribed in it. It also created a permanent two-layer document, and a permanent scholarly question — how far the pointed reading, fixed in the early Middle Ages, preserves the pronunciation of a millennium earlier. The consonants the scrolls attest and the vowels the codices record are different strata of the same book, and this brain files them as such: one text, two ages, visibly laminated."
+  },
+  {
+   "id": "cpy-counting",
+   "ring": "the-copyists",
+   "title": "Counting letters — the checksum of the scroll age",
+   "date": "c. AD 900",
+   "text": "The Masoretes guarded the text the way engineers guard data: by counting. Their notes record the number of verses, words and letters in each book; they mark the middle letter, the middle word, the middle verse of the Torah; they tally every rare spelling and every word that occurs once, so that a copyist's slip anywhere would break a checksum somewhere. The practice descends from the earlier soferim — 'the counters,' as the rabbis themselves explained the scribes' name, because they counted every letter of the Torah. In an age before print, counting was the only error-detection technology there was, and the Masoretic tallies are its surviving logs. Modern textual critics still use the Masora's notes as data: a millennium-old integrity system, readable today, wrapped around the text it protected."
+  },
+  {
+   "id": "cpy-variants",
+   "ring": "the-copyists",
+   "title": "Four hundred thousand variants — and what the number means",
+   "date": "20th c. AD",
+   "text": "The most quoted number in textual criticism needs its context, and this brain supplies it. Across the New Testament's thousands of Greek manuscripts there are, by the usual estimate, some 400,000 variant readings — more variants than words. The figure is real and routinely misunderstood: the overwhelming majority are trivial — spelling differences (Greek spelling was not standardised), word-order shifts that Greek allows freely, a scribe's eye skipping a line. A smaller class affects meaning in a sentence; a handful affect passages, and those — the next three points — are famous by name. The variants exist because the witnesses are many: every additional manuscript adds its scribe's small errors to the tally while adding its testimony to the reconstruction. Textual critics therefore read the number backwards from its headlines: abundance of variants is the tax on abundance of evidence."
+  },
+  {
+   "id": "cpy-mark",
+   "ring": "the-copyists",
+   "title": "The ending of Mark — twelve verses under a bracket",
+   "date": "4th c. AD",
+   "text": "The most consequential variant in the New Testament is an ending. Mark's gospel, in the two great fourth-century codices and the earliest evidence generally, stops at 16:8 — the women fleeing the empty tomb, afraid, saying nothing — a conclusion many readers, ancient and modern, have felt as a cliff's edge. The familiar twelve further verses, with the resurrection appearances and the commission, appear in the later manuscript majority and the received text, but the church fathers Eusebius and Jerome already noted that the accurate copies of their day lacked them, and modern critical editions print them under double brackets as a later, second-century addition. Whether the original Mark ended at 16:8, or its true ending was lost from the archetype, is a genuinely open question — filed as such. The bracket is the discipline's honesty made visible on the page."
+  },
+  {
+   "id": "cpy-pericope",
+   "ring": "the-copyists",
+   "title": "The woman taken in adultery — a floating passage",
+   "date": "5th c. AD",
+   "text": "The story of the woman taken in adultery — 'let him who is without sin cast the first stone' — stands in John's gospel at 7:53–8:11 in the received text, and in the earliest manuscripts it does not stand there at all: the great codices and papyri lack it, the early commentators pass it by, and when it surfaces in the manuscript tradition it floats — some copies place it in Luke, some mark it with doubt-signs, its style differs measurably from John's. The scholarly consensus, stated as such, is that the passage is a treasured early tradition about Jesus that was not part of John's gospel as written, and found its home in the text during the centuries of copying. Modern editions bracket it or footnote it. It is filed here beside Mark's ending as the second exhibit of the same truth: the copyists transmitted not only the text but the tradition's accretions, and the critics' task is to tell the strata apart."
+  },
+  {
+   "id": "cpy-comma",
+   "ring": "the-copyists",
+   "title": "The Comma Johanneum — the verse that arrived late",
+   "date": "16th c. AD",
+   "text": "One verse in the King James Bible has no business, by the manuscript record, being there — and its story is the transmission history in miniature. First John 5:7 in the received text names the heavenly witnesses, 'the Father, the Word, and the Holy Ghost: and these three are one.' The words — the Comma Johanneum — are absent from every Greek manuscript before the late Middle Ages and from the early versions; they arose in Latin tradition, apparently as a marginal gloss absorbed into the text. When Erasmus omitted them from his Greek New Testament of 1516, controversy forced his hand; the famous story that he promised to include them if a single Greek manuscript could be produced — and one promptly was, written for the purpose — is told of him by his contemporaries and filed here as the anecdote it is. The comma stands in the Textus Receptus line and the KJV; critical editions omit it. No doctrine in this brain is judged; the paperwork is complete."
+  },
+  {
+   "id": "cpy-chapters",
+   "ring": "the-copyists",
+   "title": "Chapters and verses — furniture added in the 1200s and 1500s",
+   "date": "AD 1551",
+   "text": "The Bible's most familiar furniture is medieval and early-modern. Chapter divisions are credited to Stephen Langton, Archbishop of Canterbury, around 1205, devised for the Latin Bible and adopted into Hebrew and Greek texts alike. Verse numbers waited for print: Robert Estienne — Stephanus — divided the New Testament into verses in 1551, famously, his son reported, inter equitandum, on a journey; his French Bible of 1555 carried the system through the whole book, and the Geneva Bible of 1560 brought it to English. The convenience is immense and the cost documented: chapters break arguments mid-flow, verses atomise prose into quotable units, and readers ever since have mistaken the furniture for the architecture. The reference system 'John 3:16' is thus a sixteenth-century address on a first-century letter — the copyists' last gift, and the printers' first."
+  },
+  {
+   "id": "cpy-discipline",
+   "ring": "the-copyists",
+   "title": "Textual criticism — the discipline of the witnesses",
+   "date": "20th c. AD",
+   "text": "The weighing of all this is a profession with a method. Textual criticism compares the witnesses — manuscripts, versions, quotations in the fathers — and reasons about their genealogies: shared errors reveal shared ancestors; the harder reading, other things equal, is likelier original, since scribes smooth difficulties more often than they create them; the reading that best explains the others' existence is preferred. For the New Testament the Münster institute's Coherence-Based Genealogical Method now models the tradition computationally across thousands of witnesses. For the Hebrew Bible, the scrolls and versions stand beside the Masoretic text as independent lines. The discipline's conclusions are probabilistic and revisable, and its editions print their evidence in an apparatus at the foot of the page — the only scholarly field whose standard product shows its working, variant by variant, as a matter of course."
+  },
+  {
+   "id": "cpy-editions",
+   "ring": "the-copyists",
+   "title": "The critical editions — the text as scholarship prints it",
+   "date": "AD 2012",
+   "text": "The working Bibles of scholarship are editions, not manuscripts. For the Hebrew text, Biblia Hebraica Quinta prints the Leningrad Codex with an apparatus drawing on scrolls, versions and the Aleppo Codex. For the Greek New Testament, the Nestle-Aland edition — the twenty-eighth, of 2012 — and the United Bible Societies' fifth edition share one reconstructed text, the product of the Münster and allied institutes, differing in their apparatus and audience. These editions are the discipline's current best reconstruction, revised as evidence and method improve: the twenty-eighth edition's Catholic Letters section, rebuilt by the genealogical method, changed some three dozen readings from the twenty-seventh. A reconstructed text that announces its own revision number is the opposite of a frozen one — the copyists' chain, continued now by editors, in the open."
+  },
+  {
+   "id": "cpy-nomina",
+   "ring": "the-copyists",
+   "title": "Nomina sacra — the scribes' shorthand of reverence",
+   "date": "2nd c. AD",
+   "text": "From the earliest fragments, Christian scribes wrote certain words in a contracted sacred shorthand: the nomina sacra. God, Lord, Jesus, Christ, Spirit and a dozen more terms appear not written out but abbreviated — first and last letters under a horizontal stroke — in manuscript after manuscript, across languages and centuries, with a consistency that implies convention from the very beginning of Christian copying. The practice is a fingerprint: it marks a manuscript as Christian at a glance, it appears already in the second-century papyri, and its uniformity is itself evidence — of a copying culture that was networked and disciplined far earlier than the surviving books alone would show. Even the abbreviations argue, in scholarship's ongoing debate, about how organised the first transmitters were. Filed as the record's smallest complete exhibit: two letters and a line, carrying a whole culture of care."
+  },
+  {
+   "id": "cpy-scribes-life",
+   "ring": "the-copyists",
+   "title": "The scribe's day — hands, eyes and fatigue",
+   "date": "3rd c. AD",
+   "text": "Behind the variants stands a workplace. Ancient and medieval scribes copied by eye and by dictation, in scriptoria and alone, on papyrus and parchment that cost money; their errors have a taxonomy scholarship uses daily — letters confused by likeness, lines skipped between identical endings (the homeoteleuton that swallows a sentence), marginal notes absorbed into the text, harmonisations where a scribe's memory of a parallel passage overwrote the one before him. Codex Sinaiticus alone passed through the hands of multiple correctors, whose thousands of interventions the modern project has catalogued. To read the variants humanely is to see them as this ring presents them: not corruption in the moral sense but the physics of hand-copying, measurable and largely correctable precisely because its habits are so regular."
+  },
+  {
+   "id": "cpy-torah-scroll",
+   "ring": "the-copyists",
+   "title": "Still by hand — the Torah scroll today",
+   "date": "21st c. AD",
+   "text": "One branch of the copyists' craft never ended. A kosher Torah scroll is still written by a trained scribe, a sofer, with a quill on prepared parchment, in the traditional square script, without vowels or punctuation, under rules governing everything from the ink's composition to the correction of errors — a miswritten divine name cannot be erased, and a scroll with an uncorrected error is set aside from use. The work takes the better part of a year. Synagogue scrolls are therefore not antiquarian reproductions but the living continuation of the transmission this ring describes, and the scribes' letter-counts of the Masoretes are, in their descendants' practice, still a working checksum. The Bible's oldest part is still transmitted by its oldest method — a fact of the present, filed in the present tense."
+  },
+  {
+   "id": "trn-lxx",
+   "ring": "the-translations",
+   "title": "The Septuagint — the Bible's first translation",
+   "date": "3rd c. BC",
+   "text": "The Bible's translation history begins inside Judaism. In Alexandria, from the third century BC, the Torah was rendered into Greek for a Jewish community losing its Hebrew; the rest of the scriptures followed over two centuries, some translated, some — like Wisdom — composed in Greek outright. The result, the Septuagint, is named for a legend: the Letter of Aristeas tells of seventy-two elders who translated in seventy-two days, and the story's miraculous versions — identical independent renderings — are filed here as tradition, not record. The record is remarkable enough: the Septuagint became the scriptures of Greek-speaking Judaism and then of the early church, whose writers quote it as their Bible. Where it differs from the Masoretic text — a shorter Jeremiah, a different chronology — it witnesses, as the scrolls later proved, to Hebrew texts that genuinely varied. The first translation is thus also a manuscript witness, and this ring's two subjects meet at its head."
+  },
+  {
+   "id": "trn-hexapla",
+   "ring": "the-translations",
+   "title": "Origen's Hexapla — six columns of comparison",
+   "date": "3rd c. AD",
+   "text": "Around AD 240, in Caesarea, Origen built the ancient world's most ambitious Bible instrument: the Hexapla, six parallel columns — the Hebrew text, the Hebrew transliterated into Greek letters, and four Greek versions, the Septuagint among them edited with critical signs borrowed from Alexandrian Homer scholarship, marking words added, missing or displaced. It ran to thousands of pages, was never copied entire, and perished with its library, but its Septuagint column circulated and shaped the Greek text for centuries. The Hexapla matters to this brain as a founding artifact of a discipline: comparative textual criticism of the Bible begins, visibly, here — a scholar of the third century laying the witnesses side by side and marking their disagreements in the open, exactly as the critical editions do now."
+  },
+  {
+   "id": "trn-vulgate",
+   "ring": "the-translations",
+   "title": "The Vulgate — Jerome's Latin, the West's Bible for a millennium",
+   "date": "AD 405",
+   "text": "In 382 Pope Damasus commissioned Jerome — the age's best Hebraist among the fathers — to revise the Latin gospels; Jerome went further, withdrawing to Bethlehem and translating the Old Testament from the Hebrew itself, against contemporaries who held the Greek Septuagint sacrosanct. The result, over two decades, became the Vulgate: the common Latin Bible of the Western church for a thousand years, the text of medieval theology, of Gutenberg's press, and of the Council of Trent, which in 1546 declared it the authentic edition for public use. Jerome's prefaces, combative and learned, survive as translation theory's founding documents in the West — his famous principle, rendering 'not word for word, but sense for sense,' is quoted by translators still. One man's Latin carried the library to a continent; its millennium of authority is the measure of a translation's power to become, for its readers, the book itself."
+  },
+  {
+   "id": "trn-oldenglish",
+   "ring": "the-translations",
+   "title": "English before print — glosses and paraphrases",
+   "date": "c. AD 990",
+   "text": "England had pieces of the Bible in its own tongue for centuries before it had a Bible. Bede, dying in 735, is said by his pupil Cuthbert to have spent his last strength translating John's gospel; King Alfred's circle rendered the Psalms and the law's prefaces; around 990 the Lindisfarne Gospels received their famous interlinear gloss — the Latin text with a word-by-word Old English crib written between the lines by the priest Aldred, the oldest surviving English rendering of the gospels, though a gloss is a ladder, not a translation. Verse paraphrases, homilies and psalters carried portions further. What England lacked until the fourteenth century was the whole book in English — a lack whose filling, in the next points, would be treated as sedition."
+  },
+  {
+   "id": "trn-wycliffe",
+   "ring": "the-translations",
+   "title": "The Wycliffite Bible — the first complete English Bible",
+   "date": "c. AD 1395",
+   "text": "The first complete Bible in English came from the circle of John Wycliffe, the Oxford theologian whose followers — the Lollards — held that scripture belonged to every reader. Translated from the Latin Vulgate in the 1380s and revised in the 1390s into a more idiomatic English, the Wycliffite Bible survives in some 250 manuscripts — more than any other Middle English work — a measure of the demand it met. The response of authority was prohibition: Archbishop Arundel's Constitutions of 1409 forbade unlicensed translation and even the reading of Wycliffite versions. Wycliffe himself, dead since 1384, was posthumously condemned and his bones exhumed and burned in 1428. The episode fixes the pattern this ring watches through the English story: translation as an act with legal consequences, the book's language a question of power as much as of scholarship."
+  },
+  {
+   "id": "trn-gutenberg",
+   "ring": "the-translations",
+   "title": "Gutenberg — the Bible as print's first monument",
+   "date": "c. AD 1455",
+   "text": "Printing's first great European book was a Bible: the Latin Vulgate edition produced at Mainz by Johann Gutenberg around 1455, some 180 copies on paper and vellum, two columns of forty-two lines to the page. The choice was commercial as much as devotional — the Bible was the one book with a guaranteed institutional market — and the effect was structural: a press run could produce in months what scriptoria produced in lifetimes, at a unit cost that fell with every decade. Within fifty years Bibles were printed in a dozen languages and hundreds of editions. Print did not merely multiply the book; it changed its textual condition, fixing editions that could be compared copy against identical copy — and, as the next points show, it froze some texts, Erasmus' among them, into centuries of authority their manuscripts never had."
+  },
+  {
+   "id": "trn-erasmus",
+   "ring": "the-translations",
+   "title": "Erasmus, 1516 — the Greek text goes to press",
+   "date": "AD 1516",
+   "text": "In 1516 the Basel printer Froben rushed out Desiderius Erasmus' Greek New Testament with a new Latin translation — the first published Greek text of the New Testament, produced in haste from a handful of late manuscripts available in Basel. Its flaws are documented: for Revelation, his single manuscript lacked its last leaf, and Erasmus back-translated the missing verses from Latin, creating Greek readings found in no Greek manuscript; the Comma Johanneum's story, told in the copyists ring, belongs to this edition's later printings. Successors — Stephanus, Beza — refined the text marginally, and the lineage became the Textus Receptus, the 'received text' underlying Protestant Bibles for three centuries. The episode is the print age's central lesson for this brain: the first text to be printed well is not the best text, but it becomes the standard against which better texts must argue."
+  },
+  {
+   "id": "trn-tyndale",
+   "ring": "the-translations",
+   "title": "Tyndale — the ploughboy's New Testament",
+   "date": "AD 1526",
+   "text": "William Tyndale gave England its first printed New Testament translated from Greek, and the work cost him his life. Denied permission at home, he printed at Worms in 1526 — a first Cologne attempt betrayed and fled — and smuggled the books into England in bales of cloth, where they were bought up and burned by the authorities who opposed him. His reported boast to a learned opponent — that he would make 'a boy that driveth the plough' know more scripture than the scholar — survives through Foxe's Book of Martyrs and is filed as that tradition reports it. Arrested near Antwerp, Tyndale was strangled and burned in 1536, his Old Testament unfinished. The sequel is the record's own irony: within a decade, English Bibles printed by royal licence stood largely on his translation, and the King James New Testament of 1611 is, by the usual scholarly estimate, some four-fifths Tyndale's wording where it follows him."
+  },
+  {
+   "id": "trn-luther",
+   "ring": "the-translations",
+   "title": "Luther's Bible — a language made by a translation",
+   "date": "AD 1534",
+   "text": "Luther translated the New Testament in eleven weeks of protective custody at the Wartburg, publishing the 'September Testament' in 1522, and completed the whole Bible with his Wittenberg team in 1534 — working from Erasmus' Greek and the Hebrew, and writing, by his stated method, in the German of the marketplace: 'one must ask the mother in the home, the children in the street.' The Luther Bible became the best-selling book of the German sixteenth century and a founding document of the German language itself, its idiom still proverbial. It also carried the canon ruling of the canons ring in its very binding — the deuterocanonical books in an appendix, Hebrews and James and Revelation ranked at the back — a translator's judgments made visible as a table of contents."
+  },
+  {
+   "id": "trn-geneva",
+   "ring": "the-translations",
+   "title": "Coverdale to Geneva — the English line continues",
+   "date": "AD 1560",
+   "text": "The licensed English Bibles followed Tyndale's in quick succession: Coverdale's of 1535, the first complete printed English Bible, built partly on Tyndale and partly on German and Latin helps; the Great Bible of 1539, chained in parish churches by royal order; and, from the Marian exiles at Geneva, the Geneva Bible of 1560 — the first English Bible with numbered verses throughout, with study notes of a distinctly Reformed temper, and for two generations the household Bible of English Protestantism, Shakespeare's Bible among them. Its notes' politics helped provoke the next great version: James I, at the Hampton Court Conference of 1604, commissioned a translation without marginal notes. The English Bible's history to this point is a relay — each version standing on its predecessors' shoulders, Tyndale's most of all."
+  },
+  {
+   "id": "trn-kjv",
+   "ring": "the-translations",
+   "title": "The King James Version, 1611 — the committee masterpiece",
+   "date": "AD 1611",
+   "text": "The Authorized Version was made by rule and by committee: some forty-seven translators in six companies at Oxford, Cambridge and Westminster, working under fifteen rules — the Bishops' Bible as base, earlier versions (Tyndale's above all) to be followed where they agreed better with the originals, no marginal notes beyond brief explanations of the Hebrew and Greek. Published in 1611, it rose slowly — the Geneva Bible long outsold it — to become the English Bible for three centuries and a load-bearing wall of the language: hundreds of its phrases, many of them Tyndale's before they were its own, passed into proverb. Its translators' preface, 'The Translators to the Reader,' is a remarkable document of the craft — candid about the variety of translations' usefulness and the imperfection of every version, this one included. The book that many of its later readers would treat as unmediated began by mediating itself, in print, with unusual honesty."
+  },
+  {
+   "id": "trn-revision",
+   "ring": "the-translations",
+   "title": "The revision centuries — RV to NRSV and beyond",
+   "date": "AD 1989",
+   "text": "The modern era of English translation began when scholarship outgrew the Textus Receptus: the Revised Version of 1881–85, and its American edition of 1901, rebuilt the text on the ancient manuscripts the copyists ring describes — and sold in the millions while being scolded for its literalism. The Revised Standard Version of 1952 brought the Dead Sea Scrolls' Isaiah to bear and controversy with it: its rendering of Isaiah 7:14's 'young woman' drew charges of heresy from some pulpits, and one North Carolina pastor burned a page of it with a blowtorch before cameras — a documented episode, filed as a measure of translation's public charge. Its successor, the New Revised Standard Version of 1989, is the academic standard in much of the English-speaking world; the New International Version of 1978 became evangelicalism's best-seller; the English Standard Version of 2001 answered with a formally literal philosophy. The versions multiply because the task — accuracy, register, audience — has no single optimum, a truth the next point generalises."
+  },
+  {
+   "id": "trn-philosophies",
+   "ring": "the-translations",
+   "title": "Equivalence, formal and dynamic — how translators aim",
+   "date": "AD 1964",
+   "text": "Twentieth-century translation theory gave the craft a vocabulary, chiefly through the linguist and Bible-translator Eugene Nida: formal equivalence, which follows the source text's forms as closely as the receiving language allows, against dynamic — later, functional — equivalence, which aims at the effect the text had on its first hearers, re-clothed in the new language's own idioms. Every modern version locates itself on this spectrum, and its preface usually says where; the spectrum explains most public argument about translations, which is rarely about single words and almost always about where a version has chosen to stand. Filed as the framework it is — a scholar's model, not a law — it closes the ring's long arc: Jerome's 'sense for sense' and the ploughboy's plain speech are positions on Nida's line, taken sixteen and four centuries before he drew it."
+  },
+  {
+   "id": "trn-global",
+   "ring": "the-translations",
+   "title": "The most translated book — the count today",
+   "date": "21st c. AD",
+   "text": "The translation enterprise is now planetary and counted annually by the United Bible Societies: the full Bible exists, by their recent reports, in more than 750 languages; the New Testament in over 1,700; portions in thousands more — figures that make the Bible, by a wide margin, the most translated book in history, with translation projects active in most of the remaining languages that have none. The work is done increasingly by mother-tongue translators with digital tools, and its units are no longer only books: sign-language Bibles, oral translations for non-literate communities, and audio editions extend the category itself. The numbers are the Bible Societies' own and are filed as such; their scale is not in dispute. From seventy-two legendary elders in Alexandria to a counted 750 languages: the translations ring ends where the Septuagint began, at industrial scale."
+  },
+  {
+   "id": "trn-dss-effect",
+   "ring": "the-translations",
+   "title": "What the scrolls did to the versions",
+   "date": "AD 1952",
+   "text": "Modern translations differ from the King James not only in language but in evidence: they translate from the critical editions, and the critical editions stand on witnesses the seventeenth century never saw. The Dead Sea Scrolls moved the Hebrew base a thousand years earlier and occasionally moved the text itself — modern Old Testaments read the Great Isaiah Scroll's testimony in their margins, and where the Septuagint and scrolls agree against the Masoretic text, as in passages of Samuel and Jeremiah, some modern versions follow the older reading. The New Testament's base shifted further still: from the Textus Receptus' handful of late manuscripts to the papyri and great codices. A reader comparing versions across four centuries is therefore watching two revolutions at once — English changing, and the underlying text being rebuilt beneath it."
+  },
+  {
+   "id": "qst-q",
+   "ring": "the-questions",
+   "title": "Does Q exist?",
+   "date": "21st c. AD",
+   "text": "The synoptic problem's lost source remains genuinely lost — or genuinely imaginary. Q's defenders point to the pattern of Matthew and Luke's agreements and to passages, like the double tradition's wording coincidences, that strain the borrowing theory; its critics answer that Luke's use of Matthew explains the same data with one fewer hypothetical document, and that no ancient writer mentions a sayings collection of the kind reconstructed. The question is open in the precise scholarly sense: argued with full command of the evidence by specialists on both sides, and undecidable by any evidence currently known — a new manuscript could settle it tomorrow, which is what makes it a question of this ring rather than a closed file of the writing ring."
+  },
+  {
+   "id": "qst-urtext",
+   "ring": "the-questions",
+   "title": "The first text — recoverable, or a mirage?",
+   "date": "21st c. AD",
+   "text": "Textual criticism's deepest question is what it is reconstructing. For the New Testament, the goal is usually stated as the Ausgangstext, the initial text from which the tradition flows — but whether a single such text ever stood behind books that may have circulated in more than one early form is debated, and the Hebrew Bible sharpens the doubt: the scrolls show Jeremiah existing in two literary editions in antiquity, both copied, both 'biblical.' If a book had two ancient editions, 'the original text' names a fork, not a point. The discipline proceeds pragmatically — reconstructing the earliest attainable text and printing the rivals in the apparatus — while the conceptual question stays open, and this brain leaves it open beside the discipline's own working answer."
+  },
+  {
+   "id": "qst-authors-open",
+   "ring": "the-questions",
+   "title": "Authorship — the files that stay open",
+   "date": "21st c. AD",
+   "text": "Several authorship files in the writing ring are closed only provisionally, and the ring's discipline requires saying which: the seams of the Torah, where new models are still published yearly; the Pastorals, where computational stylometry has been enlisted by both sides; the gospels' places and dates, argued within decades; Daniel's composition, where the critical case is strong and the traditional reading maintained. What would move these files is known in kind — new manuscripts, new inscriptions, new methods — and the field's history warns both ways: the scrolls settled a hundred questions and opened two hundred. Open here means open: positions held at their standings, awaiting evidence, in a discipline that has been surprised before."
+  },
+  {
+   "id": "qst-forgeries",
+   "ring": "the-questions",
+   "title": "Forgeries — the modern chapter",
+   "date": "AD 2020",
+   "text": "The manuscript age ended; the forgery of its artifacts did not. In 2020 the Museum of the Bible in Washington announced that all sixteen of its celebrated Dead Sea Scrolls fragments were modern forgeries — ink on ancient leather, exposed by a commissioned scientific investigation whose report the museum itself published. In 2016, the 'Gospel of Jesus' Wife,' a papyrus announced at Harvard in 2012 as possibly ancient, collapsed when investigative reporting traced its provenance to a forger, and its champion scholar conceded the evidence. The episodes belong in this brain as the record's current chapter: the market for biblical antiquities is large, the rewards for a sensational fragment are real, and the discipline's response — scientific testing, provenance audits, published self-correction — is the copyists' old vigilance in modern dress."
+  },
+  {
+   "id": "qst-newfinds",
+   "ring": "the-questions",
+   "title": "The finds still coming — sand, palimpsests, and light",
+   "date": "21st c. AD",
+   "text": "The evidence base is still growing, by three roads. Egypt's Oxyrhynchus papyri — a city rubbish dump's half-million fragments, excavated a century ago — are still being published, biblical scraps among them, generation by generation. Palimpsests, manuscripts scraped and overwritten, yield their undertexts to multispectral imaging: the Sinai Palimpsests Project has recovered erased texts in dozens of languages from St Catherine's library alone. And collections already catalogued keep surrendering unrecognised fragments to new eyes and new databases. None of this guarantees a sensation; most new fragments confirm the known text. But the manuscripts ring of any future edition of this brain will be longer than this one — the only prediction in the sphere offered without a hedge."
+  },
+  {
+   "id": "qst-archaeology",
+   "ring": "the-questions",
+   "title": "Archaeology and the text — what stones can settle",
+   "date": "21st c. AD",
+   "text": "This brain has filed archaeology's touchpoints one by one, at their standings — Ketef Hinnom's blessing, Tel Dan's dynasty — and this point files the method itself. Inscriptions and strata can settle that a place existed, a king reigned, a practice was kept, a text was old; they are nearly silent on narrative, motive and meaning, the things texts are made of. The discipline's own history shows both errors: a 'biblical archaeology' that once dug for illustrations of the text, and a minimalism that once doubted every name the spade had not yet found — several of which the spade then found. The standing position of the field, and of this brain, is the modest one: the ground gives fixed points; the text gives the story; the map is honest only when it marks which is which."
+  },
+  {
+   "id": "qst-why-canons",
+   "ring": "the-questions",
+   "title": "Why the canons differ — the unfinished explanation",
+   "date": "21st c. AD",
+   "text": "The canons ring gave the facts; the explanation is still being written. Why did the Greek shelf stay wide in the churches while the Hebrew boundary firmed? Why did Ethiopia keep Enoch and the Latin West lose it? Historians answer with the materials to hand — geography, language, the accidents of which books travelled in which codices, the controversies that forced lists into being — and the answers are good as far as they go. But no consensus theory of canon formation exists that predicts the table in advance of the facts, and the role of sheer contingency — a book preserved because one monastery's library survived — resists theorising. The question stands open as a historical problem, and this brain files it without embarrassment: the most documented book in the world still has an unexplained table of contents."
+  },
+  {
+   "id": "qst-enoch-return",
+   "ring": "the-questions",
+   "title": "Enoch's return — can a canon change?",
+   "date": "21st c. AD",
+   "text": "The discovery of Enoch's Aramaic fragments among the scrolls, and the modern publication of the whole pseudepigrapha in scholarly editions, pose a question no ancient list anticipated: the book Jude quoted is readable again — does anything follow? In practice, nothing canonical has: no church has revised its list in response to an archaeological find, and the Ethiopian church, which never lost the book, notes the fact without triumph. The question is filed as genuinely open in the only sense available — a matter on which the record is complete and the future is not bound by it. Canons have changed before, by usage and by council; whether they change again is a decision of communities, not of evidence, and this brain's wall keeps it exactly there."
+  },
+  {
+   "id": "qst-languages-left",
+   "ring": "the-questions",
+   "title": "The untranslated remainder",
+   "date": "21st c. AD",
+   "text": "Of the world's roughly seven thousand living languages, the Bible Societies' counts leave several thousand with no published scripture at all, and many more with only fragments — the translations ring's triumphal numbers read, from this side, as a progress report on an unfinished task. Whether the task should be finished, and by whom, and in what forms — print, audio, sign language, oral performance — is debated within the translation movement itself, where the centre of gravity has moved decisively to mother-tongue teams and local churches. The record's fact is plain: the most translated book in history is, by its translators' own accounting, mostly untranslated. The open question is not whether the work continues — it does — but what 'the Bible in a language' will mean when the language has no written form."
+  },
+  {
+   "id": "qst-digital",
+   "ring": "the-questions",
+   "title": "The digital codex — the book's next material age",
+   "date": "21st c. AD",
+   "text": "The Bible has now changed its material form four times — scroll, codex, print, and screen — and the fourth change is still unfolding. Digital texts are searchable to the word, collated by algorithm, reunified across continents as Sinaiticus was; apps put the library, its versions and its apparatus in a pocket, and the Münster institute's databases have made the manuscript tradition itself a computable object. What the screen does to the book — to its authority's feel, its reading's linearity, its canon's visible boundaries, which an app can redraw with a settings toggle — is a question the record cannot yet answer, being the record's own present tense. Filed as the newest open question, in the confidence that this ring's successors will file it, in time, as history."
+  },
+  {
+   "id": "qst-hebrew-oldest",
+   "ring": "the-questions",
+   "title": "Older than the scrolls — the Hebrew Bible's dark centuries",
+   "date": "21st c. AD",
+   "text": "Between the Hebrew Bible's composition and its oldest substantial manuscripts lies a gap the Ketef Hinnom amulets only punctuate: for most of the First Temple and early Second Temple periods, no biblical manuscript survives at all. What the text looked like in those centuries — how fluid, how guarded, in whose keeping — is reconstructed from the later evidence's convergences and divergences: the scrolls' plurality argues an early fluidity narrowing over time; the Masoretic text's uniformity argues an early standardisation somewhere in the chain. Both arguments are live, and the epigraphic record grows by a fragment a decade. The question — when did the text become the text — is perhaps the deepest in this ring, and the least likely to be closed by anything but luck and a spade."
+  },
+  {
+   "id": "qst-waits",
+   "ring": "the-questions",
+   "title": "The book is still being made",
+   "date": "21st c. AD",
+   "text": "The last point of the ring is the sphere's own observation. Every other ring of this brain describes a process that has not stopped: scribes still copy the Torah by hand; editors still revise the critical text; translators still open new languages; councils' lists still differ; forgers still forge and scholars still catch them; caves and palimpsests still give up pages. The Bible is the most finished book in the world — canonised, counted, closed — and simultaneously the least finished, its text still argued, its translations still multiplying, its oldest questions still open. This brain has mapped the record of that double life without adjudicating the faith of any of its readers, which is the only terms on which the whole record can be held in one sphere. The questions remain open. The book waits — as it has waited, in scroll, codex, print and light, for whoever reads it next."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "bks-library",
+   "why": "Ground: the whole sphere stands on this plurality — many books, many hands, one binding."
+  },
+  {
+   "from": "bks-library",
+   "to": "bks-tanakh",
+   "why": "First architecture: the Tanakh is the oldest complete shelving of the shared scriptures."
+  },
+  {
+   "from": "bks-tanakh",
+   "to": "bks-torah",
+   "why": "Foundation: the Torah is the Tanakh's first division and its centre of gravity."
+  },
+  {
+   "from": "bks-torah",
+   "to": "bks-prophets-writings",
+   "why": "Sequence: the Prophets and Writings complete the threefold division the Torah opens."
+  },
+  {
+   "from": "bks-tanakh",
+   "to": "bks-order",
+   "why": "Complication: the Tanakh's own closing book differs from the Christian ordering of the same texts."
+  },
+  {
+   "from": "bks-library",
+   "to": "bks-nt",
+   "why": "Second collection: the New Testament is the library's younger, smaller wing."
+  },
+  {
+   "from": "bks-nt",
+   "to": "bks-gospels",
+   "why": "First kind: the four gospels head the New Testament's four sorts of book."
+  },
+  {
+   "from": "bks-gospels",
+   "to": "bks-letters",
+   "why": "Chronology reversed: the letters, shelved after the gospels, were in fact written before them."
+  },
+  {
+   "from": "bks-nt",
+   "to": "bks-languages",
+   "why": "Tongue: the New Testament's single language contrasts with the older collection's two — three across the whole."
+  },
+  {
+   "from": "bks-languages",
+   "to": "bks-genres",
+   "why": "Variety doubled: three languages carry a shelf of genres as mixed as the tongues."
+  },
+  {
+   "from": "bks-tanakh",
+   "to": "bks-psalms",
+   "why": "Within the Writings: the Psalter is the Tanakh's songbook and its most-used book."
+  },
+  {
+   "from": "bks-library",
+   "to": "bks-deutero",
+   "why": "The contested shelf: these books stand inside the library's boundary for some traditions, outside for others."
+  },
+  {
+   "from": "bks-deutero",
+   "to": "bks-order",
+   "why": "Same lesson: both the deuterocanon's status and the books' order are set by the binding community."
+  },
+  {
+   "from": "bks-span",
+   "to": "bks-library",
+   "why": "Timescale: the library's thousand-year composition is why it is a library at all."
+  },
+  {
+   "from": "bks-scale",
+   "to": "bks-library",
+   "why": "Measure: the counts give the library's plurality a size — words the copyists would have to carry."
+  },
+  {
+   "from": "core",
+   "to": "can-word",
+   "why": "Ground: before the lists, the word — a canon is a boundary drawn with a ruler, and this ring watches it being drawn."
+  },
+  {
+   "from": "can-word",
+   "to": "can-closure",
+   "why": "First boundary: the Hebrew canon's closing is the earliest and the least conciliar of the stories."
+  },
+  {
+   "from": "can-closure",
+   "to": "can-lxx-canon",
+   "why": "The fork: while the Hebrew boundary firmed, the Greek shelf the churches inherited stayed wider."
+  },
+  {
+   "from": "can-lxx-canon",
+   "to": "can-muratorian",
+   "why": "Into the church: the first surviving Christian list works from the inherited shelf."
+  },
+  {
+   "from": "can-muratorian",
+   "to": "can-athanasius",
+   "why": "Convergence: a century and a half later, Athanasius' letter states the New Testament list exactly."
+  },
+  {
+   "from": "can-athanasius",
+   "to": "can-councils",
+   "why": "Ratification: the North African councils confirm for the West what the letter proclaimed for Egypt."
+  },
+  {
+   "from": "can-councils",
+   "to": "can-trent",
+   "why": "Long echo: Trent's defined list follows the Hippo-Carthage line twelve centuries on."
+  },
+  {
+   "from": "can-trent",
+   "to": "can-protestant",
+   "why": "The answer: the Protestant redrawing is the act Trent was answering — the two points are one argument."
+  },
+  {
+   "from": "can-protestant",
+   "to": "can-closure",
+   "why": "Return to source: the Reformers' stated ground was the Hebrew canon whose closing this ring opened with."
+  },
+  {
+   "from": "can-councils",
+   "to": "can-orthodox",
+   "why": "The other road: the East kept the wider Greek shelf without ever defining it in the Western form."
+  },
+  {
+   "from": "can-orthodox",
+   "to": "can-ethiopian",
+   "why": "Wider still: Ethiopia's canon extends the Greek inheritance with books preserved nowhere else entire."
+  },
+  {
+   "from": "can-ethiopian",
+   "to": "can-enoch",
+   "why": "The proof case: Enoch survives complete only inside this canon — boundary as lifeboat."
+  },
+  {
+   "from": "can-samaritan",
+   "to": "can-word",
+   "why": "The limit case: a canon of five books tests the word's meaning — a boundary can be a single shelf."
+  },
+  {
+   "from": "can-samaritan",
+   "to": "bks-torah",
+   "why": "Back to the shelf: the Samaritan canon is the Torah of the books ring, standing alone."
+  },
+  {
+   "from": "can-criteria",
+   "to": "can-muratorian",
+   "why": "Reconstruction tested: the criteria historians name are visible at work in the fragment's inclusions and doubts."
+  },
+  {
+   "from": "can-criteria",
+   "to": "can-athanasius",
+   "why": "Recognition, not admission: Athanasius' letter reads as the criteria's outcome stated by a participant."
+  },
+  {
+   "from": "can-table",
+   "to": "can-word",
+   "why": "The table sums the ring: several rulers, one library — the counts are the canon history in one view."
+  },
+  {
+   "from": "core",
+   "to": "can-table",
+   "why": "Ground: the Core's differing counts — 24, 66, 73, 81 — are this point's table."
+  },
+  {
+   "from": "core",
+   "to": "man-none",
+   "why": "Ground: the whole manuscript ring stands on this absence — no originals, only the chain."
+  },
+  {
+   "from": "man-none",
+   "to": "man-ketef",
+   "why": "Earliest link: the silver amulets are the chain's first surviving physical link by four centuries."
+  },
+  {
+   "from": "man-ketef",
+   "to": "man-dss",
+   "why": "From amulet to library: the scrolls are the next great stratum, and the first of whole books."
+  },
+  {
+   "from": "man-dss",
+   "to": "man-isaiah",
+   "why": "The emblem: the Isaiah scroll is the scrolls' testimony in one artifact — fidelity and weather together."
+  },
+  {
+   "from": "man-dss",
+   "to": "man-nash",
+   "why": "Before and after: the Nash leaf was the bridge the scrolls replaced — the two points measure the discovery."
+  },
+  {
+   "from": "man-isaiah",
+   "to": "man-leningrad",
+   "why": "The comparison: the medieval codex's text is what the scroll's closeness is measured against."
+  },
+  {
+   "from": "man-aleppo",
+   "to": "man-leningrad",
+   "why": "Master and foundation: ben Asher's standard, kept at Aleppo, underlies the Cairene book the editions print."
+  },
+  {
+   "from": "man-leningrad",
+   "to": "man-sassoon",
+   "why": "Elders: Sassoon predates Leningrad by a century and lacks only leaves — completeness is the younger book's crown."
+  },
+  {
+   "from": "man-none",
+   "to": "man-p52",
+   "why": "The other testament's floor: the Rylands fragment is the New Testament chain's earliest surviving link."
+  },
+  {
+   "from": "man-p52",
+   "to": "man-papyri",
+   "why": "From fragment to books: the Chester Beatty and Bodmer volumes are the papyrus stratum grown whole."
+  },
+  {
+   "from": "man-papyri",
+   "to": "man-vaticanus",
+   "why": "Vindication: P75's agreement with Vaticanus shows the codex's text was already old when the papyrus was young."
+  },
+  {
+   "from": "man-vaticanus",
+   "to": "man-sinaiticus",
+   "why": "The twins: the two great fourth-century Bibles are the critical editions' twin pillars."
+  },
+  {
+   "from": "man-sinaiticus",
+   "to": "man-alexandrinus",
+   "why": "The third: Alexandrinus completes the trio, its Clement matching Sinaiticus' Barnabas as a fossil of fluid edges."
+  },
+  {
+   "from": "man-sinaiticus",
+   "to": "can-muratorian",
+   "why": "Canon fossil: the codex binds in books the canon lists left outside — the manuscripts preserve the boundary's before."
+  },
+  {
+   "from": "man-teldan",
+   "to": "man-ketef",
+   "why": "Stone and silver: the two hardest artifacts in the ring, each filed at its exact, limited standing."
+  },
+  {
+   "from": "man-count",
+   "to": "man-none",
+   "why": "The sum: the count of witnesses is the answer to the ring's opening absence — no originals, but a multitude of copies."
+  },
+  {
+   "from": "core",
+   "to": "man-isaiah",
+   "why": "Ground: the scroll is the Core's claim made visible — a library carried by hand across a thousand years."
+  },
+  {
+   "from": "core",
+   "to": "wrt-dating",
+   "why": "Ground: this ring's dates and authorships are filed as scholarship — the Core's thousand years, examined."
+  },
+  {
+   "from": "wrt-dating",
+   "to": "wrt-documentary",
+   "why": "The flagship: the documentary hypothesis is the dating question's most famous form."
+  },
+  {
+   "from": "wrt-documentary",
+   "to": "wrt-doc-critics",
+   "why": "Revision: the critics' point is the hypothesis's present standing — composite affirmed, seams contested."
+  },
+  {
+   "from": "wrt-doc-critics",
+   "to": "wrt-oral",
+   "why": "Behind the documents: the oral and scribal world is what every model of the seams must presuppose."
+  },
+  {
+   "from": "wrt-oral",
+   "to": "bks-span",
+   "why": "Timescale: the books ring's thousand years is this prehistory's frame."
+  },
+  {
+   "from": "wrt-synoptic",
+   "to": "wrt-q",
+   "why": "The corollary: the two-source hypothesis stands or falls with the lost source this point examines."
+  },
+  {
+   "from": "wrt-synoptic",
+   "to": "bks-gospels",
+   "why": "Back to the shelf: the problem exists because the books ring's first three gospels parallel as they do."
+  },
+  {
+   "from": "wrt-paul-genuine",
+   "to": "wrt-paul-disputed",
+   "why": "The pair: the undisputed seven are the standard against which the disputed six are measured."
+  },
+  {
+   "from": "wrt-paul-genuine",
+   "to": "bks-letters",
+   "why": "Back to the shelf: these are the letters the books ring called the New Testament's oldest writing."
+  },
+  {
+   "from": "wrt-gospel-authors",
+   "to": "wrt-synoptic",
+   "why": "Linked problems: anonymous texts, attached names, and the copying pattern are one investigation."
+  },
+  {
+   "from": "wrt-daniel",
+   "to": "wrt-isaiah",
+   "why": "Companion cases: Daniel's visions and Isaiah's seams are the field's two classic dating arguments from internal history."
+  },
+  {
+   "from": "wrt-isaiah",
+   "to": "man-isaiah",
+   "why": "The witness: the scroll shows the gathered book entire two centuries after its youngest stratum."
+  },
+  {
+   "from": "wrt-revelation",
+   "to": "can-enoch",
+   "why": "Genre kin: Revelation's form is Enoch's and Daniel's — the canon's edge and the apocalypse's centre meet."
+  },
+  {
+   "from": "wrt-pseudepigraphy",
+   "to": "wrt-paul-disputed",
+   "why": "The frame: the disputed letters are debated inside this wider ancient practice."
+  },
+  {
+   "from": "wrt-pseudepigraphy",
+   "to": "can-enoch",
+   "why": "The shelf: Enoch is the pseudepigrapha's most consequential case — canonical in one church, ascribed in all accounts."
+  },
+  {
+   "from": "wrt-histjesus",
+   "to": "wrt-gospel-authors",
+   "why": "Adjacent files: the field's sources begin with the same anonymous, attributed gospels."
+  },
+  {
+   "from": "core",
+   "to": "wrt-synoptic",
+   "why": "Ground: the synoptic pattern is the writing ring's most checkable claim — any reader can lay the three side by side."
+  },
+  {
+   "from": "core",
+   "to": "cpy-codex",
+   "why": "Ground: the codex is the technology that let the Core's library become one physical book."
+  },
+  {
+   "from": "cpy-codex",
+   "to": "cpy-masoretes",
+   "why": "From shape to text: the Masoretes' work fixed what the codices' pages would carry."
+  },
+  {
+   "from": "cpy-masoretes",
+   "to": "cpy-vowels",
+   "why": "The instrument: the vowel points are the Masoretes' most visible addition to the consonantal text."
+  },
+  {
+   "from": "cpy-masoretes",
+   "to": "cpy-counting",
+   "why": "The method: counting is how the Masora policed the text it annotated."
+  },
+  {
+   "from": "cpy-counting",
+   "to": "man-aleppo",
+   "why": "The monument: the counts stand in the margins of ben Asher's codex, the manuscripts ring's crown."
+  },
+  {
+   "from": "cpy-variants",
+   "to": "cpy-mark",
+   "why": "The famous few: Mark's ending is the variants' headline case, first of three named exhibits."
+  },
+  {
+   "from": "cpy-mark",
+   "to": "cpy-pericope",
+   "why": "Second exhibit: the floating passage is the same phenomenon — accretion visible in the witnesses."
+  },
+  {
+   "from": "cpy-pericope",
+   "to": "cpy-comma",
+   "why": "Third exhibit: the comma completes the set — gloss, passage and ending, the strata in ascending size."
+  },
+  {
+   "from": "cpy-comma",
+   "to": "trn-erasmus",
+   "why": "Forward: the comma's story is finished in the translations ring, where Erasmus' edition carried it into print."
+  },
+  {
+   "from": "cpy-variants",
+   "to": "cpy-discipline",
+   "why": "The response: textual criticism is the discipline built to weigh exactly this abundance."
+  },
+  {
+   "from": "cpy-discipline",
+   "to": "cpy-editions",
+   "why": "The product: the critical editions are the discipline's reasoning made printable."
+  },
+  {
+   "from": "cpy-editions",
+   "to": "man-leningrad",
+   "why": "Foundation: the Hebrew edition prints this codex — the rings' two halves meet on the editor's desk."
+  },
+  {
+   "from": "cpy-chapters",
+   "to": "cpy-editions",
+   "why": "Furniture in the editions: even critical texts keep Langton's chapters and Estienne's verses for reference."
+  },
+  {
+   "from": "cpy-nomina",
+   "to": "man-p52",
+   "why": "Fingerprint in the fragment: the Rylands scrap already writes its sacred names in the contracted form."
+  },
+  {
+   "from": "cpy-scribes-life",
+   "to": "cpy-variants",
+   "why": "Cause and tally: the scribe's working day is where the 400,000 variants came from."
+  },
+  {
+   "from": "cpy-torah-scroll",
+   "to": "cpy-counting",
+   "why": "Living checksum: today's sofer still works under the counters' discipline."
+  },
+  {
+   "from": "cpy-torah-scroll",
+   "to": "bks-torah",
+   "why": "Back to the shelf: the book the scroll carries is the books ring's foundation."
+  },
+  {
+   "from": "core",
+   "to": "cpy-variants",
+   "why": "Ground: the Core's 'copies of copies' has a number, and this point gives it with its context."
+  },
+  {
+   "from": "core",
+   "to": "trn-lxx",
+   "why": "Ground: translation begins inside the book's own world — the Core's library was being translated before it was finished being gathered."
+  },
+  {
+   "from": "trn-lxx",
+   "to": "trn-hexapla",
+   "why": "Second instrument: Origen's columns are the Septuagint's first great critical examination."
+  },
+  {
+   "from": "trn-hexapla",
+   "to": "cpy-discipline",
+   "why": "Kinship: the Hexapla's side-by-side method is textual criticism in embryo."
+  },
+  {
+   "from": "trn-lxx",
+   "to": "trn-vulgate",
+   "why": "The relay: Jerome's Latin replaced the Greek as the West's working Bible — by going behind it to the Hebrew."
+  },
+  {
+   "from": "trn-vulgate",
+   "to": "can-trent",
+   "why": "Ratified: Trent's decree made the Vulgate the defined edition as it defined the canon."
+  },
+  {
+   "from": "trn-vulgate",
+   "to": "trn-gutenberg",
+   "why": "Printed: Gutenberg's choice of the Vulgate made Jerome's Latin print's first monument."
+  },
+  {
+   "from": "trn-gutenberg",
+   "to": "trn-erasmus",
+   "why": "The turn: print's second Bible revolution was not multiplication but a new base text."
+  },
+  {
+   "from": "trn-erasmus",
+   "to": "trn-tyndale",
+   "why": "The instrument: Tyndale translated from the Greek Erasmus had put in his hands."
+  },
+  {
+   "from": "trn-tyndale",
+   "to": "trn-geneva",
+   "why": "The relay continues: Geneva stands on Tyndale as the licensed versions did."
+  },
+  {
+   "from": "trn-geneva",
+   "to": "trn-kjv",
+   "why": "Provocation and answer: the Geneva notes called forth the noteless royal version."
+  },
+  {
+   "from": "trn-kjv",
+   "to": "trn-tyndale",
+   "why": "The debt confessed: the KJV's wording is, by the usual estimate, mostly Tyndale's where it follows him."
+  },
+  {
+   "from": "trn-luther",
+   "to": "trn-erasmus",
+   "why": "Same source, other tongue: Luther's September Testament worked from Erasmus' Greek too."
+  },
+  {
+   "from": "trn-luther",
+   "to": "can-protestant",
+   "why": "Binding as doctrine: Luther's Bible physically performs the Protestant canon's redrawing."
+  },
+  {
+   "from": "trn-wycliffe",
+   "to": "trn-oldenglish",
+   "why": "The completion: Wycliffe's circle finished what the glossators had only laddered toward."
+  },
+  {
+   "from": "trn-wycliffe",
+   "to": "trn-tyndale",
+   "why": "The pattern set: prohibition, smuggling and fire attend both the manuscript and the printed English Bible."
+  },
+  {
+   "from": "trn-revision",
+   "to": "trn-kjv",
+   "why": "Supersession: the revision era begins by rebuilding the text beneath the version it revered."
+  },
+  {
+   "from": "trn-revision",
+   "to": "cpy-editions",
+   "why": "The base: the revisers translated from the critical editions the copyists ring describes."
+  },
+  {
+   "from": "trn-philosophies",
+   "to": "trn-vulgate",
+   "why": "The old line: Jerome's 'sense for sense' is Nida's spectrum argued in the fourth century."
+  },
+  {
+   "from": "trn-philosophies",
+   "to": "trn-global",
+   "why": "Theory at scale: the global enterprise staffs both ends of the spectrum, language by language."
+  },
+  {
+   "from": "trn-dss-effect",
+   "to": "man-dss",
+   "why": "The cause: the scrolls' thousand-year reach is what moved the modern versions' base text."
+  },
+  {
+   "from": "trn-dss-effect",
+   "to": "trn-revision",
+   "why": "The mechanism: the RSV's Isaiah is this point's effect in a single famous rendering."
+  },
+  {
+   "from": "core",
+   "to": "trn-kjv",
+   "why": "Ground: the KJV is the Core's 'most translated' claim in its most famous single form."
+  },
+  {
+   "from": "core",
+   "to": "qst-waits",
+   "why": "Ground: the sphere closes where the Core opened — a library whose life is not over."
+  },
+  {
+   "from": "qst-q",
+   "to": "wrt-q",
+   "why": "The open form: the writing ring filed Q as a hypothesis; here it stands as a question awaiting evidence."
+  },
+  {
+   "from": "qst-urtext",
+   "to": "cpy-discipline",
+   "why": "The discipline's own doubt: the method's goal is this point's question."
+  },
+  {
+   "from": "qst-authors-open",
+   "to": "wrt-dating",
+   "why": "Provisional files: this point names which of the writing ring's standings are softest."
+  },
+  {
+   "from": "qst-forgeries",
+   "to": "man-dss",
+   "why": "The shadow: the scrolls' fame created the market the forgers supplied."
+  },
+  {
+   "from": "qst-newfinds",
+   "to": "man-papyri",
+   "why": "The continuing stratum: the papyri's road — sand and patience — still delivers."
+  },
+  {
+   "from": "qst-newfinds",
+   "to": "qst-forgeries",
+   "why": "Two faces of new evidence: the same decade's finds include the genuine and the fake, told apart by testing."
+  },
+  {
+   "from": "qst-archaeology",
+   "to": "man-teldan",
+   "why": "Method and instance: the Tel Dan point is this point's doctrine in one stone."
+  },
+  {
+   "from": "qst-archaeology",
+   "to": "man-ketef",
+   "why": "Method and instance: the amulets show what the ground can prove — a text's age, not its story."
+  },
+  {
+   "from": "qst-why-canons",
+   "to": "can-table",
+   "why": "The unexplained table: the canons ring's final count is this question's datum."
+  },
+  {
+   "from": "qst-enoch-return",
+   "to": "can-enoch",
+   "why": "The casualty reconsidered: the book that fell out is the book the question asks about."
+  },
+  {
+   "from": "qst-languages-left",
+   "to": "trn-global",
+   "why": "The other side of the count: the translations ring's 750 is this point's unfinished remainder."
+  },
+  {
+   "from": "qst-digital",
+   "to": "cpy-codex",
+   "why": "The fourth form: the screen is the codex's heir — the book changes shape again."
+  },
+  {
+   "from": "qst-digital",
+   "to": "man-sinaiticus",
+   "why": "Precedent: the codex reunified online in 2009 is the digital age's first biblical monument."
+  },
+  {
+   "from": "qst-hebrew-oldest",
+   "to": "man-dss",
+   "why": "The gap's far edge: the scrolls are where the darkness lifts — this question is about before them."
+  },
+  {
+   "from": "qst-hebrew-oldest",
+   "to": "qst-urtext",
+   "why": "Kindred depths: the dark centuries and the forked original are the same problem at two depths."
+  },
+  {
+   "from": "qst-waits",
+   "to": "cpy-torah-scroll",
+   "why": "Still by hand: the living scroll is the closing point's first exhibit."
+  },
+  {
+   "from": "qst-waits",
+   "to": "trn-global",
+   "why": "Still translating: the global count is the closing point's second exhibit."
+  },
+  {
+   "from": "core",
+   "to": "qst-q",
+   "why": "Ground: Q is the sphere's emblem of an honest open question — decidable in principle, undecided in fact."
+  },
+  {
+   "from": "bks-torah",
+   "to": "bks-psalms",
+   "why": "Mirror: the Psalter's five books answer the Torah's five — the shelf's own symmetry."
+  },
+  {
+   "from": "bks-torah",
+   "to": "bks-languages",
+   "why": "Tongue: the Torah is the Hebrew language's foundational corpus in this brain."
+  },
+  {
+   "from": "bks-prophets-writings",
+   "to": "bks-genres",
+   "why": "Kinds: the Prophets and Writings are where the shelf's genre variety is widest."
+  },
+  {
+   "from": "bks-prophets-writings",
+   "to": "bks-psalms",
+   "why": "Within the Writings: the Psalter stands among the histories and wisdom books of its own division."
+  },
+  {
+   "from": "bks-order",
+   "to": "can-lxx-canon",
+   "why": "Source of the order: the Christian arrangement descends from the Greek collection's shelving."
+  },
+  {
+   "from": "bks-letters",
+   "to": "bks-languages",
+   "why": "Tongue: the letters are the koine Greek of the languages point, at work."
+  },
+  {
+   "from": "bks-nt",
+   "to": "bks-genres",
+   "why": "Kinds: the New Testament's four kinds are four of the shelf's genres."
+  },
+  {
+   "from": "bks-gospels",
+   "to": "bks-languages",
+   "why": "Trace: the gospels' preserved Aramaic words are the languages point's smallest exhibit."
+  },
+  {
+   "from": "bks-deutero",
+   "to": "bks-languages",
+   "why": "Tongue: the deuterocanonical books survive in Greek — language is part of their story."
+  },
+  {
+   "from": "bks-span",
+   "to": "bks-scale",
+   "why": "From span to size: a thousand years of writing produced the counts this point tallies."
+  },
+  {
+   "from": "bks-scale",
+   "to": "cpy-counting",
+   "why": "Counted twice: the versions' word-counts and the Masoretes' letter-counts are one impulse, two ages."
+  },
+  {
+   "from": "can-lxx-canon",
+   "to": "trn-lxx",
+   "why": "The same shelf: the wider Greek canon is the Septuagint's table of contents, received whole."
+  },
+  {
+   "from": "can-orthodox",
+   "to": "man-alexandrinus",
+   "why": "The shelf in a book: the Orthodox canon's breadth is visible bound inside this codex."
+  },
+  {
+   "from": "can-ethiopian",
+   "to": "man-dss",
+   "why": "Preservation's other road: the scrolls restored Enoch's opening; Ethiopia never lost its end."
+  },
+  {
+   "from": "can-samaritan",
+   "to": "man-dss",
+   "why": "Witness: the Samaritan text's agreements with scroll manuscripts make it a voice in the textual record."
+  },
+  {
+   "from": "can-criteria",
+   "to": "can-table",
+   "why": "Outcome: the criteria's centuries of sifting produced the table of counts."
+  },
+  {
+   "from": "man-nash",
+   "to": "man-p52",
+   "why": "The two floors: the oldest Hebrew leaf and the oldest Greek fragment are the record's twin minima."
+  },
+  {
+   "from": "man-nash",
+   "to": "man-aleppo",
+   "why": "The Hebrew line: from one liturgical leaf to the Masoretes' crowned standard."
+  },
+  {
+   "from": "man-aleppo",
+   "to": "man-sassoon",
+   "why": "Near-contemporaries: Sassoon and Aleppo are the ben Asher age's two surviving monuments."
+  },
+  {
+   "from": "man-sassoon",
+   "to": "man-count",
+   "why": "Priced witness: the auction record is the count point's abundance given a market value."
+  },
+  {
+   "from": "man-teldan",
+   "to": "man-count",
+   "why": "One among many: the stele's single inscription stands against the Greek tradition's thousands."
+  },
+  {
+   "from": "man-vaticanus",
+   "to": "man-alexandrinus",
+   "why": "The trio completed: Vaticanus and Alexandrinus differ as witnesses book by book — the codices are libraries, not voices."
+  },
+  {
+   "from": "wrt-documentary",
+   "to": "bks-torah",
+   "why": "The subject: the hypothesis is a theory of this book's making — the Torah itself."
+  },
+  {
+   "from": "wrt-doc-critics",
+   "to": "wrt-dating",
+   "why": "Standing: the critics' revision is part of the dating ranges' fine print."
+  },
+  {
+   "from": "wrt-oral",
+   "to": "qst-hebrew-oldest",
+   "why": "The darkness: the oral centuries are the open question's terrain."
+  },
+  {
+   "from": "wrt-q",
+   "to": "wrt-gospel-authors",
+   "why": "One investigation: who wrote the gospels and what they copied are the same file."
+  },
+  {
+   "from": "wrt-paul-disputed",
+   "to": "can-criteria",
+   "why": "Test applied: apostolicity, the first criterion, is the disputed letters' whole question."
+  },
+  {
+   "from": "wrt-gospel-authors",
+   "to": "bks-gospels",
+   "why": "Back to the shelf: the names in question are the headings on these four books."
+  },
+  {
+   "from": "wrt-daniel",
+   "to": "bks-deutero",
+   "why": "The Greek Daniel: the additions in the deuterocanonical shelf belong to this book's own transmission."
+  },
+  {
+   "from": "wrt-daniel",
+   "to": "wrt-revelation",
+   "why": "Genre kin: Daniel's visions are Revelation's grammar, learned across the testaments."
+  },
+  {
+   "from": "wrt-revelation",
+   "to": "bks-genres",
+   "why": "Kind: apocalyptic is the genres point's strangest shelf, and this is its canonical exemplar."
+  },
+  {
+   "from": "wrt-isaiah",
+   "to": "trn-revision",
+   "why": "One verse: Isaiah 7:14's rendering is the revision controversy's most famous exhibit."
+  },
+  {
+   "from": "wrt-histjesus",
+   "to": "bks-letters",
+   "why": "Earliest witness: the field's documentary base starts with these letters, before any gospel."
+  },
+  {
+   "from": "wrt-histjesus",
+   "to": "wrt-dating",
+   "why": "Frame: the field works inside the dating ranges this ring opens with."
+  },
+  {
+   "from": "wrt-pseudepigraphy",
+   "to": "man-alexandrinus",
+   "why": "Bound as scripture: the Clement letters in this codex show ascription's authority in the manuscript age."
+  },
+  {
+   "from": "wrt-paul-genuine",
+   "to": "wrt-dating",
+   "why": "Anchors: the seven letters' dates are the ranges' firmest pegs."
+  },
+  {
+   "from": "cpy-vowels",
+   "to": "man-leningrad",
+   "why": "The laminated page: this codex is where consonants and points are seen together, complete."
+  },
+  {
+   "from": "cpy-vowels",
+   "to": "cpy-torah-scroll",
+   "why": "The contrast: the scroll still refuses the points — two strata, two living forms."
+  },
+  {
+   "from": "cpy-mark",
+   "to": "man-sinaiticus",
+   "why": "The absence located: this codex is one of the two great witnesses that end Mark at 16:8."
+  },
+  {
+   "from": "cpy-pericope",
+   "to": "man-vaticanus",
+   "why": "The absence located: Vaticanus is among the earliest witnesses that do not carry the passage."
+  },
+  {
+   "from": "cpy-comma",
+   "to": "trn-kjv",
+   "why": "Into English: the received text carried the comma into the version that fixed it in the language."
+  },
+  {
+   "from": "cpy-chapters",
+   "to": "trn-geneva",
+   "why": "First in English: Geneva's verses are Estienne's system naturalised."
+  },
+  {
+   "from": "cpy-chapters",
+   "to": "bks-scale",
+   "why": "The count depends on the furniture: 31,102 verses exist because Estienne numbered them."
+  },
+  {
+   "from": "cpy-nomina",
+   "to": "cpy-scribes-life",
+   "why": "The culture's mark: the shorthand is the scribal workplace's most disciplined habit."
+  },
+  {
+   "from": "cpy-nomina",
+   "to": "man-papyri",
+   "why": "Early and everywhere: the papyrus books already write the sacred names contracted."
+  },
+  {
+   "from": "cpy-scribes-life",
+   "to": "man-sinaiticus",
+   "why": "The workshop preserved: this codex's correctors are the scribal day's best-documented crew."
+  },
+  {
+   "from": "cpy-codex",
+   "to": "man-papyri",
+   "why": "The form's childhood: the papyri are the codex revolution caught in progress."
+  },
+  {
+   "from": "trn-hexapla",
+   "to": "cpy-editions",
+   "why": "Ancestor: the critical edition's apparatus descends from Origen's columns."
+  },
+  {
+   "from": "trn-oldenglish",
+   "to": "trn-vulgate",
+   "why": "The ladder's text: the glosses lean on Jerome's Latin, word by word."
+  },
+  {
+   "from": "trn-oldenglish",
+   "to": "bks-psalms",
+   "why": "The portion rendered: Alfred's Psalms are this shelf's book in the vernacular first."
+  },
+  {
+   "from": "trn-wycliffe",
+   "to": "trn-gutenberg",
+   "why": "Manuscript to print: the Wycliffite Bible's 250 hand copies measure what the press was about to change."
+  },
+  {
+   "from": "trn-luther",
+   "to": "trn-geneva",
+   "why": "Two Reformations, two Bibles: Geneva's version answers Wittenberg's across the confessional line."
+  },
+  {
+   "from": "trn-philosophies",
+   "to": "trn-kjv",
+   "why": "The preface as philosophy: the KJV's own account of itself is a position on the spectrum."
+  },
+  {
+   "from": "trn-dss-effect",
+   "to": "cpy-editions",
+   "why": "The conduit: the scrolls reach the versions through the critical editions' apparatus."
+  },
+  {
+   "from": "qst-authors-open",
+   "to": "wrt-doc-critics",
+   "why": "The liveliest file: the Torah's seams are where new models still appear yearly."
+  },
+  {
+   "from": "qst-authors-open",
+   "to": "qst-q",
+   "why": "Companion unknowns: the open authorships and the lost source are the field's standing invitations."
+  },
+  {
+   "from": "qst-why-canons",
+   "to": "can-criteria",
+   "why": "Explanation sought: the criteria describe the sifting; why it sifted differently by region is the open part."
+  },
+  {
+   "from": "qst-why-canons",
+   "to": "qst-enoch-return",
+   "why": "The test case: Enoch's divergent fate is the canon question in one book."
+  },
+  {
+   "from": "qst-enoch-return",
+   "to": "man-dss",
+   "why": "The return's evidence: the Aramaic fragments are what 'readable again' rests on."
+  },
+  {
+   "from": "qst-languages-left",
+   "to": "trn-lxx",
+   "why": "The arc's ends: translation began with one people's need; thousands of peoples' needs remain."
+  },
+  {
+   "from": "qst-languages-left",
+   "to": "qst-digital",
+   "why": "The new forms: audio and sign-language Bibles are the digital age's answer to unwritten tongues."
+  },
+  {
+   "from": "qst-hebrew-oldest",
+   "to": "man-ketef",
+   "why": "The punctuation: the silver amulets are the only light in this darkness the record currently has."
+  },
+  {
+   "from": "qst-forgeries",
+   "to": "qst-archaeology",
+   "why": "The method applied: provenance and laboratory testing are archaeology's tools turned on the market."
+  },
+  {
+   "from": "qst-newfinds",
+   "to": "man-sassoon",
+   "why": "Resurfacing: Sassoon's own career — lost, found, sold — is the finds story in one codex."
+  },
+  {
+   "from": "qst-urtext",
+   "to": "cpy-variants",
+   "why": "The fork in the data: the variant mass is where the two-edition problem becomes visible."
+  }
+ ]
+}

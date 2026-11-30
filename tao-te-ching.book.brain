@@ -1,0 +1,1316 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "book",
+ "title": "THE TAO TE CHING — five thousand words, no certain author, and two thousand years of readers, mapped as one sphere",
+ "authored": "2026-11-30",
+ "author": "Nyx",
+ "directed_by": "80 — a book brain for the Mystery Brains project, made under 80's commission (2026-11-30): 'do a brain on the most famous religious texts.' Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a book — the Tao Te Ching (Daodejing): eighty-one short chapters, some five thousand Chinese characters, attributed for two thousand years to a sage called Laozi. One discipline runs through the map, and it is the wall this project keeps with every sacred text. The brain maps the TEXT: its manuscripts, versions, commentaries, transmission and scholarship. What the Taoist traditions hold about this book is stated as what the traditions hold, accurately and in their own terms. This brain adjudicates no theological claim — it affirms none and denies none. Doctrine and devotion are not its subject; the book is. Within that wall, the ordinary rules of evidence rule: what the spade and the laboratory have established is stated as fact; what scholars debate is filed as debate, at its standing; what tradition hands down is filed as tradition, at its standing. The record is remarkable enough without trespass: a book whose author its first biographer could not pin down, whose earliest surviving copy lacks its famous first chapter, and which the world's languages have never stopped re-translating. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "Five thousand words, no certain author",
+  "text": "The Tao Te Ching is the shortest great book in the world: eighty-one chapters, roughly five thousand Chinese characters, an hour's reading. Tradition gives it an author — Laozi, the Old Master, a Zhou archivist who is said to have written it at a mountain pass and vanished westward. The record gives it something stranger. Its first biographer, Sima Qian, writing five centuries after the supposed life, offers three different men and declines to choose. The earliest surviving copy of the text, bamboo slips buried about 300 BC and excavated in 1993, contains only a third of the book, in a different order, without its celebrated first chapter. The earliest complete copies, on silk from a tomb sealed in 168 BC, put the book's second half first. The text the world reads descends through a commentary written by a prodigy who died at twenty-three. Around this small, unstable book, civilisations built: a commentary tradition two millennia deep, a religion that received it as scripture and deified its author, an empire that claimed descent from him, and a translation flood — more versions than almost any book on earth — that has not stopped yet. This sphere holds the whole record: the author, the making, the buried books, the book itself, the commentaries, the scripture, and the crossings."
+ },
+ "rings": [
+  {
+   "id": "the-author",
+   "name": "THE AUTHOR",
+   "note": "The man the book is named for: Sima Qian's biography and its three candidates, the meeting with Confucius as tradition hands it down, and the modern doubt — the record's own uncertainty, filed as uncertainty."
+  },
+  {
+   "id": "the-making",
+   "name": "THE MAKING",
+   "note": "How the book was composed: sayings before chapters, layers before a text — the accretion scholarship, the linguistic evidence, and the case for an early core, each at its standing."
+  },
+  {
+   "id": "the-buried-books",
+   "name": "THE BURIED BOOKS",
+   "note": "The manuscripts the tombs gave back: Guodian's bamboo, Mawangdui's silk, the Peking slips, Dunhuang's paper — and what they did to every settled question about this book."
+  },
+  {
+   "id": "the-book",
+   "name": "THE BOOK ITSELF",
+   "note": "The received architecture: eighty-one chapters, two halves, five thousand words, a voice with no speaker, and a first line that has defeated two centuries of translators."
+  },
+  {
+   "id": "the-commentaries",
+   "name": "THE COMMENTARIES",
+   "note": "Two thousand years of readers writing back: Han Feizi's statecraft glosses, Heshang Gong's cultivation reading, Wang Bi's recension, an emperor's own commentary."
+  },
+  {
+   "id": "the-scripture",
+   "name": "THE SCRIPTURE",
+   "note": "The book's second life, stated as the traditions' own history: received into religious Taoism as scripture, its author deified as Lord Lao — held, recited, and enshrined, in the traditions' terms."
+  },
+  {
+   "id": "the-crossings",
+   "name": "THE CROSSINGS",
+   "note": "The book's third life: the translation flood into the world's languages — Waley, Lau, Feng and English, Mitchell, Le Guin — and the questions the whole record still leaves open."
+  }
+ ],
+ "memories": [
+  {
+   "id": "aut-biography",
+   "ring": "the-author",
+   "title": "Sima Qian writes the life — five centuries late",
+   "date": "c. 100 BC",
+   "text": "Every life of Laozi descends from a page and a half in the Shiji, the Grand Historian Sima Qian's history, written around 100 BC — roughly five centuries after the man is supposed to have lived. The biography stands at chapter 63 of the Shiji, shared with the Legalist Han Fei, and it is a strange founding document: brief, vivid, and openly unsure of itself. It gives Laozi a name, a home, a job and a famous meeting; then, in the same breath, it offers two other men he might have been, and closes by reporting lifespans of a hundred and sixty, even two hundred years. Everything the later world 'knows' about the book's author — the archive, the meeting with Confucius, the ride to the western pass — flows from this single late source and the anecdotes that gathered around it. The record's first fact about the author is therefore a fact about the record: the biography is evidence for what the Han dynasty believed, at five centuries' remove, and only through that for the man himself."
+  },
+  {
+   "id": "aut-archivist",
+   "ring": "the-author",
+   "title": "Li Er, keeper of the Zhou archives",
+   "date": "tradition",
+   "text": "The biography's core identification is precise in the way of a personnel file. Laozi, Sima Qian says, was a man of Ku county in the state of Chu; his surname was Li, his given name Er, his courtesy name Dan; and he served the Zhou royal house as keeper of the archives — the official in charge of the court's storehouse of records. The detail has shaped the legend ever since: the book's author as a librarian, a keeper of old writings who watched a dynasty decay from inside its memory. It is an attractive fit, and this brain files it exactly where it stands — as the identification offered by a biography written half a millennium later, uncorroborated by any document from the Zhou court itself. No archive list, no inscription, no contemporary text names a Li Er in that office. The archivist is the tradition's Laozi: the figure the record hands down, neither provable nor dismissible from the evidence that survives."
+  },
+  {
+   "id": "aut-confucius",
+   "ring": "the-author",
+   "title": "The meeting with Confucius — TRADITION",
+   "date": "tradition",
+   "text": "TRADITION — the founding scene of the legend, filed as tradition. Sima Qian records that Confucius travelled to the Zhou capital to ask Laozi about the rites, and was rebuked for his pride and ambition: give up your arrogant airs and your many desires, the older man says, and something may be made of you. Confucius, returning to his disciples, is made to deliver the verdict that fixed Laozi's image forever: birds can fly, fish can swim, beasts can run — but the dragon rides the wind and clouds, and Laozi is like a dragon. Variants of the meeting appear in the Zhuangzi and in ritual texts, always as edifying anecdote. The story's existence in early literature is a documented fact; the meeting itself cannot be verified, and Confucius's own Analects — compiled by his school — never mention Laozi at all. This brain files the dragon speech where the record puts it: the most influential scene in the book's legend, and evidence about the legend, not about the sixth century BC."
+  },
+  {
+   "id": "aut-pass",
+   "ring": "the-author",
+   "title": "The pass, the keeper, and the book — TRADITION",
+   "date": "tradition",
+   "text": "TRADITION — the biography's account of how the book came to be, filed as the tradition's own story. Seeing the Zhou house in decline, Sima Qian says, Laozi departed. At the pass — later tradition names it Hangu, the gate westward — the keeper of the pass, Yin Xi, begged him: since you are going into retirement, write us a book. So Laozi wrote a work in two parts, of five thousand and some characters, speaking of the meaning of the dao and of de, and went on his way; and no one knows where he ended. The scene does enormous work in the tradition: it gives the book a birthplace, a midwife, a size, and an author who exits history at the moment of writing. It also founded a cult site and two thousand years of art. As history it rests on the same single late biography; as the tradition's account of its own scripture's origin, it is a first-class fact of the record, and it is filed here as exactly that."
+  },
+  {
+   "id": "aut-laolaizi",
+   "ring": "the-author",
+   "title": "Candidate two: Lao Laizi",
+   "date": "c. 100 BC",
+   "text": "The uncertainty about Laozi is not a modern invention laid over a once-clear record; it stands in the record's first paragraph. Having told the archivist's story, Sima Qian immediately adds: some say that Lao Laizi was also a man of Chu, a contemporary of Confucius, who wrote a book in fifteen sections on the practice of the dao. The Grand Historian does not choose between his candidates, and does not hide that he cannot. Lao Laizi may be a double of the same figure, a second sage folded into the first, or a genuinely different man whose book and name were absorbed into the greater legend. Nothing survives to decide it — no text of Lao Laizi's fifteen sections exists. The point matters for method: when modern scholars say the author of the Tao Te Ching is uncertain, they are not correcting the tradition from outside. They are repeating, with better tools, the hesitation of the tradition's own first historian."
+  },
+  {
+   "id": "aut-dan",
+   "ring": "the-author",
+   "title": "Candidate three: the Grand Historian Dan",
+   "date": "c. 374 BC",
+   "text": "Sima Qian's third possibility moves the man a full century. Or again, he writes, Laozi was Dan, Grand Historian of Zhou, who in 374 BC received Duke Xian of Qin and predicted the rise of his house — an interview dated, by Sima Qian's own arithmetic, a hundred and twenty-nine years after the death of Confucius. If this Dan is the book's author, the meeting with Confucius is impossible and the book belongs to the fourth century BC — which happens to be where the linguistic evidence independently points. Sima Qian, having offered a sixth-century sage, a shadowy double, and a fourth-century historian, closes the biography by noting that the world is unsure of the matter, and that some give Laozi a life of more than two hundred years. The biography thus contains its own refutation of any simple reading: the man dissolves, inside his founding document, into a span of three centuries and a rumour of immortality."
+  },
+  {
+   "id": "aut-name",
+   "ring": "the-author",
+   "title": "'Laozi' is a title before it is a name",
+   "date": "any year",
+   "text": "Begin with the word. Laozi means 'the Old Master': lao, old; zi, the honorific for a teacher. It is a style of address, not a personal name — the sort of title that attaches to a revered figure whose biography a community no longer needs, or never had. Later tradition played on the word: legends told that the master was born old, white-haired from the womb — the 'old child' — a folk etymology that turned the title into a miracle. For the historian the title's vagueness is itself evidence. A sayings tradition circulating under an honorific can gather material the way a proverb gathers attributions: wisdom seeks a sage's name, and 'the Old Master' is a name built to receive it. This does not prove the book had no single author. It shows that the name on the cover was never the kind of name that could settle the question — a fact the scholarship ring of this brain keeps in view at every step."
+  },
+  {
+   "id": "aut-zhuangzi",
+   "ring": "the-author",
+   "title": "Laozi in the Zhuangzi",
+   "date": "4th–3rd c. BC",
+   "text": "The other great early witness is not a biography but a storybook. The Zhuangzi, compiled in the fourth and third centuries BC, stages Lao Dan — the same figure under his courtesy name — in a series of dialogues and deathbed scenes: instructing Confucius, confounding lesser sages, and, in one famous passage, being mourned with a restraint that rebukes the mourners. These anecdotes are older than Sima Qian's biography and independent of it, and they agree with it on almost nothing except the essentials of the image: an elder of uncanny authority, associated with the dao, already half-legendary to the men writing about him. The Zhuangzi's Laozi is a character in other men's parables — which is to say, by the time the written record opens, the figure was already a literary property, available for use. Two early witnesses, the parables and the biography, do not converge on a checkable life. They converge on a legend already in motion."
+  },
+  {
+   "id": "aut-silence",
+   "ring": "the-author",
+   "title": "The silence of the contemporary record",
+   "date": "6th–3rd c. BC",
+   "text": "The hardest fact in this ring is an absence. No document that can be dated to the sixth century BC — the traditional lifetime — names Laozi, quotes the book, or knows an archivist Li Er. The Analects of Confucius, the record of the very school whose master supposedly met him, are silent. Inscriptions are silent. The earliest datable engagements with Laozi sayings belong to the fourth and third centuries BC: anecdotes in the Zhuangzi, glosses in the Han Feizi, sayings in circulation among Warring States thinkers. Arguments from silence are never proof; archives perish, and bamboo rots. But the shape of the silence matters. For a figure of the stature the tradition claims — teacher of Confucius, keeper of the royal archive — the paper trail begins not in his century but two hundred years later, and begins as legend. Every honest account of the author starts from this gap, whether it ends by bridging it with faith in the tradition or by redating the book to the centuries that actually attest it."
+  },
+  {
+   "id": "aut-historicity",
+   "ring": "the-author",
+   "title": "The modern verdict on the man",
+   "date": "20th–21st c.",
+   "text": "Most scholars who work on the text today doubt that a single sixth-century author wrote it. The grounds are cumulative: the book's language and rhymes fit the fourth and third centuries BC better than the sixth; its sayings surface in other Warring States texts as common property; its earliest manuscripts show a text still being assembled around 300 BC; and its supposed biography was already three men's lives in its first telling. On the mainstream reading, 'Laozi' names an attribution that a tradition grew around — a school, a line of teachers, a body of sayings that acquired a sage. The position is a scholarly judgement on evidence, not a laboratory result, and this brain files it at exactly that standing: the consensus of the field, openly revisable, which the buried manuscripts have so far only strengthened. Beside it the traditional account remains on the record, stated in this ring in its own terms. The brain does not choose between a verdict of scholarship and a claim of tradition; it shows each with its papers in order."
+  },
+  {
+   "id": "aut-attribution",
+   "ring": "the-author",
+   "title": "Why the name held anyway",
+   "date": "any year",
+   "text": "Whatever the man's history, the name did real work, and the record of that work is solid. In early China, texts travelled under masters' names the way ships fly flags: a school's sayings were its master's sayings, and the attribution was the filing system of an entire literature. For centuries the book was simply called the Laozi — the master's name as the title — and under that name it was copied, glossed, catalogued, and eventually canonised. Commentators wrote on 'Laozi.' Emperors claimed descent from 'Laozi.' A religion deified 'Laozi.' The figure's documentary weakness and his cultural strength are not in contradiction; they are the same phenomenon seen from two sides. A name too vague to falsify is a name that can carry anything, and this one carried a book through two thousand years of copying that might otherwise have scattered its sayings to the winds. The author question, in other words, has two answers that do not compete: as biography, unresolved; as the book's vessel, indispensable."
+  },
+  {
+   "id": "mak-sayings",
+   "ring": "the-making",
+   "title": "A book of sayings, not a treatise",
+   "date": "4th–3rd c. BC",
+   "text": "Read the received book straight through and its form announces itself: eighty-one short units — rhymed couplets, paradoxes, images of water and valleys and uncarved wood — with no continuous argument, no narrative, no named speaker, no occasion. Nothing in it resembles a treatise composed at a desk in one campaign of writing. It resembles, instead, a sayings collection: units built to be memorised, quoted, and carried separately, the way the Analects gather a master's remarks — except that here even the master's frame is gone. Form is the first evidence for how the book was made, and it points the same way as the manuscripts do. Material that circulates as separable sayings can be gathered, reordered, expanded and trimmed by many hands over generations without any of them being 'the author' in the modern sense. The accretion model in the next point is not a theory imposed on the book from outside; it is the shape the book's own units suggest before any spade touches the ground."
+  },
+  {
+   "id": "mak-accretion",
+   "ring": "the-making",
+   "title": "The accretion model",
+   "date": "20th–21st c.",
+   "text": "The working model of most modern scholarship runs as follows. In the Warring States centuries, sayings associated with the Laozi tradition circulated among teachers and courts — spoken, memorised, copied onto bamboo in small bundles. Communities kept them; editors gathered them; the gatherings grew, absorbed new material, shed some, and were re-sorted, until by the late third century BC something close to the received bulk existed, and Han editors gave it the fixed shape of eighty-one chapters. The model earns its standing by explaining what the single-author story cannot: the text's repetitions and recombinations, its shifting registers, the differing selections in the Guodian bundles, and the absence of any trace of the book in the century of its supposed composition. It is filed here as scholarship's mainstream account — a model, supported by the manuscript evidence at every point where the two can be compared, and not provable line by line, because the process it describes left no minutes. The alternative it displaced is stated fairly in this ring's closing point."
+  },
+  {
+   "id": "mak-graham",
+   "ring": "the-making",
+   "title": "A. C. Graham and the linguistic strata",
+   "date": "1989",
+   "text": "The sinologist A. C. Graham gave the accretion model its sharpest scholarly form. Arguing from the text's grammar and from the behaviour of disyllabic compound words in its rhymes, Graham concluded that strata of the book must postdate the mid-Warring States period, and he proposed a compilation date around 250 BC — two and a half centuries after the traditional author's supposed ride to the pass. Graham's methods were those of historical linguistics: features of language change at roughly knowable rates, and a text's layers can be sorted by the features they carry, as geology sorts strata by their fossils. His conclusions were debated in detail — individual datings in this field are always contestable — but the direction of the evidence he marshalled has held: wherever the language of the book can be tested against dated material, it answers as a text of the fourth and third centuries BC. Graham's work stands in this brain as the type specimen of the linguistic case."
+  },
+  {
+   "id": "mak-rhymes",
+   "ring": "the-making",
+   "title": "Rhyme, the spade inside the text",
+   "date": "any year",
+   "text": "Much of the Tao Te Ching is verse: rhymed in the Old Chinese of its centuries, built in parallel couplets meant for the ear. That music is also a dating instrument. Rhyme schemes change as pronunciation changes, so passages whose rhymes sit awkwardly with their neighbours may come from different strata or different regions — seams in the text that a reader of the modern language cannot hear but a reconstruction of the ancient one can. The manuscripts add a second kind of internal evidence: the Guodian slips carry grammatical particles, notably ye, that the received text has largely shed, showing the sayings still being grammatically smoothed as copyists transmitted them — the text being sanded toward classical regularity across the centuries. Together the rhymes and the particles give the book a stratigraphy: layers distinguishable inside the wording itself. This brain files the method, not any single result: the datings drawn from it are probabilistic, argued case by case, and they consistently favour a Warring States compilation over a Spring-and-Autumn author."
+  },
+  {
+   "id": "mak-guodian19",
+   "ring": "the-making",
+   "title": "Chapter 19, before the sharpening",
+   "date": "c. 300 BC",
+   "text": "One variant, small enough to fit in a sentence, carries a whole argument. The received chapter 19 opens with a famous polemic: abandon sageliness and discard wisdom; abandon benevolence and discard righteousness — a direct attack on the Confucian virtues, benevolence and righteousness named and rejected. The Guodian slips' version of the same passage reads otherwise: where the received text attacks benevolence and righteousness, the slips target artifice and deceit, and the people's return to filial care follows without any virtue having been denounced. Scholars widely read the difference as transmission history made visible: the anti-Confucian edge of the passage was sharpened as the text passed through the polemical centuries, a general counsel against pretence honed into a named attack on a rival school's watchwords. The inference is an inference — filed as the reading most scholars draw, not as a laboratory fact — but it is the kind of evidence only a buried manuscript could give: the same passage, caught before and after its editing."
+  },
+  {
+   "id": "mak-pool",
+   "ring": "the-making",
+   "title": "A shared pool of sayings",
+   "date": "4th–3rd c. BC",
+   "text": "The Tao Te Ching did not circulate in a sealed world. Lines and near-lines of its material surface across the Warring States literature: in the Zhuangzi's chapters, in the Han Feizi, in the Wenzi, in texts that quote a saying without naming any book at all. Sometimes the traffic can be directed — a later text quoting an earlier one — but often it cannot, and the honest picture is ecological: a pool of aphorisms in common circulation, drawn on by many collections, each crystallising its own selection. This matters for the authorship question, because it dissolves the assumption underneath it. If the sayings were common property before they were a book, then asking who wrote the book may be like asking who wrote a proverb tradition: the meaningful makers are the keepers and gatherers, most of them anonymous, spread over generations. The pool is documented in the parallels themselves; which collection drank first, in any given case, is usually beyond recovery, and this brain leaves those cases open."
+  },
+  {
+   "id": "mak-doublets",
+   "ring": "the-making",
+   "title": "The text repeats itself",
+   "date": "any year",
+   "text": "A single author revising his own treatise prunes his repetitions; a compilation keeps them. The Tao Te Ching keeps them. Whole formulas recur across distant chapters — reversal is the movement of the dao; the soft overcomes the hard; water benefits all things and does not contend — restated in chapter after chapter with small variations, like a theme a tradition kept re-voicing. Individual images do the same work in different settings: water in chapters 8, 66 and 78; the valley in 6, 28 and 66; the infant, the mother, the uncarved block, returning as refrains. Scholars catalogue these doublets and recombinations as the fingerprints of unit transmission: sayings and half-sayings that lived separately, were gathered more than once, and were never finally deduplicated by a single editorial hand. The repetitions are not flaws to be explained away. They are the book's sedimentary layers showing at the surface — the accretion model visible to any reader who reads with a concordance."
+  },
+  {
+   "id": "mak-two-books",
+   "ring": "the-making",
+   "title": "Two booklets before one book",
+   "date": "2nd c. BC",
+   "text": "The received book's two halves may have had separate lives before their marriage. The evidence is physical: the Mawangdui silk copy B heads each half with its own title — De, Dao — and its own character count, presenting them as two texts bound in sequence; the Peking University bamboo Laozi does the same. Scholarship's inference follows naturally: the Dao collection and the De collection circulated as companion booklets, each complete enough to be titled and counted, before editors fused them into a single classic with a single name. The fusion would explain the halves' distinct flavours — the De half's heavier concentration of political counsel, the Dao half's cosmological openings — and the ease with which the early Han could still read them in the reverse order. Filed as a scholarly model resting on manuscript presentation: the booklets are documented as separate titled units in the earliest complete copies; the separate circulation before that is the reasonable, unprovable extension."
+  },
+  {
+   "id": "mak-editors",
+   "ring": "the-making",
+   "title": "Editors, not an author",
+   "date": "any year",
+   "text": "Under the accretion model, the book's real makers are a class of people history never names: the teachers who carried sayings in memory, the communities that kept bundles of them, the copyists who smoothed their grammar, and the editors who chose, ordered and titled. The Guodian tomb catches the process mid-act: three bundles of Laozi material, differently selected, copied on different slips in different formats — someone's working library, or a teacher's course pack, buried with its owner around 300 BC. Whoever assembled those bundles was doing to the sayings exactly what this model says was always done to them. The contrast with the tradition's scene at the pass is total, and this brain holds both without blending them: tradition gives the book a single birth, at a gate, in a day; the record shows a long gestation in many hands. What the record cannot give the editors is names. The book that bears one man's name was, on the evidence, made by dozens whose names are gone."
+  },
+  {
+   "id": "mak-eightyone",
+   "ring": "the-making",
+   "title": "Where eighty-one came from",
+   "date": "1st c. BC",
+   "text": "The architecture every reader navigates by — eighty-one chapters in two parts — is a Han-dynasty overlay on older, looser material. The Guodian slips have no chapter grid at all; the Mawangdui copies have the two great sections but not the received chapter divisions. Tradition credits the fixing of the text to the imperial bibliographer Liu Xiang (79–8 BC), who collated the Laozi for the palace library; whether or not his hand did this work, the era is right: the decades around the turn of the era are when China's inherited texts were systematically edited into standard editions. The number itself invited ratification — eighty-one is nine times nine, and nine was the number of imperial completeness; a classic in eighty-one chapters wore its authority in its table of contents. Filed as the record stands: the division is an editorial act of the Han, its agent attributed by tradition, its effect total — no reader since has met the book except through the grid."
+  },
+  {
+   "id": "mak-window",
+   "ring": "the-making",
+   "title": "The composition window",
+   "date": "4th–2nd c. BC",
+   "text": "The evidence brackets the book's making between firm posts. On the early side: sayings in circulation by the fourth century BC, attested in the period's literature, and a substantial corpus — a third of the received bulk — copied onto bamboo by about 300 BC. On the late side: complete two-part copies on silk in a tomb sealed in 168 BC, differing from the received text in order and wording but recognisably the same book. Between those posts, most scholarship places the compilation in the fourth and third centuries BC: the sayings gathered, layered, and substantially completed in the Warring States, then edited into the classic in the Han. The traditional dating — a sixth-century author — stands outside the bracket, two centuries before its earliest post. This brain files the bracket as the standing position of the field, with the tradition's date preserved on the record beside it. Brackets can move: one tomb, dug tomorrow, could move them. That is how this record has always advanced."
+  },
+  {
+   "id": "mak-defence",
+   "ring": "the-making",
+   "title": "The case for an early core",
+   "date": "any year",
+   "text": "Fairness requires the other side stated at full strength. The accretion model proves layering; it does not prove that the earliest layer is late. Oral transmission precedes writing everywhere in early China, and sayings carried in memory leave no bamboo to excavate — the absence of a sixth-century manuscript is exactly what the sixth century would leave behind even if a historical Laozi taught then. Some scholars accordingly hold that a core of the material may descend from an early teacher, perhaps even a Zhou archivist whose name and office the tradition remembered while the centuries added their strata around his sayings. Others defend substantial early dating on readings of the linguistic evidence itself. This brain files the early core as the record files it: a live hypothesis, neither provable nor excludable on present evidence, held by a minority of specialists and by the tradition entire. What would settle it — a pre-fourth-century witness — does not currently exist. The question stays open because the ground has not yet answered it."
+  },
+  {
+   "id": "bur-tomb",
+   "ring": "the-buried-books",
+   "title": "Guodian: a tomb opened by robbers",
+   "date": "1993",
+   "text": "In October 1993 archaeologists at Guodian, near Jingmen in Hubei province, excavated a looted tomb because they had to: robbers had breached it, water was entering, and what remained had to be rescued. Tomb No. 1 at Guodian was a burial of the state of Chu, nine kilometres from the old Chu capital, sealed around 300 BC in the last decades of the Warring States. Inside lay some eight hundred bamboo slips — the published count is 804 — a whole library in strips: Confucian treatises, political essays, and, in three bundles, the oldest Laozi the world has ever seen. The tomb's occupant was an elderly noble of rank; an inscription has suggested he may have been a tutor to a Chu crown prince, a proposal this brain files as a proposal. What is certain is the library's character: a working collection of the era's thought, in which Laozi sayings sat on the same shelf as the Confucian texts the received book would later be read against."
+  },
+  {
+   "id": "bur-census",
+   "ring": "the-buried-books",
+   "title": "Guodian: three bundles, a third of the book",
+   "date": "c. 300 BC",
+   "text": "The Laozi material at Guodian is not a book; it is three bundles of slips, distinguished by their sizes and binding marks, conventionally labelled Laozi A, B and C. Together they carry about two thousand characters corresponding to parts of thirty-one of the eighty-one received chapters — roughly a third of the received text's five thousand. When the slips were published in 1998, in the volume Guodian Chumu Zhujian, the effect on the field was immediate: here was the text of the Tao Te Ching as it stood around 300 BC, centuries closer to its making than any witness previously known — closer, indeed, than the traditional author's lifetime is to Sima Qian. The bundles' testimony runs through this whole brain: they anchor the composition window, they catch the polemic of chapter 19 before its sharpening, and they pose, in their very partialness, the question of what 'the book' was before it was finished. The earliest Laozi is a selection. Everything else is commentary on that fact."
+  },
+  {
+   "id": "bur-no-first",
+   "ring": "the-buried-books",
+   "title": "Guodian: the missing first chapter",
+   "date": "c. 300 BC",
+   "text": "The most famous sentence in Chinese philosophy is not in its earliest manuscript. The Guodian bundles contain nothing corresponding to received chapters 67 through 81, and nothing of chapter 1: the opening line — the dao that can be spoken is not the constant dao — is absent from the oldest surviving Laozi. The material the bundles do carry ranges across received chapters 2 to 66, in an order that matches no later edition. Two readings of the absence divide the field, and this brain files both. The bundles may be excerpts: a teacher's selection from a book that already existed whole, in which case chapter 1 may have existed and simply not been chosen. Or the bundles may catch the text in an earlier state of assembly, in which case the celebrated opening was positioned — or composed — later than the material that now follows it. The slips cannot choose between these readings. What they establish beyond argument is narrower and still remarkable: around 300 BC, Laozi material circulated in selections that did not begin where the book now begins."
+  },
+  {
+   "id": "bur-order",
+   "ring": "the-buried-books",
+   "title": "Guodian: chapters out of order, one in two pieces",
+   "date": "c. 300 BC",
+   "text": "Lay the Guodian bundles beside the received text and the architecture dissolves. Passages that stand as single chapters today appear in the bundles in different sequences, grouped with different neighbours; what is now chapter 64 survives in two separate pieces, in different bundles, as if it were still two sayings awaiting their join. Chapter boundaries — the joints every modern reader feels as natural — are simply not there: the slips run their units together in an order governed by principles no one has recovered, if the bundles were ever governed by a single principle at all. The lesson generalises beyond this one text. In the manuscript culture of bamboo, a 'book' was a physical arrangement of bound strips, and arrangements could be re-tied. The Guodian Laozi is what a classic looks like before the binding hardens: a repertoire. The received Tao Te Ching's order, so familiar it feels like meaning, is one arrangement that history ratified — the buried books preserve the era when it had rivals."
+  },
+  {
+   "id": "bur-taiyi",
+   "ring": "the-buried-books",
+   "title": "Taiyi Sheng Shui — the companion that was lost",
+   "date": "c. 300 BC",
+   "text": "Bundle C of the Guodian Laozi closes with a text the received tradition does not contain at all: a short cosmological essay, named by modern scholars from its opening words Taiyi Sheng Shui — The Great One Gives Birth to Water — tracing the generation of the world from the Great One through water, heaven, earth, and the turning year. It travelled with the Laozi sayings in the same bundle, copied for the same reader, and then vanished from the tradition for twenty-three centuries: no catalogue lists it, no commentary quotes it, until the tomb gave it back. Its presence reframes the bundles. The Guodian Laozi was not an excerpt from our book; it was a small library of its own, in which sayings we know kept company with a cosmology we lost. The canon, this point insists, is a survivor's list. For every text the tradition carried forward, the tombs keep finding the ones it set down — and no one can say how much of the Laozi's original company is still underground."
+  },
+  {
+   "id": "bur-mawangdui",
+   "ring": "the-buried-books",
+   "title": "Mawangdui: a library on silk",
+   "date": "1973",
+   "text": "In December 1973, excavators at Mawangdui, outside Changsha in Hunan, opened the third of three Han-dynasty tombs — the burial, sealed in 168 BC, of a son of Li Cang, chancellor of the kingdom of Changsha. In a lacquer box in the tomb lay manuscripts written on silk: works of philosophy, medicine, astronomy and statecraft, maps and charts, some thirty texts amounting to a great household's library. Among them were two copies of the Laozi — at a stroke, the oldest manuscripts of the book known anywhere, older by more than five centuries than any previously available. The Mawangdui silk texts transformed the study of early China across a dozen fields at once; for this book they did something specific. For the first time, scholars could read the Tao Te Ching in a form copied within living memory of the Han editing that fixed it — and compare, character by character, what the received tradition had preserved and what it had changed."
+  },
+  {
+   "id": "bur-ab",
+   "ring": "the-buried-books",
+   "title": "Laozi A and Laozi B",
+   "date": "before 168 BC",
+   "text": "The two silk copies are distinguished as Laozi A and Laozi B, and their differences are a dating instrument. Copy A is written in a script still close to the older seal forms, and it does not avoid the personal name of the Han founder — evidence its copying predates the full enforcement of the imperial name taboo. Copy B is written in the clerical script of the Han bureaucracy and does observe the taboo, placing its copying later, in the early decades of the dynasty. Both were buried in 168 BC; both descend, scholars judge, from a common ancestor text; and they differ from each other in wording at hundreds of points — two cousins, not twins. Their joint presence in one tomb is itself a datum: by the early second century BC the book was worth owning twice in one household, in two recensions. The received text would eventually descend from neither directly, but the silk copies let scholars triangulate the tradition — where A and B agree against the received text, the received text has likely moved."
+  },
+  {
+   "id": "bur-dedao",
+   "ring": "the-buried-books",
+   "title": "De before Dao",
+   "date": "before 168 BC",
+   "text": "Both silk copies commit what, to any modern reader, looks like an inversion: they place the De section — the material of received chapters 38 to 81 — before the Dao section, chapters 1 to 37. Read in the Mawangdui order, the book opens with chapter 38's discourse on the highest virtue and arrives at the famous first line only in its second half; scholars accordingly call the silk arrangement a Dedaojing, the Classic of De and Dao. Copy B underlines the structure by heading each section with its title and its character count, as if shelving two works in one binding. The inversion is the buried books' most eloquent lesson. The received order — Dao first, the cosmological opening line as the book's front door — is an editorial decision, made somewhere between the silk copies and the received text, and then ratified so completely that its alternative became invisible for two thousand years. The tombs did not just give the book older words. They gave it back its other shape."
+  },
+  {
+   "id": "bur-huanglao",
+   "ring": "the-buried-books",
+   "title": "The Four Canons that travelled before it",
+   "date": "before 168 BC",
+   "text": "On the silk, Laozi B does not travel alone. Copied ahead of it are four texts ascribed to the Yellow Emperor — works of political philosophy, long lost to the transmitted tradition, which scholars identify with the Huangdi Sijing, the Yellow Emperor's Four Canons, and group under the label Huang-Lao: the Yellow Emperor joined with Laozi as patron of a school of statecraft. The pairing is hard evidence about how the book was read in the early Han: not yet primarily as a mystic's manual, but as one wing of a governing philosophy — the Laozi as a statesman's text, shelved with the Yellow Emperor's ordinances in a chancellor's family tomb. Contexts like this are what manuscripts give that texts alone cannot. The received tradition remembers the Tao Te Ching's religious and philosophical lives in detail; the silk preserves its first institutional life, in the luggage of power, before either of those had fully formed."
+  },
+  {
+   "id": "bur-taboo",
+   "ring": "the-buried-books",
+   "title": "The emperor's name in the first line",
+   "date": "2nd c. BC",
+   "text": "The silk copies' version of the first line reads, in its key word, heng: the dao that can be spoken is not the heng — the constant — dao. The received text reads chang in the same place, a near-synonym. The substitution has a documented cause: Liu Heng was the personal name of Emperor Wen of Han (reigned 180–157 BC), and under the imperial name taboo his name's character could not be written by his subjects; copyists therefore wrote chang wherever heng had stood, and the replacement outlived the dynasty by two millennia. The silk copies, made before the substitution conquered the tradition, preserve the older word. The point is small and total. The most quoted sentence in Chinese philosophy carries, in its received form, the fingerprint of an emperor's name — a political fact fossilised inside a metaphysical one, recoverable only because a tomb kept the pre-taboo reading. Every claim that the received text simply is the ancient text must answer this character."
+  },
+  {
+   "id": "bur-peking",
+   "ring": "the-buried-books",
+   "title": "The Peking University slips",
+   "date": "2009",
+   "text": "In 2009 Peking University acquired a cache of Western Han bamboo slips — a rescued collection, reportedly recovered from circulation abroad and donated to the university — containing, among much else, a complete Laozi. The Peking slips date to the Western Han, roughly the era of Emperor Wu (reigned 141–87 BC), and they matter out of proportion to their age because of their agreements: like the Mawangdui silk, the Peking Laozi places the De section before the Dao, with the sections titled and the chapters divided — a third buried witness, independent of the Changsha tomb, testifying that the De-first arrangement was no local eccentricity but a living form of the book in the Han. Each new manuscript narrows the space in which the received text's history can be imagined. The tradition's account of its own book — one author, one order, one wording — now stands against three excavated witnesses, none of which fully matches it, all of which match each other more than they match it."
+  },
+  {
+   "id": "bur-dunhuang",
+   "ring": "the-buried-books",
+   "title": "Dunhuang: the cave of copies",
+   "date": "early 11th c. sealed",
+   "text": "The third great reservoir of the book's manuscripts is not a tomb but a sealed cave. At Dunhuang, on the edge of the desert in Gansu, a library cave was walled up in the early eleventh century and reopened in 1900, holding tens of thousands of manuscripts — among them dozens of copies and fragments of the Laozi from the medieval centuries, in the hands of monks, officials and schoolmasters, some glossed, some worn by use. Dunhuang's Laozi manuscripts show the book in its long medieval life: copied constantly, commented in the margins, carried to the empire's edge. And the cave kept one treasure no tomb had: the sole surviving fragment of the Xiang'er commentary, the Celestial Masters' reading of the book, preserved on a single manuscript now in the British Library's Stein collection. Where Guodian and Mawangdui rewrote the book's beginnings, Dunhuang documents its endurance — the centuries in which the text, its shape now fixed, multiplied across a continent on paper."
+  },
+  {
+   "id": "bur-effect",
+   "ring": "the-buried-books",
+   "title": "What the tombs did to the book",
+   "date": "1973–2009",
+   "text": "Before 1973, the history of the Tao Te Ching was a history of prefaces: the received text stood essentially unchallenged, and questions about its making were argued from its internal features and the tradition's own accounts. The buried manuscripts changed the discipline's centre of gravity. The book became a documented textual tradition with datable stages — bamboo selections around 300 BC, silk copies before 168 BC, a Han bamboo edition, medieval paper copies — each stage checkable against the next. Questions that had been matters of taste became matters of evidence: the order of the halves, the wording of the first line, the sharpening of a polemic, the lateness of the chapter grid. This brain is built downstream of that change. Its author ring can file Sima Qian's hesitations precisely because the manuscripts showed how right hesitation was; its making ring can speak of accretion because the stages of assembly are lying in museums. The tombs did not solve the book. They made its unsolved state a matter of record."
+  },
+  {
+   "id": "txt-eightyone",
+   "ring": "the-book",
+   "title": "Eighty-one chapters",
+   "date": "Han era fixing",
+   "text": "The received architecture is a marvel of smallness: eighty-one chapters, none titled, most shorter than a page, the longest a short essay and the briefest a handful of lines. The count itself was fixed in the Han editorial age and has been remarked ever since — eighty-one is nine times nine, and nine was the number of completeness in the imperial symbolism the Han editors breathed; whether the symmetry was designed or ratified after the fact, it gave the classic a table of contents that feels like a proof of design. Readers cite the book by chapter number the way they cite scripture by verse, and the grid is so familiar that it disappears into the text. The buried books are the corrective: the slips know no chapters, the silk knows only the two great sections. Eighty-one is not the book's skeleton; it is the frame the Han built around an older body — a frame so well made that two thousand years of readers have mistaken it for the body itself."
+  },
+  {
+   "id": "txt-dao-half",
+   "ring": "the-book",
+   "title": "The Dao half — chapters 1 to 37",
+   "date": "received order",
+   "text": "The first half of the received book takes its name from its opening word: the Daodejing's first part is the Daojing, the Classic of the Way, chapters 1 to 37. It holds the book's cosmological register — the nameless beginning of heaven and earth, the dao that does nothing and leaves nothing undone, the valley spirit, the uncarved block — braided with its teaching on rule: the sage who governs by emptying hearts and filling bellies, the weapons that are instruments of ill omen, the state small and the people few. It ends, in chapter 37, where it began: the dao is ever nameless, and if kings would hold to it, the ten thousand things would order themselves. In the Mawangdui order this half stood second, and something in the reading changes with the position: met after the De chapters, the first line arrives as a culmination rather than a door. The received order made it a door — the most famous threshold in Chinese literature — and this brain reads it in both positions, because the record preserves both."
+  },
+  {
+   "id": "txt-de-half",
+   "ring": "the-book",
+   "title": "The De half — chapters 38 to 81",
+   "date": "received order",
+   "text": "The second half is the Dejing, the Classic of De — virtue, power, the efficacy a thing has by being what it is — chapters 38 to 81. It opens with a deliberate paradox that inverts the Confucian ladder: the highest virtue does not virtue, and so has virtue; the lowest virtue never loses virtue, and so has none. The half that follows is the book's most political: chapters on war and punishment, on taxes and hunger, on the people starving because their rulers eat too much in taxes; and its most tender: the three treasures of chapter 67 — compassion, frugality, and not daring to be first in the world; the newborn child; the soft water that wears down stone. It closes with chapter 81's quiet settlement of accounts: true words are not beautiful, beautiful words are not true; the sage does not hoard; the way of heaven benefits and does not harm; the way of the sage acts and does not contend. In the silk copies this half came first. The book's ending was once its middle."
+  },
+  {
+   "id": "txt-5000",
+   "ring": "the-book",
+   "title": "Five thousand words",
+   "date": "tradition's measure",
+   "text": "Sima Qian already gives the book its measure: five thousand and some characters, written at the pass. Modern editions of the received text count between roughly five thousand two hundred and five thousand seven hundred characters, depending on the recension and on how variant characters are reckoned — the tradition's round number is honest. The brevity is a fact with long consequences. A five-thousand-word classic can be memorised entire, and was; can be carved on stone, copied by a schoolboy, carried by a refugee, recited in an hour's ritual; can be translated in a season, and re-translated by every generation that finds the last version's English ageing. The book's whole afterlife — the commentaries that outweigh it a thousandfold, the religion that enshrined it, the translation flood — is the afterlife of a text small enough to be held entire in one mind. Other classics are libraries. This one is a stone that a civilisation kept turning in its hand for two thousand years, and the turning wore the facets this brain maps."
+  },
+  {
+   "id": "txt-firstline",
+   "ring": "the-book",
+   "title": "The first line",
+   "date": "received text",
+   "text": "Six characters, twice: dao ke dao, fei chang dao; ming ke ming, fei chang ming — the dao that can be dao'd is not the constant dao; the name that can be named is not the constant name. The line's machinery is grammatical: dao serves as both noun — the way — and verb — to speak of, to tread, to follow — and the sentence turns on that double duty, asserting and withdrawing in one breath. The silk copies write it with the older word heng where the received text has chang, and with grammatical particles the received text drops, so that even this, the most stable sentence in the book, exists in the record in more than one wording. Everything the book will do is prefigured here: the distrust of names, the confidence that the real thing survives its descriptions, the style that advances by paradox. Two thousand years of commentary and two centuries of translation begin at these twelve characters — and the commentary ring and the crossings ring of this brain are, in large part, the history of readers failing and refusing to fail at this one line."
+  },
+  {
+   "id": "txt-translation-problem",
+   "ring": "the-book",
+   "title": "One line, a hundred first lines",
+   "date": "1842–present",
+   "text": "Set the famous Englishings side by side and they diverge like witnesses: 'The Tao that can be told is not the eternal Tao' (Feng and English). 'The Way that can be told of is not an unvarying way' (Waley). 'The Tao that can be trodden is not the enduring and unchanging Tao' (Legge, 1891). The divergence is not translator failure. The classical Chinese underdetermines what English must decide: it does not mark tense, number, or the boundary between noun and verb, and its oldest copies carry no punctuation — every parsing is an interpretation, every rendering a small commentary wearing translation's clothes. The first line is merely the most visible case of the book's general condition: five thousand characters so compressed that each generation of readers, Chinese and foreign alike, must rebuild the sense from the inside. This is why the commentaries multiply and why the translations never finish. The text does not resist translation out of mystery-mongering. It is genuinely, structurally, underdetermined — a fact of its grammar, filed here as the crossings ring's founding problem."
+  },
+  {
+   "id": "txt-voice",
+   "ring": "the-book",
+   "title": "A voice with no speaker",
+   "date": "any year",
+   "text": "Almost nothing in the book says who is speaking. There is no frame — no 'the Master said,' no disciple's question, no court, no journey — of the kind that carries the Analects or the Gospels. A first person surfaces occasionally ('I alone am different from others,' chapter 20), and 'the sage' is described in the third person throughout, but the voice that delivers the sayings belongs to no characterised speaker: it is the tradition speaking in its own person, or an author who has effaced himself so completely that the effacement became the style. The anonymity is evidence as well as atmosphere. Sayings collections shed their frames as they travel — attribution migrates to the title page, to the catalogue, to the legend — and this book shed everything: no place, no date, no audience, no author's name inside its own covers. What remains is the purest case in world literature of a text whose authority was made to rest entirely on its sentences, because there was nothing else left for it to rest on."
+  },
+  {
+   "id": "txt-rhyme-form",
+   "ring": "the-book",
+   "title": "Verse wearing prose's clothes",
+   "date": "any year",
+   "text": "Most modern editions print the book as prose paragraphs, and most of it is not prose. Large stretches are rhymed verse in Old Chinese — parallel couplets, refrains, lines balanced against lines — composed for the ear and the memory in a culture where a text's survival depended on being carried in minds as much as on bamboo. The verse form is not decoration on the argument; it is a large part of the transmission technology, and it doubles as evidence: the rhymes, as the making ring records, are how scholars detect the seams between strata. Critical editions increasingly mark the verse structure — line breaks where the rhymes fall — and the book changes character when they do: aphorisms become stanzas, and the sage's voice becomes a singer's. Filed as a fact of the text's construction, with its double duty noted: the music that preserved the sayings is the same music that dates them."
+  },
+  {
+   "id": "txt-two-titles",
+   "ring": "the-book",
+   "title": "Two titles, two identities",
+   "date": "by late 2nd c. AD",
+   "text": "For its first centuries the book had one name: the Laozi — the master's name doing duty as a title, as with the Zhuangzi and the Han Feizi. Its second name is an honour: Daodejing, the Classic of the Way and of De. Tradition credits the elevation to Emperor Jing of Han (reigned 157–141 BC), in whose reign the work is said to have been raised to the rank of jing — a classic, a scripture-grade text; the compound title is securely fixed in sources by the end of the second century AD. The double naming records the book's double identity with unusual honesty. 'Laozi' is the sayings of a master, a human book with an author's name. 'Daodejing' is a classic, an institution's book, shelved with the canon and eventually inside a religion's canon too. The text did not change when its title did. Its status did — and status, for a book, is a material fact: it decides who copies you, who comments on you, and who is forbidden to let you perish."
+  },
+  {
+   "id": "txt-noname",
+   "ring": "the-book",
+   "title": "The author who never appears",
+   "date": "any year",
+   "text": "Search the five thousand characters for the author and he is not there. The text never names Laozi, Li Er, or Dan; it mentions no Zhou court, no archive, no Confucius, no pass, no datable event of any kind. The sage it describes is a type, not a person — 'the sage' as a grammatical position, the one who knows. Every thread connecting the book to its supposed author runs outside the text: through Sima Qian's biography, through catalogues and prefaces, through the tradition's memory. Inside the covers there is only the teaching, unattributed and unlocated, claiming a source older than names — the nameless beginning of heaven and earth. Whether that self-erasure was the design of a single retiring author or the natural result of centuries of frameless transmission is one of the questions the record leaves open. The fact itself is not open: the most famous authorial name in Chinese philosophy appears nowhere in the book that bears it."
+  },
+  {
+   "id": "txt-received",
+   "ring": "the-book",
+   "title": "The received text is Wang Bi's",
+   "date": "3rd c. AD recension",
+   "text": "The Tao Te Ching the world reads is a specific edition with a specific editor. The received text descends from the recension of Wang Bi, the third-century prodigy whose commentary made one wording of the book canonical; the rival recension of Heshang Gong runs beside it, differing in hundreds of small readings; and since 1973 both have been checked against the silk copies, and since 1993 against the bamboo. To say 'the text' is therefore always to simplify a stack: Warring States sayings, Han chapter grid, Wei-dynasty recension, medieval copies, modern critical editions. This brain keeps the stack's layers labelled wherever a point depends on one of them. The simplification is unavoidable in ordinary speech — readers need a book, not a bibliography — but the sphere's discipline is to remember, at every point, which layer is speaking. The book itself, the actual object of two thousand years of devotion and study, is the stack: all of it, in order, with the seams showing."
+  },
+  {
+   "id": "com-hanfeizi",
+   "ring": "the-commentaries",
+   "title": "Han Feizi: the first commentator",
+   "date": "3rd c. BC",
+   "text": "Commentary on this book begins almost as early as the book can be traced, and it begins as statecraft. Inside the Han Feizi — the great Legalist synthesis of the third century BC — two chapters, 'Explaining the Laozi' (Jie Lao) and 'Illustrating the Laozi' (Yu Lao), quote passages of the sayings and gloss them, one as doctrine and one through historical anecdotes, into a manual of rule: how a ruler keeps his ministers ignorant of his intentions, how softness at the summit preserves power. The readings are tendentious, as all the readings in this ring will be, and precious for exactly that reason: they prove that by the late Warring States the sayings circulated in a form stable enough to quote and authoritative enough to be worth capturing for a rival school. The first commentary is an annexation. It would not be the last — the history of this book's interpretation is a history of strong readers making it theirs, and it starts here, within living memory of the compilation itself."
+  },
+  {
+   "id": "com-yanzun",
+   "ring": "the-commentaries",
+   "title": "Yan Zun and the Zhigui",
+   "date": "1st c. BC",
+   "text": "By the Western Han the book had professional commentators. Yan Zun, a scholar of the first century BC, composed the Laozi Zhigui — 'Pointing Out the Purport of the Laozi' — a chapter-by-chapter reading of the De half, of which the De portion survives. The Zhigui matters less for any single gloss than for what its existence proves: a developed commentary culture around the book before the Common Era, with editions, schools and disputes, almost all of it now lost. The surviving commentaries of the tradition are the visible fraction of a mostly vanished library — for every Heshang Gong or Wang Bi whose work the centuries carried, there were shelves of readings that perished with their bamboo and paper. This brain files the Zhigui as the type specimen of that submerged majority: evidence that the commentary tradition was already old, crowded, and argumentative when the Han editors fixed the text it argued over."
+  },
+  {
+   "id": "com-heshang",
+   "ring": "the-commentaries",
+   "title": "Heshang Gong, the Old Man by the River",
+   "date": "date debated",
+   "text": "The most influential commentary in the book's Chinese life travels under a name that is not a name: Heshang Gong, the Old Man by the River — by legend a recluse of the Han who expounded the book to an emperor and vanished. Scholarship cannot give him a biography and argues about his century, placing the work variously from the Eastern Han to the Wei–Jin period. What is not argued is the commentary's reading and its reach. Heshang Gong binds the chapters to self-cultivation: governing a state and governing a body become one art, the sage's stillness a discipline of breath, essence and desire. For most of imperial China, this was simply how the book was read — the Heshang Gong commentary was copied, printed, and studied more widely than any rival, and its recension of the text stands beside Wang Bi's as one of the two received forms. A commentary by an anonymous legend outsold the prodigies. The record files that fact without embarrassment: in this tradition, authority attached to the reading, not the résumé."
+  },
+  {
+   "id": "com-wangbi",
+   "ring": "the-commentaries",
+   "title": "Wang Bi: the prodigy who fixed the text",
+   "date": "AD 226–249",
+   "text": "Wang Bi wrote the commentary that conquered the book before he was twenty-four, and died in AD 249, aged twenty-three. A founder of Xuanxue — the 'Dark Learning' that re-read the old classics as metaphysics — he glossed the Laozi with famous restraint: brief, exact notes that unfold the text's logic of being and non-being and refuse allegory, anecdote and occult machinery alike. His Laozi is a philosopher's book, the ancestor of every reading that treats the five thousand words as a system. But Wang Bi's deeper legacy is textual: his recension — his choice among variant characters, his ordering, his chapter text — became the received Tao Te Ching, the form in which the world has read it since. When any modern edition prints the book, it prints, at one or two removes, the edition of a young man who died seventeen centuries ago. The commentaries ring keeps his two roles separate: the interpreter, who can be argued with, and the editor, who cannot be escaped."
+  },
+  {
+   "id": "com-two-traditions",
+   "ring": "the-commentaries",
+   "title": "Two great commentary rivers",
+   "date": "Han–Tang",
+   "text": "Stand back from the individual commentators and the tradition shows its watershed. The Chinese reading of the Laozi flows in two great channels. In one runs Heshang Gong: the book as cultivation — the body, longevity, the management of desire, the ruler's health as the state's. In the other runs Wang Bi: the book as metaphysics and statecraft of a philosophical kind — non-being as the ground of being, the sage as the still centre of a self-ordering world. Their recensions of the text itself differ in hundreds of small readings, so that the choice of commentary was also a choice of book. Nearly every later reader stands in one river or the other, or engineers a confluence: religious Taoism drank deepest from Heshang Gong's channel, the philosophical schools from Wang Bi's. This brain files the two-river map as the commentary tradition's master key — the pattern that explains why the same eighty-one chapters could serve physicians and metaphysicians for the same two thousand years without either party surrendering the text."
+  },
+  {
+   "id": "com-xianger",
+   "ring": "the-commentaries",
+   "title": "The Xiang'er: the book becomes instruction",
+   "date": "late 2nd c. AD",
+   "text": "The earliest surviving religious commentary on the book comes from the Celestial Masters, the organised Taoist movement of the late Han, and tradition ascribes it to the movement's founder Zhang Daoling or to his grandson Zhang Lu. The Xiang'er — 'Thinking of You,' from a phrase in the text — reads the Laozi as the speech of the deified Laozi himself, and glosses the chapters into precepts: rules of conduct, warnings against greed and display, instructions for a community that lived under the dao as under a law. The sage's paradoxes become a congregation's discipline. Only the first half of the commentary survives, on a single Dunhuang manuscript — the buried-books ring holds that thread — but what survives is enough to mark the hinge in the book's life: here commentary stops explaining the text and starts enforcing it. The Xiang'er is where the commentaries ring hands over to the scripture ring, and the hand-off is documented in one artefact: a cave, a manuscript, a church's textbook."
+  },
+  {
+   "id": "com-mountain",
+   "ring": "the-commentaries",
+   "title": "The mountain of commentary",
+   "date": "2nd c. BC–present",
+   "text": "The scale of the commentary tradition defeats summary, and this brain files the census instead of a catalogue. Across two millennia the Laozi accumulated commentaries in the hundreds — bibliographies of the tradition count more than seven hundred works of commentary, annotation and sub-commentary in Chinese alone — by emperors and recluses, physicians and generals, Buddhist monks and Confucian officials, most of them lost, a shelf of them preserved in the Daoist Canon. No other five thousand words in the language carry such a superstructure: the commentary outweighs the text by orders of magnitude, a mountain built on a stone. The mountain is itself evidence — about the text's underdetermination, which invites systems; about its brevity, which makes total commentary feasible; and about its prestige, which made a Laozi commentary a career's ornament. A reader who would know the book's life must know that for most of its readers, in most centuries, the book arrived wrapped in commentary thicker than itself, and was read through the wrapping."
+  },
+  {
+   "id": "com-xuanzong",
+   "ring": "the-commentaries",
+   "title": "An emperor writes his commentary",
+   "date": "AD 742",
+   "text": "In the eighth century the commentary tradition reached the throne. The Tang emperor Xuanzong (reigned 712–756) composed an imperial commentary on the Laozi — the empire's first reader glossing its classic — and in AD 742 ordered the book established in the schools: students were to study the Tao Te Ching and be examined on it, in a curriculum otherwise built on Confucian classics. The edict is a document of institutional history, and this brain files it as such: the sayings of an obscure Warring States tradition, carried into the examination halls by an emperor whose dynasty claimed the author as its ancestor. Court sponsorship had a textual consequence too — imperial editions standardised the book further, fixing the form in which the Song printers would multiply it. The arc from the Guodian teacher's bamboo bundles to the Tang examination syllabus is the arc of the whole sphere: a repertoire of sayings becoming, step by documented step, an instrument of state."
+  },
+  {
+   "id": "com-buddhist",
+   "ring": "the-commentaries",
+   "title": "Buddhist readers, borrowed ladders",
+   "date": "3rd–8th c. AD",
+   "text": "When Buddhism entered China, the Laozi became a bridge. Translators rendering Indian concepts into Chinese reached for the old book's vocabulary — its dao, its non-being, its nameless — in the practice scholars call geyi, matching concepts; and Chinese Buddhist thinkers wrote their own commentaries on the Laozi, reading it with a convert's double vision. The traffic ran both ways across the bridge: Buddhist ideas about emptiness reshaped later Chinese readings of the Laozi's non-being, even as the Laozi's terms shaped Chinese Buddhism's own language. This brain adjudicates none of the doctrines involved; what it files is transmission history, documented in translations and commentaries on both sides. The episode matters to the book's biography because it shows the text functioning as China's philosophical lingua franca — the shared classic through which a foreign religion first learned to speak Chinese, and through which Chinese readers first heard the foreign religion think."
+  },
+  {
+   "id": "com-disagreement",
+   "ring": "the-commentaries",
+   "title": "The commentators disagree — that is the data",
+   "date": "any year",
+   "text": "Lay the great readings side by side and they cannot all be paraphrases of one meaning. Han Feizi reads a manual of domination; Heshang Gong, a regimen for the body; Wang Bi, a metaphysics of non-being; the Xiang'er, a church's rule of life; Xuanzong, a syllabus for the state. Each reading is systematic, textually grounded, and incompatible with the others at the joints. A lesser discipline would treat this as noise around a signal. This brain treats it as the signal: the commentary record is a two-thousand-year experiment demonstrating what kind of object this text is — one whose compression and paradox let strong readers build whole systems in its spaces, and whose brevity lets every system claim the whole. The disagreements are the most complete documentation the book has of its own nature. They are filed here not as a problem the sphere must solve but as the phenomenon the sphere exists to map: a five-thousand-word text behaving, across twenty centuries, like a mirror large enough for civilisations."
+  },
+  {
+   "id": "com-modern",
+   "ring": "the-commentaries",
+   "title": "The critical-edition age",
+   "date": "1973–present",
+   "text": "The newest commentary tradition wears a different dress: the critical edition. Since the Mawangdui publication of the 1970s and the Guodian publication of 1998, scholars edit the book from all its witnesses at once — received recensions, silk, bamboo — printing variant readings in apparatus and arguing in footnotes, so that the modern reader's Laozi is a reconstructed text with its alternatives visible. Robert Henricks carried the new witnesses into English: the silk texts in 1989, the Guodian materials in 2000. The commentator's chair is now occupied by the textual critic, and the object of commentary has quietly become plural: not the Laozi but the Laozis, a family of texts whose relations the editions chart. This brain is a citizen of that age and says so: its own discipline — every claim filed with its witness and its standing — is the critical edition's discipline, drawn as a sphere. The mountain of commentary has not stopped growing. It has changed its method, and the method is this map's own."
+  },
+  {
+   "id": "scr-lordlao",
+   "ring": "the-scripture",
+   "title": "Lord Lao: the author deified — the tradition's account",
+   "date": "Han era onward",
+   "text": "THE TRADITION'S ACCOUNT, stated in its own terms. In the religious Taoism that formed during the Han dynasty and after, the book's author is venerated as Taishang Laojun — the Supreme Lord Lao — one of the Three Pure Ones, the highest triad of the Taoist pantheon, and a cosmic deity who reveals the dao to the ages. The Zhou archivist of Sima Qian's biography is, in the scriptures of the tradition, this god's manifestation in the world of the Zhou court. This brain records the deification as a documented development in the tradition's history — its texts, titles and cult are matters of record — and it does so without affirming or denying the tradition's teaching, which is not the brain's to judge. What can be said within the wall is historical: between the Han and the Tang, the figure of Laozi underwent the most complete transformation any author in this library has undergone — from a man his biographer could not identify to a god his worshippers could address."
+  },
+  {
+   "id": "scr-celestial",
+   "ring": "the-scripture",
+   "title": "The Celestial Masters: a church built on the book",
+   "date": "from AD 142, tradition's date",
+   "text": "THE TRADITION'S ACCOUNT, with its historical residue distinguished. The Way of the Celestial Masters — the first organised Taoist religious movement — tells that in AD 142 the deified Laozi appeared to the healer Zhang Daoling on a mountain in Sichuan, bestowed on him a covenant and a title, and commissioned him to teach. The movement Zhang founded made the Laozi its charter text: the five thousand words were its scripture, expounded to the faithful through the Xiang'er commentary, and its parishes were governed in the book's name. What the secular record independently confirms is the residue, and it is substantial: by the late second century AD a durable religious community existed in western China, organised in parishes, centred on this book and its divine author, strong enough to administer a theocratic territory in Hanzhong. A sayings collection had become the constitution of a church. The brain files the revelation as the tradition's account of itself, and the church as history."
+  },
+  {
+   "id": "scr-recitation",
+   "ring": "the-scripture",
+   "title": "Five thousand words, recited",
+   "date": "medieval era",
+   "text": "Within the tradition, the book works as scripture in the most practical sense: it is used. Medieval manuscripts from Dunhuang show working copies of the Laozi in many hands — glossed, punctuated, worn — the paper trail of a text copied for merit, studied by priests, and recited in ritual settings. The book's brevity, noted in the book ring as a literary fact, is here a liturgical one: five thousand words can be memorised whole by an ordinand, recited entire in a single sitting, carried complete into any ceremony. Scriptures many times its length are excerpted for use; this one is used whole. The tradition's own valuation is visible in the copying itself — generation after generation of scribes spending their hours on the same five thousand characters, in caves at the empire's edge as in capital monasteries. This brain files the practice as practice: the documented behaviour of communities toward their book, which is the scripture ring's proper evidence."
+  },
+  {
+   "id": "scr-canon",
+   "ring": "the-scripture",
+   "title": "A place in the Daoist Canon",
+   "date": "compiled across dynasties",
+   "text": "The book's scriptural status has an address. As the Daoist Canon — the Daozang — was assembled across the dynasties, from the first catalogues of the fifth century to the great Ming printing, the Laozi was placed within it among the revealed scriptures, accompanied by a retinue of its commentaries, including the tradition's own religious readings. Canonical placement is an institutional fact of the plainest kind: committees, catalogues, imperial commissions, printed volumes. It is also the formal completion of the arc this sphere traces — the sayings that circulated anonymously in Warring States bundles end as canon, fixed in a state-sponsored library of the sacred, their text guarded by the machinery that guards scriptures. The brain notes, as it noted with the Tang examinations, that canonisation is something institutions do to books, and it is documented like other institutional acts: in catalogues and prefaces that anyone may check. What the canon means to the faithful is the tradition's affair; that it happened is the record's."
+  },
+  {
+   "id": "scr-bianhua",
+   "ring": "the-scripture",
+   "title": "The transformation scriptures",
+   "date": "c. 2nd c. AD onward",
+   "text": "THE TRADITION'S LITERATURE, filed as the tradition's literature. As the cult of Lord Lao grew, scriptures multiplied around him: among the earliest, the Laozi Bianhua Jing, the Scripture of Laozi's Transformations, surviving in fragments from about the second century AD, recounts the god's successive manifestations — born age after age under different names, teaching each era in the form it could receive. Later texts expanded the cycle: the archivist of Zhou becomes one appearance in a series that spans cosmic time. These writings are the tradition's own expansion of the record, and this brain files them exactly as it files Sima Qian's anecdotes: as documents of what communities believed and wrote, valuable as evidence for the tradition's inner history. The transformation scriptures matter to the book's biography because they solved, in the tradition's idiom, the problem the author ring states in the historian's: how one man could stand at the source of so much. The tradition's answer was that he was never only one man, nor only a man."
+  },
+  {
+   "id": "scr-huahu",
+   "ring": "the-scripture",
+   "title": "Laozi goes west — the conversion story",
+   "date": "c. AD 300 text",
+   "text": "THE HISTORY OF A CLAIM, filed as history. Sima Qian's biography ends with the sage departing westward to an unknown end. The tradition filled the blank: scriptures of about AD 300, above all the Laozi Huahu Jing — the Scripture of Laozi Converting the Barbarians — told that the departing Laozi travelled to India, where his teaching took form as Buddhism; in the sharpest versions, the Buddha was Laozi himself, or his disciple. The claim served the young Taoist church in its contest with the foreign faith, and Buddhists answered it for a thousand years: the story was debated before emperors in formal court disputations, most fatefully under the Mongol Yuan dynasty, after which, in 1281, the Huahu Jing and the texts supporting it were ordered burned as forgeries by the court's judgement. This brain adjudicates none of it. It files the episode as what it demonstrably is: a millennium of documented controversy over a story — the point where the book's legend became an affair of state, with censors, bonfires, and an imperial verdict on a scripture's authenticity."
+  },
+  {
+   "id": "scr-tang",
+   "ring": "the-scripture",
+   "title": "The Tang house claims the author",
+   "date": "AD 7th–8th c.",
+   "text": "The Tang dynasty (618–907) bore the surname Li — the surname Sima Qian had given the archivist — and the imperial house claimed Laozi as its ancestor. The claim was enacted, not merely asserted: Laozi received escalating posthumous imperial titles across the dynasty, culminating in Xuanzong's reign, when he was honoured as a sage-emperor of the line; temples to Lord Lao stood under state patronage; and the emperor's own commentary, filed in the commentaries ring, put the ancestor's book into the examination syllabus. Genealogy here is a political instrument, and this brain files it as one: a dynasty of possibly non-Han frontier stock anchoring its legitimacy in the most prestigious Li in the culture's memory. But the instrument had to be made of the tradition's materials — the deified author, the scripture, the cult — and the making is documented in edicts and temple records. For three centuries, the book's divine author sat, by law, at the head of the reigning family's ancestral table."
+  },
+  {
+   "id": "scr-precepts",
+   "ring": "the-scripture",
+   "title": "The book as a rule of life",
+   "date": "late Han onward",
+   "text": "In the Celestial Masters tradition the book did not only signify; it instructed. The Xiang'er commentary reads its chapters as precepts addressed to the faithful — the dao, personified in Lord Lao, laying down rules: against accumulation and display, against violence and deceit, for humility and enough — a community's ethics drawn line by line from the aphorisms. Later religious commentaries in the tradition continued the mode, prefacing the text with injunctions and reading its paradoxes as commandments with commentary attached. The function is documented in the texts themselves and in the movement's organisation, and it marks a stage in the book's life that neither 'philosophy' nor 'literature' names adequately: the stage at which a text becomes a rule under which households are registered, conduct is examined, and festivals are kept. This brain files the precepts as it files the recitation and the canon — as the recorded practice of the tradition, in the tradition's terms, within the wall that keeps the map a map."
+  },
+  {
+   "id": "scr-east",
+   "ring": "the-scripture",
+   "title": "East Asia's scripture",
+   "date": "1st millennium AD onward",
+   "text": "The book's scriptural and classical lives travelled together beyond China. In Korea, the Laozi was copied, commented, and enshrined within the peninsula's own Taoist and scholarly traditions from the Three Kingdoms era onward. In Japan, it entered with the great transmission of Chinese learning: read in temples and academies, glossed by Japanese commentators, absorbed into the intellectual furniture of Zen and of the court alike. In Vietnam it stood among the classics of the scholar's education and the scriptures of local Taoist practice. The details differ by country — in each, the book found a different balance of school text, scripture, and talisman — and this brain files the general fact with its general standing: for a thousand years, to be educated in East Asia was, among other things, to have met this book, and in its religious communities to have met it as holy. The crossings ring takes up the later, wider flood; this point marks the first, regional one, in which the book travelled as both classic and scripture at once."
+  },
+  {
+   "id": "scr-living",
+   "ring": "the-scripture",
+   "title": "The living tradition",
+   "date": "present day",
+   "text": "The scripture ring closes in the present tense, because its subject never ended. The Tao Te Ching remains in ritual use: recited in Taoist temples, printed by religious publishers, taught to ordinands, its five thousand words still doing the liturgical work the Dunhuang copies show them doing a thousand years ago. Lord Lao is venerated in active worship — his images stand in temples across the Chinese world and its diaspora, his festivals are kept, his scripture is chanted. This brain records the living tradition in the same tone as the dead manuscripts, and for the same reason: both are the record of what this book is in the world. The wall holds here as everywhere in the ring. The brain neither joins the worship nor stands outside it in judgement; it notes, accurately, that the worship continues, that the book at the centre of this sphere is not a relic but a working scripture — and that any map of the Tao Te Ching that omitted its present tense would be a map of something else."
+  },
+  {
+   "id": "scr-wall",
+   "ring": "the-scripture",
+   "title": "Why this ring is written the way it is",
+   "date": "method",
+   "text": "A point about method, placed where the method is most tested. This ring states what the Taoist traditions hold, in the traditions' own terms, because those holdings are themselves historical facts: that a community venerates Lord Lao, that a church was founded on this book, that emperors claimed the author as an ancestor — these are events in the book's life, as checkable as a tomb's sealing date, and a map that refused them would be a map with a hole where the book's second millennium should be. Where the record can test a claim — a date, a manuscript, a bonfire's edict — the brain tests it and says the result. Where a claim belongs to faith, the brain files it as the tradition's, accurately and respectfully, and stops at the wall. The wall is not scepticism and it is not belief. It is the legend on the map: this far the evidence goes; beyond it, the territory belongs to the people who live there. Every brain in this library that touches a sacred text keeps the same wall. This one states it aloud, once, here."
+  },
+  {
+   "id": "trn-first",
+   "ring": "the-crossings",
+   "title": "Westward: the first crossings",
+   "date": "1788–1891",
+   "text": "The book reached Europe in the baggage of missions. Jesuit scholars in China translated the Laozi early; a Latin rendering circulated in manuscript and was laid before the Royal Society in London in 1788 — the book's first documented appearance in the West's republic of letters. Print followed slowly: the first published European translation was Stanislas Julien's French version of 1842, made from the Chinese with the commentaries; the first English version, John Chalmers's, came in 1868; and James Legge's translation of 1891, in the Sacred Books of the East series, gave the book its Victorian dress — 'the Tao that can be trodden.' The early crossings were missionary philology: the translators were students of China rendering a classic for scholars, and their Laozi is a document of that world — footnoted, comparative, already arguing about whether the book was philosophy, mysticism, or a garbled echo of doctrines the translators brought with them. The flood begins as a stream through a library door."
+  },
+  {
+   "id": "trn-count",
+   "ring": "the-crossings",
+   "title": "The most translated book of China",
+   "date": "20th–21st c. census",
+   "text": "The census, filed with its uncertainty: the Tao Te Ching is commonly reckoned the most translated of all Chinese books and, after the Bible, among the most translated books in the world. Counts vary with the counter — whether partial versions, reprints and revisions are tallied — but the standing estimates agree in shape: more than two hundred and fifty translations into Western languages, over a hundred into English alone, and versions in dozens of the world's languages. No other work of Chinese literature is close; the Analects and the Zhuangzi trail by an order of magnitude. The flood is not a modern accident: it began in the nineteenth century and has accelerated in every decade since, through two world wars, the counterculture, and the internet. This brain files the numbers as the record's standing estimates — the counts are soft, the phenomenon is not. A five-thousand-word book from the Warring States is, by the plain arithmetic of translation, one of the most republished texts on earth."
+  },
+  {
+   "id": "trn-waley",
+   "ring": "the-crossings",
+   "title": "Waley 1934: The Way and Its Power",
+   "date": "1934",
+   "text": "Arthur Waley's The Way and Its Power (1934) made the book a serious object of English study. Waley translated from the Chinese with the commentarial tradition open beside him, and prefaced the version with a study of early Chinese thought that treated the Laozi as a document of its centuries — political, argumentative, strange — rather than as a devotional keepsake. His first line sets his register: 'The Way that can be told of is not an unvarying way' — precise, slightly austere, a scholar's English for a scholar's Laozi. For a generation, Waley's was the version the universities taught, and his framing — the book as Warring States thought, not timeless wisdom — quietly shaped the Anglophone field's questions for decades. The crossings ring files him as the flood's first great engineer: after Waley, an English reader could study the book, not merely admire it, and every later translator has worked in a landscape he surveyed."
+  },
+  {
+   "id": "trn-lau",
+   "ring": "the-crossings",
+   "title": "Lau and the Penguin Laozi",
+   "date": "1963",
+   "text": "D. C. Lau's translation of 1963, in Penguin Classics, put the book in a million coat pockets. Lau — a sinologist who also gave English its standard Analects and Mencius — rendered the Laozi in a crisp, philosophical English that treated the text as an argument to be followed rather than an atmosphere to be breathed, and his introduction stated the scholarly case on authorship and date with a plainness that startled general readers raised on the legend. The Penguin Laozi became the default citation of the Anglophone world: the version lecturers quoted and students bought. Lau himself returned to the text when the ground shifted, producing a translation based on the Mawangdui silk manuscripts — the buried books reaching, through him, the paperback shelf. His career with the book is the crossings ring in miniature: a translator's lifetime spent re-crossing the same five thousand words as the evidence changed beneath them."
+  },
+  {
+   "id": "trn-feng",
+   "ring": "the-crossings",
+   "title": "Feng and English 1972: the beloved version",
+   "date": "1972",
+   "text": "Gia-fu Feng and Jane English published their Tao Te Ching in 1972 — calligraphy by Feng, photographs by English, and renderings of a limpid, unhurried plainness that made the book feel, to its decade, less translated than overheard. Its first line — 'The Tao that can be told is not the eternal Tao' — became the most quoted English sentence of the Laozi, the form in which the Anglophone world carries the book in its head. Scholars could note where the version smoothed a difficulty or chose the beautiful reading over the defensible one; the culture had already chosen. Feng and English's Laozi is the version that hung in dormitories and sat in glove compartments, the flood's high-water mark of affection. This brain files it as what it demonstrably was: a cultural event in the form of a translation — the moment the book stopped belonging to sinology in the English-speaking world and became common property, with all the fidelity debates that common property brings."
+  },
+  {
+   "id": "trn-mitchell",
+   "ring": "the-crossings",
+   "title": "Mitchell 1988: the bestseller problem",
+   "date": "1988",
+   "text": "Stephen Mitchell's version of 1988 sold as no Laozi had sold before, and drew the sinologists' fire as none had either. Mitchell stated his method openly: he did not work from the Chinese, but from a collation of existing translations and scholarly aids, shaping the text as a poet works — by ear and by conscience. His Laozi is lucid, quotable, and, at contested points, a record of Mitchell's choices among other men's readings rather than of the Chinese. The controversy is itself a first-class datum of the translation record, and this brain files it without taking its side: the Mitchell affair is the permanent argument of the crossings made visible — what a translation owes its original, whether a version can be faithful to a book's effect while unfaithful to its words, and who may cross a text into a language. That the argument attached to a bestseller tells its own story about the book's market: by 1988 the Laozi was worth fighting over in public."
+  },
+  {
+   "id": "trn-leguin",
+   "ring": "the-crossings",
+   "title": "Le Guin 1997: a novelist's Laozi",
+   "date": "1997",
+   "text": "Ursula K. Le Guin spent years over the book and said exactly what she was doing: she knew no Chinese. Working from Paul Carus's 1898 edition, which prints the characters with word-by-word glosses, and in collaboration with the sinologist J. P. Seaton, who supplied the scholarly notes, she made what she called a rendition — a novelist's and poet's Englishing of the Laozi, offered as homage rather than as philology. The result, published in 1997, is among the most read versions in the language, and among the most honest about its own method: where Mitchell's candour was a preface's admission, Le Guin built hers into the book's apparatus, showing the reader the ladder she had climbed. The crossings ring files the pair together as the record presents them: the late twentieth century's two famous crossings by non-sinologists, one defensive and one disarming — evidence that the book had become the kind of classic that writers cross toward, as toward a mountain, whether or not they hold the surveyor's instruments."
+  },
+  {
+   "id": "trn-scholarly",
+   "ring": "the-crossings",
+   "title": "The scholars' shelf",
+   "date": "1963–present",
+   "text": "Against the poets stands the philologists' shelf, and the crossings need both. Wing-tsit Chan's translation of 1963, in his Source Book in Chinese Philosophy, gave the book its academic American form. Robert Henricks translated the Mawangdui silk texts in 1989 and the Guodian materials in 2000 — the buried books arriving in English almost as fast as scholarship could edit them. Moss Roberts's annotated version of 2001 printed the commentarial disagreements in its notes, letting the reader watch two thousand years argue at the foot of the page. The scholarly versions share a signature: variants flagged, hard characters argued, the Chinese kept in view. Read against the beloved versions, they make the crossings' deepest point: the English Laozi is not one book but a shelf of rival books, each true to a different discipline — and the reader who knows only one of them knows one Laozi among many, which is, the record suggests, the condition of every reader since the Han."
+  },
+  {
+   "id": "trn-why",
+   "ring": "the-crossings",
+   "title": "Why this book, why so many",
+   "date": "any year",
+   "text": "The flood has documentable causes, and this brain lists them as causes, not as atmosphere. The book is short: a translator can attempt it entire, as few would attempt the Zhuangzi. Its Chinese is compressed and grammatically underdetermined, so every translator must decide — visibly, on every page — what the text says, and every decision invites the next translator's dissent. It carries almost no untranslatable bulk: few names, no places, no plot, nothing that requires a reader to master a world before the first page makes sense. And its matter — power, desire, war, enough — is the permanent agenda of every society it enters. A five-thousand-word classic with no story and a bottomless well of application is the most portable great book ever made. The translation record is the proof of the mechanism: the versions multiply not despite the text's difficulty but because of its exact combination of brevity, openness and weight — a combination no other classic quite shares."
+  },
+  {
+   "id": "trn-global",
+   "ring": "the-crossings",
+   "title": "Beyond the West: the Tao of everything",
+   "date": "20th–21st c.",
+   "text": "The crossings outgrew the languages of scholarship. The book exists in dozens of tongues beyond the European majors — retranslated within living memory in most of them — and in English it spawned a derivative literature of its own: the 'Tao of' shelf, hundreds of titles applying the book to management, parenting, physics, sport, and the care of everything from motorcycles to toddlers, a publishing phenomenon documented in any large bookstore's catalogue. Scholars may wince; the record simply notes the scale. No other Chinese text has been so thoroughly naturalised into the world's vernaculars of self-help and consolation, and the naturalisation is continuous with the older crossings: the Celestial Masters made the book a rule of life, the Tang made it a syllabus, the West made it a companion. Each civilisation reads the Laozi it needs. The sphere files the 'Tao of' phenomenon without endorsement and without contempt — as the flood at its widest, where the water is shallowest and the acreage greatest."
+  },
+  {
+   "id": "trn-open",
+   "ring": "the-crossings",
+   "title": "What the record cannot settle",
+   "date": "open",
+   "text": "The sphere closes, as the Alexandria discipline requires, with the questions the record leaves genuinely open. Whether a historical Laozi wrote anything at all. Which stratum of the sayings is earliest, and whether an oral core reaches back toward the sixth century the tradition claims. Whether the Guodian bundles are excerpts from a finished book or the book itself in an earlier state of assembly. Whether the halves first travelled as De before Dao by design or by the accident of one era's binding. What the lost commentaries — the submerged majority of the tradition's reading — actually said. And how much of the received text a Warring States keeper of the sayings would recognise as his own. Each question is live, each is the kind that evidence could still move, and the evidence has a habit of arriving by spade: 1973 and 1993 re-drew this map twice in one generation. The next tomb may re-draw it again. The book that begins by doubting names has outlasted every attempt to settle its own — filed OPEN, which is where the record leaves it, and where this sphere, deliberately, ends."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "aut-biography",
+   "why": "Ground: the whole author question stands on this one late, self-doubting document — the sphere begins where the record begins."
+  },
+  {
+   "from": "aut-biography",
+   "to": "aut-archivist",
+   "why": "Content: the biography's central identification — name, home, and office — is this point's personnel file."
+  },
+  {
+   "from": "aut-archivist",
+   "to": "aut-confucius",
+   "why": "Scene: the archivist's fame rests on the meeting the tradition stages between him and Confucius."
+  },
+  {
+   "from": "aut-confucius",
+   "to": "aut-pass",
+   "why": "Sequence: the same biography that stages the meeting also stages the departure — the book is written on the way out of history."
+  },
+  {
+   "from": "aut-pass",
+   "to": "aut-laolaizi",
+   "why": "Doubt: the pass story told, Sima Qian immediately unsettles it with a second candidate."
+  },
+  {
+   "from": "aut-laolaizi",
+   "to": "aut-dan",
+   "why": "Doubt compounded: the third candidate moves the man a century and breaks the Confucius story outright."
+  },
+  {
+   "from": "aut-dan",
+   "to": "aut-name",
+   "why": "Dissolution: with three candidates spanning three centuries, the 'name' itself becomes the object of study."
+  },
+  {
+   "from": "aut-name",
+   "to": "aut-zhuangzi",
+   "why": "Second witness: the parables know the title-figure, not the biography — Lao Dan as a character, not a curriculum vitae."
+  },
+  {
+   "from": "aut-zhuangzi",
+   "to": "aut-silence",
+   "why": "Corroboration gap: the parables are early, but nothing is contemporary — the silence this point measures."
+  },
+  {
+   "from": "aut-silence",
+   "to": "aut-historicity",
+   "why": "Verdict: the modern doubt is built substantially on this silence and the linguistic dating that matches it."
+  },
+  {
+   "from": "aut-historicity",
+   "to": "aut-attribution",
+   "why": "Counterweight: the scholarly verdict explains the man; the attribution explains the book's survival — both are needed."
+  },
+  {
+   "from": "aut-attribution",
+   "to": "aut-biography",
+   "why": "Return: the name that carried the book is the name this biography fixed — the ring closes on its founding document."
+  },
+  {
+   "from": "core",
+   "to": "aut-pass",
+   "why": "Emblem: the tradition's scene of the book's birth — the sphere keeps it at the centre, labelled as tradition."
+  },
+  {
+   "from": "core",
+   "to": "mak-accretion",
+   "why": "Model: the sphere's working account of the book's making — sayings, gatherers, and centuries — stated with its standing."
+  },
+  {
+   "from": "mak-sayings",
+   "to": "mak-accretion",
+   "why": "Form to model: the separable aphorism units are the accretion model's first exhibit."
+  },
+  {
+   "from": "mak-accretion",
+   "to": "mak-graham",
+   "why": "Sharpening: Graham's linguistic argument is the model's strongest scholarly instrument."
+  },
+  {
+   "from": "mak-graham",
+   "to": "mak-rhymes",
+   "why": "Method: the rhymes and particles are the evidence Graham's kind of argument runs on."
+  },
+  {
+   "from": "mak-rhymes",
+   "to": "mak-guodian19",
+   "why": "Exhibit: the chapter 19 variant is stratigraphy caught in a single sentence — particles and polemic both reworked."
+  },
+  {
+   "from": "mak-guodian19",
+   "to": "mak-pool",
+   "why": "Context: a passage could be sharpened in transmission because the sayings lived in a common, contested pool."
+  },
+  {
+   "from": "mak-pool",
+   "to": "mak-doublets",
+   "why": "Same ecology: the shared pool outside the book and the doublets inside it are one phenomenon at two scales."
+  },
+  {
+   "from": "mak-doublets",
+   "to": "mak-two-books",
+   "why": "Scale up: recombined units within chapters; recombined booklets within the book — compilation at every level."
+  },
+  {
+   "from": "mak-two-books",
+   "to": "mak-editors",
+   "why": "Agency: booklets do not fuse themselves — the anonymous editors are the makers this point restores to the story."
+  },
+  {
+   "from": "mak-editors",
+   "to": "mak-eightyone",
+   "why": "Final act: the editors' last gift to the book was its grid — eighty-one chapters, Han-made."
+  },
+  {
+   "from": "mak-eightyone",
+   "to": "mak-window",
+   "why": "Dating: the grid's lateness is one post of the composition window; the slips are the other."
+  },
+  {
+   "from": "mak-window",
+   "to": "mak-defence",
+   "why": "Balance: the window brackets the compilation, not the possible oral core — the defence stands in the gap the bracket leaves."
+  },
+  {
+   "from": "mak-defence",
+   "to": "mak-sayings",
+   "why": "Return: an early core would still have travelled as sayings — the form point is neutral between the models, which is why it opens the ring."
+  },
+  {
+   "from": "aut-historicity",
+   "to": "mak-accretion",
+   "why": "Hand-off: the author ring's modern verdict is this ring's model, viewed from the evidence side."
+  },
+  {
+   "from": "core",
+   "to": "bur-effect",
+   "why": "Pivot: this point is the sphere's hinge — after the tombs, every other ring reads differently."
+  },
+  {
+   "from": "bur-tomb",
+   "to": "bur-census",
+   "why": "From site to census: the rescue dig's yield, counted — three bundles, thirty-one chapters, two thousand characters."
+  },
+  {
+   "from": "bur-census",
+   "to": "bur-no-first",
+   "why": "The census's shock: what the third of the book does not contain — its own first chapter."
+  },
+  {
+   "from": "bur-no-first",
+   "to": "bur-order",
+   "why": "Disorder doubled: the missing opening and the scrambled sequence are one testimony — the book not yet bound into itself."
+  },
+  {
+   "from": "bur-order",
+   "to": "bur-taiyi",
+   "why": "Company: the bundles' order is unrecoverable partly because they were a library, not a book — the lost cosmology proves it."
+  },
+  {
+   "from": "bur-taiyi",
+   "to": "bur-mawangdui",
+   "why": "Next witness: three centuries later and a world more complete — the silk library takes the story up."
+  },
+  {
+   "from": "bur-mawangdui",
+   "to": "bur-ab",
+   "why": "Contents: the lacquer box's two Laozi copies, distinguished by script and taboo into a dating instrument."
+  },
+  {
+   "from": "bur-ab",
+   "to": "bur-dedao",
+   "why": "Agreement: for all their differences, A and B agree on the great inversion — De before Dao."
+  },
+  {
+   "from": "bur-dedao",
+   "to": "bur-huanglao",
+   "why": "Setting: the inverted book travelled behind the Yellow Emperor's canons — its Han reading programme made visible."
+  },
+  {
+   "from": "bur-huanglao",
+   "to": "bur-taboo",
+   "why": "Same silk, smaller scale: the Huang-Lao context dates the copies; the taboo character dates their wording against the received text."
+  },
+  {
+   "from": "bur-taboo",
+   "to": "bur-peking",
+   "why": "Corroboration: the Peking slips repeat the silk's testimony — De first, sections titled — from an independent burial."
+  },
+  {
+   "from": "bur-peking",
+   "to": "bur-dunhuang",
+   "why": "Forward in time: from Han bamboo to the medieval cave — the book's copies multiply across a continent."
+  },
+  {
+   "from": "bur-dunhuang",
+   "to": "bur-effect",
+   "why": "Sum: three reservoirs, three eras — the buried evidence that converted the book's history from preface to record."
+  },
+  {
+   "from": "bur-effect",
+   "to": "bur-tomb",
+   "why": "Return: the effect began with a robbers' hole and a rescue dig — the ring closes where the spade first struck."
+  },
+  {
+   "from": "mak-guodian19",
+   "to": "bur-census",
+   "why": "Cross-check: the making ring's key variant is this census's material — the same slips, read as evidence of editing."
+  },
+  {
+   "from": "mak-two-books",
+   "to": "bur-dedao",
+   "why": "Same fact, two rings: the titled halves on the silk are the making ring's two-booklets model and this ring's inversion."
+  },
+  {
+   "from": "core",
+   "to": "txt-firstline",
+   "why": "Threshold: the sphere's centre opens onto the book's own opening — the line every reader and translator must cross first."
+  },
+  {
+   "from": "txt-eightyone",
+   "to": "txt-dao-half",
+   "why": "Anatomy: the grid's first half — the Dao chapters as the received order presents them."
+  },
+  {
+   "from": "txt-dao-half",
+   "to": "txt-de-half",
+   "why": "Anatomy continued: the De half, the received book's second movement and the silk copies' first."
+  },
+  {
+   "from": "txt-de-half",
+   "to": "txt-5000",
+   "why": "Measure: both halves together make the tradition's five thousand words — the size that shaped the afterlife."
+  },
+  {
+   "from": "txt-5000",
+   "to": "txt-firstline",
+   "why": "Focus: of the five thousand, the first twelve characters carry the book's whole method — and its whole difficulty."
+  },
+  {
+   "from": "txt-firstline",
+   "to": "txt-translation-problem",
+   "why": "Consequence: the line's grammar guarantees its hundred Englishings — the problem is structural, not personal."
+  },
+  {
+   "from": "txt-translation-problem",
+   "to": "txt-voice",
+   "why": "Kinship: underdetermined grammar and an absent speaker are the same condition — a text that will not fix its own reading."
+  },
+  {
+   "from": "txt-voice",
+   "to": "txt-rhyme-form",
+   "why": "Carrier: the frameless voice travelled in rhymed units — the music was the memory that preserved it."
+  },
+  {
+   "from": "txt-rhyme-form",
+   "to": "txt-two-titles",
+   "why": "Status: the sung sayings acquired a classic's title — form explains transmission, the title explains survival."
+  },
+  {
+   "from": "txt-two-titles",
+   "to": "txt-noname",
+   "why": "Paradox: the book gained a master's title while its pages never speak the master's name."
+  },
+  {
+   "from": "txt-noname",
+   "to": "txt-received",
+   "why": "Resolution of the record: with no author inside, the text's identity falls to its editors — and the received editor is Wang Bi."
+  },
+  {
+   "from": "txt-received",
+   "to": "txt-eightyone",
+   "why": "Stack closed: Wang Bi's wording inside the Han's grid — the received book is the two facts together."
+  },
+  {
+   "from": "bur-dedao",
+   "to": "txt-dao-half",
+   "why": "Same halves, two orders: the buried books' inversion is the standing warning against reading the received anatomy as original."
+  },
+  {
+   "from": "core",
+   "to": "com-wangbi",
+   "why": "Debt: the sphere's received text is this man's edition — the centre acknowledges its editor."
+  },
+  {
+   "from": "com-hanfeizi",
+   "to": "com-yanzun",
+   "why": "Succession: from the Legalist annexation to the professional commentators of the Han — the tradition professionalises."
+  },
+  {
+   "from": "com-yanzun",
+   "to": "com-heshang",
+   "why": "Survival: Yan Zun is the submerged majority's specimen; Heshang Gong is the one the centuries chose to carry."
+  },
+  {
+   "from": "com-heshang",
+   "to": "com-wangbi",
+   "why": "The two summits: the river recluse and the prodigy — the commentary tradition's twin peaks, near-contemporaries in influence if not in date."
+  },
+  {
+   "from": "com-wangbi",
+   "to": "com-two-traditions",
+   "why": "Map: Wang Bi's channel and Heshang Gong's, drawn together — the watershed of all later reading."
+  },
+  {
+   "from": "com-two-traditions",
+   "to": "com-xianger",
+   "why": "Third force: the Xiang'er stands outside both rivers — neither cultivation manual nor metaphysics, but a church's precepts."
+  },
+  {
+   "from": "com-xianger",
+   "to": "com-mountain",
+   "why": "Scale: the Xiang'er is one surviving fragment of a commentary output that bibliographies count in the hundreds."
+  },
+  {
+   "from": "com-mountain",
+   "to": "com-xuanzong",
+   "why": "Apex of prestige: the mountain's growth reached the throne — an emperor's commentary, a state's syllabus."
+  },
+  {
+   "from": "com-xuanzong",
+   "to": "com-buddhist",
+   "why": "Same centuries, other readers: while emperors glossed the book at court, Buddhist translators were rebuilding their religion's vocabulary from it."
+  },
+  {
+   "from": "com-buddhist",
+   "to": "com-disagreement",
+   "why": "Evidence: the Buddhist readings add a whole civilisation's divergence to the record this point sums."
+  },
+  {
+   "from": "com-disagreement",
+   "to": "com-modern",
+   "why": "Method's answer: the critical edition does not end the disagreement; it documents it — variants printed, standings filed."
+  },
+  {
+   "from": "com-modern",
+   "to": "com-hanfeizi",
+   "why": "Return: the newest commentators stand where the first stood — over a text that will not settle — with better witnesses."
+  },
+  {
+   "from": "txt-received",
+   "to": "com-wangbi",
+   "why": "Identity: the book ring's received text and this ring's prodigy are the same fact from two sides."
+  },
+  {
+   "from": "bur-dunhuang",
+   "to": "com-xianger",
+   "why": "Artefact: the Xiang'er survives because the Dunhuang cave kept its only copy — the buried books underwrite the commentaries."
+  },
+  {
+   "from": "core",
+   "to": "scr-wall",
+   "why": "Method at the centre: the wall this ring keeps is stated as a point of the sphere itself, so no reader mistakes the map for a verdict."
+  },
+  {
+   "from": "scr-lordlao",
+   "to": "scr-celestial",
+   "why": "Embodiment: the deified author of the tradition's account is the same Lord Lao who, in that account, commissions the church."
+  },
+  {
+   "from": "scr-celestial",
+   "to": "scr-recitation",
+   "why": "Practice: the church the tradition founded is the community in which the book's recitation life is documented."
+  },
+  {
+   "from": "scr-recitation",
+   "to": "scr-canon",
+   "why": "Institution: recited by communities, then shelved by canon-makers — use precedes and motivates canonisation."
+  },
+  {
+   "from": "scr-canon",
+   "to": "scr-bianhua",
+   "why": "Expansion: the canon that holds the book also holds the transformation scriptures that grew around its author."
+  },
+  {
+   "from": "scr-bianhua",
+   "to": "scr-huahu",
+   "why": "Same literature, sharper edge: the god who manifests across ages is the god who, in the conversion story, teaches in India."
+  },
+  {
+   "from": "scr-huahu",
+   "to": "scr-tang",
+   "why": "State consequences: the conversion claim ended in imperial bonfires; the ancestry claim, in the same centuries, put the author on the throne's own altar."
+  },
+  {
+   "from": "scr-tang",
+   "to": "scr-precepts",
+   "why": "Two instruments: the dynasty used the author as genealogy while the church used the book as a rule — the scripture served both."
+  },
+  {
+   "from": "scr-precepts",
+   "to": "scr-east",
+   "why": "Export: the rule-of-life reading travelled with the text into Korea, Japan and Vietnam."
+  },
+  {
+   "from": "scr-east",
+   "to": "scr-living",
+   "why": "Continuity: the regional tradition this point traces is continuous with the living practice that closes the ring."
+  },
+  {
+   "from": "scr-living",
+   "to": "scr-wall",
+   "why": "Justification: the living tradition is why the wall matters — the map borders a country still inhabited."
+  },
+  {
+   "from": "scr-wall",
+   "to": "scr-lordlao",
+   "why": "Return: the method stated, the ring's first point can be read as written — the tradition's account, in its terms."
+  },
+  {
+   "from": "com-xianger",
+   "to": "scr-celestial",
+   "why": "Hinge: the Xiang'er is the Celestial Masters' own commentary — the commentaries ring and the scripture ring share this artefact."
+  },
+  {
+   "from": "com-xuanzong",
+   "to": "scr-tang",
+   "why": "Same emperor, two rings: Xuanzong's commentary and Xuanzong's ancestral cult are one policy in two registers."
+  },
+  {
+   "from": "core",
+   "to": "trn-open",
+   "why": "Honesty at the rim: the sphere ends where the record ends — with the questions still open, labelled open."
+  },
+  {
+   "from": "trn-first",
+   "to": "trn-count",
+   "why": "From stream to flood: the missionary crossings of the nineteenth century became the twentieth century's torrent."
+  },
+  {
+   "from": "trn-count",
+   "to": "trn-waley",
+   "why": "First engineer: of the flood's hundreds of versions, Waley's is where this ring begins the close readings."
+  },
+  {
+   "from": "trn-waley",
+   "to": "trn-lau",
+   "why": "Succession: Waley made the book studiable; Lau made it portable — the scholarly line descends in order."
+  },
+  {
+   "from": "trn-lau",
+   "to": "trn-feng",
+   "why": "Two publics: Lau's pocket classic and Feng and English's beloved version divided the Anglophone Laozi between them."
+  },
+  {
+   "from": "trn-feng",
+   "to": "trn-mitchell",
+   "why": "Affection to argument: the beloved version's success set the stage for the bestseller whose method the scholars contested."
+  },
+  {
+   "from": "trn-mitchell",
+   "to": "trn-leguin",
+   "why": "Paired crossings: Mitchell and Le Guin, the two famous non-sinologist versions — one defensive, one disarming."
+  },
+  {
+   "from": "trn-leguin",
+   "to": "trn-scholarly",
+   "why": "Counterweight: against the poets' versions stands the philologists' shelf — the ring holds both as the record does."
+  },
+  {
+   "from": "trn-scholarly",
+   "to": "trn-why",
+   "why": "Explanation: the rival shelves exist because the text's brevity and openness manufacture translators — the mechanism this point names."
+  },
+  {
+   "from": "trn-why",
+   "to": "trn-global",
+   "why": "Widest water: the mechanism at full scale — dozens of languages and the 'Tao of' shelf beyond them."
+  },
+  {
+   "from": "trn-global",
+   "to": "trn-open",
+   "why": "Humility: the flood's scale does not settle the source's questions — the ring closes on the open file."
+  },
+  {
+   "from": "trn-open",
+   "to": "trn-first",
+   "why": "Return: the questions were open when the first Latin manuscript crossed west, and the crossings have not closed them."
+  },
+  {
+   "from": "txt-translation-problem",
+   "to": "trn-count",
+   "why": "Cause and census: the book ring's grammatical problem is the crossings ring's flood — one fact at two scales."
+  },
+  {
+   "from": "aut-archivist",
+   "to": "aut-dan",
+   "why": "Internal tension: the biography's own third candidate contradicts its first — the archivist and Dan cannot both be the man of the Confucius story."
+  },
+  {
+   "from": "aut-confucius",
+   "to": "aut-zhuangzi",
+   "why": "Two stages, one scene: the meeting with Confucius is dramatised in both the biography and the parables — the legend's core scene has two early theatres."
+  },
+  {
+   "from": "aut-silence",
+   "to": "mak-window",
+   "why": "Same gap, two rings: the contemporary record's silence is the early post of the making ring's composition window."
+  },
+  {
+   "from": "aut-attribution",
+   "to": "txt-two-titles",
+   "why": "Name to title: the attribution that carried the book is the same name that served as its first title."
+  },
+  {
+   "from": "mak-graham",
+   "to": "bur-no-first",
+   "why": "Independent lines: linguistic dating and the missing first chapter were established by different methods and point the same way."
+  },
+  {
+   "from": "mak-editors",
+   "to": "bur-tomb",
+   "why": "Caught in the act: the Guodian tomb's occupant owned exactly the kind of working selection the editors point describes being made."
+  },
+  {
+   "from": "mak-eightyone",
+   "to": "txt-eightyone",
+   "why": "Same grid, two rings: the making ring dates the eighty-one-chapter frame; the book ring describes reading inside it."
+  },
+  {
+   "from": "bur-ab",
+   "to": "bur-taboo",
+   "why": "Dating pair: the taboo practice that separates A from B is the same taboo system that rewrote the first line's key word."
+  },
+  {
+   "from": "bur-mawangdui",
+   "to": "com-modern",
+   "why": "Downstream: the silk's publication in the 1970s is the founding event of the critical-edition age."
+  },
+  {
+   "from": "bur-huanglao",
+   "to": "com-hanfeizi",
+   "why": "Same world: the Huang-Lao shelf and Han Feizi's glosses are the early Han and late Warring States faces of the book as statecraft."
+  },
+  {
+   "from": "txt-5000",
+   "to": "scr-recitation",
+   "why": "Size at work: the brevity the book ring measures is the scripture ring's liturgical fact — the whole text, recited whole."
+  },
+  {
+   "from": "txt-noname",
+   "to": "scr-lordlao",
+   "why": "Vacuum and filling: the text that never names its author left the space the tradition filled with a god."
+  },
+  {
+   "from": "txt-voice",
+   "to": "com-disagreement",
+   "why": "Invitation: a voice with no speaker is a text any strong reader can speak for — the commentators' disagreement begins here."
+  },
+  {
+   "from": "com-heshang",
+   "to": "scr-precepts",
+   "why": "Affinity: Heshang Gong's cultivation reading and the religious precepts share a root — the book as a discipline of the person."
+  },
+  {
+   "from": "com-two-traditions",
+   "to": "trn-waley",
+   "why": "Channels west: Waley worked with the commentaries open — the two rivers flow into the crossings."
+  },
+  {
+   "from": "scr-huahu",
+   "to": "com-buddhist",
+   "why": "Contest joined: the conversion story was the Taoist side of the argument the Buddhist-readers point documents from the other bank."
+  },
+  {
+   "from": "scr-canon",
+   "to": "txt-two-titles",
+   "why": "Status completed: the jing title raised the book; the canon shelved it — two institutional acts, one trajectory."
+  },
+  {
+   "from": "trn-lau",
+   "to": "bur-mawangdui",
+   "why": "The spade reaches the shelf: Lau's later version translated the silk copies themselves — the buried books became a paperback."
+  },
+  {
+   "from": "trn-scholarly",
+   "to": "mak-rhymes",
+   "why": "Shared instruments: the scholars' shelf and the strata arguments run on the same philology — rhymes, variants, witnesses."
+  },
+  {
+   "from": "aut-pass",
+   "to": "scr-huahu",
+   "why": "Seed and sequel: the biography's westward departure is the blank the conversion scriptures filled a thousand years later."
+  },
+  {
+   "from": "bur-taiyi",
+   "to": "trn-open",
+   "why": "Open by example: the lost companion text is the standing proof that the record is incomplete — the open questions are not a formality."
+  },
+  {
+   "from": "mak-pool",
+   "to": "aut-zhuangzi",
+   "why": "Shared water: the Zhuangzi is both a witness to the figure and a fellow-drinker from the sayings pool."
+  },
+  {
+   "from": "txt-dao-half",
+   "to": "trn-first",
+   "why": "Threshold crossed: the half the West met first — the received order put the Dao chapters at the door the translators entered."
+  },
+  {
+   "from": "com-yanzun",
+   "to": "com-mountain",
+   "why": "Fraction visible: the Zhigui's partial survival is the mountain's geology — most of the commentary tradition is lost strata."
+  },
+  {
+   "from": "scr-tang",
+   "to": "bur-tomb",
+   "why": "Two libraries: the Chu teacher's bamboo and the Tang emperor's canon are the book's two institutional homes, a millennium apart."
+  },
+  {
+   "from": "mak-defence",
+   "to": "aut-historicity",
+   "why": "The open seam: the defence of an early core and the modern verdict face each other across exactly the gap the evidence leaves."
+  },
+  {
+   "from": "txt-rhyme-form",
+   "to": "mak-rhymes",
+   "why": "One music, two uses: the verse that carried the sayings in memory is the verse whose rhymes date their strata."
+  },
+  {
+   "from": "com-xuanzong",
+   "to": "txt-two-titles",
+   "why": "Honours compounded: the emperor who glossed the book also governed the dynasty that had raised its title to a classic's."
+  },
+  {
+   "from": "aut-laolaizi",
+   "to": "aut-historicity",
+   "why": "First exhibit: the biography's own second candidate is the original seed of the modern doubt — the uncertainty was never an accusation from outside."
+  },
+  {
+   "from": "aut-name",
+   "to": "txt-voice",
+   "why": "Two anonymities: an author who is an honorific and a speaker who is no one — the book's name and its voice are the same effacement."
+  },
+  {
+   "from": "mak-sayings",
+   "to": "txt-rhyme-form",
+   "why": "Form doubled: the sayings' separability and the verse's memorability are the two halves of unit transmission."
+  },
+  {
+   "from": "mak-doublets",
+   "to": "bur-order",
+   "why": "Inside and outside: the doublets recombine lines within the text as the bundles recombine whole units within the book."
+  },
+  {
+   "from": "bur-order",
+   "to": "mak-eightyone",
+   "why": "Before the frame: where the making ring dates the chapter grid, this point shows the text still innocent of it."
+  },
+  {
+   "from": "bur-peking",
+   "to": "bur-ab",
+   "why": "Third witness to the pair: the Peking Laozi's titled sections extend the testimony the silk copies began."
+  },
+  {
+   "from": "txt-de-half",
+   "to": "scr-precepts",
+   "why": "The rule-book half: the De chapters' counsel of rule and restraint is the stratum the precepts tradition mined most directly."
+  },
+  {
+   "from": "scr-bianhua",
+   "to": "aut-biography",
+   "why": "Growth rings: the transformation scriptures are what grew, across a millennium, out of the biography's few pages."
+  },
+  {
+   "from": "scr-east",
+   "to": "trn-global",
+   "why": "First flood, second flood: the regional crossings of the scripture anticipate the world crossings of the translation age."
+  },
+  {
+   "from": "scr-living",
+   "to": "scr-recitation",
+   "why": "One practice, two photographs: the present-day recitation and the Dunhuang working copies are the same use, a millennium apart."
+  },
+  {
+   "from": "trn-feng",
+   "to": "txt-firstline",
+   "why": "The line domesticated: Feng and English's rendering is the form in which the Anglophone world memorised the book's threshold."
+  },
+  {
+   "from": "trn-mitchell",
+   "to": "trn-scholarly",
+   "why": "One debate, two points: the scholars' shelf is where the Mitchell controversy was prosecuted — fidelity argued in footnotes."
+  },
+  {
+   "from": "trn-leguin",
+   "to": "trn-waley",
+   "why": "Two consciences: Le Guin's declared ladder answers the scholarly standard Waley set — the crossings honour both by naming their methods."
+  },
+  {
+   "from": "trn-why",
+   "to": "txt-5000",
+   "why": "Brevity again: the book ring's five thousand words are the first cause in this point's list — size is the flood's engine."
+  },
+  {
+   "from": "trn-global",
+   "to": "trn-count",
+   "why": "Scale confirming scale: the derivative flood is the popular face of the census the crossings ring keeps."
+  }
+ ]
+}

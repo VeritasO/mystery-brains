@@ -1,0 +1,1446 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "book",
+ "title": "THE QURAN BRAIN — the text, its manuscripts, its readings, and its transmission, mapped as one sphere",
+ "authored": "2026-11-30",
+ "author": "Nyx",
+ "directed_by": "80 — a book brain for the Mystery Brains project, commissioned 2026-11-30: 'do a brain on the most famous religious texts.' Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a book: the Quran as a historical and literary object — its architecture of 114 surahs, the documented story of its collection, the early manuscripts that survive, the canonical readings, the calligraphers who made it beautiful, the scholars who have studied it, and the questions that remain open. One discipline runs through the whole sphere, and it is absolute. What the Islamic tradition holds is stated as what the tradition holds — accurately, and in the tradition's own terms. What historians, codicologists, and philologists have established is stated as scholarship, with its evidence attached. This brain adjudicates no theological claim: it affirms none and denies none, because doctrine is not its subject. The book is. Where a claim is contested — a manuscript's date, a decipherment of history, a revisionist thesis — the point files it as a claim, with its reception. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "A recitation that became a book",
+  "text": "The Quran is, by the documented record, the most carefully transmitted text of the pre-print world. The tradition holds that it was revealed to Muhammad over some twenty-three years in the early seventh century, memorised by his followers and written down in parallel; the historical sources report that within a generation it was collected into a single codex, and that a standard recension — the one associated with the caliph Uthman — was copied and sent to the garrison cities of the early Islamic world. Every Quran in existence descends, in its consonantal skeleton, from that recension: the earliest manuscripts we hold, some radiocarbon-dated to parchment of the seventh century, already carry its text. Around that fixed frame runs a second transmission, oral and unbroken by the tradition's account: the canonical readings, learned by heart from teacher to teacher under licence, and the millions of memorisers who carry the whole book in memory today. This sphere maps the book as an object — its 114 surahs and their order, its consonantal frame and its readings, its parchment and its gold, its scholars Muslim and Western, each at their standing — and leaves what the book means to the fourteen centuries who have lived by it. That is not evasion. It is the map's stated border, kept on every point."
+ },
+ "rings": [
+  {
+   "id": "the-text",
+   "name": "The Text",
+   "note": "The book's architecture: 114 surahs, its verses and their counts, its consonantal frame, its divisions and self-designations."
+  },
+  {
+   "id": "the-collection",
+   "name": "The Collection",
+   "note": "The revelation period and the gathering of the text, as the historical sources report them — with the sources' own distance from the events kept visible."
+  },
+  {
+   "id": "the-manuscripts",
+   "name": "The Manuscripts",
+   "note": "The physical survivors: Hijazi fragments, the Birmingham leaves, the Sanaa palimpsest, the great codices and their attributions."
+  },
+  {
+   "id": "the-readings",
+   "name": "The Readings",
+   "note": "The qira'at: the canonical readings tradition, the living geography of recitation, and memorisation as a transmission channel."
+  },
+  {
+   "id": "the-craft",
+   "name": "The Scribes' Art",
+   "note": "Calligraphy, illumination, endowment, print, and translation — the book as a made object across fourteen centuries."
+  },
+  {
+   "id": "the-scholarship",
+   "name": "The Scholarship",
+   "note": "The study of the text: the tradition's own Quranic sciences and Western academic scholarship, each filed at its standing."
+  },
+  {
+   "id": "the-questions",
+   "name": "The Open Questions",
+   "note": "What the record has not settled: the palimpsest's lower text, the dating clocks, the disconnected letters, the archetype."
+  }
+ ],
+ "memories": [
+  {
+   "id": "txt-surahs",
+   "ring": "the-text",
+   "title": "114 surahs — the book's chapters",
+   "date": "the text",
+   "text": "The Quran is divided into 114 surahs, chapters of radically unequal length: the longest, Al-Baqarah ('The Cow'), runs to 286 verses; the shortest, Al-Kawthar, to three. The order is not chronological and not thematic in any simple way — after the short opening chapter, the surahs stand roughly in descending order of length, with many exceptions. Each surah carries a name drawn from a word, figure, or incident within it — 'The Elephant', 'The Bee', 'Mary', 'The Poets' — and the names are labels of reference, not titles in the modern sense: several surahs are known by more than one. This brain files the architecture plainly, because everything else in it — the classification debates, the chronology questions, the manuscript orders — is an argument about this fixed frame of 114."
+  },
+  {
+   "id": "txt-ayahs",
+   "ring": "the-text",
+   "title": "The verses — and why their count has more than one answer",
+   "date": "the text",
+   "text": "The surahs are built of ayahs, verses, whose endings are marked in recitation by rhyme and cadence. How many there are depends on where a counting school draws the verse divisions: the Kufan count, followed by most printed editions today, gives 6,236; the other early counting traditions of Basra, Damascus, Mecca, and Medina give figures between roughly 6,204 and 6,236. The text does not change between the counts — only the numbering does, because the counters disagreed over a limited set of verse boundaries and over whether certain opening formulas count. Filed as the technical fact it is: the verse numbers printed in any modern edition are the deposit of a named counting school, and the Scholarship ring keeps the counters' literature."
+  },
+  {
+   "id": "txt-basmala",
+   "ring": "the-text",
+   "title": "The Basmala — a formula at the threshold",
+   "date": "the text",
+   "text": "Nearly every surah opens with the Basmala — 'In the name of God, the Most Gracious, the Most Merciful'. It stands at the head of 113 of the 114 surahs, absent only at Surah 9, At-Tawbah, and it appears once inside a surah's text, in Solomon's letter to the Queen of Sheba (27:30). Whether the Basmala at a surah's head is itself a verse of that surah is a documented question inside the tradition: the Kufan count numbers it as the first verse of Al-Fatiha, other counts do not, and the canonical readings differ accordingly in recitation practice. This brain files the Basmala exactly there — a threshold formula whose own status is one of the text's small, precisely mapped open seams, joining the Text ring to the Readings."
+  },
+  {
+   "id": "txt-makki-madani",
+   "ring": "the-text",
+   "title": "Meccan and Medinan — the classification",
+   "date": "610–632, as classified",
+   "text": "The tradition classifies every surah as Meccan or Medinan — revealed, in the tradition's terms, before or after the Hijra, Muhammad's migration from Mecca to Medina in 622. The classification is carried in the surah headings of printed editions and rests on criteria the tradition's scholars articulated: subject matter, forms of address ('O mankind' against 'O you who believe'), verse length and cadence, and transmitted reports. Western scholarship took the classification up and refined it — Theodor Nöldeke's chronology divides the Meccan surahs into three successive periods — and the broad outline (short, intense early surahs; long, legislative later ones) is common ground between the tradition's scheme and the academic one. The fine order remains argued, and the Open Questions ring keeps it there."
+  },
+  {
+   "id": "txt-rasm",
+   "ring": "the-text",
+   "title": "The rasm — a consonantal skeleton",
+   "date": "7th century",
+   "text": "The earliest Quranic text was written as a rasm: a consonantal skeleton in the Arabic script of the day, sparing with dots and without vowel signs, and written with spelling conventions of its own — certain long vowels unwritten, certain words spelled in archaic forms. The Uthmanic rasm, the skeleton carried by the standard recension, became the fixed frame of the text: a canonical reading is canonical, by the tradition's own criteria, partly because it can be read within what the rasm permits. The skeleton's spareness is thus not a defect in the transmission but its operating principle — one written frame, a family of licensed vocalisations — and the Readings ring is unintelligible without this point held firmly."
+  },
+  {
+   "id": "txt-muqattaat",
+   "ring": "the-text",
+   "title": "The disconnected letters — an unsolved heading",
+   "date": "the text",
+   "text": "Twenty-nine surahs open with combinations of single letters — Alif Lam Mim, Ha Mim, Ya Sin, Qaf — the muqatta'at, 'the disconnected ones'. They are part of the recited text, letter by letter, and their function has been debated for as long as there have been commentators: the tradition's scholars proposed many readings — abbreviations, names, oaths, structural markers — and academic scholarship has added its own, from liturgical sigla to compositional devices. None commands agreement. This brain files them as the text's most visible built-in open question: present in the earliest manuscripts, recited by every reader, explained by nobody to general satisfaction. The Open Questions ring returns to them."
+  },
+  {
+   "id": "txt-divisions",
+   "ring": "the-text",
+   "title": "Divisions for the reader — juz', hizb, ruku'",
+   "date": "later apparatus",
+   "text": "Around the surah frame grew a second architecture, made for use rather than structure: the text is divided into thirty ajza' (singular juz'), one for each night of a month's recitation, each juz' into two ahzab, and South Asian editions mark ruku' sections for congregational prayer. Printed mushafs carry the markers in their margins, with prostration points flagged where the tradition marks them. None of this belongs to the earliest manuscripts — the Manuscripts ring watches the apparatus accrete on the page across centuries — but for the book's lived history the divisions are load-bearing: they are how the text is portioned for the memorisers and reciters of the Readings ring."
+  },
+  {
+   "id": "txt-order",
+   "ring": "the-text",
+   "title": "The order of the surahs — a settled frame, a documented debate",
+   "date": "the text",
+   "text": "The surahs stand in an order that is not the order of their revelation as either the tradition or scholarship reconstructs it: long legislative chapters precede short early ones, and the sequence answers to length and liturgical use more than to chronology. Within the tradition, the majority position holds the arrangement to be fixed by the Prophet's own instruction (tawqifi); a minority of classical scholars allowed a role to the Companions' judgement. The sources also report that some Companions' personal codices arranged the surahs differently — the Sanaa palimpsest's lower text, in the Manuscripts ring, runs in an order matching no known codex at all. Filed as a frame with a documented history of discussion, not as a puzzle with a missing key."
+  },
+  {
+   "id": "txt-selfnames",
+   "ring": "the-text",
+   "title": "The book's names for itself",
+   "date": "the text",
+   "text": "The text names itself, and the names are a small map of how it presents itself: al-Qur'an, 'the Recitation' — the word is cognate with reciting aloud, and the book's first self-description is oral; al-Kitab, 'the Book' or 'the Writing'; al-Furqan, 'the Criterion'; al-Dhikr, 'the Reminder'; al-Huda, 'the Guidance'. This brain notes the double identity the names carry — recitation and codex at once — because the whole transmission history in the following rings is the story of those two channels, ear and page, running in parallel and checking one another. The book's own vocabulary, in other words, already contains the Readings ring and the Manuscripts ring in embryo."
+  },
+  {
+   "id": "txt-fatiha",
+   "ring": "the-text",
+   "title": "Al-Fatiha — the Opening",
+   "date": "the text",
+   "text": "The first surah is seven verses long and unlike anything after it: a prayer in the first person plural — 'You alone we worship, and You alone we ask for help' — where most of the book speaks in the divine voice or narrates. Al-Fatiha, 'the Opening', is recited in every unit of the ritual prayer, which makes it by a wide margin the most frequently spoken passage of the text, and its verse count is one of the places where the counting schools' difference becomes audible: whether its opening Basmala is numbered as its first verse. Filed as a textual and liturgical fact: the book begins with its shortest complete prayer, and the door into the text is a text its readers know by heart before they can read."
+  },
+  {
+   "id": "txt-refrain",
+   "ring": "the-text",
+   "title": "Repetition as structure — refrains and retellings",
+   "date": "the text",
+   "text": "The text builds with repetition at every scale. Surah 55, Ar-Rahman, turns on a refrain — 'Then which of the favours of your Lord will you both deny?' — sounded thirty-one times; Surah 77 repeats its warning ten times; the punishments of past nations recur as a patterned sequence. Narratives, too, are retold with variation: Moses is the most-mentioned figure in the book, and his story is told many times, never identically, each telling angled to its surah's argument. Academic literary scholarship — the Scholarship ring's literary turn — reads these repetitions as compositional structure; the tradition's commentators read them as emphasis and admonition. Both readings are filed at their standings; the repetitions themselves are simply in the text, countable by anyone."
+  },
+  {
+   "id": "txt-longest",
+   "ring": "the-text",
+   "title": "The longest verse — a law about debt",
+   "date": "the text",
+   "text": "The single longest verse of the Quran (2:282) is not a hymn or a prophecy but a piece of commercial law: an instruction to write down debts, appoint scribes and witnesses, and not to weary of recording the obligation 'small or great, to its term'. Its presence at the heart of the longest surah is a useful corrective to any picture of the text as uniformly oracular: the book contains contracts, inheritance fractions, waiting periods, and rules of evidence alongside its theology and its stories. Filed as a structural fact with a documentary flavour this brain appreciates: the text that commands the writing-down of obligations is the same text whose own writing-down the Collection ring describes."
+  },
+  {
+   "id": "col-period",
+   "ring": "the-collection",
+   "title": "The revelation period — as the tradition reports it",
+   "date": "610–632",
+   "text": "The tradition holds that the revelation began in 610, when Muhammad, in retreat on Mount Hira outside Mecca, received the first words — tradition identifies the opening of Surah 96, 'Recite, in the name of your Lord who created' — and that it continued for some twenty-three years, in Mecca and then in Medina, until shortly before his death in 632. This brain states the period exactly as that sentence does: it is the tradition's account, carried by the sira (the biographical literature) and the hadith, and it is the frame inside which the tradition's own account of the collection, in the points that follow, takes place. What the manuscripts can and cannot say about the period is a separate question, kept in the Manuscripts and Open Questions rings where it belongs."
+  },
+  {
+   "id": "col-scribes",
+   "ring": "the-collection",
+   "title": "Scribes of the revelation — writing in parallel",
+   "date": "610–632, as reported",
+   "text": "The sources report that the revelation was written down during Muhammad's lifetime by designated scribes — the kuttab al-wahy, 'scribes of the revelation', among whom the sources name Zayd ibn Thabit, Ubayy ibn Ka'b, and others of the Companions — on the materials the reports list: parchment, leather, palm stalks, shoulder blades, flat stones. The reports describe pieces written as passages were delivered, kept in the Prophet's household, and recited back. Alongside the writing ran the memorisation: the tradition holds that many Companions carried the whole recitation in memory, and that the two channels, page and ear, were never alternatives but parallels. Filed as the sources' account — early, consistent within the tradition, and the premise of everything the collection narrative then describes."
+  },
+  {
+   "id": "col-arda",
+   "ring": "the-collection",
+   "title": "The 'arda — the annual review, as reported",
+   "date": "as reported",
+   "text": "The hadith literature reports a practice of review: each Ramadan, the angel Gabriel would recite the revelation back with Muhammad, or hear it from him — the 'arda, the presentation — and in the final year of his life, the reports say, the review was performed twice. Within the tradition this is the mechanism by which the recitation's final form was confirmed in the Prophet's lifetime, and it is the tradition's own answer to the question of who fixed the text's extent and order of recitation. This brain files the 'arda as the tradition files it: a reported practice, attested in the canonical hadith collections, carrying the theological weight the tradition assigns it — and notes, in the ring's own terms, that its attestation is the hadith literature, compiled in the centuries the Sources point will date."
+  },
+  {
+   "id": "col-yamama",
+   "ring": "the-collection",
+   "title": "Yamama — the battle that prompted a book",
+   "date": "632, as reported",
+   "text": "The collection's stated occasion, in the most famous of the reports, is a battle: Yamama, in 632, early in Abu Bakr's caliphate, where the sources report that many of the reciters — those who carried the Quran in memory — were killed fighting the forces of Musaylima. Al-Bukhari's collection preserves the account in which Umar urges the caliph Abu Bakr to have the text gathered before more of its carriers die, and Abu Bakr, after hesitation the report itself records, commissions the work. Filed as the tradition's own narrative of its book's birth: the motive it names is documentary anxiety — the fear of a text dying with its memorisers — and the Manuscripts ring will show the same anxiety, in parchment, for a thousand years."
+  },
+  {
+   "id": "col-zayd",
+   "ring": "the-collection",
+   "title": "Zayd ibn Thabit — the first collection",
+   "date": "632–634, as reported",
+   "text": "The commission fell, the reports agree, to Zayd ibn Thabit — a young Medinan who had served as a scribe of the revelation. Al-Bukhari preserves Zayd's own reported description of the method: he gathered the text 'from palm stalks, thin white stones, and the breasts of men', requiring written attestation, and famously found the closing verses of Surah 9 with one man only, Abu Khuzayma. The product was a set of sheets — the suhuf — containing, in the tradition's account, the whole text in surah order. This brain files Zayd's account as the centrepiece of the collection narrative: a first-person report in the tradition's most authoritative collection, describing a documentary procedure with stated criteria — and filed, like everything in this ring, with its source named."
+  },
+  {
+   "id": "col-suhuf",
+   "ring": "the-collection",
+   "title": "The suhuf — a custody chain",
+   "date": "634–c. 650, as reported",
+   "text": "The reports give the first collection a traceable custody: the suhuf remained with Abu Bakr until his death in 634, then with the caliph Umar, then with Umar's daughter Hafsa — a widow of the Prophet — in whose keeping they still were when the standardisation came. The chain matters to the tradition's account because the Uthmanic committee, in the next act of the narrative, works from Hafsa's sheets: borrowed, copied, and returned to her. (Later reports add that the sheets were destroyed after Hafsa's death by the governor Marwan, to forestall any rivalry with the standard text — filed as a later report, at that standing.) A chain of named custodians is the kind of detail a documentary tradition keeps; this brain records it as reported, neither inflating nor trimming it."
+  },
+  {
+   "id": "col-hudhayfa",
+   "ring": "the-collection",
+   "title": "Hudhayfa's warning — difference at the frontier",
+   "date": "c. 650, as reported",
+   "text": "The standardisation's stated occasion mirrors the first collection's: a soldier's report of dangerous difference. Al-Bukhari relates that Hudhayfa ibn al-Yaman, returning from campaigning on the Armenian and Azerbaijani frontier, warned the caliph Uthman that troops from Syria and Iraq were reciting the text differently from one another, each region following the codex tradition of its own teachers, and urged him to act 'before they differ over the Book as the Jews and Christians differed'. Filed as the narrative's hinge: by the tradition's own account, what forced a standard text was not doubt about the text but plurality in its regional recitations — the very plurality the Readings ring will show surviving, licensed and bounded, inside the standard's frame."
+  },
+  {
+   "id": "col-uthman",
+   "ring": "the-collection",
+   "title": "The Uthmanic recension — a committee and a standard",
+   "date": "c. 644–656, as reported",
+   "text": "Uthman's response, in the reports, was a committee: Zayd ibn Thabit again, with three men of Quraysh — the Prophet's tribe — instructed, where their usage differed from Zayd's, to write in the dialect of Quraysh, 'for it was revealed in their tongue'. Working from Hafsa's suhuf, they produced a master codex; fair copies were made and sent, each with an official reciter, to the garrison cities — the sources name Medina, Mecca, Kufa, Basra, and Syria, with the caliph keeping a copy, the 'Imam' codex, in Medina — and the reports add that Uthman ordered other written materials burned, to fix the consonantal text. Every Quran since, in the tradition's account and in the manuscripts' evidence alike, descends from this recension's skeleton. Filed as reported; the Manuscripts ring tests what the parchment says."
+  },
+  {
+   "id": "col-companions",
+   "ring": "the-collection",
+   "title": "The Companions' codices — reported, not extant",
+   "date": "7th century, as reported",
+   "text": "Before and beside the standard, the literature reports personal codices of individual Companions — most famously Ibn Mas'ud's in Kufa and Ubayy ibn Ka'b's in Syria. The reports attribute to them differences of surah order, small differences of wording, and, in Ubayy's case, two short additional pieces (prayers, in the reports' own presentation) that the standard does not contain; Ibn Mas'ud's codex is reported to have lacked the opening surah and the final two short surahs, which he is reported to have regarded as prayers rather than text — all of it filed here as reports in the scholarly literature of readings and codices, since no Companion codex survives. The one physical witness ever claimed for this stratum is the Sanaa palimpsest's lower text, and the Manuscripts ring keeps that claim at its exact, argued standing."
+  },
+  {
+   "id": "col-regional",
+   "ring": "the-collection",
+   "title": "The regional codices — one skeleton, small variants",
+   "date": "7th century onward",
+   "text": "The copies sent to the cities became the reference codices of their regions — the masahif al-amsar — and the tradition's masahif literature (the 'books of codices' genre, above all Ibn Abi Dawud's Kitab al-Masahif, d. 929) records their differences in detail. They are few and small: a word's spelling here, a particle there, a handful of places where one city's codex carries a word another's lacks — the standard lists run to some dozens of loci across the whole text. Each region's reading tradition then grew up around its codex, which is why the readings of the Readings ring carry city names — the reading of Kufa, of Basra, of Medina. Filed as the documentary situation the literature describes: a standard with a small, catalogued penumbra of regional spelling variants, not a fog of competing texts."
+  },
+  {
+   "id": "col-sources",
+   "ring": "the-collection",
+   "title": "The sources for the story — and their distance",
+   "date": "9th–10th century compilations",
+   "text": "This ring's narrative rests on sources whose dates must be stated as plainly as Alexandria's were: the canonical hadith collections were compiled in the ninth century — al-Bukhari died in 870, some 240 years after the events — and the dedicated literature on the codices, Ibn Abi Dawud's Kitab al-Masahif, in the early tenth. The sira and the histories are of the same broad era. Muslim scholarship developed elaborate instruments for assessing the reports' chains of transmission, and academic historians argue over how far the accounts reach back; both arguments belong to the Scholarship ring. Here the brain simply keeps its law: the collection narrative is the tradition's account, preserved in compilations of stated date, and no point in this ring borrows more certainty than its sources own."
+  },
+  {
+   "id": "col-two-channels",
+   "ring": "the-collection",
+   "title": "Two channels — the tradition's own theory of its text",
+   "date": "the tradition's account",
+   "text": "Step back from the narrative and its shape is a theory: the text was carried by two channels at once — memory, in the breasts of the reciters, and writing, on the era's materials — and the collection stories are, each of them, stories of the channels checking one another. Zayd requires writing and memory together; the 'arda is memory reviewed; the standard codex is sent out with a reciter, a man and a book as one instrument. The tradition's scholars later formalised exactly this: transmission by tawatur, mass concurrent transmission through both channels, is the ground of the text's certainty within the tradition's own epistemology. This brain files the theory as the tradition states it — and notes that the manuscripts and the readings, the two rings ahead, are precisely the two channels' physical and oral deposits."
+  },
+  {
+   "id": "man-hijazi",
+   "ring": "the-manuscripts",
+   "title": "Hijazi script — the earliest hand",
+   "date": "7th century",
+   "text": "The earliest surviving Quranic manuscripts are written in the hand scholars call Hijazi, after the region of Mecca and Medina: tall, slender letterforms leaning slightly to the right, sparse in diacritical dots, without the vowel signs and verse apparatus of later centuries. Hijazi codices are the physical stratum nearest the collection story: parchment fragments and part-codices held now in Paris, London, Dublin, St Petersburg, Sanaa, and a dozen other libraries. Their text, where scholars have collated it, is the standard text — the interest lies in their spelling conventions, their verse divisions, and their very existence as books of a size that implies an organised copying culture within decades of the events the Collection ring reports. Filed as the manuscript baseline: everything in this ring is measured against these leaves."
+  },
+  {
+   "id": "man-cpp",
+   "ring": "the-manuscripts",
+   "title": "The Codex Parisino-petropolitanus — a giant in pieces",
+   "date": "late 7th century",
+   "text": "The largest early witness is a codex now scattered among four collections: the Bibliothèque nationale in Paris (Arabe 328a and 328b), the National Library of Russia in St Petersburg, the Vatican, and the Khalili Collection. Reassembled on paper by François Déroche, the Codex Parisino-petropolitanus preserves roughly 46 per cent of the Quranic text, the work of five scribes copying in concert — a production, not an accident. Déroche's codicological study dates it to the later seventh century and reads it as evidence of a moment when the text's transmission was already a managed, large-scale enterprise. Filed as the early manuscripts' heavyweight: the point at which 'fragment' stops being the right word and 'edition' starts being the honest one."
+  },
+  {
+   "id": "man-birmingham",
+   "ring": "the-manuscripts",
+   "title": "The Birmingham fragment — parchment of 568–645",
+   "date": "radiocarbon 568–645",
+   "text": "Two parchment leaves — four pages, carrying parts of Surahs 18, 19, and 20 in Hijazi script — sat for decades in the University of Birmingham's Mingana Collection, bound within another manuscript, until the researcher Alba Fedeli identified them as belonging to an early codex. In 2014–15 the Cadbury Research Library had the parchment radiocarbon-dated at Oxford: the range 568–645 CE at 95.4 per cent probability — among the earliest dated Quranic materials in the world, announced in 2015 to worldwide attention. The precision this brain insists on: radiocarbon dates the animal's death, the parchment, not the ink — the writing is later than the skin by some unmeasured interval, though the leaves' script and text sit comfortably in the seventh century, and multispectral and X-ray fluorescence examination has added the inks' evidence to the parchment's. The text itself conforms closely to the standard. Filed with both halves of that sentence intact."
+  },
+  {
+   "id": "man-sanaa-cache",
+   "ring": "the-manuscripts",
+   "title": "The Sanaa cache — a ceiling full of parchment",
+   "date": "found 1972",
+   "text": "In 1972, workmen restoring the Great Mosque of Sanaa, in Yemen, found a concealed loft between the mosque's ceiling and roof packed with parchment — thousands of fragments of Qurans and other documents, damaged by centuries of rain and rodents, a geniza-like deposit of worn-out sacred books. The Yemeni authorities, with German scholarly assistance from 1981 (the orientalist Gerd-Rüdiger Puin among the first cataloguers), conserved and photographed the cache; it is held by the Dar al-Makhtutat, the House of Manuscripts, in Sanaa. The cache's importance is statistical as much as individual: it is the largest single deposit of early Quranic material, a population of codices rather than a handful of celebrities — and most of it remains unpublished, a fact the Open Questions ring keeps on the record."
+  },
+  {
+   "id": "man-palimpsest",
+   "ring": "the-manuscripts",
+   "title": "The Sanaa palimpsest — a book written twice",
+   "date": "recognised 1981",
+   "text": "Among the Sanaa fragments, one codex was recognised in 1981 as a palimpsest: parchment whose first writing had been washed and scraped away so the skin could be used again, with a new Quran written over the ghost of the old. The codex — catalogued DAM 01-27.1, called San'a' 1 — preserves some eighty leaves in Sanaa, with a few detached leaves sold abroad. The upper text is a standard Quran of the Umayyad period. The lower text, recovered by ultraviolet and X-ray fluorescence imaging, is also a Quran — and it is the single most argued-over object in Quranic studies, given its own point next. Palimpsesting was economy, not desecration: parchment was dear, and the erasure of a superseded copy to make a standard one is itself a document of the standardisation the Collection ring reports."
+  },
+  {
+   "id": "man-lower",
+   "ring": "the-manuscripts",
+   "title": "The lower text — the argument",
+   "date": "parchment dated 578–669",
+   "text": "The palimpsest's erased text differs from the standard: in wording — small variants of word, order, and phrase throughout — and in the order of its surahs, which matches no known codex. A detached leaf's parchment was radiocarbon-dated, in the study published by Behnam Sadeghi and Uwe Bergmann in 2010, to 578–669 CE at 95 per cent probability. Sadeghi and Mohsen Goudarzi's 2012 edition of the legible lower text argued, by stemmatic analysis, that it witnesses a textual tradition distinct from the Uthmanic one — a descendant, they proposed, of a Companion's codex, though matching neither Ibn Mas'ud's nor Ubayy's reported text exactly. Asma Hilali's 2017 edition read the lower text as a working, teaching copy, full of corrections; Éléonore Cellard's codicological study of 2021 argued it was once part of a complete codex. Three scholarly positions, filed as positions: the object is certain, its identification is not."
+  },
+  {
+   "id": "man-topkapi",
+   "ring": "the-manuscripts",
+   "title": "The Topkapi codex — an attribution and a date",
+   "date": "attributed 7th century",
+   "text": "In the Topkapi Palace Museum in Istanbul rests a great early codex that tradition attributes to the caliph Uthman himself — one of the master copies of the recension, in the attribution's claim, its folios said to bear the marks of his blood, as the companion legend of the Samarkand codex also tells. The palaeographic evidence points later: on script and codicology, scholarship dates the Topkapi codex's production to the eighth or ninth century, a venerable early mushaf of the Abbasid age rather than a first-generation master copy. The Turkish scholar Tayyar Altıkulaç's facsimile studies documented the codex exhaustively while arguing for an early date. This brain files the two at their standings: the attribution is the tradition's, the dating range is the palaeographers', and the codex's importance — a complete early witness — survives either way."
+  },
+  {
+   "id": "man-samarkand",
+   "ring": "the-manuscripts",
+   "title": "The Samarkand codex — the traveller",
+   "date": "attributed 7th century",
+   "text": "The other famous 'Uthman Quran' had the harder journey: a large Kufic codex kept for centuries at the Khoja Ahrar complex near Samarkand, carried off to St Petersburg in 1869 after the Russian conquest of Turkestan, studied and facsimiled there (Pisarev's edition of 1905), and returned in 1924, after the revolution, to Tashkent, where it rests in the Hast Imam library. Its folios bear the same blood-of-Uthman legend as Topkapi's — filed as legend, a story told of more than one codex, which is itself the tell. Palaeography dates the Samarkand codex, like Topkapi's, later than its attribution — to roughly the eighth or ninth century. What is not legend is the itinerary: a parchment codex that has been a shrine object, a war trophy, a scholarly facsimile, and a national treasure, in four empires' hands."
+  },
+  {
+   "id": "man-blue",
+   "ring": "the-manuscripts",
+   "title": "The Blue Quran — gold on indigo",
+   "date": "late 9th–10th century",
+   "text": "By the turn of the tenth century the Quran had become an object of court luxury, and its supreme exhibit is the Blue Quran: gold Kufic letters on parchment dyed deep indigo, silver rosettes marking the verses, probably produced in Qayrawan, in present-day Tunisia, for a patron of the highest rank. Its folios — some hundred survive of an original several hundred — are scattered among the world's museums, from the Met to Tunis. The Blue Quran's point in this ring is the trajectory it completes: within three centuries the book travels from the spare Hijazi leaves of the first ring of manuscripts to a dyed-and-gilded imperial object — the consonantal text identical in kind, the book around it transformed. The Scribes' Art ring takes the story of that transformation up."
+  },
+  {
+   "id": "man-pointing",
+   "ring": "the-manuscripts",
+   "title": "Dots and vowels — the page learns to speak",
+   "date": "7th–9th centuries",
+   "text": "The earliest leaves are hard for a modern reader: consonants largely undotted, no vowels written. The manuscripts then show the apparatus arriving in stages — sporadic consonant dots first; vowels as red dots placed around the letters; verse markers, then gold roundels; surah headings, then illuminated ones. The tradition credits Abu al-Aswad al-Du'ali (d. 688) with devising the first vowel notation at the governor Ziyad's request, and al-Khalil ibn Ahmad (d. c. 791) with the letterform-derived signs — the small waw, ya, and alif heads — from which the modern vowel marks descend. Filed as the manuscripts show it: not an invention but an accretion, each layer visible in dated codices, the page slowly acquiring the machinery that would let the rasm's licensed readings be written down."
+  },
+  {
+   "id": "man-formats",
+   "ring": "the-manuscripts",
+   "title": "Formats — from landscape parchment to the portrait codex",
+   "date": "7th–10th centuries",
+   "text": "The early codices are landscape books: wider than tall, a few lines of large script to the page, a format Déroche has argued suits public and teaching use. Across the ninth and tenth centuries the mushaf turns upright, lines multiply, scripts shrink and refine, and paper — manufactured in the Islamic world from the eighth century — begins to replace parchment for ordinary copies, reserving skins for the grand ones. The format history is a history of use: who read these books, where, and at what cost. It is also a dating instrument — format, script, and apparatus together let codicologists place an undated fragment within a generation or two, the clock that runs alongside radiocarbon in the Scholarship ring's account of the field."
+  },
+  {
+   "id": "man-survival",
+   "ring": "the-manuscripts",
+   "title": "Why fragments — the pattern of survival",
+   "date": "the record",
+   "text": "Most early Qurans survive as fragments, and the pattern of their survival is itself evidence: mosque deposits like Sanaa's loft and the Qayrawan and Fustat finds preserved what continuous use would have worn away; endowed codices chained in shrines kept their leaves while working copies were read to dust; parchment's value guaranteed that superseded books were scraped for reuse, as the palimpsest shows. The surviving population is therefore biased — toward the deposited, the endowed, and the erased — and honest scholarship, as the Scholarship ring files it, reads the early manuscripts with that bias in view. The record's silences are patterned, not random; this brain notes the pattern wherever a silence is asked to carry an argument."
+  },
+  {
+   "id": "qir-ahruf",
+   "ring": "the-readings",
+   "title": "The seven ahruf — the tradition's charter of plurality",
+   "date": "as reported",
+   "text": "The tradition's own charter for its plurality of readings is a hadith: the Quran, the Prophet is reported to have said, 'was revealed in seven ahruf' — a word (harf, plural ahruf) that the tradition's scholars then debated for centuries: dialect, mode, reading, aspect. Al-Suyuti's Itqan catalogues dozens of interpretations offered within the tradition itself. Whatever its precise sense — and this brain files the debate, not a verdict — the report's function in the tradition's self-understanding is clear: a bounded plurality of recitation is original, not corruption. The Readings ring is built on that foundation: the readings that follow are not variants that crept in but a family the tradition licensed from the start, on criteria the ring will state."
+  },
+  {
+   "id": "qir-ibnmujahid",
+   "ring": "the-readings",
+   "title": "Ibn Mujahid — the canonisation of the seven",
+   "date": "d. 936",
+   "text": "In the early tenth century the Baghdad scholar Ibn Mujahid (d. 936) published the Kitab al-Sab'a, the Book of the Seven, fixing the field's working canon: seven readers, one for each great centre of recitation — Nafi' of Medina, Ibn Kathir of Mecca, Abu 'Amr of Basra, Ibn 'Amir of Damascus, and 'Asim, Hamza, and al-Kisa'i of Kufa — each transmitted through two named narrators. Readings outside the seven were classified shadhdh, anomalous, whatever their pedigree. The canonisation is a documented scholarly event with documented motives — to bound a growing plurality by criteria, chief among them conformity to the Uthmanic rasm — and it worked: a millennium later, every living reading tradition descends from Ibn Mujahid's seven or the three added after them."
+  },
+  {
+   "id": "qir-ten",
+   "ring": "the-readings",
+   "title": "The ten readings — criteria and completion",
+   "date": "systematised d. 1429",
+   "text": "Three further readers — Abu Ja'far of Medina, Ya'qub of Basra, and Khalaf of Kufa — were admitted to the canon by the later tradition, and Ibn al-Jazari (d. 1429), the discipline's great systematiser, fixed the resulting ten readings, each with two transmissions, in his al-Nashr and his versified Tayyiba. The criteria he states are the tradition's own quality control, and this brain quotes their substance: a reading is canonical if its chain of transmission is sound, if it agrees with the Uthmanic rasm even in principle, and if it is valid Arabic. A reading failing any leg is shadhdh — recorded in the literature, excluded from recitation. Filed as the readings' constitution: plurality, yes; anything-goes, no — the family is bounded by rules its own scholars wrote down."
+  },
+  {
+   "id": "qir-hafs",
+   "ring": "the-readings",
+   "title": "Hafs — the reading that printed the world",
+   "date": "today",
+   "text": "Of the twenty canonical transmissions, one now dominates the earth: Hafs, narrating from 'Asim of Kufa. Its route to dominance is a history of empires and print — favoured in the Ottoman world, carried by Ottoman mushafs, and then fixed globally by the 1924 Cairo edition, after which the printed Hafs text became the default Quran of schools, mosques, and apps from Jakarta to Dearborn. The overwhelming majority of the world's printed Qurans today are Hafs. Filed with the mechanism named: Hafs did not win a seventh-century contest; it was standardised by a twentieth-century edition, and the Scribes' Art ring keeps the edition's story. The other readings did not disappear — they stayed home, and the next points map where home is."
+  },
+  {
+   "id": "qir-warsh",
+   "ring": "the-readings",
+   "title": "Warsh — the reading of the Maghreb",
+   "date": "today",
+   "text": "The second great living transmission is Warsh, narrating from Nafi' of Medina: carried through Egypt into North and West Africa, where it remains the recitation of Morocco, Algeria, Libya (shared there with Qalun, the other transmission from Nafi'), Mauritania, and much of the West African world. Warsh mushafs are printed in their own right — Moroccan and Algerian state editions, in Maghrebi script traditions — and a reader moving between a Warsh and a Hafs page meets the readings' real scale: differences of voweling and inflection throughout, a small number of consonantal differences the rasm permits, a different verse numbering. Same skeleton, different voice. Filed as the standing refutation of any claim that the readings are a footnote: a third of the Muslim world recites Warsh daily."
+  },
+  {
+   "id": "qir-map",
+   "ring": "the-readings",
+   "title": "The geography of the readings — a living map",
+   "date": "today",
+   "text": "Complete the map: Qalun from Nafi' holds Libya and parts of Tunisia; al-Duri from Abu 'Amr is the recitation of Sudan and reaches into West and East Africa; Shu'ba, the second transmission from 'Asim, survives in pockets; the remaining canonical transmissions persist as taught disciplines, recited by masters and examined in ijaza even where no region uses them congregationally. The map is a fossil of the Collection ring's geography — the readings carry the names of the garrison cities' teachers because that is where the master codices went — and a living reality: a traveller hears the Quran recited differently in Khartoum, Fez, and Cairo, within differences every one of which the literature catalogued a thousand years ago. Filed as the readings' present tense."
+  },
+  {
+   "id": "qir-differences",
+   "ring": "the-readings",
+   "title": "What actually differs — the readings at close range",
+   "date": "the record",
+   "text": "At close range the canonical differences are mostly phonetic and grammatical: vowels, assimilations, the lengthening of syllables, the treatment of hamza. A small number touch wording within the rasm's licence — the famous example stands in the book's first surah: at 1:4 Hafs reads Maliki, 'Master of the Day of Judgment', where others read Maliki with a long vowel, 'King of the Day of Judgment' — one alif's presence in the skeleton deciding between two true titles. At 5:6 a case-ending — accusative or genitive for 'your feet' — has carried legal weight in the ablution ruling, a grammatical difference with a jurisprudential shadow, filed here neutrally as the tradition's own documented discussion. The differences are real, bounded, catalogued, and — by the criteria point — none of them crosses the skeleton. That is the whole phenomenon, stated at its true size."
+  },
+  {
+   "id": "qir-hifz",
+   "ring": "the-readings",
+   "title": "Hifz — memorisation as a transmission channel",
+   "date": "7th century to today",
+   "text": "Alongside every codex in this brain runs the channel that carried the text before any codex existed: hifz, memorisation of the whole. The hafiz — the one who has the complete text by heart, word-perfect under examination — exists in every generation of the tradition, in numbers the modern world counts in the millions. Memorisation is taught mouth-to-ear, in circles and schools from Dakar to Yogyakarta, with the same surah divisions the Text ring described portioning the task. Within the tradition's epistemology, hifz is not a devotional extra but a load-bearing structure: the mass memorisation of each generation is the second channel of the two-channel theory the Collection ring stated, the human checksum against which any copy can be verified. Filed as transmission engineering, which is what, functionally, it is."
+  },
+  {
+   "id": "qir-ijaza",
+   "ring": "the-readings",
+   "title": "Ijaza — the licence and the chain",
+   "date": "the tradition's system",
+   "text": "A reciter is not self-certified. The tradition's instrument is the ijaza: a licence granted by a master after the student has recited the entire text from memory, correctly, in a named reading — carrying with it an isnad, a chain of names, teacher from teacher, back through the centuries to the reading's eponymous reader and beyond. The chain is a document: written ijazas list every link, and the discipline of verifying them parallels the hadith scholars' chain-criticism. This brain files the ijaza system as one of the pre-modern world's most rigorous quality-assurance regimes for a text: every licensed reciter is a node in a named, auditable network, and the network — not any single memory — is the channel. The mushaf a student learns from can be checked against the chain; the chain can be checked against the mushaf. Two channels, each auditing the other."
+  },
+  {
+   "id": "qir-tarawih",
+   "ring": "the-readings",
+   "title": "The khatma — the book recited whole, in public, every year",
+   "date": "the living practice",
+   "text": "Every Ramadan, in mosques across the world, the tarawih prayers carry the congregation through the entire text — a khatma, a complete public recitation, typically a juz' a night for thirty nights, led by huffaz reciting from memory before congregations many of whom follow in their own copies. The practice is the transmission system performing itself in public: any slip by the reciter is audible to a room full of people who know the text, and correction is immediate and conventional. Filed as the readings' social machinery: a text recited entire, annually, by millions, under mass correction, is a text with a standing error-detection regime no archive can match — a fact about transmission that holds whatever one's theology, and which this brain records in exactly those terms."
+  },
+  {
+   "id": "qir-recorded",
+   "ring": "the-readings",
+   "title": "The recorded voice — recitation in the media age",
+   "date": "20th–21st century",
+   "text": "The twentieth century gave the oral channel new media: recitation was among the first content of Arabic radio, and the Egyptian master-reciters — above all Mahmud Khalil al-Husary, whose murattal (measured) recordings of the 1960s were made deliberately as a teaching standard — became reference voices for the whole world. Cassettes, then satellite channels, then apps followed; today a student in any country learns against recordings of named masters in named readings, and complete recorded mushafs exist in several canonical transmissions. Filed as the channel's latest form: the ijaza chain now runs alongside a recorded canon, and the two together — licensed memory and standard recording — are the oral transmission's present state."
+  },
+  {
+   "id": "scr-ibnmuqla",
+   "ring": "the-craft",
+   "title": "Ibn Muqla — calligraphy becomes geometry",
+   "date": "d. 940",
+   "text": "In tenth-century Baghdad the vizier Ibn Muqla — calligrapher as well as statesman — systematised the cursive hands into al-khatt al-mansub, 'the proportioned script': every letter measured in rhombic dots, its height reckoned in alifs, its curves struck from a circle whose diameter is the alif. Calligraphy became a geometry, teachable and judgeable, and the Quran was its supreme subject: the mushaf was the book a master proved himself on. Filed as the craft's founding system: after Ibn Muqla, the writing of the Quran is an exact science with named rules, and the great codices of the following centuries are its demonstrations."
+  },
+  {
+   "id": "scr-bawwab",
+   "ring": "the-craft",
+   "title": "Ibn al-Bawwab — the cursive mushaf arrives",
+   "date": "d. 1022",
+   "text": "Ibn al-Bawwab, Ibn Muqla's successor in the line, refined the proportioned hands into the flowing naskh that would become the Quran's default script for a millennium. His one surviving mushaf — held by the Chester Beatty Library, copied in Baghdad and dated 391 AH / 1000–01 CE — is among the earliest dated Qurans on paper in a cursive book hand: small, complete, elegant, a scholar's book rather than a monument. Its point in this ring is the turn it marks: the text leaves the great parchment lectern codices and becomes a book a person can hold, in the hand every later copyist learns first. The line of masters — Ibn Muqla, Ibn al-Bawwab, Yaqut — is the craft's own isnad, a chain of hands parallel to the Readings ring's chains of voices."
+  },
+  {
+   "id": "scr-yaqut",
+   "ring": "the-craft",
+   "title": "Yaqut al-Musta'simi — the six pens",
+   "date": "d. 1298",
+   "text": "The last of the Baghdad line, Yaqut al-Musta'simi — secretary to the last Abbasid caliph, survivor of the Mongol sack of 1258 — perfected the 'six pens', the canonical set of cursive styles, cutting his reed obliquely to give the letters their characteristic swell. Mushafs in his hand, and in the hands of the school he founded, set the standard the Ottoman centuries inherited: when a later scribe is praised as 'a second Yaqut', the compliment measures six hundred years. Filed as the craft's classical summit — and as a date with a shadow: the tradition holds that Yaqut kept copying through the catastrophe of his city, the book outlasting the caliphate that commissioned its beauty."
+  },
+  {
+   "id": "scr-regional",
+   "ring": "the-craft",
+   "title": "Regional hands — Maghrebi, muhaqqaq, and the margins",
+   "date": "10th–19th centuries",
+   "text": "The craft diversified by region, and a mushaf's origin can be read in its hand: the Maghrebi script of North and West Africa, with its deep bowls and its own pointing conventions, still used in Warsh editions today; the monumental muhaqqaq of Mamluk and Ottoman royal codices, letters like drawn swords; thuluth for headings and architecture; and in South Asia, naskh text blocks framed by Persian and Urdu translation in nasta'liq between the lines and in the margins — the page itself becoming bilingual apparatus. Filed as the craft's geography: the consonantal text is one, the hands are many, and each hand is a region's signature on the same book."
+  },
+  {
+   "id": "scr-illumination",
+   "ring": "the-craft",
+   "title": "Illumination — an art that honours the word",
+   "date": "the craft's record",
+   "text": "The mushaf's decoration is, by long-standing design, an art without images of the sacred persons: what the illuminator lavishes gold on is the writing itself — surah headings in reserved panels, verse markers as gold roundels, marginal medallions for the divisions, frontispieces ('unwan) of pure geometry and arabesque opening the great codices. The aniconic discipline produced one of the world's supreme decorative arts, all of it in service of legibility and honour at once: the ornament tells you where you are in the text even as it glorifies the page. Filed as the craft's visual theology, stated in neutral terms: a book whose pictures are its letters, decorated accordingly."
+  },
+  {
+   "id": "scr-waqf",
+   "ring": "the-craft",
+   "title": "Waqf — the endowed book",
+   "date": "the institution",
+   "text": "Great mushafs were public institutions, not private property: sultans and amirs commissioned them as waqf — charitable endowment — chained in mosques and madrasas for the use of readers, their colophons recording the endowment's terms, the calligrapher, and the date. The seven-volume muhaqqaq Quran copied in 1304–06 for the Mamluk sultan Baybars' complex (now in the British Library) is the type specimen: a royal book made to be read aloud from, in public, for centuries. The waqf system is a transmission fact as much as a pious one: endowed books were maintained, repaired, and guarded by institutions with a legal duty to them — one of the reasons, the Manuscripts ring noted, that grand codices survived while working copies wore out."
+  },
+  {
+   "id": "scr-paper",
+   "ring": "the-craft",
+   "title": "Paper — the book multiplies",
+   "date": "8th century onward",
+   "text": "Paper reached the Islamic world in the eighth century — the tradition of its arrival runs through Samarkand and the Battle of Talas, and Baghdad had mills by the 790s — and the mushaf's economics changed with its material: parchment codices had cost herds; paper copies cost wages. The format turns upright, the hands shrink, and the Quran becomes a book produced in quantity by a professional class of warraqs — copyist-booksellers — in every city. Filed as the material precondition of everything modern in this brain: mass memorisation had always made the text common property in memory; paper made it common property on shelves."
+  },
+  {
+   "id": "scr-venice",
+   "ring": "the-craft",
+   "title": "Venice 1537 — the printed Quran that vanished",
+   "date": "1537/38",
+   "text": "The first printed Quran in Arabic was a commercial venture: the Venetian printers Paganino and Alessandro Paganini produced a complete Arabic Quran in 1537/38, apparently for export to Ottoman markets. It failed — the edition was long thought wholly destroyed, whether by the market's rejection, the authorities, or the buyers' preference for manuscripts — until a single copy was identified in 1987 by the scholar Angela Nuovo in a Venetian friary library. The episode is filed as the print era's false start: movable type could reproduce the text, but a book whose authority ran through calligraphy, chains of teachers, and endowed manuscripts had no shelf ready for a printed stranger. Print would need three more centuries and a different route in."
+  },
+  {
+   "id": "scr-printworld",
+   "ring": "the-craft",
+   "title": "Print's long way in — Hamburg, Kazan, lithography",
+   "date": "1694–19th century",
+   "text": "The printed Quran's real history runs on two tracks. In Europe, Abraham Hinckelmann's Hamburg edition of 1694 made the Arabic text widely available to scholars, followed by Marracci's Latin-facing Padua edition of 1698. In the Muslim world, print arrived under state sponsorship and error-anxiety: Catherine the Great commissioned a St Petersburg Quran in 1787 for her Tatar subjects, its type cut from a Muslim calligrapher's hand; Kazan became a printing centre; and lithography — which reproduces a calligrapher's page rather than replacing it — carried the day in Iran, India, and Central Asia, precisely because it kept the scribe's hand on the page. The Ottoman capital authorised printed mushafs only in the later nineteenth century, under regimes of official proofreading. Filed as a documented negotiation between a technology and a transmission culture — the culture's terms, notably, won most of the early rounds."
+  },
+  {
+   "id": "scr-cairo",
+   "ring": "the-craft",
+   "title": "Cairo 1924 — the edition that standardised print",
+   "date": "1924",
+   "text": "In 1924 the Egyptian government of King Fuad I published the edition that quietly unified the printed Quran: a committee of scholars from al-Azhar prepared a text in the Hafs reading, drawn from the classical qira'at and rasm literature, with the Kufan verse numbering, and printed it under state authority. Its accuracy, its official standing, and Egypt's cultural reach made it the reference: reprinted everywhere, it is the ancestor of nearly every mushaf in print and on screen today, and the reason Hafs — one transmission among twenty — reads to most of the world simply as 'the text'. Filed as the Scribes' Art ring's modern hinge, and the Readings ring's dominance explained: a committee, a printing press, and a century of reprints."
+  },
+  {
+   "id": "scr-translation-doctrine",
+   "ring": "the-craft",
+   "title": "Translation — 'the meanings', as the tradition states it",
+   "date": "the tradition's position",
+   "text": "The tradition's position on translation is precise, and this brain states it in the tradition's own terms: the Quran, in Muslim understanding, is the Arabic revelation itself — its very wording inimitable — so a rendering into another language is not, and cannot be, the Quran. It is a translation of the meanings (tarjamat ma'ani al-Quran), an interpretation standing at one remove, which is why translations are conventionally titled and shelved as such — 'The Meaning of the Glorious Qur'an', 'The Message of the Quran' — and why no translation replaces the Arabic in recitation or prayer. Filed as a doctrine about the book, stated as the tradition states it, because it explains the entire translation record that follows: fourteen centuries of renderings, every one of them, by its own title page, an accompaniment rather than a substitute."
+  },
+  {
+   "id": "scr-translations",
+   "ring": "the-craft",
+   "title": "The translation record — from Ketton to the present",
+   "date": "1143–today",
+   "text": "The record begins in 1143, when Robert of Ketton, working in Spain under Peter the Venerable of Cluny, produced the first Latin Quran — a rendering made for refutation, through which Latin Europe read the text for four centuries. George Sale's English version of 1734, learned and comparatively fair, served the Enlightenment; the twentieth century brought translations from within the tradition — Muhammad Marmaduke Pickthall's (1930), the first by an English Muslim, and Abdullah Yusuf Ali's (1934–37), with its vast commentary — and A. J. Arberry's scholarly English of 1955; M. A. S. Abdel Haleem's of 2004 is among the current standards. Today the meanings exist in well over a hundred languages. Filed as bibliography: each translation an interpretation with a date, a maker, and a moment — the Arabic text the fixed point they all orbit."
+  },
+  {
+   "id": "sch-ulum",
+   "ring": "the-scholarship",
+   "title": "'Ulum al-Qur'an — the tradition's own sciences of the book",
+   "date": "14th–16th centuries",
+   "text": "Muslim scholarship built an entire discipline around the book's textual facts: 'ulum al-Qur'an, the sciences of the Quran — the occasions and order of revelation, the readings and their chains, the rules of the rasm, the verse counts, the Meccan-Medinan classification. Its encyclopedias are the ring's foundation documents: al-Zarkashi's al-Burhan (d. 1392) and, above all, Jalal al-Din al-Suyuti's al-Itqan fi 'Ulum al-Qur'an (d. 1505), which systematises eighty topics from the first revelation to the merits of particular surahs. This brain has drawn on the Itqan's world throughout — the ahruf interpretations, the counting schools, the readings' criteria are all catalogued there. Filed first in this ring on principle: the study of the Quran's text is a Muslim science with a six-century head start, and the Western scholarship that follows enters a house already built."
+  },
+  {
+   "id": "sch-asbab",
+   "ring": "the-scholarship",
+   "title": "Asbab al-nuzul — the occasions of revelation",
+   "date": "genre from 11th century",
+   "text": "One of the tradition's own genres deserves its own point for the work it does in this brain: asbab al-nuzul, 'the occasions of revelation' — reports attaching passages to the circumstances in which the tradition holds they were revealed, systematised in works like al-Wahidi's (d. 1075). The genre is the tradition's historical-context apparatus: it is how the Meccan-Medinan classification was argued, how legal passages were sequenced, how apparent tensions were resolved by chronology. Academic scholarship uses the asbab reports too — as sources to be weighed, with the same source-critical questions it brings to the collection narrative. Filed as a bridge discipline: one literature, two readerships, and a standing lesson in how a tradition does its own history."
+  },
+  {
+   "id": "sch-noldeke",
+   "ring": "the-scholarship",
+   "title": "Nöldeke — the academic chronology's foundation",
+   "date": "1860–1938",
+   "text": "Western academic study of the text's history found its frame in Theodor Nöldeke's Geschichte des Qorāns (1860), expanded by Friedrich Schwally, Gotthelf Bergsträsser, and Otto Pretzl into the three-volume second edition (1909–38) that remains a reference. Nöldeke's chronology — three Meccan periods distinguished by style and content, then the Medinan surahs — refined the tradition's own Meccan-Medinan scheme with philological tools, and most subsequent Western work argues within or against his ordering. Filed as the academic tradition's foundation document, with its own date kept visible: the scheme is a nineteenth-century scholarly construction built on a seventh-century text and a medieval classification — a fact its users and its critics both keep in view."
+  },
+  {
+   "id": "sch-bergstrasser",
+   "ring": "the-scholarship",
+   "title": "Bergsträsser's archive — the photographs that war took",
+   "date": "1920s–1944",
+   "text": "In the 1920s and 30s Gotthelf Bergsträsser and his Munich circle undertook the field's great documentary project: to photograph the earliest Quranic manuscripts across the world's libraries — thousands of images — toward a critical apparatus of the text's history. Bergsträsser died in 1933; the archive passed to Otto Pretzl; and in the bombing of Munich in 1944 the photographic archive was largely destroyed, a loss the field still works around (some materials survived through copies and later re-photography). Filed as the scholarship's own Alexandria story, and deliberately placed to echo this library's Alexandria brain: a discipline's memory, kept in one room, is a hostage. The Corpus Coranicum project, two points on, is the archive's deliberate, distributed resurrection."
+  },
+  {
+   "id": "sch-corpus",
+   "ring": "the-scholarship",
+   "title": "Corpus Coranicum — the manuscript turn, institutionalised",
+   "date": "2007–today",
+   "text": "Since 2007 the Berlin-Brandenburg Academy's Corpus Coranicum project — directed by Angelika Neuwirth with Michael Marx and others — has been rebuilding the documentary base in public: a database of the earliest manuscripts with radiocarbon and palaeographic data, a text archive of the readings and the Jewish, Christian, and pagan sources of the text's late-antique environment, and a commentary proceeding surah by surah. Its premise is the modern field's consensus method: begin from the physical witnesses, dated and described, and let the history be argued from them. The Birmingham fragment's dating, in the Manuscripts ring, was itself commissioned in this project's orbit. Filed as the current institutional centre of manuscript-based Quranic scholarship."
+  },
+  {
+   "id": "sch-wansbrough",
+   "ring": "the-scholarship",
+   "title": "Wansbrough — the revisionist challenge and its fate",
+   "date": "1977",
+   "text": "In 1977 John Wansbrough's Quranic Studies proposed the field's most radical thesis: that the Quran's canonisation was a long process completed not in seventh-century Arabia but in the sectarian milieu of eighth- and ninth-century Iraq — the collection narrative read as later salvation history. The thesis galvanised a generation of sceptical scholarship (Crone and Cook's Hagarism appeared the same year). Its subsequent fate is part of the record this brain keeps: the manuscript evidence that accumulated from the 1990s onward — early codices, and then radiocarbon dates for seventh-century parchment carrying the standard text — told strongly against a late canonisation, and the thesis, in its strong form, is not the field's working position today. Filed as a scholarly episode whole: claim, influence, evidence, and standing, each at its date."
+  },
+  {
+   "id": "sch-luxenberg",
+   "ring": "the-scholarship",
+   "title": "Luxenberg — a claim and its reception",
+   "date": "2000",
+   "text": "In 2000 a pseudonymous author, 'Christoph Luxenberg', published The Syro-Aramaic Reading of the Koran, arguing that passages of the text obscure in Arabic become clear when read as Syriac-influenced — the most publicised of its proposals re-reading the 'hur' of paradise as white grapes rather than companions. The book received wide press attention and a predominantly critical scholarly reception: reviewers across the field faulted its method — selective re-vocalisation, disregard of the readings tradition and the early manuscripts — and its specific proposals have not been adopted. This brain files it exactly as it files the Voynich claims in a sister brain: a CLAIM, its mechanism stated fairly, its reception attached, its standing in the discipline recorded as the discipline has recorded it. Fame is not a category in this ring; evidence is."
+  },
+  {
+   "id": "sch-manuscript-turn",
+   "ring": "the-scholarship",
+   "title": "The manuscript turn — codicology takes the centre",
+   "date": "1990s–today",
+   "text": "The modern field's centre of gravity sits on the physical evidence, and its makers are codicologists: François Déroche, whose studies of the Codex Parisino-petropolitanus and the Umayyad-era codices set the descriptive standard; Behnam Sadeghi, who brought formal stemmatics — the family-tree mathematics of textual criticism — to the Sanaa palimpsest and the regional traditions; Éléonore Cellard, on how the earliest codices were produced, by how many hands, in what workshops. Their shared premise distinguishes the current era from Wansbrough's: the manuscripts are primary, the literary narratives are to be tested against them, and a parchment with a radiocarbon range outranks a late report. Filed as the field's present method — the same discipline, this brain notes, that the Alexandria sphere applied to its own late and partisan sources."
+  },
+  {
+   "id": "sch-dating",
+   "ring": "the-scholarship",
+   "title": "Two clocks — radiocarbon and palaeography",
+   "date": "the methodological record",
+   "text": "Every early codex in this brain is dated by two clocks that measure different things. Radiocarbon dates the parchment — the animal's death — and so gives a terminus: the writing cannot be earlier, and is later by the skin's storage and the workshop's pace, an interval sceptics press and defenders minimise. Palaeography dates the hand — script, format, apparatus — by comparison with dated examples, a clock with its own margins. The field's working method is to run both and argue the overlap: the Birmingham leaves (parchment 568–645) and the Sanaa leaf (578–669) sit in the overlap comfortably for a seventh-century writing, and ink analysis — X-ray fluorescence on the Sanaa folio found its lower-text ink consistent with an early date — adds a third, weaker clock. Filed as the dating debate's true shape: not faith against science, but two honest instruments and an argued interval."
+  },
+  {
+   "id": "sch-literary",
+   "ring": "the-scholarship",
+   "title": "The literary turn — the text read as composition",
+   "date": "2000s–today",
+   "text": "A further current reads the text as literature with the tools of literary analysis: Angelika Neuwirth's structural studies present the Meccan surahs as liturgical compositions built for recitation, with discernible dramatic architecture; Raymond Farrin's Structure and Qur'anic Interpretation (2014) argues ring composition — chiastic symmetry — in Surah 2 and beyond; others trace the biblical and late-antique intertexts the text itself engages. The turn is neutral in method and this brain files it neutrally: it asks how the text is built, a question the tradition's own rhetorical scholarship (i'jaz literature, the study of the text's eloquence) had asked for a thousand years by other means. Two scholarly civilisations, one formal question — the ring notes the convergence without forcing it."
+  },
+  {
+   "id": "sch-jeffery",
+   "ring": "the-scholarship",
+   "title": "Jeffery — the foreign vocabulary, catalogued",
+   "date": "1938",
+   "text": "Arthur Jeffery's The Foreign Vocabulary of the Qur'an (1938) catalogued some 275 words the text uses that philology traces to the languages around it — Syriac above all, with Hebrew, Ethiopic, Persian, Greek, and others — the ordinary borrowing of a cosmopolitan late-antique world, in which Arabic itself was absorbing the vocabulary of its neighbours' religions and trades. The catalogue remains the standard reference, its entries argued word by word ever since. Within Muslim scholarship the same words are commonly treated as Arabic naturalised long before, or as pure Arabic whose cognates merely resemble — the disagreement is a normal philological one about how borrowing is proved, and this brain files it at exactly that temperature: a word-list, two theories of language contact, and a text whose milieu neither side disputes."
+  },
+  {
+   "id": "qst-lower",
+   "ring": "the-questions",
+   "title": "Whose codex lies under the Sanaa text?",
+   "date": "open",
+   "text": "The palimpsest's lower text is the field's most concrete open question. Sadeghi and Goudarzi's stemmatics make it the sole surviving witness of a non-Uthmanic textual tradition, akin to a Companion's codex but identical to none reported; Hilali reads the same leaves as a student's or teacher's working copy, its variants the noise of use rather than a rival recension; Cellard's codicology restores it to a complete, professionally made codex. The three readings imply three different first centuries for the text — a plurality of codices, a pedagogy of drafts, a standard with a discarded sibling — and the evidence published so far does not close the question. What would: the full publication of the Sanaa cache, and the imaging of its unpublished folios. Filed open, with the positions named and the deciding evidence identified — this brain's idea of an honest open question."
+  },
+  {
+   "id": "qst-dating",
+   "ring": "the-questions",
+   "title": "How old is the writing, when the parchment is dated?",
+   "date": "open",
+   "text": "Radiocarbon has given the field parchment ranges of startling earliness — Birmingham's reaching back before the revelation period the tradition reports even begins — and the standing methodological question is the gap: how long did skins wait between the animal's death and the scribe's pen? For luxury parchment the interval was usually short; for a sceptic's case it need only sometimes be long. The question is empirical and partially answerable — ink composition studies, the correlation of C14 ranges across many codices, palaeographic cross-checks — and the field's C14 sample is still small, a few dozen dated fragments against thousands undated. Filed open: the clocks agree on the century; the argument is over the decades, and it continues in print, with data."
+  },
+  {
+   "id": "qst-muqattaat",
+   "ring": "the-questions",
+   "title": "The disconnected letters, still unexplained",
+   "date": "open",
+   "text": "Twenty-nine surahs open with letters that fourteen centuries of ingenuity have not explained to general satisfaction. The proposals on file span the tradition and the academy: names of God or of the Prophet in cipher; abbreviations of phrases; oaths; the initials of scribes or owners (a proposal academic scholarship raised and largely set aside); structural markers dividing the text; liturgical signals. Each explains some occurrences and strains at others; none has produced the testable prediction or the external corroboration that would settle it. The letters sit in the earliest manuscripts exactly as in today's mushafs — among the oldest features of the text, and its most compact mystery. Filed open, without a house candidate: this brain's discipline is to let an unsolved thing stay visibly unsolved."
+  },
+  {
+   "id": "qst-chronology",
+   "ring": "the-questions",
+   "title": "The fine chronology of the surahs",
+   "date": "open",
+   "text": "That the short, oath-laden surahs are early and the long legislative ones late is common ground between the tradition's classification and academic scholarship; the precise sequence within those blocks is not settled. The tradition's lists, Nöldeke's stylistic periods, and newer computational approaches — stylometric studies, notably Behnam Sadeghi's programme measuring linguistic change across the text — agree in broad strokes and differ in the fine order, surah by surah and passage by passage (many surahs are composite, on most accounts, with passages of different periods joined). Filed open at the level where it is open: the shelf of the argument is well stocked, the verdict is not in, and the question matters because the text's internal history is written in that order."
+  },
+  {
+   "id": "qst-archetype",
+   "ring": "the-questions",
+   "title": "One archetype? — the stemmatic question",
+   "date": "open",
+   "text": "Do all Uthmanic-tradition manuscripts descend from a single written archetype — the master codex of the Collection ring's narrative — or from a small family of near-identical first copies? The question is precise, and stemmatics can work on it: shared errors and shared spellings among the earliest codices and the regional rasm variants map the tradition's family tree, and Sadeghi's programme has argued the evidence supports a single archetype behind the regional codices. The regional variants themselves — the small catalogued penumbra of the Collection ring — are the data: few enough to imply a tight archetype, real enough to map its copying. Filed open in form, narrowing in fact: this is an open question the evidence is actively closing, which is the best kind there is."
+  },
+  {
+   "id": "qst-oral-written",
+   "ring": "the-questions",
+   "title": "Ear and page in the first century",
+   "date": "open",
+   "text": "How exactly did the two channels interact at the start? The dominant scholarly model — a fixed consonantal text carried by writing, its vocalisation carried by oral tradition, the two converging in the canonical readings — fits the rasm's design elegantly. Its refinements and critics debate the proportions: how much the earliest community relied on memory against writing, whether the written archetype preceded or followed a period of primarily oral transmission, how the reported Companion variants arose within the model. The Sanaa lower text is the debate's chief physical exhibit, which is why its question stands first in this ring. Filed open: a question about mechanism, argued from manuscripts and reports together, on which the field's centre has moved before and may move again."
+  },
+  {
+   "id": "qst-counts",
+   "ring": "the-questions",
+   "title": "Why the counters differed — verse division as a live question",
+   "date": "open within the tradition",
+   "text": "The counting schools' disagreement — 6,236 verses in Kufa, fewer in Basra and Damascus — is a small question with a long paper trail in the tradition's own literature: which Basmala counts, where a long verse divides, whether a given pause ends a verse. The classical counters catalogued their differences locus by locus (the genre of 'adad al-ay, verse-counting, is a shelf of the Itqan's world), and the differences persist in the printed mushafs of the different readings today. Filed open in the technical sense: not a mystery but an unfinished adjudication inside a living discipline — a reminder that some of this brain's open questions are open the way case law is open, by continued argument among licensed practitioners."
+  },
+  {
+   "id": "qst-cache",
+   "ring": "the-questions",
+   "title": "The unpublished majority — Sanaa and the fragment collections",
+   "date": "open",
+   "text": "The largest open question is archival: most of the Sanaa cache — thousands of fragments, the biggest population of early Quranic material on earth — remains unpublished, its folios conserved and photographed but not yet edited into the scholarly record; other collections, from Qayrawan to the Afghan and Yemeni deposits, are in similar states. Every general claim in this brain about 'the earliest manuscripts' is a claim about the published minority. What the unpublished majority holds — more palimpsests, more dated hands, perhaps witnesses that shift the stemma — is unknowable until the editions appear. Filed open, as a standing instruction to the reader: hold the Manuscripts ring's conclusions at the strength its own sample size earns."
+  },
+  {
+   "id": "qst-ink",
+   "ring": "the-questions",
+   "title": "Can ink be dated? — the third clock",
+   "date": "open",
+   "text": "Radiocarbon needs the parchment; palaeography needs comparanda; a direct date for the writing itself would cut through the interval argument of this ring's second question. Ink science is the candidate: X-ray fluorescence and related analyses can characterise an ink's composition — as they did for the Sanaa folio — and composition profiles may one day be matched against dated workshops the way scripts are matched against dated hands. The method is young, its reference data thin, and its practitioners careful. Filed open as the field's most promising unfinished instrument: the question is not whether the early codices are early — two clocks say they are — but whether the third clock can say how early, to the decade."
+  },
+  {
+   "id": "qst-open",
+   "ring": "the-questions",
+   "title": "The open shelf — what would change the picture",
+   "date": "open",
+   "text": "Close the ring by naming its exits. The picture in this brain would change — in detail, and possibly in structure — if: the Sanaa cache were fully published and imaged; a radiocarbon series covered the great dated codices rather than a few dozen fragments; ink profiling matured into a dating method; or a new cache surfaced, as Sanaa's did, in a mosque wall. None of these is fantasy; all are matters of funding, access, and time. Until then, the sphere stands as built: a text whose architecture is certain, whose collection the tradition narrates and the manuscripts broadly corroborate in outline, whose readings are a bounded and catalogued family, and whose first century still holds argued questions in plain sight. The questions are in this ring, labeled open. The book, meanwhile, is recited entire tonight, from memory, in more cities than anyone has counted — which is also part of the record."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "txt-surahs",
+   "why": "The Core is the book in one breath; the 114 surahs are that breath's architecture."
+  },
+  {
+   "from": "core",
+   "to": "txt-rasm",
+   "why": "The consonantal frame is the Core's central claim: one skeleton under every reading."
+  },
+  {
+   "from": "core",
+   "to": "col-period",
+   "why": "The revelation period, as the tradition reports it, is the Core's opening frame."
+  },
+  {
+   "from": "core",
+   "to": "col-uthman",
+   "why": "The recension is the hinge of the Core's story: the moment one skeleton became the standard."
+  },
+  {
+   "from": "core",
+   "to": "man-hijazi",
+   "why": "The earliest hand is the Core's physical evidence: the text on seventh-century parchment."
+  },
+  {
+   "from": "core",
+   "to": "qir-ahruf",
+   "why": "The plurality charter stands behind the Core's second channel: licensed readings from the start."
+  },
+  {
+   "from": "core",
+   "to": "scr-ibnmuqla",
+   "why": "The proportioned script is the Core's made object at its most exact: geometry in service of the text."
+  },
+  {
+   "from": "core",
+   "to": "sch-ulum",
+   "why": "The tradition's own sciences are the Core's first scholarship: the house the study was built in."
+  },
+  {
+   "from": "core",
+   "to": "qst-lower",
+   "why": "The palimpsest's lower text is the Core's honest limit: the one witness that still argues back."
+  },
+  {
+   "from": "txt-surahs",
+   "to": "txt-ayahs",
+   "why": "Chapters are counted in verses: the surah frame and the verse count are one architecture at two scales."
+  },
+  {
+   "from": "txt-ayahs",
+   "to": "txt-basmala",
+   "why": "The counters' disagreement begins at the threshold: whether the Basmala numbers as a verse."
+  },
+  {
+   "from": "txt-basmala",
+   "to": "txt-makki-madani",
+   "why": "The formula's presence is itself a classification datum: its absence marks Surah 9 in the Medinan block."
+  },
+  {
+   "from": "txt-makki-madani",
+   "to": "txt-rasm",
+   "why": "The classification sorts the text in time; the rasm is the form in which the sorted text was fixed."
+  },
+  {
+   "from": "txt-rasm",
+   "to": "txt-muqattaat",
+   "why": "The letters stand inside the skeleton: the muqatta'at are written in the same undotted frame as everything else."
+  },
+  {
+   "from": "txt-muqattaat",
+   "to": "txt-divisions",
+   "why": "Two kinds of heading: the letters no one explains, and the divisions everyone uses."
+  },
+  {
+   "from": "txt-divisions",
+   "to": "txt-order",
+   "why": "Apparatus and architecture: the reader's divisions overlay a surah order they do not disturb."
+  },
+  {
+   "from": "txt-order",
+   "to": "txt-selfnames",
+   "why": "The order is the frame; the self-names are what the framed text calls the whole."
+  },
+  {
+   "from": "txt-selfnames",
+   "to": "txt-fatiha",
+   "why": "The Recitation's first chapter is a prayer: the self-named book opens in the reader's voice."
+  },
+  {
+   "from": "txt-fatiha",
+   "to": "txt-refrain",
+   "why": "From the most-recited passage to the most-repeated line: the book's small-scale music at both ends."
+  },
+  {
+   "from": "txt-refrain",
+   "to": "txt-longest",
+   "why": "Repetition and regulation: the refrain's art and the debt verse's law are the same text at two registers."
+  },
+  {
+   "from": "txt-surahs",
+   "to": "txt-order",
+   "why": "The 114 stand in their order: the count and the sequence are the frame's two facts."
+  },
+  {
+   "from": "txt-ayahs",
+   "to": "txt-fatiha",
+   "why": "The counting schools' most audible difference stands in the first surah's first line."
+  },
+  {
+   "from": "txt-rasm",
+   "to": "txt-order",
+   "why": "A skeleton can be reordered without being rewritten: the codices' differing surah orders run on the same rasm."
+  },
+  {
+   "from": "txt-makki-madani",
+   "to": "txt-refrain",
+   "why": "The retellings cluster where the classification says the preaching was: pattern and period explain each other."
+  },
+  {
+   "from": "col-period",
+   "to": "col-scribes",
+   "why": "Revelation and recording are one period in the sources: the scribes belong to the years the period names."
+  },
+  {
+   "from": "col-scribes",
+   "to": "col-arda",
+   "why": "The written pieces and the reviewed recitation: the two channels the scribes served, checked against each other."
+  },
+  {
+   "from": "col-arda",
+   "to": "col-yamama",
+   "why": "The review fixed the recitation in life; Yamama threatened its carriers in death — the narrative's before and after."
+  },
+  {
+   "from": "col-yamama",
+   "to": "col-zayd",
+   "why": "The battle is the commission's stated cause: no Yamama in the story, no Zayd gathering sheets."
+  },
+  {
+   "from": "col-zayd",
+   "to": "col-suhuf",
+   "why": "The gatherer's product is the sheets; the sheets' custody is the product's biography."
+  },
+  {
+   "from": "col-suhuf",
+   "to": "col-hudhayfa",
+   "why": "Hafsa's sheets are the standard's raw material; Hudhayfa's warning is its stated occasion."
+  },
+  {
+   "from": "col-hudhayfa",
+   "to": "col-uthman",
+   "why": "The warning and the answer: frontier difference is the recension's reason for existing."
+  },
+  {
+   "from": "col-uthman",
+   "to": "col-companions",
+   "why": "The standard and its predecessors: the committee's work is defined against the personal codices it superseded."
+  },
+  {
+   "from": "col-companions",
+   "to": "col-regional",
+   "why": "Personal codices gave way to civic ones: the regions inherited the plurality the companions had held privately."
+  },
+  {
+   "from": "col-regional",
+   "to": "col-sources",
+   "why": "The regional lists survive in the masahif literature: the variants and their sources are one shelf."
+  },
+  {
+   "from": "col-sources",
+   "to": "col-two-channels",
+   "why": "The sources' distance is the ring's caution; the two-channel theory is the ring's sum."
+  },
+  {
+   "from": "col-period",
+   "to": "col-uthman",
+   "why": "Twenty-three years of revelation, then one generation to the standard: the ring's two dates bracket the story."
+  },
+  {
+   "from": "col-zayd",
+   "to": "col-uthman",
+   "why": "The same man heads both acts: Zayd gathers for Abu Bakr and standardises for Uthman."
+  },
+  {
+   "from": "col-scribes",
+   "to": "col-two-channels",
+   "why": "The scribes are the written channel in person: the theory's abstraction with names attached."
+  },
+  {
+   "from": "man-hijazi",
+   "to": "man-cpp",
+   "why": "The hand and its greatest survivor: the Paris codex is Hijazi script at industrial scale."
+  },
+  {
+   "from": "man-cpp",
+   "to": "man-birmingham",
+   "why": "Two ends of the early evidence: a near-complete codex and two leaves — both seventh-century parchment."
+  },
+  {
+   "from": "man-birmingham",
+   "to": "man-sanaa-cache",
+   "why": "The dated celebrities come from deposits: Birmingham's binding and Sanaa's loft are the same survival story."
+  },
+  {
+   "from": "man-sanaa-cache",
+   "to": "man-palimpsest",
+   "why": "The cache's most famous object: one codex among thousands, carrying two texts."
+  },
+  {
+   "from": "man-palimpsest",
+   "to": "man-lower",
+   "why": "The object and its argument: the palimpsest is the fact, the lower text is the fight."
+  },
+  {
+   "from": "man-lower",
+   "to": "man-topkapi",
+   "why": "Against the argued fragment, the attributed whole: the lower text's claim and the great codices' claims test each other."
+  },
+  {
+   "from": "man-topkapi",
+   "to": "man-samarkand",
+   "why": "Twin attributions: two empires' shrine codices, one legend of blood told of both."
+  },
+  {
+   "from": "man-samarkand",
+   "to": "man-blue",
+   "why": "From shrine parchment to court luxury: the Samarkand codex's austerity and the Blue Quran's gold are one century's two faces."
+  },
+  {
+   "from": "man-blue",
+   "to": "man-pointing",
+   "why": "The gold roundels on indigo are the pointing story's luxury end: apparatus become ornament."
+  },
+  {
+   "from": "man-pointing",
+   "to": "man-formats",
+   "why": "Apparatus and format date a codex together: dots and dimensions are the codicologist's twin clocks."
+  },
+  {
+   "from": "man-formats",
+   "to": "man-survival",
+   "why": "Format predicts survival: the landscape teaching codices wore out; the endowed and deposited endured."
+  },
+  {
+   "from": "man-hijazi",
+   "to": "man-pointing",
+   "why": "The earliest hand is nearly bare of dots: the pointing ring of the story begins in the Hijazi leaves' spareness."
+  },
+  {
+   "from": "man-cpp",
+   "to": "man-formats",
+   "why": "The Paris codex is the landscape format's chief exhibit: five scribes across a wide page."
+  },
+  {
+   "from": "qir-ahruf",
+   "to": "qir-ibnmujahid",
+   "why": "The charter and the canon: seven ahruf in the report, seven readers in the book."
+  },
+  {
+   "from": "qir-ibnmujahid",
+   "to": "qir-ten",
+   "why": "Seven become ten by the same criteria: Ibn al-Jazari completes what Ibn Mujahid bounded."
+  },
+  {
+   "from": "qir-ten",
+   "to": "qir-hafs",
+   "why": "Of the ten's twenty transmissions, one printed the world: the criteria's family and its loudest heir."
+  },
+  {
+   "from": "qir-hafs",
+   "to": "qir-warsh",
+   "why": "Dominance is regional, not total: Hafs's world map has Warsh's third of the earth inside it."
+  },
+  {
+   "from": "qir-warsh",
+   "to": "qir-map",
+   "why": "Warsh is the map's largest province: the geography point generalises what the Warsh point walks."
+  },
+  {
+   "from": "qir-map",
+   "to": "qir-differences",
+   "why": "The map is audible: regional difference at close range is voweling, assimilation, and a handful of words."
+  },
+  {
+   "from": "qir-differences",
+   "to": "qir-hifz",
+   "why": "Bounded differences are memorisable differences: the hifz channel carries each reading entire, variants and all."
+  },
+  {
+   "from": "qir-hifz",
+   "to": "qir-ijaza",
+   "why": "Memory is licensed, not assumed: the ijaza is hifz with an auditor and a paper trail."
+  },
+  {
+   "from": "qir-ijaza",
+   "to": "qir-tarawih",
+   "why": "The chain performs in public: the khatma is ijaza-tested memory reciting under mass correction."
+  },
+  {
+   "from": "qir-tarawih",
+   "to": "qir-recorded",
+   "why": "The public recitation finds its new rooms: radio, cassette, and app extend the mosque's acoustics."
+  },
+  {
+   "from": "qir-ahruf",
+   "to": "qir-ten",
+   "why": "The report's plurality, systematised: the ten readings are the ahruf debate's institutional descendant."
+  },
+  {
+   "from": "qir-hafs",
+   "to": "qir-differences",
+   "why": "Hafs is the differences' reference voice: every variant in the close-range point is measured against a named transmission."
+  },
+  {
+   "from": "scr-ibnmuqla",
+   "to": "scr-bawwab",
+   "why": "System and refinement: the vizier's geometry becomes the copyist's flowing hand."
+  },
+  {
+   "from": "scr-bawwab",
+   "to": "scr-yaqut",
+   "why": "The line of masters: Baghdad's chain of hands, link by named link."
+  },
+  {
+   "from": "scr-yaqut",
+   "to": "scr-regional",
+   "why": "The classical summit regionalises: Yaqut's school is one province of the map the regional hands draw."
+  },
+  {
+   "from": "scr-regional",
+   "to": "scr-illumination",
+   "why": "Hand and ornament are regional together: a Maghrebi page announces itself in script and medallion alike."
+  },
+  {
+   "from": "scr-illumination",
+   "to": "scr-waqf",
+   "why": "The decorated page was an endowed page: gold headings are waqf money made visible."
+  },
+  {
+   "from": "scr-waqf",
+   "to": "scr-paper",
+   "why": "Endowment met cheapness: paper multiplied the copies the waqf system then housed and guarded."
+  },
+  {
+   "from": "scr-paper",
+   "to": "scr-venice",
+   "why": "Paper was print's precondition: the Venetian venture is unthinkable in a parchment economy."
+  },
+  {
+   "from": "scr-venice",
+   "to": "scr-printworld",
+   "why": "The false start and the long way in: Venice's vanished edition against Hamburg's and Kazan's working ones."
+  },
+  {
+   "from": "scr-printworld",
+   "to": "scr-cairo",
+   "why": "Three centuries of negotiation end in a committee: Cairo 1924 is print fully naturalised on the tradition's terms."
+  },
+  {
+   "from": "scr-cairo",
+   "to": "scr-translation-doctrine",
+   "why": "The standardised Arabic page throws the translation question into relief: print fixes the original, and the meanings travel separately."
+  },
+  {
+   "from": "scr-translation-doctrine",
+   "to": "scr-translations",
+   "why": "The doctrine explains the bibliography: every translation in the record calls itself an interpretation of meanings."
+  },
+  {
+   "from": "scr-ibnmuqla",
+   "to": "scr-cairo",
+   "why": "Proportion to print: the Cairo edition's page is Ibn Muqla's discipline carried by machine."
+  },
+  {
+   "from": "scr-bawwab",
+   "to": "scr-paper",
+   "why": "The cursive mushaf and the paper codex are one event: his surviving copy is dated, on paper, in naskh."
+  },
+  {
+   "from": "sch-ulum",
+   "to": "sch-asbab",
+   "why": "The encyclopedia and its genre: the Itqan digests the occasions literature into one of its eighty topics."
+  },
+  {
+   "from": "sch-asbab",
+   "to": "sch-noldeke",
+   "why": "The academic chronology argues with the tradition's occasions: Nöldeke's periods are the asbab's data, re-sorted."
+  },
+  {
+   "from": "sch-noldeke",
+   "to": "sch-bergstrasser",
+   "why": "The chronology's school built the archive: Bergsträsser was Nöldeke's successor in the Geschichte's own line."
+  },
+  {
+   "from": "sch-bergstrasser",
+   "to": "sch-corpus",
+   "why": "The lost photographs and the public database: Corpus Coranicum is the archive rebuilt so it cannot burn."
+  },
+  {
+   "from": "sch-corpus",
+   "to": "sch-wansbrough",
+   "why": "The manuscript project's evidence is the revisionist thesis's rebuttal: the database exists partly because 1977 happened."
+  },
+  {
+   "from": "sch-wansbrough",
+   "to": "sch-luxenberg",
+   "why": "Two provocations, two fates: the field absorbed one as a question and set the other aside as a method."
+  },
+  {
+   "from": "sch-luxenberg",
+   "to": "sch-manuscript-turn",
+   "why": "The claim and the discipline it ignored: the manuscript turn is the standing answer to armchair re-reading."
+  },
+  {
+   "from": "sch-manuscript-turn",
+   "to": "sch-dating",
+   "why": "The codicologists run two clocks: the manuscript turn's method is the dating point's subject."
+  },
+  {
+   "from": "sch-dating",
+   "to": "sch-literary",
+   "why": "Dating the object, reading the composition: the field's two modern tempers, material and literary."
+  },
+  {
+   "from": "sch-literary",
+   "to": "sch-jeffery",
+   "why": "Composition and vocabulary: the literary turn and the loanword catalogue are both philology, at different depths."
+  },
+  {
+   "from": "sch-ulum",
+   "to": "sch-jeffery",
+   "why": "The tradition's sciences met the catalogue early: Arabic's own lexicographers argued these words' origins a millennium before 1938."
+  },
+  {
+   "from": "sch-noldeke",
+   "to": "sch-manuscript-turn",
+   "why": "The chronology meets the codices: Nöldeke's frame is what the manuscript turn now tests against parchment."
+  },
+  {
+   "from": "qst-lower",
+   "to": "qst-dating",
+   "why": "The palimpsest's date is its identity's premise: the C-1 argument stands on a seventh-century skin."
+  },
+  {
+   "from": "qst-dating",
+   "to": "qst-muqattaat",
+   "why": "Two kinds of unsolved: an interval that data can narrow, and letters that fourteen centuries cannot."
+  },
+  {
+   "from": "qst-muqattaat",
+   "to": "qst-chronology",
+   "why": "The text's headings and its history: both unsolved, one by silence, one by surplus of schemes."
+  },
+  {
+   "from": "qst-chronology",
+   "to": "qst-archetype",
+   "why": "Sequence and descent: the order of composition and the tree of copies are the text's two timelines."
+  },
+  {
+   "from": "qst-archetype",
+   "to": "qst-oral-written",
+   "why": "A single archetype implies a moment when writing took the lead: the stemma and the channels are one question."
+  },
+  {
+   "from": "qst-oral-written",
+   "to": "qst-counts",
+   "why": "The channels' interplay leaves small fossils: the counters' disagreements are the oral-written seam, numbered."
+  },
+  {
+   "from": "qst-counts",
+   "to": "qst-cache",
+   "why": "Known small unknowns, unknown large ones: the counts are argued to the locus; the cache is not yet read."
+  },
+  {
+   "from": "qst-cache",
+   "to": "qst-ink",
+   "why": "The unpublished majority is the third clock's future sample: ink science needs the cache opened."
+  },
+  {
+   "from": "qst-ink",
+   "to": "qst-open",
+   "why": "The new instrument belongs on the open shelf: what ink dating could settle is the exit list's sharpest item."
+  },
+  {
+   "from": "qst-lower",
+   "to": "qst-open",
+   "why": "The first question is the shelf's emblem: its exit — full publication — is named in the closing point."
+  },
+  {
+   "from": "txt-rasm",
+   "to": "qir-differences",
+   "why": "The skeleton licenses the differences: every close-range variant in the Readings ring is a rasm-shaped fact."
+  },
+  {
+   "from": "txt-rasm",
+   "to": "man-hijazi",
+   "why": "The skeleton's first handwriting: the Hijazi leaves are the rasm in its earliest surviving ink."
+  },
+  {
+   "from": "txt-basmala",
+   "to": "qir-differences",
+   "why": "The threshold formula is a readings difference: counted or not, recited or passed, by named transmissions."
+  },
+  {
+   "from": "txt-basmala",
+   "to": "qst-counts",
+   "why": "The counters' open question begins at the Basmala: the Text ring's seam is the Questions ring's small print."
+  },
+  {
+   "from": "txt-makki-madani",
+   "to": "sch-noldeke",
+   "why": "The classification is the chronology's raw material: tradition sorted by place, Nöldeke refined by period."
+  },
+  {
+   "from": "txt-makki-madani",
+   "to": "qst-chronology",
+   "why": "The broad classification is settled; the fine order is not: one point files the scheme, the other keeps its argument."
+  },
+  {
+   "from": "txt-muqattaat",
+   "to": "qst-muqattaat",
+   "why": "The text's built-in mystery has its own open file: feature in one ring, question in the other."
+  },
+  {
+   "from": "txt-order",
+   "to": "col-companions",
+   "why": "The standard order against the reported orders: the companions' codices are the frame's documented alternatives."
+  },
+  {
+   "from": "txt-divisions",
+   "to": "qir-tarawih",
+   "why": "The juz' divisions portion the khatma: the reader's apparatus is the reciter's nightly measure."
+  },
+  {
+   "from": "txt-fatiha",
+   "to": "qir-differences",
+   "why": "The Opening carries the famous variant: Malik against Malik at 1:4, inside the most-recited passage on earth."
+  },
+  {
+   "from": "col-uthman",
+   "to": "man-palimpsest",
+   "why": "The recension and its erasure: the palimpsest's upper text is the standard written over a predecessor — the narrative in parchment."
+  },
+  {
+   "from": "col-uthman",
+   "to": "txt-rasm",
+   "why": "The committee fixed the skeleton: the rasm the Text ring describes is the recension's product."
+  },
+  {
+   "from": "col-uthman",
+   "to": "qir-ibnmujahid",
+   "why": "The canoniser's first criterion is the recension's frame: no reading is canonical that the Uthmanic rasm cannot carry."
+  },
+  {
+   "from": "col-companions",
+   "to": "man-lower",
+   "why": "The reported codices and the one claimed witness: the lower text is argued over precisely because Ibn Mas'ud's book is lost."
+  },
+  {
+   "from": "col-regional",
+   "to": "qir-map",
+   "why": "The cities' codices became the cities' readings: the living map's provinces are the amsar grown old."
+  },
+  {
+   "from": "col-two-channels",
+   "to": "qir-hifz",
+   "why": "The theory's oral half, embodied: hifz is the channel the collection narrative presupposes."
+  },
+  {
+   "from": "col-two-channels",
+   "to": "qst-oral-written",
+   "why": "The tradition's theory is scholarship's question: the two channels' interplay is filed as account in one ring, as problem in the other."
+  },
+  {
+   "from": "col-sources",
+   "to": "sch-asbab",
+   "why": "The sources' genre and the occasions genre are siblings: hadith and asbab are the tradition's twin historical literatures."
+  },
+  {
+   "from": "man-birmingham",
+   "to": "sch-corpus",
+   "why": "The fragment's dating was the project's commission: Corpus Coranicum's orbit produced the Oxford result."
+  },
+  {
+   "from": "man-birmingham",
+   "to": "qst-dating",
+   "why": "The earliest range is the interval argument's Exhibit A: parchment before the period, writing within it — argued, not assumed."
+  },
+  {
+   "from": "man-lower",
+   "to": "qst-lower",
+   "why": "The object in one ring, its identity in the other: the Manuscripts ring describes, the Questions ring declines to settle."
+  },
+  {
+   "from": "man-lower",
+   "to": "sch-manuscript-turn",
+   "why": "The palimpsest made the manuscript turn: Sadeghi's stemmatics on these leaves is the method's showcase."
+  },
+  {
+   "from": "man-pointing",
+   "to": "qir-differences",
+   "why": "Dots made differences writable: the apparatus accreted until the readings could be printed as faithfully as recited."
+  },
+  {
+   "from": "man-topkapi",
+   "to": "qst-dating",
+   "why": "Attribution against palaeography: the great codices are the two-clocks problem in its most famous form."
+  },
+  {
+   "from": "man-survival",
+   "to": "qst-cache",
+   "why": "Survival's bias is the archive's open file: what deposits preserved is known; what they still hold is not."
+  },
+  {
+   "from": "qir-hafs",
+   "to": "scr-cairo",
+   "why": "The reading and its edition: Hafs rules the printed world because Cairo 1924 chose it, with reasons the committee published."
+  },
+  {
+   "from": "qir-warsh",
+   "to": "scr-regional",
+   "why": "Warsh travels in Maghrebi dress: the reading's homeland and the script's homeland are the same map."
+  },
+  {
+   "from": "qir-ijaza",
+   "to": "scr-bawwab",
+   "why": "Chains of voices, chains of hands: the ijaza and the masters' line are the two crafts' identical quality system."
+  },
+  {
+   "from": "scr-cairo",
+   "to": "qir-map",
+   "why": "The standard edition redrew the map's balance: after 1924 the provinces held, but the capital moved to print."
+  },
+  {
+   "from": "scr-translations",
+   "to": "sch-ulum",
+   "why": "Translations orbit a text the sciences guard: the Itqan's world is the fixed point Ketton and Pickthall both approached from outside."
+  },
+  {
+   "from": "sch-wansbrough",
+   "to": "man-birmingham",
+   "why": "The late-canonisation thesis met the parchment: radiocarbon ranges are the evidence its strong form could not survive."
+  },
+  {
+   "from": "sch-dating",
+   "to": "man-sanaa-cache",
+   "why": "The clocks need samples: the cache is the dating debate's unopened data."
+  },
+  {
+   "from": "sch-literary",
+   "to": "txt-refrain",
+   "why": "The refrains are the literary turn's home ground: Ar-Rahman's thirty-one-fold line is structure before it is anything else."
+  },
+  {
+   "from": "qst-archetype",
+   "to": "col-regional",
+   "why": "The stemma's data are the regional variants: a small penumbra of spellings is the family tree's fossil record."
+  },
+  {
+   "from": "txt-longest",
+   "to": "col-scribes",
+   "why": "The verse that commands writing things down, and the men who wrote: the text's own documentary ethic, practised by its scribes."
+  },
+  {
+   "from": "man-formats",
+   "to": "scr-paper",
+   "why": "The upright codex and the paper page arrive together: format history and material history are one turn."
+  },
+  {
+   "from": "qir-recorded",
+   "to": "scr-cairo",
+   "why": "Voice and page standardise in parallel: Husary's recordings did for the ear what the Cairo edition did for the eye."
+  },
+  {
+   "from": "txt-selfnames",
+   "to": "qir-tarawih",
+   "why": "The Recitation is the name the khatma performs: the book's oral self-title, enacted nightly for a month each year."
+  },
+  {
+   "from": "txt-selfnames",
+   "to": "scr-translation-doctrine",
+   "why": "The self-names set translation's limit: a 'recitation' rendered in another tongue is, by the tradition's own naming, a rendering of meanings."
+  },
+  {
+   "from": "txt-longest",
+   "to": "scr-waqf",
+   "why": "The debt verse's ethic built institutions: the command to record obligations is the waqf colophon's ancestor in spirit — writing as trusteeship."
+  },
+  {
+   "from": "txt-longest",
+   "to": "qir-differences",
+   "why": "Length is not immunity: even the long legislative passages carry their catalogued reading differences at named loci."
+  },
+  {
+   "from": "col-arda",
+   "to": "qir-ijaza",
+   "why": "The review is the chain's archetype: a text presented entire to a master and confirmed — the ijaza's shape, at the origin."
+  },
+  {
+   "from": "col-arda",
+   "to": "txt-order",
+   "why": "The review is the tradition's answer on arrangement: the final 'arda is where the recitation's order is held to have been confirmed."
+  },
+  {
+   "from": "col-yamama",
+   "to": "qir-hifz",
+   "why": "The battle's fear is hifz's founding brief: the reciters whose loss prompted a book are the memorisers' first martyrs."
+  },
+  {
+   "from": "col-yamama",
+   "to": "man-survival",
+   "why": "Carriers die; deposits endure: Yamama's lesson is the survival pattern's first chapter."
+  },
+  {
+   "from": "col-suhuf",
+   "to": "man-topkapi",
+   "why": "From Hafsa's sheets to the palace codex: the attributed master copies claim descent from the suhuf's line."
+  },
+  {
+   "from": "col-suhuf",
+   "to": "qst-archetype",
+   "why": "The suhuf are the archetype question's literary face: one set of sheets behind the regional copies — the stemma asks if the parchment agrees."
+  },
+  {
+   "from": "col-hudhayfa",
+   "to": "qir-map",
+   "why": "The frontier differences Hudhayfa reported are the map in embryo: regional recitations, later licensed and drawn."
+  },
+  {
+   "from": "col-hudhayfa",
+   "to": "sch-wansbrough",
+   "why": "The narrative's hinge is the revisionists' target: Wansbrough read such reports as the canonisation's retrospective charter."
+  },
+  {
+   "from": "man-samarkand",
+   "to": "scr-waqf",
+   "why": "The traveller was an endowed book: the Samarkand codex survived its empires as waqf property in a shrine."
+  },
+  {
+   "from": "man-samarkand",
+   "to": "qst-cache",
+   "why": "Famous survivors skew the sample: for one Samarkand, thousands of Sanaa fragments wait unnamed — the cache point's caution."
+  },
+  {
+   "from": "man-blue",
+   "to": "scr-illumination",
+   "why": "Gold on indigo is illumination's extreme: the Blue Quran's verse rosettes are the craft's medallions at imperial scale."
+  },
+  {
+   "from": "man-blue",
+   "to": "scr-regional",
+   "why": "The Blue Quran is a regional product: Qayrawan's gold Kufic belongs to the western hand's world as surely as any Maghrebi page."
+  },
+  {
+   "from": "man-survival",
+   "to": "scr-paper",
+   "why": "Paper changed the survival odds: cheap copies wore out unrecorded, which is why the parchment minority speaks for the whole."
+  },
+  {
+   "from": "qir-recorded",
+   "to": "qst-open",
+   "why": "The recorded canon is the transmission's present state: the open shelf's future evidence will be weighed by a world that learned the text from Husary's voice as much as from print."
+  },
+  {
+   "from": "scr-yaqut",
+   "to": "man-formats",
+   "why": "Yaqut's hand fixed the upright page: the six pens presuppose the portrait codex the format point watches arrive."
+  },
+  {
+   "from": "scr-illumination",
+   "to": "man-pointing",
+   "why": "Ornament grew from apparatus: the gold roundel began as a verse marker before it became a jewel."
+  },
+  {
+   "from": "scr-waqf",
+   "to": "col-suhuf",
+   "why": "Custody is the shared idea: Hafsa's keeping of the sheets and the waqf's chaining of codices are one institution at two scales."
+  },
+  {
+   "from": "scr-venice",
+   "to": "scr-translations",
+   "why": "The Venetian edition was printed for a market its makers misread; Ketton's Latin, four centuries earlier, had found its readers precisely because it asked less of the book."
+  },
+  {
+   "from": "scr-printworld",
+   "to": "qir-hafs",
+   "why": "Print needed a reading to print: the Kazan and lithograph editions already leaned Hafs-ward before Cairo made it universal."
+  },
+  {
+   "from": "scr-translation-doctrine",
+   "to": "sch-asbab",
+   "why": "Interpretation begins inside the tradition: the asbab literature is the first 'rendering of the meanings', centuries before Ketton."
+  },
+  {
+   "from": "scr-translations",
+   "to": "qst-open",
+   "why": "The orbit widens yearly: translations in a hundred languages are the open shelf's context — the fixed Arabic point they circle is this brain's subject."
+  },
+  {
+   "from": "sch-bergstrasser",
+   "to": "man-cpp",
+   "why": "The archive's cameras sought exactly such giants: the Paris codex was a Bergsträsser-era prize, photographed for an apparatus the war then scattered."
+  },
+  {
+   "from": "sch-bergstrasser",
+   "to": "qst-cache",
+   "why": "The Munich loss teaches the cache's lesson in advance: unphotographed, unpublished collections are one fire from silence."
+  },
+  {
+   "from": "sch-luxenberg",
+   "to": "txt-muqattaat",
+   "why": "The claim reached for the text's hardest seams: the disconnected letters are where re-reading proposals always test themselves first."
+  },
+  {
+   "from": "sch-jeffery",
+   "to": "qst-oral-written",
+   "why": "Borrowed words imply a milieu, not a mechanism: the vocabulary catalogue informs, but cannot settle, how ear and page divided the first century's work."
+  },
+  {
+   "from": "qst-ink",
+   "to": "man-palimpsest",
+   "why": "The third clock was first wound on this object: XRF read the palimpsest's inks before it dated anything — imaging and chemistry are one instrument here."
+  },
+  {
+   "from": "qst-open",
+   "to": "man-sanaa-cache",
+   "why": "The exit list points back at the loft: full publication of the cache is the first item on the open shelf, and the Manuscripts ring's standing caveat."
+  }
+ ]
+}
