@@ -1,0 +1,1137 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "space",
+ "title": "THE WOW! SIGNAL BRAIN — seventy-two seconds in 1977, the search since, and the long silence, as one map",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of the Wow! signal — the instrument that caught it, the data that survives, the searches that followed, and every explanation proposed since 1977 — and labels each explanation as what it is. None is confirmed. This sphere does not claim the signal was a message, a ship, or a hoax. It claims the file is open, and it shows the working: what was measured, what was checked, what was ruled out, and what nearly fifty years of listening have added — which is, so far, silence.",
+ "core": {
+  "id": "core",
+  "title": "Seventy-two seconds, then silence",
+  "date": "1977-08-15",
+  "text": "On the night of 15 August 1977, the Ohio State University's Big Ear radio telescope, scanning the sky in Sagittarius, recorded a signal unlike anything in its logs: strong — thirty times the background noise — narrowband, sitting almost exactly on the hydrogen line at 1420 MHz, and rising and falling over seventy-two seconds precisely as a fixed source in the sky should as the Earth turned it through the telescope's beam. Days later, a volunteer reviewing the computer printout, Jerry Ehman, circled the intensity code 6EQUJ5 and wrote one word in the margin: 'Wow!' The signal never repeated — not in the telescope's second horn three minutes later, not in more than fifty follow-up searches since. No explanation has ever been confirmed. The telescope is a golf course now. The printout survives. This sphere maps the night, the signal, the instrument, the search, the explanations, the people, and the long silence after — the whole file, open."
+ },
+ "rings": [
+  {
+   "id": "night",
+   "name": "The Night",
+   "title": "The Night"
+  },
+  {
+   "id": "signal",
+   "name": "The Signal",
+   "title": "The Signal"
+  },
+  {
+   "id": "telescope",
+   "name": "The Telescope",
+   "title": "The Telescope"
+  },
+  {
+   "id": "search",
+   "name": "The Search",
+   "title": "The Search"
+  },
+  {
+   "id": "explanations",
+   "name": "The Explanations",
+   "title": "The Explanations"
+  },
+  {
+   "id": "people",
+   "name": "The People & the Program",
+   "title": "The People & the Program"
+  },
+  {
+   "id": "silence",
+   "name": "The Long Silence",
+   "title": "The Long Silence"
+  }
+ ],
+ "memories": [
+  {
+   "id": "ngt-routine",
+   "ring": "night",
+   "title": "A routine night at the Big Ear",
+   "date": "1977-08-15",
+   "text": "The Big Ear was not hunting for a headline on 15 August 1977. It was doing what it did every clear night: holding still while the Earth's rotation swept the sky through its beam, recording radio intensities on a fifty-channel receiver, in the longest-running search for extraterrestrial intelligence then in existence. The telescope had been running its SETI survey for four years on grants, volunteer labour, and institutional patience. Nothing about the night was staged, and that is the first fact of the case: the signal arrived in the middle of routine, logged by a machine, in a column of numbers nobody was watching in real time. The most famous seventy-two seconds in SETI history were, at the moment they happened, entirely unobserved."
+  },
+  {
+   "id": "ngt-time",
+   "ring": "night",
+   "title": "22:16 Eastern — the moment",
+   "date": "1977-08-15",
+   "text": "The signal was received at about 22:16 Eastern Daylight Time on 15 August 1977 (02:16 UTC on the 16th), with the telescope's beam crossing a patch of sky in the constellation Sagittarius, near the star group Chi Sagittarii. The date deserves its point because of the company it keeps: that same summer, NASA was preparing to launch the two Voyager spacecraft, carrying humanity's own deliberate message — the Golden Record — out of the solar system. In August 1977 the species was, for the first time, both shouting and listening with real instruments. Whether anything answered is the question this sphere exists to keep open; the coincidence of the calendar is a documented fact, and it has coloured the signal's meaning ever since."
+  },
+  {
+   "id": "ngt-printout",
+   "ring": "night",
+   "title": "Found on paper, days later",
+   "date": "1977-08-15",
+   "text": "Nobody heard the Wow! signal. The Big Ear's computer — an IBM 1130 — printed its data as columns of numbers and letters on continuous paper, and volunteers reviewed the printouts by eye, days after the sky had passed. The signal therefore has no recording, no tape hiss, no audio at all: the famous event exists as a line of print. The 'sound of the Wow! signal' in documentaries is a modern sonification, a dramatisation of data. This brain insists on the point because it disciplines everything downstream: the evidence is a printed intensity sequence, reviewed by a human being with a pen — and the human being's reaction, in red ink, became the event's name and immortality."
+  },
+  {
+   "id": "ngt-code",
+   "ring": "night",
+   "title": "6EQUJ5 — the signal writes itself",
+   "date": "1977-08-15",
+   "text": "The printout encoded signal intensity as single characters: a blank for background, digits 1–9 for rising strength, then letters — A for 10, B for 11, and so on up the alphabet. The sequence for that night reads, at its peak passage: 6 E Q U J 5. Plotted, it is a perfect hill — a smooth rise over thirty-six seconds to U, the strongest value, some thirty times the background noise, then a smooth fall back to nothing. The shape is the signature of a point source in the sky crossing a telescope beam: exactly what a distant transmitter, fixed among the stars, should draw. Random noise does not draw hills like that; neither, as the checks would show, does an aeroplane. Six characters on a printout are the whole event — and they have resisted explanation for nearly fifty years."
+  },
+  {
+   "id": "ngt-wow",
+   "ring": "night",
+   "title": "'Wow!' — the margin note",
+   "date": "1977-08-15",
+   "text": "A few days after the signal, Jerry R. Ehman — a professor volunteering his time to the Ohio State SETI project — sat down with the latest printout, spotted the anomalous sequence, recognised what its shape implied, and did the most human thing in the history of radio astronomy: he circled it and wrote 'Wow!' in the margin, in pen. The annotation was not science; it was the moment before science, the gasp the protocol is designed to produce and then interrogate. The signal has carried the note as its name ever since — the only major astronomical event named for a reviewer's handwriting. The printout, with its red circle and its one astonished word, is preserved in the Ohio History Connection's collections: the relic of the case is a piece of paper with feelings on it."
+  },
+  {
+   "id": "ngt-72",
+   "ring": "night",
+   "title": "Seventy-two seconds — the beam's width in time",
+   "date": "1977-08-15",
+   "text": "Seventy-two seconds is not an arbitrary duration: it is exactly how long a point in the sky took to cross the Big Ear's receiving beam, given the Earth's rotation and the beam's width. A source among the stars, holding still, would brighten and fade on precisely that schedule — and did. A passing aircraft would cross differently; a satellite in Earth orbit would draw a different curve; a ground transmitter would not rise and fall with the sky's own timing at all. The duration is therefore the signal's first alibi for being celestial. It is also its sentence: whatever spoke, spoke for seventy-two seconds and stopped — or rather, the Earth turned, the beam moved on, and if the voice continued, no one on this planet was still pointed at it."
+  },
+  {
+   "id": "ngt-twohorns",
+   "ring": "night",
+   "title": "The second horn heard nothing",
+   "date": "1977-08-15",
+   "text": "The Big Ear listened through two feed horns, side by side, so every patch of sky passed through the second horn about three minutes after the first. A continuous celestial beacon should have appeared twice that night — once in each horn. The Wow! signal appears once. In the second horn's passage: nothing. This single fact shapes the whole case. It means the source either switched off within three minutes, or was never a steady beacon at all, or — as the telescope's team carefully noted — the signal's own nature defeats the two-horn expectation in some way not understood. Every explanation on the Explanations ring must survive this point: whatever happened in Sagittarius that night, it did not happen again three minutes later, to the same telescope, listening the same way."
+  },
+  {
+   "id": "ngt-positions",
+   "ring": "night",
+   "title": "Two possible places in the sky",
+   "date": "1977-08-15",
+   "text": "Because the signal registered in only one horn, and the horns' data could not by itself say which, the event has two candidate positions in Sagittarius — two patches of sky, separated by a few arcminutes, either of which may be the source's home. Both positions were published with their coordinates, and every follow-up search since has had to divide its attention between them. The region contains no bright star, no obvious nearby sun — the candidate lists are of faint stars and empty-looking space. This brain keeps the ambiguity printed in the case's first ring because it is load-bearing: a signal with an address can be revisited; a signal with two possible addresses and no repetition is a letter with the return direction smudged — legible enough to haunt, not enough to answer."
+  },
+  {
+   "id": "ngt-checks",
+   "ring": "night",
+   "title": "The first checks — ruled out, one by one",
+   "date": "1977-08-15",
+   "text": "The Ohio State team's first work was elimination. The signal was not an aircraft: none fitted, and the beam-shape is wrong. It was not a known satellite or spacecraft: the catalogues were checked, and the frequency sat in a protected band where terrestrial transmission was internationally prohibited — the radio quiet zone around the hydrogen line. It was not the telescope's own equipment misbehaving: the signal obeyed the sky's timing, not the building's. It was not a ground transmitter bouncing off something obvious. Each check is documented in the project's reports, and together they built the case's strange shape: a signal that behaved like a distant celestial source in every testable respect, once, and never again. What survived the checks was not an answer. It was the question, hardened."
+  },
+  {
+   "id": "ngt-summer",
+   "ring": "night",
+   "title": "The summer of listening — 1977",
+   "date": "1977-08-20",
+   "text": "Five days after the signal, on 20 August 1977, NASA launched Voyager 2; Voyager 1 followed on 5 September, carrying the Golden Record — Earth's sounds, music, and greetings in fifty-five languages — toward the stars. The juxtaposition is a calendar fact, not a claim: in the same season, one instrument heard something unexplained near the hydrogen line, and the species launched its own message in a bottle. The Voyager brain on the Elsewhere shelf maps the shout; this brain maps the possible answer, or the possible coincidence. Together they frame 1977 as the year the conversation — if it is one — began. This sphere will not decide whether the two events belong in one story. It files them side by side, dated, and lets the reader feel the weight of the shelf they share."
+  },
+  {
+   "id": "sgn-hydrogen",
+   "ring": "signal",
+   "title": "The hydrogen line — the universe's dial tone",
+   "date": "1959-01-01",
+   "text": "The signal sat at almost exactly 1420 megahertz — the spectral line emitted by neutral hydrogen, the most abundant element in the universe, flipping its electron's spin once every eleven million years per atom and yet, summed across galaxies, broadcasting constantly. In 1959, Giuseppe Cocconi and Philip Morrison had argued in Nature that this frequency is the obvious meeting place for civilisations that have never met: any radio astronomer anywhere finds the hydrogen line, and near it lies the 'water hole' between hydrogen and hydroxyl lines — a quiet band where, as Bernard Oliver put it, species might meet as animals meet at a waterhole. The Wow! signal's frequency is therefore its most suggestive property. Whatever transmitted — if anything transmitted — chose, or happened onto, the one frequency every listener in the galaxy watches."
+  },
+  {
+   "id": "sgn-narrow",
+   "ring": "signal",
+   "title": "Narrowband — a whistle, not a hiss",
+   "date": "1977-08-15",
+   "text": "Natural radio sources are broadband: stars, quasars, and gas clouds spread their energy across wide swaths of spectrum, the static of physics. The Wow! signal was confined to a channel less than about ten kilohertz wide — a pure tone by cosmic standards. No known natural process produces so narrow a signal at such strength; narrowband is the fingerprint of a transmitter, of technology deliberately concentrating energy where a listener's receiver can find it. This is the property that made the Ohio State team's pulses rise in 1977 and keeps the case open now: the signal did not merely appear at the calling frequency, it appeared in the calling format. The Explanations ring must answer this point too — and the comet hypothesis, among others, has struggled hardest exactly here."
+  },
+  {
+   "id": "sgn-strength",
+   "ring": "signal",
+   "title": "Thirty times the noise — it was loud",
+   "date": "1977-08-15",
+   "text": "The peak character U in the sequence 6EQUJ5 corresponds to a signal roughly thirty times stronger than the background noise of the receiver and sky — in the units astronomers use, a signal-to-noise ratio of about thirty to one, with an estimated flux that made it, for its seventy-two seconds, one of the stronger narrowband events the Big Ear ever logged. Weak signals can be dismissed as statistical weather; this cannot. Whatever crossed the beam was, in radio terms, shouting. Combined with its narrowness and its frequency, the strength completes the profile that SETI had been designed, since Cocconi and Morrison's paper, to detect: loud, narrow, at the hydrogen line, from a fixed point in the sky. The profile is perfect. The file has one entry."
+  },
+  {
+   "id": "sgn-shape",
+   "ring": "signal",
+   "title": "The shape of a source — a textbook curve",
+   "date": "1977-08-15",
+   "text": "Astronomers trust the Wow! signal's shape the way sailors trust a lighthouse's character: the rise-and-fall is the telescope's own beam pattern, traced by a source too small and too far away to resolve — a point. An extended cloud would smear the curve; a moving nearby object would distort or foreshorten it; interference from the ground would ignore the beam's schedule entirely. The printed hill of 6EQUJ5 matches, point by point, the curve the Big Ear drew for confirmed celestial sources. This is why the case could never be filed as a glitch: glitches do not know the shape of your telescope's beam. The signal behaved, in every measurable dynamic respect, like a star that spoke once — and the behaviour, not the strength, is the deepest part of the mystery."
+  },
+  {
+   "id": "sgn-frequency",
+   "ring": "signal",
+   "title": "The frequency — two numbers, one neighbourhood",
+   "date": "1977-08-15",
+   "text": "The signal's exact frequency is quoted two ways in the literature — about 1420.36 MHz or about 1420.46 MHz — because the Big Ear's receiver design leaves a small ambiguity in reconstructing the absolute frequency from the channel that lit up. The hydrogen line itself rests at 1420.4058 MHz, squarely between the two estimates. Both readings place the signal within a whisker of the line — closer than chance would casually put it, and inside the internationally protected band where no terrestrial transmitter was licensed to speak. The ambiguity is preserved here rather than resolved, because it is part of the record: the case's most important number has an error bar, and the error bar straddles the most important frequency in the sky. Even the uncertainty, in this case, is suggestive — which is itself a reason for the discipline this brain applies to it."
+  },
+  {
+   "id": "sgn-novoice",
+   "ring": "signal",
+   "title": "No voice in it — a carrier, if anything",
+   "date": "1977-08-15",
+   "text": "The Big Ear recorded intensity, not content: fifty channels of loudness, sampled every twelve seconds. Within those limits, the signal showed no modulation — no pulses, no pattern, no structure beyond its smooth rise and fall. If it was a transmission, the surviving record captures only its carrier: the dial tone, not the conversation. This limitation cuts both ways, and this brain prints both. It means the data can never prove a message was sent; it also means a message could have been present and invisible to an instrument that measured only how loud the sky was, twelve seconds at a time. The Wow! signal, as evidence, is a silhouette. Silhouettes can be identified as belonging to something real without ever revealing its face."
+  },
+  {
+   "id": "sgn-data",
+   "ring": "signal",
+   "title": "What survives — one line of print",
+   "date": "1977-08-15",
+   "text": "The total physical evidence for the Wow! signal is a segment of computer printout: a few dozen characters in a column, on paper, now archived. There is no raw voltage recording to reanalyse with modern software, no tape to replay, no second instrument's log to cross-check — the Big Ear was the only ear on that frequency pointed at that sky. Modern SETI, chastened by cases like this one, records everything raw precisely so that a future Wow! could be re-interrogated forever. The 1977 record cannot. Every analysis since — every hypothesis on the Explanations ring — is an argument built on six characters and a context. That the argument has lasted nearly fifty years says as much about the six characters as about the arguers."
+  },
+  {
+   "id": "sgn-band",
+   "ring": "signal",
+   "title": "The protected band — nobody was allowed to speak there",
+   "date": "1977-08-15",
+   "text": "International radio regulations protect the band around the hydrogen line — 1400 to 1427 MHz — for radio astronomy: terrestrial transmitters are prohibited from using it, precisely so that telescopes can hear the universe's faintest fundamental whisper. The Wow! signal arrived inside that protected quiet. This fact does heavy work in the case: it rules out the ordinary run of human interference — the legal kind — and leaves only the exotic kinds: a rule-breaking transmitter, a harmonic or reflection of something elsewhere in the spectrum, a classified satellite, or the sky itself. The checks run in 1977 and since have hunted through all of them. The protected band is the case's locked room: the signal was somewhere no human voice was supposed to be, speaking in a format no natural source uses. Locked rooms, in mysteries, are where the interesting files live."
+  },
+  {
+   "id": "sgn-once",
+   "ring": "signal",
+   "title": "Once — the fact that will not soften",
+   "date": "1977-08-15",
+   "text": "Everything else about the signal can be argued; its singularity cannot. It happened once, in one horn, on one night, and the same telescope watched the same sky for years afterward without hearing it again — joined, over the decades, by larger instruments and dedicated searches. A single unrepeated event sits awkwardly in science, which is built on repetition: it cannot be studied, only attested. The Wow! signal is therefore less like a discovery than like a sighting — a mariner's report of a light where no light is charted, made by sober officers with good instruments. This brain's whole discipline follows from this point: the file stays open not because the evidence is strong, but because the evidence is exactly strong enough to forbid closing it, and exactly too thin to settle it."
+  },
+  {
+   "id": "sgn-name2",
+   "ring": "signal",
+   "title": "Named by a gasp — the signal's second life as a word",
+   "date": "1977-08-15",
+   "text": "Most astronomical events are named by catalogue: this one is named by an emotion. 'Wow! signal' is not a designation any committee approved; it is Ehman's margin note, adopted by the press and then by the literature, until the gasp became the term of art. The name does real epistemic work, for better and worse: it advertises the event's effect on a trained observer — which is data — and it prejudices every newcomer's reading — which is not. This brain keeps the famous name, as it keeps Hokusai's nickname on the art shelf, and files the christening here as an event in the signal's biography: the moment a column of numbers became a story. Stories are how evidence survives in culture. They are also how it gets embroidered — and the embroidery is why the Explanations ring labels everything."
+  },
+  {
+   "id": "tel-kraus",
+   "ring": "telescope",
+   "title": "John Kraus and the Big Ear",
+   "date": "1963-01-01",
+   "text": "The Big Ear was the creation of John D. Kraus, Ohio State's legendary antenna engineer — inventor of the helical antenna, author of the field's standard textbooks, and a man who built great instruments the way other men build barns: largely by ingenuity and stubbornness. Completed in 1963 on land of Ohio Wesleyan University at Delaware, Ohio, the telescope was of a design now called Kraus-type: a vast tiltable flat reflector bouncing the sky's radio waves into a fixed parabolic reflector, which focused them onto feed horns above a ground plane of aluminium sheeting. For its era it was among the largest radio telescopes on earth, built for a fraction of a conventional instrument's cost. It mapped the radio sky for a decade before it ever listened for company."
+  },
+  {
+   "id": "tel-design",
+   "ring": "telescope",
+   "title": "The design — a football field of aluminium",
+   "date": "1963-01-01",
+   "text": "The Big Ear's reflecting ground plane measured roughly 110 by 24 metres — the footprint of an American football field — flanked by the flat reflector, 104 metres long, which could tilt to aim the telescope's gaze in elevation, and the curved parabolic reflector at the opposite end. The sky did the rest: the Earth's rotation swept sources through the fixed beam. It was a transit instrument — it could not track, only wait — which made it slow, cheap, and superb for surveys: everything in its strip of sky eventually filed past. The design's limitations are the Wow! case's parameters: a transit telescope hears each source for seventy-two seconds a day, and a source that speaks once, briefly, may never be in the beam again at the right moment. The instrument's patience and its blindness were the same feature."
+  },
+  {
+   "id": "tel-horns",
+   "ring": "telescope",
+   "title": "Two horns — the built-in second opinion",
+   "date": "1963-01-01",
+   "text": "At the Big Ear's focus stood two feed horns, a few degrees apart in effect, so the sky's contents passed through the beam twice, minutes apart — a positive and a negative horn, in the project's terms, whose paired passages let the astronomers confirm real sources and reject local noise: a genuine celestial object announces itself twice. The arrangement was the telescope's built-in scepticism, and it is what makes the Wow! signal's single appearance so pointed. The instrument was designed to ask 'again?' automatically, three minutes later, and the sky's answer was silence. Every SETI instrument since has formalised the same demand — a candidate must repeat, or be caught by a second telescope, before belief is permitted. The Big Ear asked the question first, in hardware, in 1977. It is still waiting for the answer it was built to require."
+  },
+  {
+   "id": "tel-computer",
+   "ring": "telescope",
+   "title": "The IBM 1130 — a computer the size of a desk",
+   "date": "1977-08-15",
+   "text": "By the 1970s the Big Ear's receiver fed an IBM 1130 computer — a modest machine even then, with less power than a modern greeting card — programmed to average the sky's noise, flag anomalies, and print the results as the famous columns. The setup deserves its point because it defines the evidence's granularity: the computer sampled and averaged in twelve-second cycles, printing one character per cycle per channel. A signal shorter than the averaging window would be diluted; a structured message finer than twelve seconds would be smeared into loudness. The Wow! signal filled its window completely and cleanly — which is why its curve is so smooth and its content so unknowable. The telescope heard with a stethoscope, not a microphone; what it caught was a heartbeat, once, in a chest that has been silent since."
+  },
+  {
+   "id": "tel-survey",
+   "ring": "telescope",
+   "title": "The Ohio Sky Survey — the telescope's day job",
+   "date": "1973-01-01",
+   "text": "Before and beside SETI, the Big Ear executed the Ohio Sky Survey, cataloguing some twenty thousand radio sources — galaxies and quasars whose positions filled the standard references of the era. The survey matters to this brain because it certifies the instrument and its team: the people who logged 6EQUJ5 were not hobbyists with a scanner but the operators of one of the most productive radio telescopes in the world, with a decade of calibrated sky behind them. When they said the signal matched a celestial source's behaviour, they were comparing it against twenty thousand examples they had personally charted. Expertise does not make a mystery true; it makes it well-attested. The Wow! signal is, among unexplained events, unusually well-attested — by the very team least likely to be fooled by their own telescope."
+  },
+  {
+   "id": "tel-funding",
+   "ring": "telescope",
+   "title": "Shoestring science — grants, volunteers, and stubbornness",
+   "date": "1977-01-01",
+   "text": "The Ohio State SETI program ran on a financial shoestring for twenty-two years: early NASA support, university tolerance, small grants, and the unpaid hours of volunteers like Jerry Ehman, who reviewed printouts because the project could not pay reviewers. Its longevity — 1973 to 1995, the longest continuous SETI search of its time — was an achievement of frugality as much as astronomy. The shoestring is part of the Wow! story's evidentiary fabric: a richer program might have recorded raw data, staffed the nights, followed up in hours rather than days. The signal was caught by the program that existed, not the one the moment deserved — a gap between the event's importance and the era's investment that this brain records without bitterness. The listening was done by whoever showed up. Ehman showed up."
+  },
+  {
+   "id": "tel-end",
+   "ring": "telescope",
+   "title": "Demolished 1998 — the golf course",
+   "date": "1998-01-01",
+   "text": "The Big Ear's land was sold for development in the 1990s; the telescope — by then defunded, its university priorities elsewhere — was dismantled in 1998, and the site became a golf course and housing. The instrument that heard the most famous signal in SETI history was scrapped without ceremony, its aluminium ground plane carted away, its reflectors felled. A small memorial marker near the site notes what stood there. The demolition is filed on this ring, not the Silence ring, because it belongs to the instrument's biography: the ear was mortal. But its symbolism leaks, as symbolism does: the one machine that might have heard the signal again — same beam, same horns, same sky — was gone within twenty-one years, replaced by fairways. The search continues on other instruments. The original witness is a lawn."
+  },
+  {
+   "id": "tel-marker",
+   "ring": "telescope",
+   "title": "The marker — a plaque for an ear",
+   "date": "1998-01-01",
+   "text": "Near the former site at Delaware, Ohio, a modest historical marker commemorates the Big Ear and its work — the survey, the SETI program, and the signal. It is a strange species of monument: a plaque for an instrument whose claim on history is a sound it heard once and could not keep. Pilgrims of the mystery visit it the way readers visit the Whitby library in the Dracula brain — the unglamorous true shrine of a famous story. This brain gives the marker its point because markers are how cultures file what they cannot yet explain: not a conclusion, a placeholder. The golf course is private; the plaque is public. Between them they state the case's civic status exactly: the ground is real estate, the event is history, and the file is open."
+  },
+  {
+   "id": "tel-kin",
+   "ring": "telescope",
+   "title": "Its kin — the ears that followed",
+   "date": "1990-01-01",
+   "text": "The Big Ear's lineage runs through every SETI instrument after it: Harvard's META and its successors sweeping billions of channels; the Allen Telescope Array built for the purpose; Green Bank and Parkes recording raw data for Breakthrough Listen; FAST in China, the largest ear ever built, turning its gaze across the same sky. All of them embody the lessons of 1977 — record everything, follow up instantly, demand repetition, distrust single horns. None has yet filed a report like Ehman's. The kindred instruments matter to this sphere because they convert the Wow! signal from a relic into a standing experimental question: the sky near Sagittarius is now among the most-listened-to emptiness in the heavens, and the listening improves every decade. The Big Ear is gone. The ear, as an idea, is now planetary."
+  },
+  {
+   "id": "tel-design2",
+   "ring": "telescope",
+   "title": "Why a transit telescope heard it — the drift-scan bargain",
+   "date": "1977-08-15",
+   "text": "The Big Ear's method — park the beam, let the sky drift through — is called drift scanning, and it trades depth for breadth: the telescope stares at everything in its strip, briefly, forever. That bargain is precisely why it, and not a steerable dish busy with scheduled targets, caught a seventy-two-second event in an unremarkable patch of Sagittarius: it was looking everywhere along its line, all night, every night, for years. Serendipity in astronomy is usually this — not luck, but coverage. The same bargain set the case's tragedy: a drift-scan telescope cannot turn back. By the time a human read the printout, the sky had rotated on; the beam's strip would not revisit that exact geometry on demand. The instrument that was built to notice everything was built unable to ask twice. The Wow! signal is the drift-scan bargain, stated as a parable."
+  },
+  {
+   "id": "sea-first",
+   "ring": "search",
+   "title": "The first returns — Ehman goes back to the sky",
+   "date": "1978-01-01",
+   "text": "The Ohio State team's own follow-up began at once and continued for years: whenever the beam's strip crossed the signal's coordinates, the data was scrutinised; dedicated checks accumulated. Ehman himself participated in the hunt for a repeat across the following decades, by his own account returning to those coordinates some fifty times in the data over the years. Nothing. The first searches carry a particular weight in the file: they were made with the same instrument, the same beam, the same horns — the only perfectly controlled replication the case will ever have, since the Big Ear is gone. If the signal had been a daily or weekly beacon, a faulty cycle, a seasonal interference, the home instrument should have caught it again. The home instrument's silence is the search ring's founding document."
+  },
+  {
+   "id": "sea-gray",
+   "ring": "search",
+   "title": "Robert Gray — the citizen searcher",
+   "date": "2001-01-01",
+   "text": "The search's most persistent figure is Robert H. Gray, a data analyst who took the Wow! signal as a personal brief. Gray organised and conducted repeated searches of the two positions — including, with Kevin Marvel, observations using the Very Large Array in New Mexico in the 1990s, an instrument vastly more sensitive than the Big Ear, which heard nothing — and later a search from Tasmania to cover the sky with fresh ears. He wrote the case's standard popular account, The Elusive Wow, in 2011. Gray's campaigns matter methodologically: the VLA observations would have detected a Big-Ear-strength signal easily, and far weaker ones besides. Their emptiness does not disprove 1977; it bounds it. Whatever spoke is not speaking at that address, at those strengths, when anyone listens. The file's most devoted reader found the address quiet every single time."
+  },
+  {
+   "id": "sea-vla",
+   "ring": "search",
+   "title": "The VLA listens — sensitivity is not the issue",
+   "date": "1996-01-01",
+   "text": "The Very Large Array observations of the Wow! positions in 1995–96 deserve their own point because they retire a whole class of comfort: the idea that the signal repeats too faintly to catch. The VLA's twenty-seven dishes could have heard a transmitter a small fraction as powerful as the 1977 event implied, across the relevant frequencies, and its interferometry could have pinpointed a source to arcseconds. It recorded sky noise and the ordinary radio murmur — nothing narrowband, nothing anomalous. Similar nulls came from other major instruments across the decades. The conclusion the search ring is entitled to is narrow and strong: the Wow! signal is not a persistent beacon of anything like its 1977 strength at either candidate position. A lighthouse it is not. A lightning strike, a passing ship's lamp, a switched-off station — those remain, precisely because they predict exactly the silence observed."
+  },
+  {
+   "id": "sea-meta",
+   "ring": "search",
+   "title": "META and the southern searches",
+   "date": "1990-01-01",
+   "text": "Harvard's META project — the Megachannel Extraterrestrial Assay, which scanned millions of channels around the magic frequencies through the 1980s and 90s — covered the Wow! region among its billions of observations, from both hemispheres through its Argentine twin, META II. The signal's declination, deep in Sagittarius, made southern coverage valuable, and the Argentine instrument at the IAR supplied it. Nothing matching the event recurred. These null results are easy to skim past and wrong to undervalue: they are the difference between an anecdote and a bounded phenomenon. By the end of the twentieth century, the two small patches of Sagittarius sky where the Wow! signal might have lived had become some of the most thoroughly eavesdropped emptiness in astronomy — a distinction they hold, unchallenged, today."
+  },
+  {
+   "id": "sea-star",
+   "ring": "search",
+   "title": "A candidate star — 2MASS 19281982-2640123",
+   "date": "2022-05-01",
+   "text": "CANDIDATE, LABELED: in 2022 the researcher Alberto Caballero published an analysis of the two Wow! positions against modern star catalogues, identifying one sun-like star — 2MASS 19281982-2640123, a G-type star roughly 1,800 light-years away — as the most plausible known host in the error box, alongside dozens of dimmer candidates too faint to characterise. The paper is careful: it proposes a target list for future listening, not a source. Its value to this brain is that it converts 'somewhere in Sagittarius' into a ranked set of addresses for the first time, using Gaia-era data the 1977 team could not have dreamed of. If the signal is ever traced, this is how it will happen — catalogue by catalogue, star by star, the smudge on the return address slowly resolving. Until then: a candidate, filed as one."
+  },
+  {
+   "id": "sea-modern",
+   "ring": "search",
+   "title": "The modern era — Breakthrough Listen and the raw-data age",
+   "date": "2022-01-01",
+   "text": "Twenty-first-century SETI operates on principles written in reaction to cases like this one: record the raw voltages, so any event can be re-examined with tomorrow's algorithms; follow up within hours, with other telescopes alerted automatically; publish null results. Breakthrough Listen, the largest such program, has observed the Wow! region among its target fields with Green Bank-class sensitivity, and its archives — public, petabyte-scale — let anyone re-search the sky's record. The signal has not recurred in any of it. The modern era's contribution to the case is thus double: better ears, and a standing challenge — the 1977 event is now the benchmark against which every new candidate is measured and found, so far, either repeatable-and-mundane or unrepeated-and-unproven. Wow! remains the only entry in its exact category: unrepeated, and unexplained after honest effort."
+  },
+  {
+   "id": "sea-archive",
+   "ring": "search",
+   "title": "Searching the archives — the signal in other people's data",
+   "date": "2000-01-01",
+   "text": "A subtler search strategy asks whether the source spoke at other times into other instruments: if a transmitter at the Wow! position was active across years, traces might lurk in archival surveys — the Ohio Sky Survey's own later runs, the VLA's sky surveys, continuum catalogues at nearby frequencies. Researchers have combed such records for anything at the two positions with the event's character. The archives are silent too, though with a caveat this brain prints plainly: most archival data is broadband survey material, ill-suited to catching a narrowband tone — absence there is weak evidence, honestly weighted. The archive searches are filed as the search ring's due diligence: the places a repeat might hide were checked, by the methods available, and the file notes both the checking and its limits."
+  },
+  {
+   "id": "sea-bar",
+   "ring": "search",
+   "title": "What a repeat would have to prove",
+   "date": "2026-11-30",
+   "text": "The case has, over fifty years, quietly defined its own standard of proof — the bar any future event must clear to reopen it as solved. A candidate repeat must come from one of the two positions (or from the candidate star's exact coordinates), at or near 1420 MHz, narrowband, with a celestial beam-shape, and — the Big Ear's own demand — it must happen again, or be seen by two instruments at once. Nothing less converts the file, because the file's whole lesson is that one event, however perfect, is a question and not an answer. This brain states the bar explicitly so that the standard cannot drift with enthusiasm: the Wow! signal will be explained by evidence that meets the Wow! signal's own terms. Until then, every claimant — comet, satellite, civilisation — is a hypothesis awaiting its second horn."
+  },
+  {
+   "id": "sea-50",
+   "ring": "search",
+   "title": "Fifty searches — the arithmetic of silence",
+   "date": "2026-11-30",
+   "text": "By the count usually cited from the Ohio State team and the literature, the Wow! positions have been re-observed more than fifty times across the decades — by the Big Ear itself, by the VLA, by Harvard's instruments north and south, by Hobart in Tasmania, by modern arrays — with instruments up to orders of magnitude more sensitive than the one that heard the original. Fifty is not infinity: a source transmitting rarely, briefly, or in a narrow beam that swept past Earth once could evade fifty visits as easily as five. The number's meaning is therefore precise and limited: the easy versions of the mystery — a steady beacon, a repeating cycle, a persistent local fault — are dead. What survives is everything consistent with a single, unrepeated seventy-two seconds. The search ring's arithmetic is the case in one line: the silence is now fifty layers deep, and the signal is still exactly as loud as it was in 1977."
+  },
+  {
+   "id": "sea-open",
+   "ring": "search",
+   "title": "Still an open file",
+   "date": "2026-11-30",
+   "text": "The search's present state can be stated in one sentence: no repeat has ever been detected, no candidate source has been confirmed, and the positions remain on target lists because the original event remains unexplained. This is not a failure state. It is the normal condition of a well-kept cold case — the same condition the Case shelf's brains record for the Mary Celeste's crew or the Somerton Man's name, where the evidence is real, the effort has been honest, and the answer is not yet in the world. The Wow! file differs from those only in its address: the scene of the event is a patch of sky, revisited nightly by instruments its first witnesses could not have imagined, and the file closes only when the sky answers or the explanation lands. Neither has happened. The file is open."
+  },
+  {
+   "id": "exp-et",
+   "ring": "explanations",
+   "title": "A transmitter out there — the hypothesis that named the search",
+   "date": "1977-08-15",
+   "text": "HYPOTHESIS, UNPROVEN: the signal was an artificial transmission from a source at one of the two positions — a beacon, a carrier, a leakage of somebody's technology, aimed or swept across the Earth by chance. This is the explanation the signal's profile was born suggesting: narrowband, at the hydrogen line, loud, celestial in its motion. It is also, after fifty years, supported by nothing beyond the profile itself — no repeat, no content, no second event — and opposed by nothing except its own singularity. The Ohio State team themselves refused to claim it, then and since; Ehman's public position across his life was that the data says 'unexplained,' full stop. This brain files the extraterrestrial hypothesis first because it is the case's centre of gravity, and labels it with the discipline the discoverers themselves modelled: a hypothesis is a question with good posture, not an answer with good publicity."
+  },
+  {
+   "id": "exp-comet",
+   "ring": "explanations",
+   "title": "The comet hypothesis — proposed, tested, disputed",
+   "date": "2017-01-01",
+   "text": "CONTESTED: in 2016–17, Antonio Paris proposed that the signal was hydrogen emission from one of two comets — 266P/Christensen or 335P/Gibbs — which were in the general region in August 1977, comets being surrounded by vast hydrogen clouds as sunlight breaks down their water. When 266P returned in 2017, Paris's team observed it and reported a signal they took as supporting the idea. The rebuttal, from Ehman and other radio astronomers, was detailed: the comets were not in the beam's actual positions at the signal's time, cometary hydrogen emission is broad and faint rather than narrow and thirty-sigma loud, and the 2017 detection did not reproduce the 1977 profile. The hypothesis remains in the literature as proposed-and-disputed — valuable as the case's most testable mundane claim, and, on the present evidence, not sustained. It is filed here with its dispute attached, as this brain files everything."
+  },
+  {
+   "id": "exp-rfi",
+   "ring": "explanations",
+   "title": "Interference — the explanation that can't be fully killed",
+   "date": "1977-08-15",
+   "text": "HYPOTHESIS, WEAKENED: terrestrial radio interference — some human signal, arriving by an unconsidered path: a harmonic of a distant transmitter, a reflection off aircraft or debris, an intermodulation ghost in the receiver itself. The 1977 checks attacked this family hard: the protected band, the beam-shaped curve, the absence of any fitting transmitter or aircraft, the signal's indifference to the building's own electronics. Each check closed a door. But interference is a hydra: for a single unrepeated event, an sufficiently exotic path can never be excluded with certainty — a classified transmitter, an unlogged experiment, a freak of propagation. The honest filing is asymmetric: RFI is the most probable family a priori and the least supported in detail — every specific version proposed has failed, while the family's general possibility cannot die. The case lives in that asymmetry."
+  },
+  {
+   "id": "exp-satellite",
+   "ring": "explanations",
+   "title": "A satellite — checked against the catalogues",
+   "date": "1977-08-15",
+   "text": "HYPOTHESIS, LARGELY RULED OUT: an artificial satellite crossing the beam, transmitting or reflecting. The 1977 team checked the orbital catalogues of the era: no known satellite occupied the position at the time, and an Earth-orbiting object would in any case move against the stars, distorting the seventy-two-second celestial curve the signal so exactly drew. The hypothesis survives only in its unfalsifiable form — a classified satellite, uncatalogued, in an unlikely geometry, emitting in a protected band — which is less an explanation than a reminder that secrecy exists. This brain files it as largely ruled out and notes the methodological moral, which recurs across the whole Explanations ring: an explanation that can survive any evidence explains nothing, and the Wow! case is a museum of such survivals, each labeled."
+  },
+  {
+   "id": "exp-natural",
+   "ring": "explanations",
+   "title": "A natural source — the missing mechanism",
+   "date": "1977-08-15",
+   "text": "HYPOTHESIS, UNSUPPORTED: some natural astrophysical process — an exotic maser, a transient in a gas cloud, a stellar flare of a new kind — produced a narrowband tone at the hydrogen line, once. The difficulty is mechanistic: known natural narrowband emitters, like astrophysical masers, operate at other molecules' frequencies and with signatures unlike this one, and no process in the literature concentrates thirty-sigma power into under ten kilohertz at 1420 MHz and then stops. 'A natural phenomenon we don't understand yet' is always available and sometimes true — pulsars were exactly that, for a few months in 1967 — but it is a promissory note, not an explanation, and this brain files it as such. If the note is ever paid, the payer will be a mechanism with a name, a physics, and a second example. The sky has provided none of the three."
+  },
+  {
+   "id": "exp-lensing",
+   "ring": "explanations",
+   "title": "Amplified by chance — scintillation and lensing",
+   "date": "2000-01-01",
+   "text": "HYPOTHESIS, PLAUSIBLE AND UNPROVEN: a weak, continuous, distant signal — perhaps an ordinary transmitter far away, perhaps something stranger — was briefly amplified to detectability by a chance alignment: interstellar scintillation, the twinkling of radio sources as their waves cross turbulent plasma, can in principle focus a faint tone the way air shimmers starlight, and gravitational or plasma lensing can magnify a background source for minutes at a time. The idea is attractive because it explains the singularity without requiring the source to switch off: the voice may be constant and far too faint, and the universe's own optics raised it above the noise exactly once, for seventy-two seconds, while the Big Ear happened to be listening. It cannot currently be tested. It is filed as the mundane family's most elegant member — and elegance, the file notes, is not evidence."
+  },
+  {
+   "id": "exp-glitch",
+   "ring": "explanations",
+   "title": "A glitch in the machine — the dullest door, checked",
+   "date": "1977-08-15",
+   "text": "HYPOTHESIS, RULED OUT IN DETAIL: the telescope or its computer generated the event itself — a fault printing a phantom hill of numbers. This was the first door the team checked, because it is the first door professionals always check, and it closed on the specifics: the sequence's smooth beam-shaped curve, its confinement to one channel's sky-consistent behaviour, the receiver's health in the surrounding data, and the fact that the IBM 1130's failure modes do not include composing a perfect celestial transit in a single channel while logging normal sky in forty-nine others. The glitch hypothesis is retained on this ring as a matter of honour — every honest file keeps the dullest explanation visible — with its status stated: considered first, excluded on evidence, not on pride."
+  },
+  {
+   "id": "exp-reflection",
+   "ring": "explanations",
+   "title": "A reflection — Earth talking to itself",
+   "date": "2000-01-01",
+   "text": "SPECULATIVE: a terrestrial signal from elsewhere in the spectrum — or from a legitimate distant service — reflected off space debris, a dead satellite, or the Moon, arriving in the protected band with its geometry scrambled into a celestial-looking curve. Variants of this idea circulate whenever the case is discussed, and they share a structure: possible in the abstract, unanchored in any particular object, frequency path, or record from that night. No specific reflection scenario has been published with the numbers worked through — the debris identified, the source signal named, the path computed. This brain files the family as speculation rather than hypothesis, a distinction it applies across all its shelves: a hypothesis makes a claim that can fail; speculation merely gestures at the space where claims might one day stand. The gesture is noted. The space remains empty."
+  },
+  {
+   "id": "exp-hoax",
+   "ring": "explanations",
+   "title": "A hoax — no evidence, no suspect, no motive that fits",
+   "date": "1977-08-15",
+   "text": "CONSIDERED AND UNSUPPORTED: that someone fabricated the signal — a student prank, an insider's joke written into the data. Against it: the printout's chain of custody through a working observatory's routine, the signal's obedience to beam physics no prankster of the era could easily simulate in the raw channel data, the absence of any claimant across fifty years of fame (hoaxes of this quality historically leak), and the discoverers' own lifelong restraint — hoaxers' colleagues do not usually spend decades saying 'unexplained' in careful print. The hypothesis is filed because a complete ring leaves no door unopened, and its status is stated as plainly as the others': no evidence supports it, and the evidence that exists leans the other way. The file is colder for some doors than others. This one is cold."
+  },
+  {
+   "id": "exp-verdict",
+   "ring": "explanations",
+   "title": "No verdict — the ring's honest sum",
+   "date": "2026-11-30",
+   "text": "The Explanations ring closes where the Ohio State team began: the signal is unexplained. Not 'alien,' not 'comet,' not 'interference' — unexplained, a word this brain treats not as a shrug but as a precise technical status: the event is documented, the mundane families have been tested and found wanting in detail, the extraordinary claim lacks its required second instance, and the file therefore remains open by the rules of evidence themselves. Every brain in this library ends a ring this way somewhere — the Mary Celeste's crew, the Somerton Man's name, this signal's source — because the library's founding discipline is that an honest 'not known' is a result, and often the hardest one to earn. Fifty years of work stand behind this one. It is the most solid sentence in the sphere, and it is a confession of ignorance. Both. Deliberately."
+  },
+  {
+   "id": "ppl-ehman",
+   "ring": "people",
+   "title": "Jerry Ehman — the man who wrote in the margin",
+   "date": "1977-08-15",
+   "text": "Jerry R. Ehman was a professor of mathematics and physics — at Franklin University in Columbus — who volunteered his evenings to the Ohio State SETI project, reviewing printouts because the science needed eyes and the budget had none. His qualifications for immortality were patience and literacy in the data: he had read enough columns of sky-noise to know, on sight, that 6EQUJ5 was not sky-noise. Across the nearly five decades since, Ehman modelled the discoverer's discipline this brain keeps citing: he gave interviews, published careful technical accounts, rebutted the comet claim in detail, searched for the repeat himself — and never once claimed more than the data holds. 'Unexplained' was his word in 1977 and remained his word. The margin note made him famous; the restraint made him credible. SETI's most famous event was found by a volunteer, and the field is better for what the volunteer refused to say."
+  },
+  {
+   "id": "ppl-kraus",
+   "ring": "people",
+   "title": "John D. Kraus — the builder",
+   "date": "1963-01-01",
+   "text": "John Daniel Kraus (1910–2004) built the Big Ear and, in a sense, the case: his transit design decided what kind of event could be caught — brief, beam-shaped, unrepeatable on demand — and his two-horn arrangement built the scepticism into the hardware. Kraus was a giant of American radio engineering: the helical antenna, the standard textbooks, a laboratory that trained a generation. He championed the SETI program on his instrument when the idea was professionally risky, lending the search his telescope and his reputation. The Wow! signal's evidentiary quality — calibrated, beam-true, witnessed by a survey-grade machine — is Kraus's posthumous contribution to it. Instruments have authors, and conclusions inherit their authors' care. This case inherited Kraus's."
+  },
+  {
+   "id": "ppl-dixon",
+   "ring": "people",
+   "title": "Robert S. Dixon — the program's director",
+   "date": "1973-01-01",
+   "text": "Robert S. Dixon directed the Ohio State SETI program from its start in 1973 and kept it alive for twenty-two years — through funding droughts, institutional indifference, and the field's political winters — making it the longest-running search of its era. Dixon built the program's culture: full-time listening on a part-time budget, volunteers integrated as real staff, results published with their nulls attached. The Wow! signal happened on his watch and was handled by his rules: check everything mundane first, claim nothing the data won't carry, keep listening. When the program finally ended in 1995, it was not for want of a signal worth chasing. Dixon's point in this sphere is the program itself, embodied: the search was a human institution before it was a headline, and institutions are made of people who refuse to let them die."
+  },
+  {
+   "id": "ppl-program",
+   "ring": "people",
+   "title": "The Ohio State SETI program — 1973 to 1995",
+   "date": "1973-01-01",
+   "text": "The program began in 1973, when the Big Ear — its survey work winding down — turned part of its time to the search Cocconi and Morrison had proposed, and it ran until 1995: twenty-two years of nightly listening, the longest continuous SETI effort of the twentieth century's first SETI age. It pioneered the practices the field now takes for granted: dedicated full-sky drift coverage, computerised anomaly flagging, systematic interference rejection, and the publication of methods for others to copy. Its total haul of confirmed extraterrestrial signals is zero. Its total haul of method, trained people, and one immortal question is the program's real catalogue. This brain files the program as a point in its own right because the Wow! signal is unintelligible without it: only a twenty-two-year listen makes a seventy-two-second event mean what this one means."
+  },
+  {
+   "id": "ppl-volunteers",
+   "ring": "people",
+   "title": "The volunteers — science by whoever showed up",
+   "date": "1977-08-15",
+   "text": "The Big Ear's SETI work ran substantially on volunteers: faculty from nearby colleges, students, engineers — people who reviewed printouts, maintained equipment, and kept the nightly routine alive for no pay beyond the possibility of exactly what happened in August 1977. Ehman is the famous one because the pen was in his hand that week; the file's honesty requires noting that the pen rotated, and the discovery was in that sense the program's, dealt to one member by the rota. Citizen science is now a movement with platforms and funding; the Ohio program was doing it in 1977 with paper and goodwill. This point honours the rota: the eyes that caught the century's most famous signal belonged to the volunteer corps collectively, and to one man's handwriting by the luck of the schedule."
+  },
+  {
+   "id": "ppl-gray",
+   "ring": "people",
+   "title": "Robert Gray — the keeper of the file",
+   "date": "2001-01-01",
+   "text": "If Ehman is the case's discoverer, Robert H. Gray is its keeper: the independent researcher who, from the 1980s onward, made the Wow! signal his life's second career — organising VLA time, mounting the Tasmanian search, corresponding with the principals, and finally writing The Elusive Wow (2011), the book-length account on which much public knowledge of the case rests. Gray represents a figure every cold case in this library depends on: the person who will not let the file close by neglect. His searches found nothing, and the nothing is data — he manufactured, observation by observation, much of the fifty-layer silence the Search ring counts. The file stays open partly because Gray kept showing up to check whether it could close. Cold cases do not stay warm by themselves."
+  },
+  {
+   "id": "ppl-paris",
+   "ring": "people",
+   "title": "Antonio Paris — the comet's advocate",
+   "date": "2017-01-01",
+   "text": "Antonio Paris — a professor of astronomy and former investigator with a taste for famous anomalies — proposed the comet hypothesis in 2016 and did what good hypothesists do: he waited for comet 266P/Christensen's 2017 return and observed it, publishing a claimed detection of a similar signal. The claim was disputed in detail by Ehman and others, on grounds this brain records on the Explanations ring. Paris's point here is not the verdict on his idea; it is his role in the case's ecology. A fifty-year-old mystery needs its testable mundane claims the way a trial needs a defence: the comet hypothesis forced the file's keepers to re-derive positions, revisit the comet's 1977 ephemeris, and state their physics in public. The claim, on present evidence, fails. The process it triggered is the scientific method working exactly as the library's Book-1 discipline describes: evidence, labeled, answered with evidence."
+  },
+  {
+   "id": "ppl-caballero",
+   "ring": "people",
+   "title": "Alberto Caballero — the cartographer of candidates",
+   "date": "2022-05-01",
+   "text": "Alberto Caballero, a Spanish researcher and science communicator, authored the 2022 study that gave the case its first modern target list — cross-matching the two error boxes against the Gaia era's star catalogues and ranking the sun-like candidates, with 2MASS 19281982-2640123 at the top. Caballero's work exemplifies the case's twenty-first-century phase: the event is fixed, but the context around it sharpens every year as catalogues deepen — stars acquire temperatures, distances, and habitability assessments that 1977 could not supply. The candidate star is a candidate; the method is the news. If the Wow! signal is ever solved from the ground, it will likely be by this means — not a louder event, but a better map of the quiet one we have."
+  },
+  {
+   "id": "ppl-era",
+   "ring": "people",
+   "title": "The SETI generation — Drake, Sagan, and the primed culture",
+   "date": "1977-01-01",
+   "text": "The signal landed in a culture its pioneers had prepared: Frank Drake had run the first modern search, Project Ozma, in 1960 and written his famous equation in 1961; Carl Sagan had made the search a public romance through the 1970s; the summer of 1977 itself was saturated — Star Wars in cinemas, Close Encounters coming, Voyager on the pad. This context is a point in the case, not decoration: it explains both the signal's careful reception by professionals — a field braced for ridicule checks itself twice — and its enormous public afterlife. The Wow! signal became the emblem of a generation's hope that the universe might be about to answer. That it became an emblem without ever becoming an answer is the tension the Silence ring inherits: the culture heard a beginning. The data, so far, records a single word, unattributed."
+  },
+  {
+   "id": "ppl-press",
+   "ring": "people",
+   "title": "The press and the slow fame — from journals to legend",
+   "date": "1977-09-01",
+   "text": "The signal's fame grew the way the case itself did: slowly, then permanently. The first reports were technical — the project's own publications and the SETI literature of the late 1970s — followed by popular accounts as the margin note's photograph began to circulate: here was an event the public could see, a red circle and a handwritten gasp, no equations required. By the internet era the printout's image had become one of science's most reproduced artefacts, and 'Wow! signal' a fixed phrase. The press's role is filed neutrally, as this brain files all transmission: fame preserved the file — funding searches, inspiring Gray, keeping the positions on target lists — and fame also embroidered it, into documentaries' sonified whoops and headlines the data never wrote. Both are true. The file outlives the embroidery by keeping them in separate rings."
+  },
+  {
+   "id": "sil-years",
+   "ring": "silence",
+   "title": "The silence since — nearly fifty years of it",
+   "date": "2026-11-30",
+   "text": "As this brain is authored, the silence after the Wow! signal is forty-nine years long and counting. It is not an absence of listening: the positions have been revisited more than fifty times, the sky's catalogues have deepened a thousandfold, and the instruments now standing watch would hear a whisper where the Big Ear needed a shout. The silence is therefore itself a measurement — the most thoroughly replicated result in the case. This ring exists because the library's discipline holds that the aftermath of an event is part of the event: what the world did next, what it failed to find, how the not-finding changed the finders. For the Wow! signal, the aftermath is the story. Seventy-two seconds of signal; half a century of silence; and the ratio between those two numbers is the most honest summary of humanity's knowledge of company in the universe that anyone has yet produced."
+  },
+  {
+   "id": "sil-voyager",
+   "ring": "silence",
+   "title": "The Voyager mirror — our own shout, unanswered",
+   "date": "1977-09-05",
+   "text": "This brain's shelf-sibling, the Voyager brain, carries a ring called the Long Silence: the Golden Record flying outward into a universe that has sent no reply. The pairing is deliberate and is the Elsewhere shelf's quiet thesis. In one summer, 1977, the species launched its message and logged its maybe. Voyager's silence is expected — the craft are slow, the distances obscene, the record addressed to a future measured in billions of years. The Wow! silence is the mirror image: if something spoke, it spoke once, at the line every listener watches, and then the conversation — if it was one — stopped for half a century. Two silences, facing each other across one season. This brain will not harmonise them into a meaning. It hangs them side by side, the way the shelf hangs the two spheres, and lets the symmetry do what symmetry does: ask its question without words."
+  },
+  {
+   "id": "sil-fermi",
+   "ring": "silence",
+   "title": "The Fermi frame — one 'maybe' in the great quiet",
+   "date": "1950-01-01",
+   "text": "In 1950, over lunch, Enrico Fermi asked the question that frames all of this: 'Where is everybody?' The galaxy is old, its stars innumerable, its timescales vast — and the sky, surveyed, is quiet. The Wow! signal's place in that frame is precise: it is the single strongest 'maybe' the listening era has produced, one event that fits the expected profile of contact and resists every mundane file. One maybe in seventy years of listening can be read two ways — as the thin edge of a populated universe mostly silent, or as the statistical certainty that enough sky-noise eventually composes one perfect false alarm. The file supports both readings and ratifies neither; that is what makes it the Fermi question's Exhibit A. Every other exhibit is a zero. This one is a word in a margin, and it outweighs, in the culture's memory, all the zeros combined — a fact about us as much as about the sky."
+  },
+  {
+   "id": "sil-once",
+   "ring": "silence",
+   "title": "The unrepeatable — science's hardest category",
+   "date": "2026-11-30",
+   "text": "Science is a machine for studying what happens twice. The Wow! signal happened once, and the machine's honest output for such events is the one this sphere is built from: attestation without explanation. History, the library's other discipline, lives in this category permanently — the Mary Celeste sailed once, the Somerton Man died once — and its methods are the ones this brain borrows: preserve the record exactly, test every mundane account in detail, label every claim, and refuse to let the file's openness be mistaken for an invitation to fill it with wishes. The unrepeatable is not the unscientific; it is the pre-scientific, the state of a question before its second instance arrives. Some questions wait decades in that state. One famous one has waited nearly fifty years, in a patch of Sagittarius, at the frequency of hydrogen, for seventy-two more seconds."
+  },
+  {
+   "id": "sil-listening",
+   "ring": "silence",
+   "title": "Listening as the work — the patience discipline",
+   "date": "1995-01-01",
+   "text": "The Ohio program ended in 1995, unlistened-out but unfunded-out, and its twenty-two years pose the silence's practical question: how long does a civilisation listen before it concludes? The program's answer, and the field's since, is that listening is not a project with a deadline but a sense organ under construction — each generation's ears better, each era's sky more completely on record. The Wow! signal's role in that long work is calibration: it is the proof, filed in advance, that the ears can catch something inexplicable, and the standing reproach that one catch is not knowledge. This brain files the patience as a finding in itself. The universe's timescale is not the news cycle's; a search measured in decades is, astronomically, a held breath. The breath continues — on other instruments, under other budgets, by other volunteers. The discipline is the inheritance."
+  },
+  {
+   "id": "sil-golf",
+   "ring": "silence",
+   "title": "The golf course — where the ear used to be",
+   "date": "1998-01-01",
+   "text": "The Big Ear is a golf course now, and this brain declines to treat that as merely sad. It is, precisely, the human condition the whole library documents: the instrument perishes, the record survives, the story outlives both. Golfers cross the ground plane's ghost at Delaware, Ohio, unaware that the most famous seventy-two seconds in the search for company passed through the air above the fairway. A small marker remembers. The arrangement is almost too perfect a symbol — leisure above, listening below, the plaque between — and symbols, in this sphere, are labeled as readings and left standing. What is fact: the ear is gone, the file is open, the sky above the golf course is unchanged, and any clear night still delivers Sagittarius to whoever builds an ear and points it. The invitation the site now extends is not to golfers. It is to builders."
+  },
+  {
+   "id": "sil-printout",
+   "ring": "silence",
+   "title": "The printout endures — paper outlives telescopes",
+   "date": "2026-11-30",
+   "text": "Of everything in this sphere, the object most likely to survive another century is the humblest: the printout, with its red circle and its one astonished word, resting in an archive's climate-controlled dark. The telescope is scrap and lawn; the computers are landfill; the program is history; the signal itself, if it was ever a thing in the sky, is fifty years gone at lightspeed and unrecoverable. The paper remains, and can be re-read by every future generation exactly as Ehman read it — which is more than can be said for any digital record of the era. There is a lesson in the survival table that this library, built of documents about documents, is obliged to underline: print your data. The Mary Celeste is a court file; Dracula is a dossier; the Wow! signal is a printout. The archive is the instrument that never gets demolished."
+  },
+  {
+   "id": "sil-next",
+   "ring": "silence",
+   "title": "The next listeners — the file's future tense",
+   "date": "2026-11-30",
+   "text": "The file's next chapter belongs to instruments and people not yet on shift: the Square Kilometre Array's gathering ears, the next generation of archival algorithms re-reading petabytes of recorded sky, the volunteer of 2047 reviewing a printout-equivalent at 3 a.m. and reaching for a pen. Somewhere in the accumulating record, the Wow! signal's second instance may already sit unrecognised — a 6EQUJ5 in a modern archive, waiting for its Ehman; the searches of recorded data are, in effect, a way of letting the past listen again with better questions. Or the second instance may arrive live, tomorrow, in a beam over Green Bank or FAST, and clear the bar the case itself defined. Either way, the file's future is not in this sphere's gift to predict. Its duty — and this brain's — is narrower: to hand the next listener a record exact enough to recognise the answer when it comes."
+  },
+  {
+   "id": "sil-meanings",
+   "ring": "silence",
+   "title": "What the silence means — the readings shelf",
+   "date": "2026-11-30",
+   "text": "READINGS, LABELED: that contact is rare and the universe mostly quiet, and one lightning-flash of a signal is what a sparse cosmos occasionally deals its listeners. That the event was mundane in a way not yet imagined, and the silence is simply the absence of a repeat performance by a one-off accident of physics or engineering. That timing is everything — civilisations, like the signal, may be seventy-two-second phenomena on the scales that matter, and the galaxy's conversations are ships passing at relativistic night. That we heard the universe's most famous wrong number. Each reading is filed as a reading. The data beneath them is six characters, a beam's curve, a protected frequency, and fifty searches' worth of nothing — and the discipline of this sphere, and of the shelf it sits on, is that the readings never get to edit the data. The silence means what it will be found to have meant. Until then it means: keep listening."
+  },
+  {
+   "id": "sil-lastword",
+   "ring": "silence",
+   "title": "The last word is a margin note",
+   "date": "2026-11-30",
+   "text": "Every brain in this library ends somewhere it did not expect. This one ends with a handwriting sample. The most advanced listening instrument of its age, a football field of aluminium, a computer, a twenty-two-year program, the hydrogen line, the protected band — and the artefact the species kept, reproduced, and named the event for is a professor's gasp in red ink in the margin of a printout: 'Wow!' It is the correct last word, and this sphere adopts it as its own, with the file's full discipline attached. Wow — at the profile of the signal, which remains the best candidate for company ever logged. Wow — at the silence since, fifty searches deep. Wow — and unexplained, and open, and still, on any clear night, worth an ear. The margin is where the human record lives. Ehman wrote there once. The margin is still there, on every printout, waiting."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "ngt-code",
+   "why": "The Core is six characters: 6EQUJ5 is the whole event, and the sphere is the file built around them."
+  },
+  {
+   "from": "core",
+   "to": "sgn-hydrogen",
+   "why": "The Core's frequency is its most suggestive fact: the signal sat on the hydrogen line, the universe's calling channel."
+  },
+  {
+   "from": "core",
+   "to": "tel-horns",
+   "why": "The Core's scepticism is built into the instrument: the second horn's silence is half the evidence."
+  },
+  {
+   "from": "core",
+   "to": "sea-50",
+   "why": "The Core's second half is arithmetic: fifty searches, zero repeats — the silence is a measurement, not an absence."
+  },
+  {
+   "from": "core",
+   "to": "exp-verdict",
+   "why": "The Core's verdict is the honest one: unexplained — a technical status, earned by fifty years of checking."
+  },
+  {
+   "from": "core",
+   "to": "ppl-ehman",
+   "why": "The Core's human face is a volunteer with a pen: Ehman's margin note named the event and modelled its discipline."
+  },
+  {
+   "from": "core",
+   "to": "sil-voyager",
+   "why": "The Core's mirror hangs on the same shelf: Voyager's shout and this maybe-answer, one summer, facing silences."
+  },
+  {
+   "from": "core",
+   "to": "ngt-wow",
+   "why": "The Core's name is a gasp: the sphere adopts the margin note as its title deed, discipline attached."
+  },
+  {
+   "from": "core",
+   "to": "tel-end",
+   "why": "The Core's instrument is mortal: the ear became a golf course; the file is what an ear leaves behind."
+  },
+  {
+   "from": "core",
+   "to": "sil-lastword",
+   "why": "The Core's last word is the margin's: wow, unexplained, open — the sphere ends where the printout does."
+  },
+  {
+   "from": "ngt-routine",
+   "to": "ngt-time",
+   "why": "The routine produced the moment: four years of unremarkable nights are the control group for 22:16 on 15 August."
+  },
+  {
+   "from": "ngt-time",
+   "to": "ngt-printout",
+   "why": "The moment existed only on paper: received in real time by a machine, discovered days later by a reader."
+  },
+  {
+   "from": "ngt-printout",
+   "to": "ngt-code",
+   "why": "The paper's content is six characters: the printout point and the code point are the same object at two distances."
+  },
+  {
+   "from": "ngt-code",
+   "to": "ngt-wow",
+   "why": "The code provoked the gasp: 6EQUJ5 is the cause, 'Wow!' the effect, in red ink beside it."
+  },
+  {
+   "from": "ngt-wow",
+   "to": "ngt-72",
+   "why": "The gasp had a duration: seventy-two seconds is what Ehman was astonished at — the beam's own width, traced perfectly."
+  },
+  {
+   "from": "ngt-72",
+   "to": "ngt-twohorns",
+   "why": "Seventy-two seconds, then the three-minute test: the beam's width in time, and the second horn's silence after it."
+  },
+  {
+   "from": "ngt-twohorns",
+   "to": "ngt-positions",
+   "why": "One horn's silence made two addresses: the ambiguity of place is the two-horn design's parting gift to the case."
+  },
+  {
+   "from": "ngt-positions",
+   "to": "ngt-checks",
+   "why": "Two addresses, then the eliminations: the checks ran on a signal that could not even be certainly located."
+  },
+  {
+   "from": "ngt-checks",
+   "to": "ngt-summer",
+   "why": "The checks closed the mundane doors in the same summer Voyager opened the poetic one: the file and the legend grew together."
+  },
+  {
+   "from": "sgn-hydrogen",
+   "to": "sgn-narrow",
+   "why": "The frequency and the format are the profile's two halves: at the water hole, and whistling rather than hissing."
+  },
+  {
+   "from": "sgn-narrow",
+   "to": "sgn-strength",
+   "why": "Narrow and loud together complete the design signature: energy concentrated in frequency, thirtyfold above the noise."
+  },
+  {
+   "from": "sgn-strength",
+   "to": "sgn-shape",
+   "why": "Strength means nothing without shape: the hill's curve is what certifies the loudness as a celestial source."
+  },
+  {
+   "from": "sgn-shape",
+   "to": "sgn-frequency",
+   "why": "The textbook curve sits on a two-valued frequency: the signal's behaviour is exact where its number has an error bar."
+  },
+  {
+   "from": "sgn-frequency",
+   "to": "sgn-novoice",
+   "why": "A precise-ish carrier with no recoverable content: the frequency point and the no-voice point bound what the data can ever say."
+  },
+  {
+   "from": "sgn-novoice",
+   "to": "sgn-data",
+   "why": "No voice because no recording: the silhouette's thinness is the archive's thinness — one line of print."
+  },
+  {
+   "from": "sgn-data",
+   "to": "sgn-band",
+   "why": "The surviving line of print records a trespass: the protected band is part of what the six characters testify to."
+  },
+  {
+   "from": "sgn-band",
+   "to": "sgn-once",
+   "why": "The locked room was entered once: the protected band's violation and the event's singularity are the case's twin locks."
+  },
+  {
+   "from": "sgn-once",
+   "to": "sgn-name2",
+   "why": "Once, and named by a gasp: singularity made it a sighting; the name made the sighting a story the culture could keep."
+  },
+  {
+   "from": "tel-kraus",
+   "to": "tel-design",
+   "why": "The builder's design is the case's physics: Kraus's football field decided what a catchable signal looks like."
+  },
+  {
+   "from": "tel-design",
+   "to": "tel-horns",
+   "why": "The transit design carries the two horns at its focus: the beam that sweeps also double-checks."
+  },
+  {
+   "from": "tel-horns",
+   "to": "tel-computer",
+   "why": "Horns feed the computer: the paired passages became printed characters, twelve seconds at a time."
+  },
+  {
+   "from": "tel-computer",
+   "to": "tel-survey",
+   "why": "The desk-sized computer served a survey-grade instrument: twenty thousand sources stand behind its one famous line."
+  },
+  {
+   "from": "tel-survey",
+   "to": "tel-funding",
+   "why": "The survey's prestige funded the search's patience: the day job's reputation bought the night job's twenty-two years."
+  },
+  {
+   "from": "tel-funding",
+   "to": "tel-end",
+   "why": "The shoestring finally snapped: funding's long drought ends at the developer's gate in 1998."
+  },
+  {
+   "from": "tel-end",
+   "to": "tel-marker",
+   "why": "Demolition leaves the marker: scrap, lawn, and a plaque — the instrument's estate, settled."
+  },
+  {
+   "from": "tel-marker",
+   "to": "tel-kin",
+   "why": "The plaque faces forward: the kindred ears are the marker's real inscription — the listening continued elsewhere."
+  },
+  {
+   "from": "tel-kin",
+   "to": "tel-design2",
+   "why": "The kin improved on the bargain: steerable, recording everything — because the drift-scan's parable taught them to."
+  },
+  {
+   "from": "sea-first",
+   "to": "sea-gray",
+   "why": "The home instrument's silence summoned the citizen: Gray took up the search where the Big Ear's own returns ended."
+  },
+  {
+   "from": "sea-gray",
+   "to": "sea-vla",
+   "why": "Gray's campaigns reached the VLA: the keeper of the file brought the biggest ears of the age to the two addresses."
+  },
+  {
+   "from": "sea-vla",
+   "to": "sea-meta",
+   "why": "Sensitivity retired one comfort; coverage retired another: META's millions of channels swept the same emptiness."
+  },
+  {
+   "from": "sea-meta",
+   "to": "sea-star",
+   "why": "Nulls accumulated until the map improved: the candidate star is what fifty empty searches finally produced — an address list."
+  },
+  {
+   "from": "sea-star",
+   "to": "sea-modern",
+   "why": "The candidate list meets the raw-data age: Breakthrough Listen's archives are where 2MASS 19281982-2640123 will be heard or not."
+  },
+  {
+   "from": "sea-modern",
+   "to": "sea-archive",
+   "why": "Modern ears re-search modern archives; the old archives were combed too: the past has been listened to twice."
+  },
+  {
+   "from": "sea-archive",
+   "to": "sea-bar",
+   "why": "The archives' silence defines the bar: any future claim must clear the standard the nulls have built."
+  },
+  {
+   "from": "sea-bar",
+   "to": "sea-50",
+   "why": "The bar is quantified by the count: fifty searches set the height any explanation must jump."
+  },
+  {
+   "from": "sea-50",
+   "to": "sea-open",
+   "why": "Fifty nulls, one open file: the arithmetic and the status are the same sentence, counted and then stated."
+  },
+  {
+   "from": "exp-et",
+   "to": "exp-comet",
+   "why": "The extraordinary claim and its most testable mundane rival face each other across the ring: beacon or comet, both labeled."
+  },
+  {
+   "from": "exp-comet",
+   "to": "exp-rfi",
+   "why": "The comet failed in detail; interference survives in general: the ring descends from the specific to the unfalsifiable."
+  },
+  {
+   "from": "exp-rfi",
+   "to": "exp-satellite",
+   "why": "Interference's most concrete costume is the satellite: catalogued, checked, and largely ruled out."
+  },
+  {
+   "from": "exp-satellite",
+   "to": "exp-natural",
+   "why": "From the secret machine to the unknown mechanism: both survive by being unspecified, and the ring labels them so."
+  },
+  {
+   "from": "exp-natural",
+   "to": "exp-lensing",
+   "why": "The natural family's elegant member is amplification: not a source at all, but a lens the universe briefly held up."
+  },
+  {
+   "from": "exp-lensing",
+   "to": "exp-glitch",
+   "why": "From the cosmos's optics to the building's wiring: the lensing idea and the glitch were checked at opposite ends of plausibility."
+  },
+  {
+   "from": "exp-glitch",
+   "to": "exp-reflection",
+   "why": "The glitch died on specifics; the reflection lives on vagueness: the ring keeps both, with their statuses printed."
+  },
+  {
+   "from": "exp-reflection",
+   "to": "exp-hoax",
+   "why": "Speculation's last neighbour is bad faith: the reflection gestures at physics, the hoax at people — neither has produced a case."
+  },
+  {
+   "from": "exp-hoax",
+   "to": "exp-verdict",
+   "why": "Every door opened, none walked through: the verdict point is the ring's sum — unexplained, with the working shown."
+  },
+  {
+   "from": "ppl-ehman",
+   "to": "ppl-kraus",
+   "why": "The volunteer and the builder never needed to meet for their work to interlock: Kraus's beam made Ehman's gasp credible."
+  },
+  {
+   "from": "ppl-kraus",
+   "to": "ppl-dixon",
+   "why": "Builder and director: Kraus gave the program its instrument, Dixon gave it its twenty-two years."
+  },
+  {
+   "from": "ppl-dixon",
+   "to": "ppl-program",
+   "why": "The director is the program, personified: Dixon's refusal to let it die is the institution's biography in one career."
+  },
+  {
+   "from": "ppl-program",
+   "to": "ppl-volunteers",
+   "why": "The program ran on its volunteers: the institution and its unpaid eyes are one point seen from two ends."
+  },
+  {
+   "from": "ppl-volunteers",
+   "to": "ppl-gray",
+   "why": "The volunteer corps' heir is the independent keeper: Gray did for the file what the rota did for the printouts."
+  },
+  {
+   "from": "ppl-gray",
+   "to": "ppl-paris",
+   "why": "Keeper and claimant: Gray's nulls are the ground against which Paris's comet had to prove itself — and the exchange improved the file."
+  },
+  {
+   "from": "ppl-paris",
+   "to": "ppl-caballero",
+   "why": "The hypothesis-maker and the cartographer are the case's modern pair: one proposed a culprit, the other a map of addresses."
+  },
+  {
+   "from": "ppl-caballero",
+   "to": "ppl-era",
+   "why": "The cartographer works the pioneers' sky: Gaia's catalogues finish a map Drake's generation could only sketch."
+  },
+  {
+   "from": "ppl-era",
+   "to": "ppl-press",
+   "why": "The primed culture met the press: Sagan's generation made the audience that the margin note's photograph then conquered."
+  },
+  {
+   "from": "sil-years",
+   "to": "sil-voyager",
+   "why": "The measured silence faces its mirror: forty-nine years of nothing here, billions of years of expected nothing out there."
+  },
+  {
+   "from": "sil-voyager",
+   "to": "sil-fermi",
+   "why": "Two silences pose Fermi's question in stereo: our shout unanswered, their maybe unrepeated — where is everybody?"
+  },
+  {
+   "from": "sil-fermi",
+   "to": "sil-once",
+   "why": "Fermi's frame is the unrepeatable's frame: one maybe against a galaxy of zeros is a category problem before it is an astronomy one."
+  },
+  {
+   "from": "sil-once",
+   "to": "sil-listening",
+   "why": "The unrepeatable teaches patience: when the second instance may take a century, listening becomes a discipline, not a project."
+  },
+  {
+   "from": "sil-listening",
+   "to": "sil-golf",
+   "why": "The discipline outlived its first instrument: the program ended, the ear fell, the listening — elsewhere — continued."
+  },
+  {
+   "from": "sil-golf",
+   "to": "sil-printout",
+   "why": "The lawn and the paper are the estate's two heirs: the ground forgot, the archive remembers."
+  },
+  {
+   "from": "sil-printout",
+   "to": "sil-next",
+   "why": "The printout's readers are succeeded by the archive's algorithms: the next Ehman may be a person, a program, or both."
+  },
+  {
+   "from": "sil-next",
+   "to": "sil-meanings",
+   "why": "The future listeners will inherit the readings too: this shelf of labeled interpretations is part of the file they receive."
+  },
+  {
+   "from": "sil-meanings",
+   "to": "sil-lastword",
+   "why": "The readings end where the record begins: after every interpretation, the margin note — the last word is the first one."
+  },
+  {
+   "from": "ngt-code",
+   "to": "sgn-strength",
+   "why": "The code is the strength, spelled: U is what thirty-times-the-noise looks like in the printout's alphabet."
+  },
+  {
+   "from": "ngt-72",
+   "to": "tel-design2",
+   "why": "The seventy-two seconds are the drift-scan bargain's unit: one beam-width of sky, once a day, forever — or once ever."
+  },
+  {
+   "from": "ngt-twohorns",
+   "to": "sea-bar",
+   "why": "The second horn's silence wrote the standard: the bar for any future claim is the Big Ear's own unanswered question."
+  },
+  {
+   "from": "ngt-positions",
+   "to": "sea-star",
+   "why": "The smudged address acquired a prime suspect location: Caballero's star sits inside one of the two 1977 error boxes."
+  },
+  {
+   "from": "ngt-printout",
+   "to": "sil-printout",
+   "why": "The night ring's paper is the silence ring's relic: found on a printout, preserved as one — the same sheet at both ends of fifty years."
+  },
+  {
+   "from": "sgn-hydrogen",
+   "to": "ppl-era",
+   "why": "The hydrogen line was the pioneers' chosen meeting place: Cocconi, Morrison, Drake, and Oliver picked the frequency the signal used."
+  },
+  {
+   "from": "sgn-narrow",
+   "to": "exp-natural",
+   "why": "Narrowband is the natural family's stumbling block: no known mechanism whistles this purely, and the explanations ring says so."
+  },
+  {
+   "from": "sgn-shape",
+   "to": "exp-glitch",
+   "why": "The beam-true curve is the glitch's executioner: a fault in the building cannot draw the telescope's own beam pattern in the sky's timing."
+  },
+  {
+   "from": "sgn-band",
+   "to": "exp-rfi",
+   "why": "The protected band is interference's locked door: legal human voices were barred from the frequency the signal used."
+  },
+  {
+   "from": "sgn-once",
+   "to": "sil-once",
+   "why": "The signal ring's hardest fact is the silence ring's category: once is the property that governs both."
+  },
+  {
+   "from": "tel-horns",
+   "to": "ngt-twohorns",
+   "why": "The instrument point and the event point are one fact in two rings: the horns' design, and the night they were answered with silence."
+  },
+  {
+   "from": "tel-computer",
+   "to": "sgn-data",
+   "why": "The IBM 1130 decided what survives: twelve-second averages in fifty channels are why the archive is a silhouette."
+  },
+  {
+   "from": "tel-survey",
+   "to": "tel-kraus",
+   "why": "The survey is the builder's certificate: twenty thousand sources are Kraus's signature under the one famous line."
+  },
+  {
+   "from": "tel-funding",
+   "to": "ppl-volunteers",
+   "why": "The shoestring was held by volunteers: the budget's gaps are the people ring's roster."
+  },
+  {
+   "from": "tel-end",
+   "to": "sil-golf",
+   "why": "Demolition in the instrument's biography, fairways in the aftermath's: the golf course belongs to both rings honestly."
+  },
+  {
+   "from": "sea-first",
+   "to": "tel-horns",
+   "why": "The first returns used the same horns: the home instrument's replication was the only perfectly controlled one the case will ever have."
+  },
+  {
+   "from": "sea-gray",
+   "to": "ppl-gray",
+   "why": "The search ring's campaigns are the people ring's keeper: Gray's observations and Gray's biography are the same devotion, filed twice."
+  },
+  {
+   "from": "sea-vla",
+   "to": "exp-et",
+   "why": "The VLA's nulls bound the beacon hypothesis: whatever the transmitter was, it is not a lighthouse at those addresses now."
+  },
+  {
+   "from": "sea-meta",
+   "to": "sgn-hydrogen",
+   "why": "META swept the magic frequencies by the million: the hydrogen line's neighbourhood is the most searched spectrum in the sky."
+  },
+  {
+   "from": "sea-modern",
+   "to": "tel-kin",
+   "why": "The modern searches are the kindred ears at work: Breakthrough Listen is the Big Ear's lineage, recording everything."
+  },
+  {
+   "from": "exp-comet",
+   "to": "ppl-paris",
+   "why": "The hypothesis and its advocate are filed in their separate rings, as the discipline requires: the claim on one, the man on the other."
+  },
+  {
+   "from": "exp-lensing",
+   "to": "sgn-strength",
+   "why": "Amplification explains the strength's singularity: a faint constant voice, raised once by the plasma's lens, fits the loudness and the silence."
+  },
+  {
+   "from": "exp-verdict",
+   "to": "sil-meanings",
+   "why": "No verdict is the readings' foundation: every interpretation on the silence ring is built over the explanations ring's honest sum."
+  },
+  {
+   "from": "ppl-ehman",
+   "to": "ngt-wow",
+   "why": "The man and the margin are the case's two names for one moment: Ehman is the note's author; the note is Ehman's monument."
+  },
+  {
+   "from": "ppl-dixon",
+   "to": "tel-funding",
+   "why": "Dixon's directorship was the shoestring's management: the program's survival and its budget are one story."
+  },
+  {
+   "from": "ppl-program",
+   "to": "sil-listening",
+   "why": "The program's twenty-two years are the patience discipline's proof of concept: listening as an institution, not an event."
+  },
+  {
+   "from": "ppl-caballero",
+   "to": "sea-star",
+   "why": "The cartographer and his candidate share a point across rings: the star is the search's address; the man is the people's."
+  },
+  {
+   "from": "ppl-press",
+   "to": "sgn-name2",
+   "why": "The press adopted the gasp: the signal's naming and its fame are one transmission, from margin to headline."
+  },
+  {
+   "from": "sil-voyager",
+   "to": "ngt-summer",
+   "why": "The mirror was hung in 1977: the summer point and the Voyager point are the same five weeks, read from opposite ends."
+  },
+  {
+   "from": "sil-fermi",
+   "to": "exp-et",
+   "why": "Fermi's question is the beacon hypothesis's frame: one maybe is what a quiet galaxy and a shy one look like, identically, so far."
+  },
+  {
+   "from": "ngt-checks",
+   "to": "exp-satellite",
+   "why": "The first checks closed the satellite door in 1977: the explanations ring inherits the night ring's eliminations."
+  },
+  {
+   "from": "sgn-frequency",
+   "to": "sea-modern",
+   "why": "The two-valued frequency is the modern searches' tuning problem: today's listeners sweep both estimates and the line between them."
+  },
+  {
+   "from": "tel-design",
+   "to": "ngt-routine",
+   "why": "The design made the routine possible: a transit telescope's night is the sky filing past, and 15 August was one filing among thousands."
+  },
+  {
+   "from": "sea-archive",
+   "to": "sil-next",
+   "why": "The archives are the next listeners' first instrument: the past's recorded sky is where the second instance may already wait."
+  },
+  {
+   "from": "exp-rfi",
+   "to": "tel-computer",
+   "why": "Interference's last refuge is the receiver itself: the computer point's account of the machine is the RFI family's final cross-examination."
+  },
+  {
+   "from": "ppl-era",
+   "to": "ngt-summer",
+   "why": "The primed culture and the primed summer coincide: Star Wars, Voyager, and the signal are one season's artefacts."
+  },
+  {
+   "from": "sil-years",
+   "to": "sea-50",
+   "why": "The silence's length and the search's count are the same datum: forty-nine years is what fifty nulls feel like from inside."
+  },
+  {
+   "from": "ngt-time",
+   "to": "ppl-ehman",
+   "why": "The moment and the man are five days apart in the record: received on the 15th, read days later — the case's two birthdays."
+  },
+  {
+   "from": "sgn-novoice",
+   "to": "exp-et",
+   "why": "A carrier without content is the beacon hypothesis's exact shape: the data can hold the idea, and can never confirm it."
+  },
+  {
+   "from": "tel-marker",
+   "to": "sil-printout",
+   "why": "Plaque and printout are the two memorials: one marks the ground, the other is the ground truth — paper outranks bronze here."
+  },
+  {
+   "from": "sea-open",
+   "to": "exp-verdict",
+   "why": "The open file and the no-verdict are the case's twin seals: the search ring and the explanations ring close on the same words."
+  },
+  {
+   "from": "ppl-volunteers",
+   "to": "ngt-printout",
+   "why": "The volunteers' rota dealt the printout to Ehman: the discovery's luck was a schedule, and the schedule was the corps'."
+  },
+  {
+   "from": "sil-golf",
+   "to": "tel-marker",
+   "why": "The golf course is where the marker stands: leisure, memory, and the open file share one Ohio field."
+  },
+  {
+   "from": "exp-natural",
+   "to": "sgn-hydrogen",
+   "why": "A natural mechanism at the hydrogen line must explain the address as well as the tone: the natural family's bill comes to both."
+  },
+  {
+   "from": "ngt-wow",
+   "to": "sil-lastword",
+   "why": "The margin note opens the case and closes the sphere: first word of the legend, last word of the file — the same red ink."
+  }
+ ]
+}

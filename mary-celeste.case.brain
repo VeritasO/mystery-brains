@@ -1,0 +1,1141 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "case",
+ "title": "THE MARY CELESTE CASE BRAIN — the ghost ship of 1872: the ship, the people, the record, the open questions",
+ "authored": "2026-11-30",
+ "author": "Nyx",
+ "directed_by": "80 — a case brain for the Mystery Brains project, made under 80's open brain latitude (2026-11-30): the same discipline on the Mary Celeste, 1872. Case Brains — by Nyx · https://veritaso.github.io/mystery-brains/ · Built to the Mystery Brains standard. (2026-11-30)",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the brigantine Mary Celeste, found adrift and deserted in the Atlantic on 4 December 1872, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the ship's own log, the testimony taken at the Gibraltar salvage inquiry of 1872–73, the reports of the Dei Gratia's crew who boarded her, and the ship's registry and ownership record. One discipline runs through it: this brain organises evidence and open questions — it does not convict. Every person in this story is long dead, and several of them were suspected in their lifetimes without a single charge ever being proved; where suspicion fell, the brain says who suspected, on what grounds, and what the evidence answered. Theories are labeled theories, and each is weighed against the record it must explain. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "A ship that arrived without its people",
+  "text": "On 4 December 1872, in the Atlantic between the Azores and Portugal, the brig Dei Gratia found the Mary Celeste sailing herself: sails set, cargo sound, six months of food in her stores, the captain's wife's melodeon in the cabin — and not one living soul aboard. Ten people had sailed from New York a month before: Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia, and a crew of seven. The ship's boat was gone. The last entry in her log was nine days old. Nothing in the record — not violence, not weather, not the ship's condition — has ever explained why a sound vessel was abandoned in mid-ocean, or what became of the ten. This sphere holds the whole of it: the ship, the people, the voyage, the finding, the inquiry, the theories, and the legend that grew over the silence. Everything here radiates from a single fact: the ship came in. The people never did."
+ },
+ "rings": [
+  {
+   "id": "ship",
+   "name": "THE SHIP",
+   "note": "The vessel herself: launched as the Amazon in 1861 under a run of hard luck, salvaged, renamed, refitted — and wrecked at last on purpose, by another captain, in another fraud."
+  },
+  {
+   "id": "people",
+   "name": "THE PEOPLE",
+   "note": "The ten who sailed and the one who stayed: a captain of spotless reputation, his wife and small daughter, seven seamen, the son left at school in Massachusetts — and the friend who found the ship empty."
+  },
+  {
+   "id": "voyage",
+   "name": "THE VOYAGE",
+   "note": "New York to the Azores: 1,701 barrels of alcohol, a letter home, a ship's log that stops on 25 November — and nine days of silence the ship sailed alone."
+  },
+  {
+   "id": "finding",
+   "name": "THE FINDING",
+   "note": "What the Dei Gratia's men actually found on 4 December 1872: the water in the hold, the missing boat, the silent cabin — the physical record every theory must answer to."
+  },
+  {
+   "id": "inquiry",
+   "name": "THE INQUIRY",
+   "note": "The Gibraltar salvage court of 1872–73: an attorney general convinced of murder, a tested sword, a suspiciously small award — and no verdict that ever explained anything."
+  },
+  {
+   "id": "theories",
+   "name": "THE THEORIES",
+   "note": "Every serious explanation, labeled and weighed: alcohol fumes, waterspout, a ship believed sinking, piracy, mutiny, fraud — and the evidence each one fails to carry."
+  },
+  {
+   "id": "legend",
+   "name": "THE LEGEND",
+   "note": "What the world made of the silence: Conan Doyle's fiction, the invented warm breakfast, the hoaxes, the idiom — and the open questions that outlast every answer."
+  }
+ ],
+ "memories": [
+  {
+   "id": "shp-amazon",
+   "ring": "ship",
+   "title": "Amazon — launched under a bad star",
+   "date": "1861-05-18",
+   "text": "The ship was launched on 18 May 1861 at Spencer's Island, Nova Scotia, built by Joshua Dewis and christened Amazon — a brigantine of about 282 tons, among the first large vessels built in that yard. Her luck turned at once: her first captain, Robert McLellan, caught pneumonia and died nine days into her maiden voyage, and the young ship came home under a replacement master. Later storytellers would make much of this 'curse,' and this brain records it as what it is — a documented sad beginning that legend later inflated into an omen. The wood and canvas knew nothing of omens; the paperwork simply shows a ship whose first master died."
+  },
+  {
+   "id": "shp-hardluck",
+   "ring": "ship",
+   "title": "A ship that kept meeting accidents",
+   "date": "1867-10-01",
+   "text": "Amazon's early years were a catalogue of the ordinary disasters of sail. She collided with another vessel in the English Channel, ran aground more than once, and in October 1867 a gale drove her ashore at Cape Breton Island, Nova Scotia, badly damaged. Her owners judged her not worth the cost of repair, and she was abandoned to the insurers as a wreck — the first time the ship that would become Mary Celeste was given up for lost. Nothing in this record is supernatural; wooden ships in the 1860s lived hard lives. But the pattern matters to the story: she was a ship the sea had already once refused to keep, and men had already once walked away from."
+  },
+  {
+   "id": "shp-salvage",
+   "ring": "ship",
+   "title": "Raised from the wreck — an American bargain",
+   "date": "1868-01-01",
+   "text": "A wreck on a Nova Scotia beach was not necessarily an ending. In 1868 an American syndicate bought the stranded Amazon cheaply, hauled her off, and repaired her — the standard economics of salvage, in which a sound hull under the damage was worth more than the price of the beach she sat on. She crossed into American registry and American ownership, her Nova Scotia name and history already beginning to fade behind her. The refit made her a bargain; it also made her, in the eyes of later writers, a ship with a past. The record shows only commerce: a damaged brigantine, bought low, made whole, and put back to work."
+  },
+  {
+   "id": "shp-renamed",
+   "ring": "ship",
+   "title": "Renamed Mary Celeste",
+   "date": "1869-01-01",
+   "text": "In 1869 her new principal owner, Richard W. Haines of New York, renamed her Mary Celeste and registered her in that port. Why the name was chosen, no document says. It is often claimed — and this brain labels the claim unproved — that it honours Maria Celeste, the cloistered daughter of Galileo. What is certain is only the act itself: a common, sensible piece of shipowning. A renamed ship shed the insurance and reputation history of her old name, and Amazon's history was exactly the kind an owner would want shed. The irony is the record's own: the new name, chosen for a fresh start, is the one the world would remember — and half the world would misremember it as 'Marie.'"
+  },
+  {
+   "id": "shp-refit",
+   "ring": "ship",
+   "title": "The 1872 refit — a ship nearly doubled",
+   "date": "1872-01-01",
+   "text": "In 1872 the Mary Celeste underwent a major refit that amounted to a rebuilding: a second deck was added, her capacity was greatly increased, and her registered tonnage rose toward 348 tons. The work was done under the eye of her new master, Benjamin Spooner Briggs, who had bought a share in the vessel and intended to make his fortune and his family's comfort in her. A refit of that scale matters to the evidence: the ship that sailed in November 1872 was no rotten derelict. She had just been expensively remade by men who then entrusted her with a valuable cargo — and by a captain who put his own money into her timbers."
+  },
+  {
+   "id": "shp-owners",
+   "ring": "ship",
+   "title": "Winchester & Co. — the owners ashore",
+   "date": "1872-11-07",
+   "text": "By 1872 the Mary Celeste belonged to a small syndicate headed by James H. Winchester of New York, with Captain Briggs himself holding a share. Winchester was a respectable shipping man, and it was his firm that chartered the ship for the Genoa voyage and his testimony that later anchored the official picture of Briggs: a master of the first rank, sober, experienced, trusted. The owners' evidence matters because the fraud theories require these men to be villains or dupes; the record shows neither. When the ship came into Gibraltar without her people, it was Winchester who had to answer the insurers' questions — and his answers never wavered from his captain's character."
+  },
+  {
+   "id": "shp-specs",
+   "ring": "ship",
+   "title": "The ship herself — a brigantine of 103 feet",
+   "date": "1872-11-07",
+   "text": "Mary Celeste was a brigantine — two-masted, square-rigged on the foremast, fore-and-aft rigged on the main — about 103 feet long, built of local Nova Scotia timber. She was a working cargo carrier of modest size, the kind of vessel that made the Atlantic trades routine in the age when steam was winning but sail was still cheap. Her one boat — a small yawl carried on davits — was her only means of leaving herself, a fact that becomes the hinge of the whole case: whatever happened in late November 1872, ten people staked their lives on that single small boat, in the open Atlantic, in winter. Or something made the ship herself seem the more dangerous place to be."
+  },
+  {
+   "id": "shp-trades",
+   "ring": "ship",
+   "title": "Eleven years of ordinary trades",
+   "date": "1871-01-01",
+   "text": "Between her launching in 1861 and her last autumn in 1872, the ship lived the unrecorded life of a tramp cargo carrier: timber, coal, and general cargoes across the Atlantic and down the American coast, port to port, season to season. Almost nothing of those eleven years survives in detail, and this brain notes the absence deliberately. The Mary Celeste was not famous, haunted, or marked in any way her contemporaries recorded. She became the most famous ghost ship in the world in a single month, out of an entirely ordinary working life — which is part of why the case grips: the mystery is not in the ship's character but in nine November days."
+  },
+  {
+   "id": "shp-briggsshare",
+   "ring": "ship",
+   "title": "A captain's stake — Briggs buys in",
+   "date": "1872-01-01",
+   "text": "Benjamin Briggs did not merely command the Mary Celeste; he owned a piece of her, having put his own savings into the syndicate and supervised her refit. That fact, established in the inquiry record, is a quiet but heavy weight against several theories. A captain planning fraud does not usually begin by investing in the instrument of it; a captain careless of his ship does not rebuild her. Briggs's stake also explains why his wife and daughter were aboard at all: this was to be a family venture in a family asset, the voyage that would set the Briggs household up. The ship was his future. He sailed her as one."
+  },
+  {
+   "id": "shp-wreck1885",
+   "ring": "ship",
+   "title": "The last fraud — wrecked on purpose, 1885",
+   "date": "1885-01-03",
+   "text": "The Mary Celeste's own end, thirteen years after the mystery, was a squalid and fully documented crime. Under Captain Gilman C. Parker she was loaded at Boston with a cargo insured as valuable and largely worthless, and on 3 January 1885 Parker deliberately ran her onto the Rochelais reef off Haiti to collect the insurance. The ship broke up on the reef; Parker was tried for barratry — the deliberate wrecking of a vessel — and died before the case concluded. The contrast is the record's own commentary: when a captain truly meant fraud, the paperwork showed it within months. In 1872, with ten lives missing, no such trail was ever found."
+  },
+  {
+   "id": "ppl-briggs",
+   "ring": "people",
+   "title": "Benjamin Spooner Briggs — the captain",
+   "date": "1872-11-07",
+   "text": "Benjamin Spooner Briggs (1835–1872) of Marion, Massachusetts, was 37 years old and a master mariner of the first reputation: experienced in Atlantic and Mediterranean trades, known for fairness and competence, and a total abstainer from alcohol — a fact attested by everyone who knew him, and bitterly ironic in a ship carrying 1,701 barrels of it. He came from a seafaring family; his brother Oliver had sailed with him and nearly took this very command. Nothing in Briggs's record suggests recklessness, despair, or dishonesty. Every theory of the Mary Celeste must pass through this man, and the honest ones bend around his character: whatever he did in late November, he did it as a careful captain who believed he had no better choice."
+  },
+  {
+   "id": "ppl-sarah",
+   "ring": "people",
+   "title": "Sarah Briggs — the captain's wife",
+   "date": "1872-11-07",
+   "text": "Sarah Elizabeth Briggs, née Cobb, was 31, the daughter of a minister, married to Benjamin for ten years. She sailed with him often enough that a melodeon — a small reed organ — was kept aboard for her music, and it was found in the cabin when the ship was boarded, one of the details that makes the empty ship so hard to look at. Sarah's letters home were cheerful about the voyage; she wrote of hoping to be in Genoa for the winter. She was, by every account, a steady and capable woman, not a passenger to be panicked by weather. Her presence matters to the evidence: abandoning ship into an open boat, with Sarah and a toddler aboard, is a decision no one in that cabin would have taken lightly."
+  },
+  {
+   "id": "ppl-sophia",
+   "ring": "people",
+   "title": "Sophia Matilda Briggs — aged two",
+   "date": "1872-11-07",
+   "text": "Sophia Matilda Briggs was two years old, born in 1870, travelling with her parents as she had since infancy. Aboard the deserted ship the boarding party found the traces of her small life — her belongings in the cabin, the imprint, some accounts said, of a child's presence in the captain's bed. Sophia is the moral centre of the case: whatever happened on the Mary Celeste happened to a family with a baby. Theories that require the captain to have taken a frivolous or cowardly decision must reckon with her; theories that require the crew to have murdered must reckon with her too. She left no trace in the record after 25 November 1872, and no grave was ever found."
+  },
+  {
+   "id": "ppl-arthur",
+   "ring": "people",
+   "title": "Arthur Briggs — the son who stayed",
+   "date": "1872-11-07",
+   "text": "Arthur S. Briggs, aged seven, did not sail. He was left at home in Marion with his grandmother because he was of school age — a routine family decision that made him, in a single stroke, an orphan and the only member of the ship's family to survive the Mary Celeste. Arthur grew up in Massachusetts under the long shadow of the mystery, guarded by relatives from the worst of the publicity, and lived a quiet life; he died in 1932. Every ghost-ship story has its residue in the living, and Arthur is this one's: the boy who stayed for school, whose parents and baby sister sailed out of his life on a ship that came back without them."
+  },
+  {
+   "id": "ppl-richardson",
+   "ring": "people",
+   "title": "Albert Richardson — the first mate",
+   "date": "1872-11-07",
+   "text": "Albert G. Richardson, the first mate, was an experienced officer and, by the testimony of those who knew him, a man of the same stamp as his captain: sober, competent, trusted. The mate is the second mind of a ship — the officer who would have argued, in the cabin and on deck, for or against any decision to abandon. Richardson's presence is therefore evidence in itself. The Mary Celeste was not abandoned on one man's whim; if she was abandoned by decision at all, it was a decision her two senior officers reached together, in full view of the same facts. Whatever those facts were, they persuaded both the captain and the mate of a well-found ship."
+  },
+  {
+   "id": "ppl-gilling",
+   "ring": "people",
+   "title": "Andrew Gilling — the second mate",
+   "date": "1872-11-07",
+   "text": "Andrew Gilling, 25 years old and Danish by birth, was the second mate — the junior officer, responsible for navigation's daily work: the sights, the log, the reckoning of where the ship was. His instruments' fate is one of the case's sharpest details: the chronometer and sextant were gone from the ship when she was found, taken — by someone — as tools for a journey meant to continue somewhere. If the ship's company left in the boat, they left as navigators, not as fugitives in a panic, carrying the means to find land. Gilling's own hand may have written the log's last entries; his hand is certainly in the reckoning that put the ship off Santa Maria on 25 November."
+  },
+  {
+   "id": "ppl-head",
+   "ring": "people",
+   "title": "Edward Head — the steward and cook",
+   "date": "1872-11-07",
+   "text": "Edward William Head was the steward and cook, a young New Yorker recently married — his wife was the woman who would receive, in place of a husband, the news from Gibraltar. The cook's domain is evidence in a ghost ship: the galley of the Mary Celeste was found in order, the stores ample, no meal interrupted in any way the boarding party recorded. Later legend would invent a warm breakfast on the cabin table; the record shows something quieter and stranger — a working ship's domestic routine simply stopped, its people gone from a kitchen still stocked for months. Head's widow is one of the case's many quiet creditors: the mystery is famous, but the waiting was hers."
+  },
+  {
+   "id": "ppl-frisians",
+   "ring": "people",
+   "title": "The four Frisians — the crew before the mast",
+   "date": "1872-11-07",
+   "text": "The four seamen were all Germans from the North Frisian island of Föhr: Volkert Lorenzen and his brother Boye, Arian Martens, and Gottlieb Goodschaad. They were experienced, steady men — the Lorentzen brothers in particular had sailed together for years — and no breath of complaint, drink, or disorder attaches to any of them in any record. Their steadiness matters forensically: the mutiny theory requires these four to have risen, murdered a captain, his wife, his baby, and three shipmates, and then vanished without trace or tale. Nothing known of them supports it, and the men of Föhr who remembered them said so. They were working sailors who signed for a passage to Genoa and never arrived anywhere."
+  },
+  {
+   "id": "ppl-families",
+   "ring": "people",
+   "title": "The families left behind",
+   "date": "1872-12-01",
+   "text": "The news from Gibraltar reached Massachusetts and Föhr slowly, in December 1872 and after, and it arrived as a riddle rather than a death notice: the ship was safe; the people were simply not on her. Families were left in the cruellest posture the sea allows — unable to grieve with certainty, unable to hope with reason. Sarah's mother, who had Arthur to raise, lived inside that uncertainty for the rest of her life. This brain keeps a point for the waiting because the record demands it: the Mary Celeste case is usually told as a puzzle, but for ten households it was a door that never opened again, and no answer ever came through it."
+  },
+  {
+   "id": "ppl-morehouse",
+   "ring": "people",
+   "title": "David Morehouse — the friend who found her",
+   "date": "1872-12-04",
+   "text": "Captain David Reid Morehouse of the Dei Gratia knew Benjamin Briggs well — the two Nova Scotia–connected masters had met in New York shortly before both sailed, and by several accounts dined together there. Eight days behind the Mary Celeste on a similar track, Morehouse overtook his friend's ship in mid-Atlantic and found her empty. The friendship made the finding uncanny, and it later made the suspicion: the Gibraltar attorney general would wonder aloud whether the two captains had conspired. Morehouse's conduct under that cloud — he brought the derelict in, testified openly, and lived under a reduced salvage award — is part of his record, and this brain notes that no evidence against him was ever produced."
+  },
+  {
+   "id": "voy-cargo",
+   "ring": "voyage",
+   "title": "1,701 barrels of alcohol",
+   "date": "1872-11-01",
+   "text": "The Mary Celeste's cargo, loaded in New York for the firm of Meissner, Ackermann & Co., was 1,701 barrels of crude American alcohol — a commercial, denatured spirit shipped to Genoa, where it was to be used in fortifying wine. The cargo was worth some $35,000, a fortune in 1872, and it was dangerous in one specific way: alcohol breathes vapour, and vapour in a closed hold, near a spark or a lantern, is an explosion waiting for its moment. Captain Briggs knew the cargo's nature; he had carried such freight before. When the ship was found, the cargo was essentially intact — a fact that sits at the centre of the case like a held breath: whatever drove ten people off that ship, it left $35,000 floating."
+  },
+  {
+   "id": "voy-loading",
+   "ring": "voyage",
+   "title": "The loading — red oak and white",
+   "date": "1872-10-01",
+   "text": "The barrels were loaded at New York in October 1872, stowed in the hold under the supervision of officers who understood the cargo. A detail from the inquiry record later grew teeth: most of the barrels were of white oak, but nine were of red oak — a more porous wood, likelier to weep and leak. When the ship was boarded in December, exactly nine barrels were found empty. Coincidence of numbers is not proof, and this brain labels the connection an inference — but it is the inference on which the strongest modern theory stands: that alcohol had been escaping into the hold, vapour and all, for weeks, and that everyone aboard knew what that could mean in a wooden ship lit by flame."
+  },
+  {
+   "id": "voy-departure",
+   "ring": "voyage",
+   "title": "Departure — weather-bound, then away",
+   "date": "1872-11-07",
+   "text": "The Mary Celeste left her New York pier on 5 November 1872 and anchored off Staten Island, held two days by foul weather — the captain unwilling to take his valuable, vapour-laden cargo into a gale. On 7 November the weather cleared and she sailed for Genoa. The caution of those two days is worth recording: Briggs began the voyage by refusing a risk he could refuse. Eight days later, on 15 November, the Dei Gratia sailed from the same port with a cargo of petroleum, on a course that would cross her friend's wake. Neither captain could have known they were sailing into the same story — one to vanish from his ship, the other to find it."
+  },
+  {
+   "id": "voy-letter",
+   "ring": "voyage",
+   "title": "The last letter home",
+   "date": "1872-11-05",
+   "text": "Before sailing, Briggs wrote to his mother in Massachusetts the letter that has become the case's most-quoted document: 'Our vessel is in beautiful trim and I hope we shall have a fine passage.' He wrote of Sarah and Sophia, of hopes for the voyage, in the tone of a man settling his affairs in the ordinary way before an ordinary crossing. Sarah wrote home too. Nothing in either letter suggests foreboding, trouble with the crew, or fear of the cargo. Last letters are treacherous evidence — men rarely write their true fears to their mothers — but the serenity of these is total, and it is the last certain glimpse of the ten people alive and unafraid."
+  },
+  {
+   "id": "voy-atlantic",
+   "ring": "voyage",
+   "title": "The Atlantic crossing — heavy weather",
+   "date": "1872-11-20",
+   "text": "Of the crossing itself the record holds only the ship's log, and the log is terse: courses, winds, the daily run. What other ships' records establish is that the North Atlantic in mid-November 1872 was rough — gales and heavy seas on the route toward the Azores, weather enough to work a laden ship hard, strain her pumps, and keep her people at the edge of exhaustion for days. The Mary Celeste made a good passage through it: by 24 November she had the Azores in reach, roughly two-thirds of her voyage done, running before the same weather system that would shortly overtake the Dei Gratia behind her. Nothing in the surviving entries reads like a ship in trouble."
+  },
+  {
+   "id": "voy-log",
+   "ring": "voyage",
+   "title": "The log's last entry — 25 November",
+   "date": "1872-11-25",
+   "text": "The final entry in the Mary Celeste's logbook is dated 25 November 1872 and places the ship in the vicinity of Santa Maria Island, the easternmost of the Azores — some six miles off, by the reckoning. A slate kept in the captain's cabin, used for rough notes before they were fair-copied into the log, carried jottings for the following entry that was never completed. And then the record stops. No distress, no damage, no remark of any kind out of the ordinary: a competent ship's paperwork simply ends, mid-voyage, mid-sentence, with the Azores in sight and Genoa perhaps ten days away. Everything that makes this case a mystery is contained in the plainness of that stop."
+  },
+  {
+   "id": "voy-weather",
+   "ring": "voyage",
+   "title": "The Azores weather — what the sea was doing",
+   "date": "1872-11-25",
+   "text": "Around Santa Maria in late November 1872, the weather was violent and strange by several independent accounts: heavy seas, sudden squalls, and — reported in the region in those days — the kind of atmospheric violence that produces waterspouts. The Azores sit on a seismically living ridge, and tremors were part of local life. None of this is exotic; all of it matters because the abandonment, whenever it came, came out of this weather. A ship is a machine for surviving the sea's moods, and the Mary Celeste demonstrably survived them — she was found seaworthy. The question the weather cannot answer is what it made ten people believe, for one bad hour, about the ship beneath them."
+  },
+  {
+   "id": "voy-silence",
+   "ring": "voyage",
+   "title": "The nine missing days — a ship sails herself",
+   "date": "1872-12-04",
+   "text": "Between the log's last entry on 25 November and the Dei Gratia's sighting on 4 December lie nine days in which the Mary Celeste travelled roughly 400 nautical miles — eastward, away from the Azores, toward the Strait of Gibraltar. She made that passage with sails set and no hand on her wheel, steered by wind, current, and the trim her people had left in her. She survived weather in those days that the Dei Gratia, fully crewed, found hard going. The empty ship's competence is the case's coldest fact: the vessel was never in the danger her people apparently fled. She sailed on, sound and provisioned, into the shipping lanes — a message in a bottle with no message in it."
+  },
+  {
+   "id": "voy-eightdays",
+   "ring": "voyage",
+   "title": "Eight days behind — the Dei Gratia's course",
+   "date": "1872-11-15",
+   "text": "The Dei Gratia, a British brig somewhat smaller than the Mary Celeste, sailed from New York on 15 November 1872 carrying petroleum for Gibraltar. Her master, David Morehouse, followed roughly the track his friend Briggs had taken eight days before — the standard route, bent south toward the Azores by the same winds. The geometry of the case is in that interval: eight days, closing slowly, until the following ship came up with the leader in mid-ocean and found the sea had rearranged everything. Had the Dei Gratia sailed a week later, or taken a different slant of wind, the Mary Celeste might have drifted until she wrecked or starved into a mere missing-ship statistic, and there would be no case at all."
+  },
+  {
+   "id": "voy-whatisnt",
+   "ring": "voyage",
+   "title": "What the voyage record does not contain",
+   "date": "1872-11-25",
+   "text": "It is worth stating plainly what the surviving record of the voyage lacks, because legend rushes to fill every gap. There is no distress signal — none existed to send. There is no record of any other ship sighting the Mary Celeste between the Azores and the finding. There is no message in a bottle, no raft, no wreckage of a boat, no body, no survivor, no confession, then or ever. The documentary trail of ten people ends on 25 November 1872 with a log entry about an island. A responsible brain maps the silence as carefully as the facts: the absence of evidence is itself the central exhibit, and every theory on the next rings is an attempt to explain not what was found, but what was never found at all."
+  },
+  {
+   "id": "fnd-sighting",
+   "ring": "finding",
+   "title": "The sighting — a ship sailing wrong",
+   "date": "1872-12-04",
+   "text": "On the afternoon of 4 December 1872, in the Atlantic between the Azores and Portugal, the Dei Gratia's helmsman sighted a brigantine some miles off, behaving strangely: yawing, sails set in an odd, neglected fashion, no answering movement at her wheel. Captain Morehouse watched her through his glass and recognised, with growing unease, the lines of the Mary Celeste — his friend Briggs's ship, which should by then have been far ahead of him, nearing the Mediterranean. He hailed her. No answer came. He shortened sail, kept company with the silent ship for some two hours, and then ordered a boat lowered. What he already suspected, the boarding party would confirm: there was no one aboard her at all."
+  },
+  {
+   "id": "fnd-boarding",
+   "ring": "finding",
+   "title": "The boarding — Deveau goes over the side",
+   "date": "1872-12-04",
+   "text": "The boarding party was led by Oliver Deveau, the Dei Gratia's chief mate, with the second mate John Wright and a seaman. They rowed across a running sea, climbed the derelict's side, and found a deck in disorder but not in ruin: rigging tangled, some sails blown away or furled amiss, the ship's wheel unmanned, the compass housing knocked askew. Deveau — whose testimony at Gibraltar is the bedrock of the whole case — went below and read the ship like a letter: the captain's cabin, the crew's quarters, the galley, the hold. Everything he reported has the same double quality that has haunted the case ever since: disordered enough to prove a sudden leaving, orderly enough to disprove a violent one."
+  },
+  {
+   "id": "fnd-water",
+   "ring": "finding",
+   "title": "Three and a half feet of water",
+   "date": "1872-12-04",
+   "text": "In the hold, Deveau found three and a half feet of water — a great deal for a ship at sea, though not a sinking quantity for a vessel of her size with cargo aboard. Of her two pumps, one was out of order, its parts dismantled as if under repair. And on deck lay the sounding rod — the graduated pole used to measure the water in the hold — left out, as though the last act performed aboard the Mary Celeste had been to sound her. This cluster of facts is the physical heart of the mystery: water, a broken pump, a sounding rod abandoned mid-task. It suggests a crew in the act of measuring a danger — and then, suddenly, not there to finish measuring it."
+  },
+  {
+   "id": "fnd-boatgone",
+   "ring": "finding",
+   "title": "The missing boat — and the trailing rope",
+   "date": "1872-12-04",
+   "text": "The ship's only boat — the yawl that hung in davits over her stern — was gone, and with it, presumably, her people. The davits stood empty. More telling still, the boarding party found the main peak halyard — a strong rope from the mainmast — rigged over the side in a way that suggested it had been used to tow something astern, and its end was frayed and parted. On this rope, literally, hangs the most humane of the theories: that the ten left their ship temporarily, in the boat, meaning to stand off until some danger passed, towing behind their vessel — and that the rope parted, the wind took the ship, and the boat was left alone on the Atlantic with no way back."
+  },
+  {
+   "id": "fnd-cabin",
+   "ring": "finding",
+   "title": "The cabin — a family's life, interrupted",
+   "date": "1872-12-04",
+   "text": "In the captain's cabin the boarding party found the Briggs family's world intact: Sarah's melodeon, clothing, books, the captain's belongings, a sheathed sword that would later draw the inquiry's eye. The crew's quarters told the same story — oilskin suits and sea boots left behind, personal gear undisturbed, as though the men had gone on deck for a task and simply never come back below. There was no sign of struggle anywhere in the ship: no blood that anyone could see, no smashed furniture, no emptied strongbox. A family and a crew had stepped out of a lived-in ship the way people step out of a room — and the room, sailed on without them, kept everything."
+  },
+  {
+   "id": "fnd-food",
+   "ring": "finding",
+   "title": "The stores — six months of food and water",
+   "date": "1872-12-04",
+   "text": "Whatever drove the ten off the Mary Celeste, it was not want. Her stores held food and water for roughly six months — bread, salt meat, water casks sound — and her cargo of alcohol stood essentially untouched in the hold, nine barrels of the 1,701 found empty. The galley was in working order. This abundance is a forensic fact of the first rank: starving men abandon ships; provisioned men, in a sound ship, with the Azores a day's sail behind them and Europe ahead, do not — unless they believe, rightly or wrongly, that staying is more dangerous than the open sea in a small boat in November. The stores cannot say what they believed. They prove only that the belief, whatever it was, outweighed everything the ship still offered."
+  },
+  {
+   "id": "fnd-instruments",
+   "ring": "finding",
+   "title": "The missing instruments — a deliberate leaving",
+   "date": "1872-12-04",
+   "text": "Gone from the ship, besides the boat, were the chronometer, the sextant, the navigation book, and some of the ship's papers — the precise toolkit a captain takes when he expects to navigate a small boat to land. The logbook, significantly, remained, its entries ending on 25 November. This is the case's most quietly eloquent evidence. A crew fleeing in terror does not pause to collect the chronometer; a crew murdered leaves its instruments behind. Whoever left the Mary Celeste left as a navigator, equipped and intending to arrive somewhere. The instruments convert the mystery from 'what frightened them' into 'where did they mean to go' — and to that second question, in a boat somewhere west of the Strait of Gibraltar, no answer has ever come."
+  },
+  {
+   "id": "fnd-sails",
+   "ring": "finding",
+   "title": "The sails — set for a ship still trying",
+   "date": "1872-12-04",
+   "text": "The state of the sails, as Deveau reported it, was a palimpsest of the last days: some sails set and drawing, some furled, some blown away or hanging in ribbons, rigging parted in places. A ship abandoned in a calm with all sail furled tells one story; the Mary Celeste told another — of canvas set by hands that meant to sail her, then weather-torn in the nine days she sailed alone. The sails cannot date the abandonment precisely, but they rhyme with everything else: this was no ship given up as a wreck in a gale. She was left under way, in working order, and the sky did the rest. The boarding party's first professional act was to make sail on her again — she answered her helm like a ship that had merely been waiting."
+  },
+  {
+   "id": "fnd-sailherin",
+   "ring": "finding",
+   "title": "Sailing her in — Deveau's feat",
+   "date": "1872-12-13",
+   "text": "Morehouse divided his small crew and put Deveau aboard the derelict with two men — Wright and one seaman — to sail the Mary Celeste some 800 miles to Gibraltar, while the Dei Gratia made her own way. It was a formidable piece of seamanship: a short-handed crew, a ship with a disabled pump and three feet of water in her, December weather, and a strange vessel whose temper they had to learn. They brought her in safely, arriving on 13 December 1872. The salvage claim that followed was the legal consequence of that feat — and the suspicion that followed the claim became the second misfortune of the Dei Gratia's honest crew, who had done everything the law of the sea asks, and were thanked with an inquisition."
+  },
+  {
+   "id": "fnd-news",
+   "ring": "finding",
+   "title": "The news breaks — a riddle, not a wreck",
+   "date": "1872-12-13",
+   "text": "A ship that comes into port without her people is news of a peculiar kind: not a disaster, which closes a story, but a riddle, which opens one. Gibraltar in December 1872 filled with the tale; the cables carried it to New York and London; the families in Massachusetts and Föhr learned that the vessel was safe and the ten were gone, and that no one could say where. From the very first reports, the case had the shape it has kept for a hundred and fifty years — a complete set of facts arranged around a complete absence. The newspapers did not invent that shape. They found it waiting for them, in an anchored ship with her cargo sound and her cabins furnished and her people nowhere in the world."
+  },
+  {
+   "id": "inq-salvage",
+   "ring": "inquiry",
+   "title": "The salvage court at Gibraltar",
+   "date": "1872-12-17",
+   "text": "Because the Dei Gratia's crew had saved a valuable ship and cargo, they claimed salvage in the Vice-Admiralty Court at Gibraltar — the routine legal reward for rescuing property at sea. The hearing, opened in December 1872 before Judge Sir James Cochrane, became something far larger than a salvage claim: a formal inquest into the fate of ten missing people, conducted through the testimony of the men who had boarded the derelict. Deveau, Wright, and Morehouse told their story under oath, in detail, and it is to this proceeding that the case owes nearly everything solid it possesses. The transcript is the spine of the Mary Celeste record — the point at which a sea story became a documented mystery."
+  },
+  {
+   "id": "inq-flood",
+   "ring": "inquiry",
+   "title": "Solly Flood — the attorney general suspects murder",
+   "date": "1873-01-01",
+   "text": "Frederick Solly Flood, the Attorney General of Gibraltar, conducted the case with a conviction the evidence never caught up with: he believed the Mary Celeste's people had been murdered — by her own crew grown drunk on the cargo, or by the Dei Gratia's men for the salvage, or in some conspiracy between ships. Flood ordered the derelict examined minutely, detained her, and pressed the court toward a criminal reading of every ambiguous detail. He was not a fool; he was an advocate who had decided the answer before the questions were done. His suspicion is part of the record and this brain keeps it labeled as such: the view of one determined official, tested against the testimony — and, in the end, not sustained by it."
+  },
+  {
+   "id": "inq-sword",
+   "ring": "inquiry",
+   "title": "The sword — blood, or rust?",
+   "date": "1873-01-01",
+   "text": "The inquiry's most famous exhibit was the sheathed sword found in Captain Briggs's cabin, bearing marks that Flood believed were blood — as though the captain had died defending his family. Flood had the marks examined, and the analysis came back against him: the stains were consistent with rust and vegetable matter, not blood. Marks on the ship's rails, likewise wondered at, proved equally innocent. The sword is the case in miniature: a sinister reading, honestly tested, that dissolved under examination. It is worth pausing on the discipline of that moment — in 1873, in a colonial courtroom, the physical evidence was allowed to answer back, and the attorney general's theory was the weaker for it. The sword hangs in the record still, rusted and exonerated."
+  },
+  {
+   "id": "inq-suspicion",
+   "ring": "inquiry",
+   "title": "Suspicion of the rescuers",
+   "date": "1873-02-01",
+   "text": "The cruellest turn of the inquiry fell on the Dei Gratia's crew, who had done the sea's most honourable work and found themselves examined as possible murderers. The logic against them was the logic of the salvage claim itself: they profited from the derelict, therefore — Flood's reasoning ran — they might have made her one. Their testimony was picked at for inconsistencies; their characters were weighed; the friendship between Morehouse and Briggs was reframed as collusion. Nothing held. The men had reported the derelict openly, sailed her into a British port, and submitted to weeks of questioning. Suspicion without evidence is a debt the record still owes them, and this brain pays its small part by stating plainly: no charge was ever brought, because there was nothing to charge them with."
+  },
+  {
+   "id": "inq-award",
+   "ring": "inquiry",
+   "title": "The award — £1,700 and a shadow",
+   "date": "1873-03-01",
+   "text": "In March 1873 the court awarded the Dei Gratia's owners and crew £1,700 in salvage — a respectable sum, but a fraction of what the rescue of a ship and cargo worth many times that would ordinarily command. Contemporaries read the smallness of the award as the court's way of keeping its doubts on the record without stating them: not a verdict of guilt, but a withholding of full honour. Morehouse, who had expected vindication and reward, received instead a payment with a stain on it, and it followed his name. The award is one of the case's enduring documents precisely because it is ambiguous — an institution saying, in money, that it could neither convict nor quite believe. The missing ten were not mentioned in it at all."
+  },
+  {
+   "id": "inq-american",
+   "ring": "inquiry",
+   "title": "The American side — consuls and owners",
+   "date": "1873-01-01",
+   "text": "While Gibraltar examined, America asked its own questions through quieter channels: the United States consul at Gibraltar, Horatio Sprague, reported the proceedings to Washington; the owners and insurers in New York assembled what they could; the Briggs and Cobb families sought any word through any office that would answer. No American proceeding ever reached a conclusion either. What the American record chiefly preserves is character evidence — the owners', the family's, and fellow captains' testimony to who Benjamin Briggs was — and a growing administrative weariness with a case that generated paper and no answers. Two governments, one ocean, and one empty ship: the file closes, on both sides of the Atlantic, without a finding."
+  },
+  {
+   "id": "inq-cargo",
+   "ring": "inquiry",
+   "title": "The cargo delivered — the ship sails on",
+   "date": "1873-04-01",
+   "text": "When the court released her, the Mary Celeste was given a new captain and crew and sent on to Genoa, where she delivered her cargo of alcohol in the spring of 1873 — the commercial errand completed, months late, by other hands. Of the 1,701 barrels, nine were empty; the rest arrived sound, and the shippers' loss was a line in an insurance ledger. There is something quietly devastating in the ordinariness of that delivery: the freight reached its buyers, the accounts were settled, the ship returned to work. The system of trade absorbed the loss of ten people and closed its books. Only the families' books stayed open, and they stayed open for good."
+  },
+  {
+   "id": "inq-noverdict",
+   "ring": "inquiry",
+   "title": "No verdict — the inquiry's true result",
+   "date": "1873-03-01",
+   "text": "The Gibraltar inquiry's formal result can be stated in one sentence: the court paid salvage and explained nothing. It established the facts of the finding beyond dispute, tested and discarded the blood on the sword, heard the rescuers and kept its doubts about them, and then ended — because there was nothing before it that could support any conclusion about where ten people had gone. That non-result is itself a historical document of value. The Mary Celeste is not a mystery because the investigation was lazy or corrupt; it is a mystery because a competent court, with the ship in its harbour and the witnesses in its box, at the height of the age of sail, could not find the thread. The thread was simply not there."
+  },
+  {
+   "id": "inq-papers",
+   "ring": "inquiry",
+   "title": "The archive — what the case is made of",
+   "date": "1873-03-01",
+   "text": "Everything the world knows of the Mary Celeste rests on a small, hard archive: the ship's logbook ending 25 November 1872, the slate of unfinished notes, the sworn testimony at Gibraltar, the salvage award, the registry and refit papers, the letters home. Later ages have added interpretation, experiment, and archaeology, but no new primary fact of the first rank has surfaced since 1873 — no diary, no survivor, no wreck of a boat. This brain is built on that archive and says so, because the discipline of the case is the discipline of its sources: a theory is worth exactly what it can explain in those few documents, and the documents, read whole, explain everything except the one thing everyone wants to know."
+  },
+  {
+   "id": "inq-briggsname",
+   "ring": "inquiry",
+   "title": "The defence of Briggs's name",
+   "date": "1873-02-01",
+   "text": "Running through the inquiry like a counter-melody is the testimony about the dead captain's character — from Winchester his owner, from captains who had sailed with him, from the family that knew him: able, sober, humane, a man promoted young and trusted wholly. It was entered, in effect, as evidence against the theories that required Briggs to be a drunkard's victim, a fraud, or a coward. The defence matters because it is nearly all the case allows us to do for the ten: they cannot answer the suspicions that gathered around their ship, so the record answers with who they were. This brain follows the inquiry in that, deliberately. The people ring of this sphere is not decoration; it is testimony."
+  },
+  {
+   "id": "thy-fumes",
+   "ring": "theories",
+   "title": "THEORY — the fumes: a feared explosion",
+   "date": "1872-11-25",
+   "text": "The strongest modern theory begins with the nine empty barrels. Red oak leaks; alcohol vapour gathers in a closed hold; a captain who smells spirits heavy in the air below, and knows one lantern or spark could turn his ship into a bomb under his family's feet, might order everyone into the boat — not forever, but for an hour, towing astern on a long line while the hatches stood open and the hold breathed. Then the wind rises, the ship gathers way, the tow line parts, and the temporary refuge becomes permanent. This theory explains the open hatches, the missing boat, the tow rope, the untouched cargo, and the absence of violence. It is labeled a theory: no document states it. But it asks the least invention of any account, and it fits the captain we know."
+  },
+  {
+   "id": "thy-sella",
+   "ring": "theories",
+   "title": "The Sella experiment — an explosion without fire",
+   "date": "2006-01-01",
+   "text": "In 2006 the chemist Andrea Sella of University College London tested the fumes theory's hardest point: could an alcohol-vapour explosion be violent enough to terrify, yet leave no scorching or fire damage in the hold? Building a scale hold with paper 'barrels,' he showed that a vapour deflagration produces a pressure wave that can blow hatch covers open and spend itself in a rush of air — spectacular, lethal-seeming, and leaving almost no trace of burning. The experiment, made for a television documentary, did not prove what happened in 1872; it proved that the thing the theory requires is physically possible. In a case starved of new evidence for a century, that counted as news: the fumes theory survived contact with the laboratory."
+  },
+  {
+   "id": "thy-sinking",
+   "ring": "theories",
+   "title": "THEORY — the ship believed sinking",
+   "date": "1872-11-25",
+   "text": "A second family of theories starts from the sounding rod on deck and the disabled pump. Suppose, after days of heavy weather, the crew sounded the hold and read deep water; suppose the working pump choked or its parts lay dismantled for repair; suppose, in a rising gale, the captain concluded his ship was foundering under him. A master who believes his vessel is going down does not wait for certainty — he takes to the boat while there is light and sea-room to do it. The theory explains the rod, the pump, the haste, and the navigational instruments taken along. Its weakness is the ship herself: with three and a half feet of water she floated, sailed 400 miles, and was worked into Gibraltar. But a ship's soundness is judged afterward, in harbour. At sea, in November, the judgment is made in the dark."
+  },
+  {
+   "id": "thy-waterspout",
+   "ring": "theories",
+   "title": "THEORY — waterspout and seaquake",
+   "date": "1872-11-25",
+   "text": "The Azores in late November can produce violent local phenomena, and two were proposed early: a waterspout that struck or threatened the ship, and a seaquake — a submarine tremor whose shock through a hull feels, to those aboard, like the ship striking and breaking up. Either could produce a few minutes of absolute conviction that the vessel was lost: water cascading, timbers groaning, the sea behaving like an enemy. Crews have abandoned sound ships under such impressions in other documented cases. The theory's strength is that it explains a sudden, unanimous, mistaken certainty — the thing the evidence most seems to show. Its weakness is that it is unfalsifiable: no instrument recorded the Azores' mood that morning, and none ever will."
+  },
+  {
+   "id": "thy-piracy",
+   "ring": "theories",
+   "title": "THEORY — piracy on the Morocco coast route",
+   "date": "1873-01-01",
+   "text": "Piracy was the first explanation the age reached for: the waters toward Gibraltar were historically haunted by Riffian pirates from the Moroccan coast, and a boarding, a massacre, and a ship left to drift was a story 1872 knew how to tell. The inquiry weighed it and the evidence refused: pirates take cargo, valuables, and the ship herself if she is worth taking. The Mary Celeste kept her $35,000 cargo, her stores, her cabin furnishings — everything but her people and her boat. A piracy that removes only people and leaves all property is a piracy without a motive the record can find. The theory survives in the case's bibliography as the era's reflex, and as a measure of how completely the evidence defeats the obvious answers."
+  },
+  {
+   "id": "thy-mutiny",
+   "ring": "theories",
+   "title": "THEORY — mutiny and murder, weighed and failed",
+   "date": "1873-01-01",
+   "text": "Attorney General Flood's preferred theory — crew drunk on the cargo, family murdered, bodies to the sea — is preserved in this brain because it was the official suspicion of 1873, and it is weighed here as the evidence weighs it. Against it: the cargo essentially untouched; no sign of violence anywhere aboard; a captain and officers of attested sobriety; a crew of attested steadiness; and murderers who then, inexplicably, vanished themselves rather than sail a valuable ship to any port on earth. For it: nothing but the fact of the empty ship itself. The mutiny theory explains the mystery by inventing a crime the record contradicts at every point where the record can speak. It stands in this sphere labeled, and it stands refuted by the ship's own testimony."
+  },
+  {
+   "id": "thy-fraud",
+   "ring": "theories",
+   "title": "THEORY — the two captains: a fraud that wasn't",
+   "date": "1873-01-01",
+   "text": "The collusion theory — Briggs and Morehouse conspiring, the crew hidden or disposed of, ship and salvage divided between friends — had the same advocate and the same fate. It required two captains of clean record to commit mass murder or impossible concealment for sums neither needed; it required ten people to vanish into a conspiracy that never once, in a hundred and fifty years of looking, produced a single document, defector, or deathbed word. Insurance fraud at sea was common in 1872, and this brain's own ship ring records a real one — committed against this very vessel in 1885, detected and prosecuted within the year. Fraud leaves paper. Around the Mary Celeste's people there is no paper at all, and the theory that needs the most paper is the one with none."
+  },
+  {
+   "id": "thy-fringe",
+   "ring": "theories",
+   "title": "FRINGE — squid, sea monsters, and the sky",
+   "date": "1900-01-01",
+   "text": "A famous mystery collects explanations the way a wreck collects weed, and honesty requires a point for them: the giant squid that supposedly swept the deck, the sea serpent, the waterspout from another dimension, the abductions of later centuries' telling. None has any evidence; none was ever proposed by anyone who had read the Gibraltar testimony; each tells us about the era that invented it rather than the ship it claims to explain. They are kept here, labeled fringe, for one reason: their popularity is itself a fact of the case — proof that an unanswered question does not stay empty. Where the record is silent, the imagination moves in, and it does not always wipe its feet."
+  },
+  {
+   "id": "thy-return",
+   "ring": "theories",
+   "title": "The return that failed — the rope and the boat",
+   "date": "1872-12-04",
+   "text": "Underneath the competing theories runs one reconstruction most of them share: the abandonment was probably meant to be temporary. The peak halyard rigged as a tow line, the navigational instruments taken, the stores left ready, the Azores a known distance away — the pattern is of people who expected either to reboard within hours or to make a short, equipped passage to land. What failed was the connection: a parted rope, a rising wind, a ship that sailed faster empty than a laden boat could follow. And so every theory ends at the same small object: an open yawl holding ten people — among them a woman and a child of two — in the Atlantic in late November. No wreckage identified as hers was ever found, no body ever recovered and named. If this reading is right, the ten did not die of the mystery's cause. They died of its sequel — alone in the boat, watching their ship walk away over the horizon."
+  },
+  {
+   "id": "thy-open",
+   "ring": "theories",
+   "title": "What no theory has explained",
+   "date": "2026-11-30",
+   "text": "Honesty ends this ring where the inquiry ended: with the residue no account has dissolved. Why, if the leaving was temporary and orderly, was no one left aboard — not one seaman to keep the ship hove-to beside the boat? Why did the boat, if it made for the Azores, leave no trace in inhabited, trafficked waters? Why did the ship's papers go, but her log stay? Each theory answers some of these and files the rest under weather. This brain does not pretend otherwise. The Mary Celeste case is not a puzzle awaiting a cleverer solver so much as a demonstration of how much of an event the sea can simply keep. The questions are the cargo this ship still carries, and they are itemised on the final ring."
+  },
+  {
+   "id": "leg-doyle",
+   "ring": "legend",
+   "title": "Conan Doyle — the fiction that ate the facts",
+   "date": "1884-01-01",
+   "text": "In January 1884, the Cornhill Magazine published anonymously a story called 'J. Habakuk Jephson's Statement,' by a young ship's doctor turned writer named Arthur Conan Doyle. It purported to be the testimony of a survivor of a ship Doyle renamed the Marie Celeste, and it supplied everything the record lacked: villains, motives, a plot, an ending. It was fiction, written as an exercise — and the public, including some officials, took much of it for fact. Doyle, who went on to invent Sherlock Holmes, had performed his first great detection in reverse: he made a mystery more mysterious by solving it falsely. Nearly every error the world believes about the Mary Celeste can be traced to this story's long shadow."
+  },
+  {
+   "id": "leg-myths",
+   "ring": "legend",
+   "title": "The invented details — a warm breakfast that never was",
+   "date": "1884-01-01",
+   "text": "The legend's furniture is specific, vivid, and almost entirely invented: a breakfast still warm on the cabin table, tea steaming, an egg cracked open and uneaten, a cat asleep in the sun, the crew vanished in the middle of an ordinary morning like a spell in a fairy tale. None of it is in the Gibraltar testimony. The boarding party found a ship in the disorder of weather and abandonment, not a tableau of interrupted domesticity. The myths matter because they changed the question the public asks — from 'why did they leave,' which is answerable in principle, to 'what made them vanish mid-bite,' which is a ghost story. This brain keeps the true details and the invented ones in separate rings of the mind, and labels the join."
+  },
+  {
+   "id": "leg-name",
+   "ring": "legend",
+   "title": "Marie Celeste — the wrong name that stuck",
+   "date": "1884-01-01",
+   "text": "Her name was Mary Celeste. Doyle's story called her Marie, and Marie is what half the world still calls her — in headlines, documentaries, and pub conversation, the misnomer has outcompeted the registry. The error is trivial and telling: the legend is not a corruption of the case so much as a parallel text, with its own name for its heroine, its own details, its own ending. Scholars of the case learn to hold both texts at once — the ship of the Gibraltar record and the ship of the world's imagination — and to say, each time, which one is being discussed. This brain is about the first. Its final ring is about the second, and about the border where they blur."
+  },
+  {
+   "id": "leg-stage",
+   "ring": "legend",
+   "title": "Stage, screen, and airwaves — a century of retellings",
+   "date": "1935-01-01",
+   "text": "The story has been retold in every medium that came after it: stage plays in the 1930s; the 1935 Hammer film The Mystery of the Mary Celeste with Bela Lugosi as a sinister seaman; radio dramas; novels; television documentaries in every decade since; songs. Each retelling keeps the shape — the empty ship, the intact cargo, the missing boat — and quietly replaces the record's silences with its own inventions, because a story cannot be sold with its central scene missing. The cumulative effect is a strange double fame: the Mary Celeste is among the best-known sea stories on earth, and among the least-known, since almost everything the audience 'remembers' happened only in the retellings. The archive, all hundred pages of it, sits patiently underneath."
+  },
+  {
+   "id": "leg-fosdyk",
+   "ring": "legend",
+   "title": "The Fosdyk papers — a survivor who never was",
+   "date": "1913-01-01",
+   "text": "In 1913 there surfaced a manuscript attributed to one Abel Fosdyk, claiming its author had been a secret extra passenger aboard the Mary Celeste and the voyage's sole survivor, with a full account of the disaster. It was published, debated, and — on examination of its details against the record — judged a fabrication, one of several 'solutions' and 'confessions' the case attracted over the decades. The Fosdyk papers earn their point as a type specimen: a famous open question manufactures its own false answers, each arriving with the confidence of testimony and none surviving the archive. The discipline this brain applies to theories applies double to documents that appear too conveniently, too late, with too complete a story."
+  },
+  {
+   "id": "leg-wreckfound",
+   "ring": "legend",
+   "title": "The wreck found — and disputed, 2001",
+   "date": "2001-08-01",
+   "text": "In August 2001, an expedition backed by the writer Clive Cussler's National Underwater and Marine Agency announced it had found the Mary Celeste's wreck on the reef off Haiti where Parker had run her in 1885 — timbers, fittings, the outline of the ship that had outlived her mystery by thirteen years. The announcement was widely reported; later examination of recovered wood cast doubt on the identification, the dating of the timbers not sitting comfortably with 1861 Nova Scotia stock, and the claim is recorded here as contested. Even the ship's corpse, it turns out, resists certain identification. The reef keeps its counsel, and the argument over the wreck became, fittingly, a small second mystery appended to the first."
+  },
+  {
+   "id": "leg-ghostships",
+   "ring": "legend",
+   "title": "Among the ghost ships — the documented one",
+   "date": "1921-01-01",
+   "text": "The Mary Celeste sails in a fleet of famous empties: the Flying Dutchman of pure legend; the Carroll A. Deering, found aground off North Carolina in 1921 with her crew gone and her boats missing — the closest American echo; the Ourang Medan, whose whole story may be an invention wearing a uniform. What sets the Mary Celeste apart from her fleet is paperwork. She alone comes with a full legal record: sworn testimony, a tested sword, an itemised hold, a named crew, a dated log. She is the ghost ship for people who do not believe in ghost ships — the case where every fact is documented and the explanation is still absent. That combination, rigour without resolution, is why she leads the fleet."
+  },
+  {
+   "id": "leg-language",
+   "ring": "legend",
+   "title": "The name in the language — an idiom of emptiness",
+   "date": "1950-01-01",
+   "text": "In British usage especially, her name became a common noun of absence: a deserted pub, an office after a layoff, a street at dawn is 'like the Mary Celeste.' The idiom is the legend's final form — the story compressed until only the emptiness remains, the ship forgotten inside her own metaphor. There is a kind of justice in it the record-keepers can appreciate: the phrase preserves exactly the one fact everyone agrees on, that a place built for people was found without them. Ten particular people stand behind the idiom, and this brain has named them on its second ring. The language kept the ship. The sphere keeps the crew."
+  },
+  {
+   "id": "leg-questions",
+   "ring": "legend",
+   "title": "The open questions, stated plainly",
+   "date": "2026-11-30",
+   "text": "They are few, and they have not changed since 1873. Why did ten people leave a sound, provisioned ship in the open Atlantic? If the leaving was meant to be temporary — as the tow rope and the instruments suggest — what parted them from their ship, and why could they not regain her or reach land? Where did the boat go, and why did no wreckage, body, or report of her ever surface in sailed and settled waters? And what, in the last entry's quiet wake, happened between 25 November and the moment the Dei Gratia's lookout saw a ship sailing wrong? This brain has organised everything known around those four questions. It does not answer them. No honest map of the Mary Celeste can."
+  },
+  {
+   "id": "leg-why",
+   "ring": "legend",
+   "title": "Why it endures — the shape of an unanswered question",
+   "date": "2026-11-30",
+   "text": "Other mysteries endure because their evidence is rich and contradictory; this one endures because its evidence is complete and insufficient — a full archive around a total absence. We know the ship's tonnage, her cargo to the barrel, her captain's character, her weather, her waterline, the state of her pumps and the contents of her cabins. We know everything except the thing itself. The Mary Celeste is therefore the purest case in this library: proof that a mystery is not made of missing facts but of a missing hour. Ten people lived that hour, a hundred and fifty years ago, in a small boat or a loud hold or a rising gale — and the sea, which kept the ship so carefully, kept their hour entirely. The sphere closes where the log does: mid-sentence, with the island in sight."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "shp-amazon",
+   "why": "The Core's claim begins with the ship herself: launched as Amazon in 1861, she is the one witness that survived to testify."
+  },
+  {
+   "from": "core",
+   "to": "ppl-briggs",
+   "why": "The captain stands nearest the centre: every account of the leaving is an account of what Benjamin Briggs decided, or suffered."
+  },
+  {
+   "from": "core",
+   "to": "voy-log",
+   "why": "The log's last entry is the case's fixed point: after 25 November 1872, the record stops and the mystery begins."
+  },
+  {
+   "from": "core",
+   "to": "fnd-sighting",
+   "why": "The finding is the fact the Core states: a ship under sail, in order, with no one aboard — seen, boarded, and sworn to."
+  },
+  {
+   "from": "core",
+   "to": "inq-salvage",
+   "why": "The inquiry is where the silence was made official: the record the Core rests on was built in that courtroom."
+  },
+  {
+   "from": "core",
+   "to": "thy-fumes",
+   "why": "Of all the theories, the fumes ask the least invention and fit the most evidence: the Core's silence points at it first."
+  },
+  {
+   "from": "core",
+   "to": "leg-doyle",
+   "why": "The legend began as fiction laid over fact: the Core's empty ship is the one Doyle found — and renamed."
+  },
+  {
+   "from": "core",
+   "to": "fnd-boatgone",
+   "why": "The missing boat is the Core's human content: the ship arrived; the boat, with ten people in it, is the part that never did."
+  },
+  {
+   "from": "core",
+   "to": "thy-open",
+   "why": "The Core holds a question, not an answer: the residue no theory has dissolved is the centre of this sphere."
+  },
+  {
+   "from": "core",
+   "to": "leg-questions",
+   "why": "The open questions are the Core unfolded: four sentences that a hundred and fifty years have not answered."
+  },
+  {
+   "from": "shp-amazon",
+   "to": "shp-hardluck",
+   "why": "The maiden-voyage death opened the account; the collisions and the stranding filled it — the 'unlucky ship' was assembled early."
+  },
+  {
+   "from": "shp-hardluck",
+   "to": "shp-salvage",
+   "why": "The 1867 stranding ended her first life and priced her second: a wreck on a beach is a bargain waiting for a buyer."
+  },
+  {
+   "from": "shp-salvage",
+   "to": "shp-renamed",
+   "why": "Salvage made her American; the renaming made the break official — a new name to bury an old record under."
+  },
+  {
+   "from": "shp-renamed",
+   "to": "shp-refit",
+   "why": "The renamed ship was then rebuilt: name first, then timbers — the fresh start was thorough."
+  },
+  {
+   "from": "shp-refit",
+   "to": "shp-owners",
+   "why": "The refit was the syndicate's money at work: Winchester's investment and Briggs's share rebuilt the same hull."
+  },
+  {
+   "from": "shp-owners",
+   "to": "shp-specs",
+   "why": "The owners' ship, described plainly: a 103-foot brigantine — the specifications are the syndicate's asset on paper."
+  },
+  {
+   "from": "shp-specs",
+   "to": "shp-trades",
+   "why": "A brigantine of her size and rig was built for exactly the life she lived: tramp cargo work across the Atlantic."
+  },
+  {
+   "from": "shp-trades",
+   "to": "shp-briggsshare",
+   "why": "Eleven ordinary years made her a known quantity — the kind of ship a careful captain buys into with his savings."
+  },
+  {
+   "from": "shp-briggsshare",
+   "to": "shp-wreck1885",
+   "why": "Two captains, two relationships to the same hull: Briggs bought in to build his future; Parker wrecked her for a payout."
+  },
+  {
+   "from": "ppl-briggs",
+   "to": "ppl-sarah",
+   "why": "The captain and his wife sailed as partners in the venture: her melodeon in his cabin is the marriage's evidence."
+  },
+  {
+   "from": "ppl-sarah",
+   "to": "ppl-sophia",
+   "why": "Mother and daughter are the cabin's centre: the record keeps them together, in the belongings the boarders found."
+  },
+  {
+   "from": "ppl-sophia",
+   "to": "ppl-arthur",
+   "why": "The two children divide the story: the daughter who sailed and vanished, the son who stayed and survived."
+  },
+  {
+   "from": "ppl-arthur",
+   "to": "ppl-richardson",
+   "why": "Arthur's survival was a schoolroom decision ashore; Richardson's fate was sealed by the ship's routine at sea."
+  },
+  {
+   "from": "ppl-richardson",
+   "to": "ppl-gilling",
+   "why": "Mate and second mate: the ship's two deciding minds after the captain — the officers any abandonment required."
+  },
+  {
+   "from": "ppl-gilling",
+   "to": "ppl-head",
+   "why": "The navigator and the cook: the ship's reckoning and its kitchen, both found stopped mid-routine."
+  },
+  {
+   "from": "ppl-head",
+   "to": "ppl-frisians",
+   "why": "Steward and seamen messed in one small world: the cook fed the four Frisians whose steadiness the record defends."
+  },
+  {
+   "from": "ppl-frisians",
+   "to": "ppl-families",
+   "why": "The Frisians' families on Föhr waited as the Massachusetts families waited: the same silence, in two languages."
+  },
+  {
+   "from": "ppl-families",
+   "to": "ppl-morehouse",
+   "why": "The families' only news came from the friend: Morehouse's report was the door through which the waiting learned anything."
+  },
+  {
+   "from": "voy-cargo",
+   "to": "voy-loading",
+   "why": "The cargo's nature and its stowage are one subject: 1,701 barrels, and the nine red-oak ones among them."
+  },
+  {
+   "from": "voy-loading",
+   "to": "voy-departure",
+   "why": "Loaded and leaking or not, she sailed: the departure turned a dockside detail into an ocean-going question."
+  },
+  {
+   "from": "voy-departure",
+   "to": "voy-letter",
+   "why": "The weather-bound days gave the captain time to write: the last letter belongs to the departure's pause."
+  },
+  {
+   "from": "voy-letter",
+   "to": "voy-atlantic",
+   "why": "The letter's hope — 'a fine passage' — met the Atlantic's answer: the gales the log records without complaint."
+  },
+  {
+   "from": "voy-atlantic",
+   "to": "voy-log",
+   "why": "The crossing survives only as the log kept it: weather, courses, and a final entry that stops at the Azores."
+  },
+  {
+   "from": "voy-log",
+   "to": "voy-weather",
+   "why": "The last entry's date is also the weather's date: what the sea was doing around Santa Maria frames the stop."
+  },
+  {
+   "from": "voy-weather",
+   "to": "voy-silence",
+   "why": "Out of that weather came the silence: the nine days in which the ship travelled on without a hand aboard."
+  },
+  {
+   "from": "voy-silence",
+   "to": "voy-eightdays",
+   "why": "The silence was ended by geometry: a ship eight days behind, closing on the same track, found what the ocean hid."
+  },
+  {
+   "from": "voy-eightdays",
+   "to": "voy-whatisnt",
+   "why": "The Dei Gratia's arrival defined what exists in the record; this point defines the rest — everything that was never found."
+  },
+  {
+   "from": "fnd-sighting",
+   "to": "fnd-boarding",
+   "why": "The sighting demanded the boarding: a ship sailing wrong, unanswered hails, and Deveau over the side."
+  },
+  {
+   "from": "fnd-boarding",
+   "to": "fnd-water",
+   "why": "The boarding party's first measurement was the hold: three and a half feet of water, and a pump in pieces."
+  },
+  {
+   "from": "fnd-water",
+   "to": "fnd-boatgone",
+   "why": "Water in the hold and the boat gone belong to one moment: something was measured, and then the ship was left."
+  },
+  {
+   "from": "fnd-boatgone",
+   "to": "fnd-cabin",
+   "why": "The boat took the people; the cabin kept their lives: the two halves of the finding face each other."
+  },
+  {
+   "from": "fnd-cabin",
+   "to": "fnd-food",
+   "why": "Cabin and stores tell one story of interrupted routine: belongings in place, provisions for six months untouched."
+  },
+  {
+   "from": "fnd-food",
+   "to": "fnd-instruments",
+   "why": "Abundance left behind, instruments taken: the stores disprove desperation; the sextant proves intention."
+  },
+  {
+   "from": "fnd-instruments",
+   "to": "fnd-sails",
+   "why": "Instruments gone and sails still set: the leaving was equipped, and the ship was left still trying to sail."
+  },
+  {
+   "from": "fnd-sails",
+   "to": "fnd-sailherin",
+   "why": "The sails' state was the rescuers' first problem and first proof: she answered her helm for Deveau at once."
+  },
+  {
+   "from": "fnd-sailherin",
+   "to": "fnd-news",
+   "why": "Sailing her in made the news: a derelict in Gibraltar harbour is a riddle the whole port could walk past."
+  },
+  {
+   "from": "inq-salvage",
+   "to": "inq-flood",
+   "why": "The salvage hearing gave the attorney general his stage: Flood's suspicion grew inside a proceeding about money."
+  },
+  {
+   "from": "inq-flood",
+   "to": "inq-sword",
+   "why": "Flood's suspicion needed an exhibit and found the sword: his theory's best evidence, tested at his own order."
+  },
+  {
+   "from": "inq-sword",
+   "to": "inq-suspicion",
+   "why": "The sword's failure did not end the suspicion; it moved — from the dead captain's cabin to the living rescuers."
+  },
+  {
+   "from": "inq-suspicion",
+   "to": "inq-award",
+   "why": "Suspicion found its expression in the award: £1,700, with the court's doubts priced into the sum."
+  },
+  {
+   "from": "inq-award",
+   "to": "inq-american",
+   "why": "The small award echoed across the Atlantic: America's own inquiries inherited Gibraltar's unanswered file."
+  },
+  {
+   "from": "inq-american",
+   "to": "inq-cargo",
+   "why": "While governments asked questions, commerce closed its errand: the cargo went on to Genoa under a new captain."
+  },
+  {
+   "from": "inq-cargo",
+   "to": "inq-noverdict",
+   "why": "The delivery and the non-verdict are the inquiry's twin results: everything settled except the thing itself."
+  },
+  {
+   "from": "inq-noverdict",
+   "to": "inq-papers",
+   "why": "A court that explains nothing leaves the archive as its legacy: the papers are what the non-verdict produced."
+  },
+  {
+   "from": "inq-papers",
+   "to": "inq-briggsname",
+   "why": "The archive's loudest contents are testimony: the defence of Briggs's name is preserved in the same ink as the suspicion."
+  },
+  {
+   "from": "thy-fumes",
+   "to": "thy-sella",
+   "why": "The fumes theory stood for a century as narrative; Sella's experiment gave it a laboratory leg to stand on."
+  },
+  {
+   "from": "thy-sella",
+   "to": "thy-sinking",
+   "why": "The explosion that leaves no trace and the foundering that wasn't: the two strongest theories both turn on a mistaken belief."
+  },
+  {
+   "from": "thy-sinking",
+   "to": "thy-waterspout",
+   "why": "A ship believed sinking and a sea that mimics disaster are cousins: both require one bad hour of false certainty."
+  },
+  {
+   "from": "thy-waterspout",
+   "to": "thy-piracy",
+   "why": "Nature's violence and men's violence were the era's two reflexes: the spout and the pirate stand side by side in 1873."
+  },
+  {
+   "from": "thy-piracy",
+   "to": "thy-mutiny",
+   "why": "Violence by strangers and violence by shipmates: the two blood-theories share one defect — the ship shows no blood."
+  },
+  {
+   "from": "thy-mutiny",
+   "to": "thy-fraud",
+   "why": "Flood's two suspicions, crew and captains: both required records to be lies and left no evidence of their own."
+  },
+  {
+   "from": "thy-fraud",
+   "to": "thy-fringe",
+   "why": "When documented theories fail, the undocumented rush in: fraud's collapse is the fringe's opportunity."
+  },
+  {
+   "from": "thy-fringe",
+   "to": "thy-return",
+   "why": "Against the squid and the sky, the rope: the return theory is the fringe's opposite — an inference from a single artefact."
+  },
+  {
+   "from": "thy-return",
+   "to": "thy-open",
+   "why": "The return reading still ends in silence: the boat's fate is the residue every theory files under weather."
+  },
+  {
+   "from": "leg-doyle",
+   "to": "leg-myths",
+   "why": "Doyle's story licensed the inventions: the warm breakfast and the steaming tea are his fiction's grandchildren."
+  },
+  {
+   "from": "leg-myths",
+   "to": "leg-name",
+   "why": "The invented details and the invented name travel together: the legend's text differs from the record's in every particular."
+  },
+  {
+   "from": "leg-name",
+   "to": "leg-stage",
+   "why": "Under her wrong name she conquered the stage and screen: the retellings belong to Marie, the record to Mary."
+  },
+  {
+   "from": "leg-stage",
+   "to": "leg-fosdyk",
+   "why": "A century of retellings taught the market what a solution sells for: the Fosdyk papers were manufactured to meet it."
+  },
+  {
+   "from": "leg-fosdyk",
+   "to": "leg-wreckfound",
+   "why": "False survivors and a disputed wreck: the case's afterlife keeps generating evidence that isn't."
+  },
+  {
+   "from": "leg-wreckfound",
+   "to": "leg-ghostships",
+   "why": "Even her wreck joined the fleet of uncertainties: the ghost ships sail on, each with its own grade of doubt."
+  },
+  {
+   "from": "leg-ghostships",
+   "to": "leg-language",
+   "why": "First of the ghost ships, she passed into the language: the idiom is the fleet's flagship, flying in everyday speech."
+  },
+  {
+   "from": "leg-language",
+   "to": "leg-questions",
+   "why": "The idiom kept the emptiness and dropped the questions; this sphere restores them, stated plainly, after the metaphor."
+  },
+  {
+   "from": "leg-questions",
+   "to": "leg-why",
+   "why": "The questions, kept open for a century and a half, are themselves the answer to why the case endures."
+  },
+  {
+   "from": "shp-refit",
+   "to": "voy-cargo",
+   "why": "The refit and the cargo are the voyage's economics: a rebuilt ship was trusted with $35,000 of alcohol."
+  },
+  {
+   "from": "shp-owners",
+   "to": "inq-american",
+   "why": "Winchester's firm stood behind its captain in both hemispheres: the owners' testimony anchors the American record."
+  },
+  {
+   "from": "shp-wreck1885",
+   "to": "thy-fraud",
+   "why": "The real fraud against this ship, in 1885, was detected within the year: the contrast is the fraud theory's hardest fact."
+  },
+  {
+   "from": "shp-specs",
+   "to": "fnd-boatgone",
+   "why": "Her specifications hold the case's hinge: one small yawl for ten people, carried on davits over the stern."
+  },
+  {
+   "from": "ppl-briggs",
+   "to": "voy-letter",
+   "why": "The captain's character and his last letter are one evidence: the man who wrote 'beautiful trim' is the man the theories must move."
+  },
+  {
+   "from": "ppl-sarah",
+   "to": "fnd-cabin",
+   "why": "Sarah's presence is proved by her absence: the melodeon in the boarded cabin is her signature on the finding."
+  },
+  {
+   "from": "ppl-sophia",
+   "to": "thy-return",
+   "why": "The return theory must carry a two-year-old in an open boat: Sophia's presence is what makes the tow-rope reading so heavy."
+  },
+  {
+   "from": "ppl-richardson",
+   "to": "fnd-water",
+   "why": "The mate's judgment is inside the finding: Richardson would have read the sounding rod's evidence with the captain."
+  },
+  {
+   "from": "ppl-morehouse",
+   "to": "fnd-sighting",
+   "why": "The friend and the finding cannot be separated: Morehouse recognised the ship, and the recognition is why we have a record."
+  },
+  {
+   "from": "ppl-morehouse",
+   "to": "inq-suspicion",
+   "why": "The friendship that produced the rescue produced the suspicion: the inquiry reframed a dinner in New York as a plot."
+  },
+  {
+   "from": "ppl-frisians",
+   "to": "thy-mutiny",
+   "why": "The mutiny theory is an accusation against these four men: their attested steadiness is the theory's refutation."
+  },
+  {
+   "from": "ppl-gilling",
+   "to": "fnd-instruments",
+   "why": "The second mate's tools are the missing ones: Gilling's sextant and chronometer went with the boat, as a navigator's should."
+  },
+  {
+   "from": "voy-cargo",
+   "to": "thy-fumes",
+   "why": "The cargo is the theory: 1,701 barrels of breathing alcohol are the fumes hypothesis's entire foundation."
+  },
+  {
+   "from": "voy-loading",
+   "to": "thy-sella",
+   "why": "Nine red-oak barrels, nine empty: the loading detail is the fact Sella's experiment was built to animate."
+  },
+  {
+   "from": "voy-log",
+   "to": "inq-papers",
+   "why": "The log is the archive's first document: its final entry is the exhibit every proceeding since has opened with."
+  },
+  {
+   "from": "voy-weather",
+   "to": "thy-waterspout",
+   "why": "The Azores weather is the waterspout theory's only witness: a violent sky, reported by others, over the right water."
+  },
+  {
+   "from": "voy-silence",
+   "to": "fnd-sails",
+   "why": "The nine silent days are written on the canvas: blown sails and parted rigging are the empty ship's own log."
+  },
+  {
+   "from": "fnd-water",
+   "to": "thy-sinking",
+   "why": "Three and a half feet of water is the sinking theory's exhibit A: the sounding rod beside it is exhibit B."
+  },
+  {
+   "from": "fnd-boatgone",
+   "to": "thy-return",
+   "why": "The parted halyard is the return theory's whole case: a tow rope, rigged and frayed, over the derelict's side."
+  },
+  {
+   "from": "fnd-food",
+   "to": "thy-piracy",
+   "why": "Six months of stores and an untouched cargo are piracy's rebuttal: robbers do not leave the robbery undone."
+  },
+  {
+   "from": "fnd-cabin",
+   "to": "inq-sword",
+   "why": "The cabin held the inquiry's most famous object: the sheathed sword, waiting among a family's belongings."
+  },
+  {
+   "from": "fnd-sailherin",
+   "to": "inq-salvage",
+   "why": "Deveau's feat of seamanship created the salvage claim: the hearing existed because three men sailed a derelict 800 miles."
+  },
+  {
+   "from": "inq-flood",
+   "to": "thy-mutiny",
+   "why": "Flood is the mutiny theory's author: the suspicion was born in the inquiry, not in the evidence."
+  },
+  {
+   "from": "inq-sword",
+   "to": "thy-piracy",
+   "why": "The tested sword answered two theories at once: no blood for the mutiny, none for the pirates either."
+  },
+  {
+   "from": "inq-award",
+   "to": "leg-stage",
+   "why": "The ambiguous award kept the story legally unfinished — the condition the retellings have exploited ever since."
+  },
+  {
+   "from": "thy-fumes",
+   "to": "thy-return",
+   "why": "The fumes supply the reason, the rope supplies the mechanism: together they form the strongest single account."
+  },
+  {
+   "from": "thy-sinking",
+   "to": "fnd-boatgone",
+   "why": "A believed sinking explains the boat's launching; the boat's absence is the belief's only surviving trace."
+  },
+  {
+   "from": "thy-return",
+   "to": "leg-questions",
+   "why": "The boat is the open questions' address: every one of the four is, at bottom, asking where the boat went."
+  },
+  {
+   "from": "leg-doyle",
+   "to": "leg-name",
+   "why": "Doyle authored the legend's central error along with its frame: the wrong name is his story's fingerprint."
+  },
+  {
+   "from": "leg-myths",
+   "to": "fnd-food",
+   "why": "The myth of the warm breakfast is measured against the record's galley: stores in order, no meal interrupted — the truth is quieter."
+  },
+  {
+   "from": "leg-ghostships",
+   "to": "voy-silence",
+   "why": "The Deering and her sisters echo the same nine days: a ship sailing herself is the ghost fleet's founding image."
+  },
+  {
+   "from": "leg-wreckfound",
+   "to": "shp-wreck1885",
+   "why": "The disputed 2001 timbers claim the reef where Parker wrecked her: the legend reached even the ship's grave."
+  },
+  {
+   "from": "shp-amazon",
+   "to": "leg-ghostships",
+   "why": "The 'cursed from her first captain' framing is the legend's retrofit: Amazon's sad start became a ghost story's first chapter."
+  },
+  {
+   "from": "ppl-arthur",
+   "to": "leg-why",
+   "why": "Arthur is why the case is not a parlour puzzle: the boy who stayed home is the endurance's human price."
+  },
+  {
+   "from": "voy-eightdays",
+   "to": "ppl-morehouse",
+   "why": "Eight days of interval made the friend the finder: the Dei Gratia's schedule is Morehouse's destiny in this story."
+  },
+  {
+   "from": "fnd-news",
+   "to": "leg-doyle",
+   "why": "The news reports of 1872 are the legend's raw material: Doyle read a riddle in the papers and answered it with fiction."
+  },
+  {
+   "from": "inq-papers",
+   "to": "leg-questions",
+   "why": "The archive and the questions are the same size: everything filed at Gibraltar is exactly what the four questions are asked of."
+  },
+  {
+   "from": "thy-open",
+   "to": "leg-why",
+   "why": "The unexplained residue is the endurance: a mystery with a complete archive is the one that cannot be closed."
+  },
+  {
+   "from": "ppl-head",
+   "to": "ppl-families",
+   "why": "The cook's widow waited with the rest: Head's recent marriage makes the families' ring personal in one more household."
+  },
+  {
+   "from": "shp-trades",
+   "to": "voy-eightdays",
+   "why": "Ordinary trades taught both ships the same road: the Dei Gratia followed a route the Mary Celeste had sailed for years."
+  },
+  {
+   "from": "fnd-instruments",
+   "to": "voy-log",
+   "why": "Instruments taken, logbook left: the pairing is the leaving's signature — navigation for the boat, the record for the ship."
+  },
+  {
+   "from": "inq-briggsname",
+   "to": "ppl-briggs",
+   "why": "The defence of the name is the people ring's warrant: the inquiry's testimony is why Briggs stands where he stands here."
+  },
+  {
+   "from": "voy-weather",
+   "to": "fnd-sighting",
+   "why": "The Dei Gratia met the same sky: the weather that may have emptied the ship made her rescuers' approach a two-hour ordeal."
+  },
+  {
+   "from": "leg-language",
+   "to": "ppl-sophia",
+   "why": "The idiom remembers an empty place; the sphere remembers who is missing from it — among them a child of two."
+  },
+  {
+   "from": "shp-renamed",
+   "to": "leg-name",
+   "why": "Two renamings bookend the case: the owner's fresh start in 1869, and Doyle's error that renamed her forever in 1884."
+  },
+  {
+   "from": "voy-whatisnt",
+   "to": "leg-fosdyk",
+   "why": "The record's silences are the hoaxer's invitation: every gap in the archive has had a fabrication poured into it, Fosdyk's among them."
+  }
+ ]
+}
