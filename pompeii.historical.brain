@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "historical",
  "title": "POMPEII — a city stopped mid-sentence, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: Pompeii, the city that was buried mid-sentence and read back word by word — a history brain for the Elsewhere shelf. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a city and the mountain that ended it — Pompeii, a working Roman town buried by Vesuvius in 79 CE and read back, word by word, over two and a half centuries of excavation. It is not a disaster spectacle. The dead here are treated as people: named where names survive, specific where the evidence allows, and honest where it does not. Dates, populations and death tolls from the ancient world are estimates, and this brain says so where they are; the eruption's own date — August or October of 79 — is genuinely debated, and is labelled debated. Begin at the centre. The rings run: the city as it lived, the mountain it lived beside, the two days that ended it, the centuries it lay buried, the digging that recovered it, the people the digging found, and the warning it still delivers.",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: Pompeii, the city that was buried mid-sentence and read back word by word — a history brain for the Elsewhere shelf. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a city and the mountain that ended it — Pompeii, a working Roman town buried by Vesuvius in 79 CE and read back, word by word, over two and a half centuries of excavation. It is not a disaster spectacle. The dead here are treated as people: named where names survive, specific where the evidence allows, and honest where it does not. Dates, populations and death tolls from the ancient world are estimates, and this brain says so where they are; the eruption's own date — August or October of 79 — is genuinely debated, and is labelled debated. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record now carries — adds the chapters dug since the first build: the Civita Giuliana villa outside the walls (its chariot, its two cast men, its room of the enslaved), the mummified freedman of Porta Sarno, and the Regio IX insula opened since 2023 — a still life that is not a pizza, a prison bakery, a black banqueting hall, a blue shrine, a bathhouse for thirty, a second Dionysus megalography, a tiny house of frescoes — and the people the new digging found: two men the earthquake killed, a woman who died holding her gold, and the children who drew the games. Begin at the centre. The rings run: the city as it lived, the mountain it lived beside, the two days that ended it, the centuries it lay buried, the digging that recovered it, the people the digging found, and the warning it still delivers.",
  "core": {
   "id": "core",
   "title": "STOPPED MID-SENTENCE — a city, read word by word",
@@ -36,7 +36,7 @@
   {
    "id": "excavations",
    "name": "THE EXCAVATIONS",
-   "note": "The reading of the city: from Fiorelli's plaster and system to DNA sequencers — two and a half centuries of learning how to dig honestly."
+   "note": "The reading of the city: from Fiorelli's plaster and system to DNA sequencers — two and a half centuries of learning how to dig honestly. The newest chapters are being written now: a villa outside the walls, and a whole insula of Regio IX opened since 2023."
   },
   {
    "id": "the-people",
@@ -401,6 +401,69 @@
    "text": "About a third of Pompeii — some 22 hectares — remains underground, and modern policy is to leave much of it there. This is deliberate: every generation's methods read the ground better than the last generation's (the charcoal inscription and the genomes were both invisible to earlier science), so unexcavated earth is an archive kept for better readers. Restraint is the mature form of curiosity. The archaeologists who decline to dig are making a gift to colleagues not yet born — and accepting that some of Pompeii's sentences are not theirs to read."
   },
   {
+   "id": "exc-chariot",
+   "ring": "excavations",
+   "date": "February 2021",
+   "title": "The chariot of Civita Giuliana",
+   "text": "In a stable portico at Civita Giuliana, a villa suburb some 700 metres northwest of the walls, excavators working a micro-excavation in the winter of 2020–21 uncovered a four-wheeled ceremonial chariot — a pilentum — almost intact: iron wheels and fittings, bronze and tin medallions worked with satyrs, nymphs and cupids, mineralised wood, even the imprints of its ropes and floral garlands. Working vehicles were known from Pompeii, but no ceremonial carriage had ever been found whole in Italy. It survived twice over: the collapsing rooms spared it in 79, and the tunnels of modern looters — whose digging had brought the Park and the Torre Annunziata prosecutors to the villa in 2017 — grazed its chamber without touching it. Three harnessed horses had been found in the same stable in 2018. Announced on 27 February 2021, it was, in the Park director's words, a find 'which has no parallel in Italy thus far.'"
+  },
+  {
+   "id": "exc-slaves-room",
+   "ring": "excavations",
+   "date": "November 2021",
+   "title": "The room of the enslaved — three beds",
+   "text": "In November 2021 the Civita Giuliana villa gave up the rarest kind of room at Pompeii: one that belonged to the enslaved. Sixteen square metres held three beds of planks and rope webbing — two about 1.7 metres long, the third only 1.4, a child's — a chamber pot, eight amphorae in a corner, and a wooden chest of harness fittings, with a chariot shaft laid across one bed. The Park read the household plainly: an enslaved family, perhaps, who kept and prepared the great chariot found months earlier in the same villa. The beds survived as voids in the hardened ash and were recovered as casts — Fiorelli's plaster turned, for once, on furniture. One small high window was the room's only opening to the sky."
+  },
+  {
+   "id": "exc-still-life",
+   "ring": "excavations",
+   "date": "June 2023",
+   "title": "The still life that is not a pizza",
+   "text": "The Regio IX campaign's first headline was a painting of lunch. On an atrium wall of a house in Insula 10 — a house tied to a bakery, partly dug in 1888–91 and reopened in January 2023 — a still life in the xenia genre, the painted 'gifts of hospitality,' shows a silver tray bearing a goblet of wine and a flat focaccia topped with pomegranate, perhaps dates, and spices, with dried fruit and a garland of strawberry-tree berries beside it. The world's press called it a pizza; the Park's answer was a small lesson in the record: no tomatoes, no mozzarella, therefore no pizza — a sacrificial flatbread instead, of a kind Virgil describes, and perhaps the modern dish's distant ancestor. Some three hundred xenia survive from the Vesuvian cities; few are painted this well. Announced on 27 June 2023."
+  },
+  {
+   "id": "exc-prison-bakery",
+   "ring": "excavations",
+   "date": "December 2023",
+   "title": "The prison bakery",
+   "text": "In the productive quarter of the Insula 10 estate — a house mid-renovation in 79, its residential rooms frescoed in the Fourth Style — the excavators found a bakery built like a cell. No door opened to the street; the only way out led into the house's atrium. Its windows were small, high, and barred with iron. Around the millstones, semicircular grooves were cut into the basalt paving to coordinate the circling of blindfolded donkeys and the enslaved workers who pushed with them, added the grain, and gathered the flour — the pairing Apuleius describes in the Metamorphoses, here found in the ground. Three victims had been found in the bakery's rooms earlier that year. The Park's director called it 'the most shocking side of ancient slavery,' the kind 'devoid of both trusting relationships and promises of manumission.' Published in the Park's E-Journal on 8 December 2023."
+  },
+  {
+   "id": "exc-black-room",
+   "ring": "excavations",
+   "date": "April 2024",
+   "title": "The black room — Troy by lamplight",
+   "text": "A banqueting hall fifteen metres by six, in the Insula 10 domus on the Via di Nola: its walls painted black — the Park's reading is practical, a ground that would not show the soot of the oil lamps — and against the black, in the Third Style, the Trojan War in pairs: Helen meeting Paris, and Cassandra with Apollo, who gave her prophecy and cursed it to disbelief. Under the staircase arches, someone had drawn gladiators in charcoal. The floor is a mosaic of more than a million white tesserae. Election inscriptions in the block name Aulus Rustius Verus, and the estate — hall, bakery, laundry — is attributed to him. Announced on 11 April 2024, the room had likely been redecorated shortly before the eruption: among the last paintings made in Pompeii."
+  },
+  {
+   "id": "exc-blue-shrine",
+   "ring": "excavations",
+   "date": "June 2024",
+   "title": "The blue shrine",
+   "text": "Room 32 of the Insula 10 complex is eight square metres, and nearly every wall is blue — Egyptian blue, a manufactured pigment the Park notes 'rarely occurs in Pompeian frescoes and was generally used for elaborately decorated rooms.' The room is read as a sacrarium, a household shrine: in its niches stand the Horae, the four seasons, and at the centre two allegories — agriculture with a plough, sheep-farming with a shepherd's staff. When the excavators entered, it held fifteen transport amphorae, two bronze jugs, two bronze lamps, and a pile of empty oyster shells kept, it seems, to grind into plaster. Published in the Park's E-Journal on 3 June 2024 — the same insula as the black room, in the opposite register of colour."
+  },
+  {
+   "id": "exc-phaedra",
+   "ring": "excavations",
+   "date": "October 2024",
+   "title": "The House of Phaedra — small, and painted like a palace",
+   "text": "In the Insula of the Chaste Lovers, the excavators of 2024 uncovered a house that breaks the plan: tiny, with no atrium at all — and painted to the standard of its grandest neighbours. Its walls carry myth in miniature: Phaedra seated before Hippolytus, who spurned her; a satyr and a nymph embracing; a couple read as Venus and Adonis; a damaged Judgment of Paris. At its entrance stood a painted lararium, and inside the shrine's niche the last offering was still in place: a ceramic incense burner bearing traces of burning, a lamp, part of a dried fig, an iron knife. The house was mid-construction when the eruption came. Announced on 24 October 2024, it is the Park's evidence that display in Pompeii was not rationed by floor area."
+  },
+  {
+   "id": "exc-bathhouse",
+   "ring": "excavations",
+   "date": "January 2025",
+   "title": "A private bathhouse for thirty guests",
+   "text": "Adjoining the black room in the Insula 10 domus, the excavations of 2024–25 uncovered one of the largest private bath suites known at Pompeii: a changing room whose benches seat thirty, then the heated sequence — calidarium, tepidarium — and a frigidarium built as a peristyle courtyard ten metres square, its columns painted red, a great pool at its centre, athletes on its walls. Behind the hot room ran the boiler and its pipework. 'Everything was designed to stage a show, in which the owner was the centre of attention,' the Park's director said: bathe the city's leading men, then dine them in the black hall next door. The colonnade was excavated on a temporary support that let the team reach the floor without dismantling it. Announced on 17 January 2025."
+  },
+  {
+   "id": "exc-dionysus",
+   "ring": "excavations",
+   "date": "February 2025",
+   "title": "The House of Thiasus — a second megalography",
+   "text": "In a banqueting hall of another Insula 10 house, unveiled in February 2025, a frieze of nearly life-size figures runs around three walls — a megalography, only the second ever found at Pompeii. It shows the thiasus, the procession of Dionysus: bacchantes dancing and, in the same figures, hunting — a slaughtered kid across the shoulders, a sword, an animal's entrails — satyrs playing the double flute and pouring a libation, and at the centre an initiate woman with old Silenus, who holds her torch. Above runs a smaller frieze of game, living and dead. The painting is Second Style, dated to the 40s–30s BCE: already a century old, an antique, when the eruption buried it. Its only predecessor is the Villa of the Mysteries, found in 1909; the new frieze adds the hunt to the mysteries' imagery. The house is named for the procession: the House of Thiasus."
+  },
+  {
    "id": "ppl-persons",
    "ring": "the-people",
    "title": "Persons, not props",
@@ -469,6 +532,41 @@
    "title": "Children, at their own height",
    "date": "79 CE",
    "text": "Pompeii's children are present at their own height: drawings scratched low on walls — gladiators, ships, stick-figure fights — alphabets practised letter by letter, the small change of the record. Among the casts are children, including the small figures in the Garden of the Fugitives, and solitary child casts that visitors have grieved over for a century. The town's toys and tiny shoes survive alongside its temples. A city is not fully read until it is read at one metre tall."
+  },
+  {
+   "id": "ppl-civita-two",
+   "ring": "the-people",
+   "date": "November 2020",
+   "title": "The two men of Civita Giuliana",
+   "text": "In a side room off the cryptoporticus of the Civita Giuliana villa, excavators in 2020 found two men who had survived the pumice night and died together in the morning surges. The elder, between thirty and forty, robust across the chest, wore a tunic and a heavy woollen mantle, his hands on his chest. The younger, eighteen to twenty-five, wore a short tunic, and his spine was compressed by years of heavy labour — the excavators read him as enslaved, the elder as his master. Beside them were the voids of cloth bundles: things they had meant to carry out. Their casts, announced on 21 November 2020, are among the most recent ever made at Pompeii — the same plaster, the same ash, a hundred and fifty-seven years after Fiorelli."
+  },
+  {
+   "id": "ppl-secundio",
+   "ring": "the-people",
+   "date": "August 2021",
+   "title": "Marcus Venerius Secundio — buried, not burned",
+   "text": "He is not an eruption victim; he died in his sixties some decades before 79, and he is here because his tomb kept him. Marcus Venerius Secundio began as a public slave, custodian of the Temple of Venus; freed, he rose to the Augustales, the priesthood he had once served, and his tomb inscription at the Porta Sarno necropolis records that he 'gave Greek and Latin ludi for four days.' Against Roman custom for adults, he was buried whole, in a small hermetically sealed cell — and the seal kept him: partly mummified, white hair and one ear surviving, when the tomb was opened in the summer of 2021. In the enclosure lay two cremation urns, one of blue glass named for Novia Amabilis — 'kind wife,' perhaps his. Whether his mummification was deliberate treatment or the tomb's accident is, the excavators say, still to be determined."
+  },
+  {
+   "id": "ppl-quake-dead",
+   "ring": "the-people",
+   "date": "May 2023",
+   "title": "Killed by the earthquake, not the ash",
+   "text": "In a service room of the Insula of the Chaste Lovers, excavators found two men, both past fifty-five, lying on a layer of pumice that had drifted in — proof they had survived the eruption's first phase. What killed them was the shaking: a wall's upper section had sheared away and fallen on them mid-eruption, and their bones carried the crush fractures of earthquake dead, not the marks of heat or ash. One man's arm was raised against the falling masonry. Six coins and a string of glass-paste beads lay nearby. Announced in May 2023 and analysed in Frontiers in Earth Science in 2024, they are the first direct evidence that Vesuvius's earthquakes — not only its ash and surges — killed people in 79."
+  },
+  {
+   "id": "ppl-child-artists",
+   "ring": "the-people",
+   "date": "May 2024",
+   "title": "The children who drew the games",
+   "text": "On a courtyard wall in the Insula of the Chaste Lovers, between fifteen and fifty centimetres off the ground — a child's eye level — charcoal drawings came to light in 2024: gladiators fighting, beast-fighters levelling spears at boars, hunters, two boxers down, a ball game, the head of a bird of prey, and the traced outline of a small hand. The E-Journal's authors put the artists at five to seven years old. Child neuropsychiatrists from the University of Naples Federico II, brought in by the Park, concluded the drawings were made from direct witnessing, not from pictures: these children had stood in the amphitheatre and watched. Published on 28 May 2024, the point is the record's youngest handwriting — violence remembered by the smallest spectators in the city."
+  },
+  {
+   "id": "ppl-treasure-woman",
+   "ring": "the-people",
+   "date": "August 2024",
+   "title": "The woman with the gold coins",
+   "text": "In a small room behind the blue shrine — a temporary bedroom in a house under renovation, its door sealed when pumice filled the room beyond — two people waited out the eruption and were trapped. The woman, thirty-five to forty-five, was found on the bed with gold, silver and bronze coins in her hands, gold-and-pearl crotalia earrings, a protective amulet of the kind worn for childbirth, and a set of iron keys. The young man, not yet twenty, lay dead at the bed's foot under a wall the eruption brought down; she appears to have outlived him a little. The pyroclastic flow killed them both. Published in the Park's E-Journal in August 2024, she is known, as so many here are, by what she refused to leave behind."
   },
   {
    "id": "wrn-redzone",
@@ -1131,6 +1229,216 @@
    "from": "exc-unexcavated",
    "to": "wrn-archive",
    "why": "The buried third is the warning's reserve: evidence deliberately kept unread, so the lesson can be re-taught by better readers."
+  },
+  {
+   "from": "exc-regio5",
+   "to": "exc-chariot",
+   "why": "The Regio V point names the chariot in a single breath; the find was large enough to earn its own — the discovery that opened Civita Giuliana to science."
+  },
+  {
+   "from": "exc-chariot",
+   "to": "bur-tunnels",
+   "why": "The chariot survived two burials: the ash of 79, and the looters' tunnels that grazed its room in our own century — the Buried Centuries' oldest habit, still active."
+  },
+  {
+   "from": "exc-chariot",
+   "to": "exc-slaves-room",
+   "why": "Months later the same villa gave up the room of the people who kept the chariot — its harness in their chest, its shaft across their bed."
+  },
+  {
+   "from": "exc-slaves-room",
+   "to": "ppl-enslaved",
+   "why": "The People ring calls the enslaved the least recorded of Pompeii's citizens; this room is the record's rarest exception — their furniture, their beds, their child's cot."
+  },
+  {
+   "from": "exc-slaves-room",
+   "to": "exc-casts",
+   "why": "The beds survived as voids and were recovered the way Fiorelli recovered people: plaster poured into absence."
+  },
+  {
+   "from": "ppl-civita-two",
+   "to": "exc-slaves-room",
+   "why": "The two men died in the villa whose service wing held the room of the enslaved — one estate, read from both ends of its hierarchy."
+  },
+  {
+   "from": "ppl-civita-two",
+   "to": "exc-casts",
+   "why": "Fiorelli's 1863 method, still at work in 2020: these casts are among the newest the technique has ever produced."
+  },
+  {
+   "from": "ppl-civita-two",
+   "to": "eru-surges",
+   "why": "They survived the pumice night and died in the morning surges — the Eruption ring's second phase, met in a corridor."
+  },
+  {
+   "from": "ppl-civita-two",
+   "to": "ppl-enslaved",
+   "why": "The younger man's compressed spine is the enslaved body's own archive — a life of labour read from his bones."
+  },
+  {
+   "from": "ppl-secundio",
+   "to": "ppl-enslaved",
+   "why": "Secundio began enslaved and ended a priest: the manumission the People ring mentions, given a name, a tomb and an inscription."
+  },
+  {
+   "from": "ppl-secundio",
+   "to": "exc-dna",
+   "why": "Like the genomes, his preserved tissue is evidence earlier centuries would have cremated or left unread — the body itself become a document."
+  },
+  {
+   "from": "ppl-secundio",
+   "to": "ppl-persons",
+   "why": "He is the framing point's proof: a whole documented life — slave, freedman, priest — recovered from one sealed room."
+  },
+  {
+   "from": "exc-still-life",
+   "to": "city-bakeries",
+   "why": "The house stood tied to a bakery; the painting's flatbread is the Bakeries ring's product, promoted to art."
+  },
+  {
+   "from": "exc-still-life",
+   "to": "city-gardens",
+   "why": "The pomegranates and dates on the silver tray are the Gardens ring's harvest, arranged as hospitality."
+  },
+  {
+   "from": "exc-still-life",
+   "to": "exc-black-room",
+   "why": "The still life was the Insula 10 campaign's first headline; the black room, in the same block, was its grandest."
+  },
+  {
+   "from": "exc-prison-bakery",
+   "to": "city-bakeries",
+   "why": "The city's thirty bakeries, read from inside the worst of them: the same industry, with its doors locked."
+  },
+  {
+   "from": "exc-prison-bakery",
+   "to": "ppl-enslaved",
+   "why": "The Park called it slavery's most shocking side — the People ring's least-recorded citizens, found at their millstones."
+  },
+  {
+   "from": "exc-prison-bakery",
+   "to": "exc-black-room",
+   "why": "One Insula 10 estate held both: a banqueting hall painted for pleasure and a bakery built as a prison — a single household, two worlds."
+  },
+  {
+   "from": "exc-black-room",
+   "to": "exc-bathhouse",
+   "why": "The baths were found adjoining this hall in the same domus — bathe, then dine, in one staged evening."
+  },
+  {
+   "from": "exc-black-room",
+   "to": "city-elections",
+   "why": "The block's inscriptions name Aulus Rustius Verus: the Elections ring's painted arguments were made by and for men like him."
+  },
+  {
+   "from": "exc-blue-shrine",
+   "to": "exc-black-room",
+   "why": "Rooms of the same insula: one shrine painted the rarest colour in the city, one hall painted black — a single household's two extremes of pigment."
+  },
+  {
+   "from": "exc-blue-shrine",
+   "to": "ppl-treasure-woman",
+   "why": "The two victims of August 2024 died in a small room directly behind this shrine — the sacred room and the sealed room share a wall."
+  },
+  {
+   "from": "exc-blue-shrine",
+   "to": "exc-grande",
+   "why": "The shrine reached the world first as a paper in the Park's own E-Journal — the Great Project's open-science habit: finds published, not just announced."
+  },
+  {
+   "from": "exc-phaedra",
+   "to": "ppl-child-artists",
+   "why": "The same insula, the same season: frescoes by masters in one house, charcoal by children in a nearby courtyard."
+  },
+  {
+   "from": "exc-phaedra",
+   "to": "ves-rebuilding",
+   "why": "The house was mid-renovation when the mountain struck — one more scaffold frozen by the eruption, like the city's seventeen years of repairs."
+  },
+  {
+   "from": "exc-phaedra",
+   "to": "exc-blue-shrine",
+   "why": "Two small rooms carried the Regio IX campaign's colour stories: this one's miniature frescoes, the shrine's impossible blue."
+  },
+  {
+   "from": "exc-bathhouse",
+   "to": "city-baths",
+   "why": "The public baths were the town's daily institution, cheap and open to nearly everyone; this is their private form — bathing as a host's theatre."
+  },
+  {
+   "from": "exc-bathhouse",
+   "to": "exc-topdown",
+   "why": "Reaching its floor on a temporary support, without dismantling the colonnade, is the excavators' discipline extended: read the building without unbuilding it."
+  },
+  {
+   "from": "exc-bathhouse",
+   "to": "ppl-treasure-woman",
+   "why": "The domus that staged evenings for thirty bathers also held the two who died waiting in its back room."
+  },
+  {
+   "from": "exc-dionysus",
+   "to": "ves-wine",
+   "why": "The procession pours its libation in the mountain's own vineyard country — the Vesuvius ring's famous wine, given its god."
+  },
+  {
+   "from": "exc-dionysus",
+   "to": "exc-black-room",
+   "why": "Two banqueting halls from one insula in one year of digging: Troy in black, Dionysus in red — the dining room as a host's argument."
+  },
+  {
+   "from": "exc-dionysus",
+   "to": "city-amphitheatre",
+   "why": "Pompeii's public ecstasies filled the amphitheatre; its private one filled this room — the city kept both theatres."
+  },
+  {
+   "from": "ppl-quake-dead",
+   "to": "ves-quake62",
+   "why": "The mountain had killed by earthquake before — in 62, as warning; in 79, mid-eruption, it killed these two the same way."
+  },
+  {
+   "from": "ppl-quake-dead",
+   "to": "eru-pumice",
+   "why": "They had survived the pumice phase — their skeletons lie above the lapilli it laid down — when the shaking, not the stone rain, killed them."
+  },
+  {
+   "from": "ppl-quake-dead",
+   "to": "ppl-corrected",
+   "why": "The dead correct our stories: the eruption's toll was long told as ash and heat alone; these two rewrite the mechanism."
+  },
+  {
+   "from": "ppl-quake-dead",
+   "to": "exc-phaedra",
+   "why": "Found in the Chaste Lovers insula, the same block that held the House of Phaedra — one insula, read room by room."
+  },
+  {
+   "from": "ppl-treasure-woman",
+   "to": "ppl-bracelet",
+   "why": "The woman of the golden bracelet carried her wealth into death in the record's older telling; this woman did the same in its newest — coins in hand, earrings on, keys to the chest."
+  },
+  {
+   "from": "ppl-treasure-woman",
+   "to": "eru-escape",
+   "why": "The escape window closed differently here: not a matter of distance, but of a door sealed by the pumice filling the room beyond it."
+  },
+  {
+   "from": "ppl-treasure-woman",
+   "to": "ppl-fugitives",
+   "why": "The Garden of the Fugitives died in the open, mid-flight; these two died indoors, mid-wait — the eruption's two postures."
+  },
+  {
+   "from": "ppl-child-artists",
+   "to": "ppl-children",
+   "why": "The People ring reads the city at one metre tall; this is its sharpest page — dated, studied, and signed with a traced hand."
+  },
+  {
+   "from": "ppl-child-artists",
+   "to": "city-amphitheatre",
+   "why": "What they drew, they had watched: the amphitheatre's programme, reproduced from memory by its youngest spectators."
+  },
+  {
+   "from": "ppl-child-artists",
+   "to": "ppl-voices",
+   "why": "The wall press was mostly adult — prices, jokes, grief; these drawings are its children's pages."
   }
  ]
 }

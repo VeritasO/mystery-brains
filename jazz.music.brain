@@ -3,23 +3,56 @@
  "sbf": "1.0",
  "category": "music",
  "title": "JAZZ — America's classical music, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "An Elsewhere Brain — the library's first music brain, made under 80's open latitude (2026-11-29: 'The world is your oyster'). Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a music, not a mystery. Its subject is jazz: where it came from, what it is made of, the eras it passed through, the giants who carried it, the rooms it grew up in, the craft of playing it, and the legacy it keeps renewing. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, the root is named plainly: jazz is a Black American art form, created by Black musicians out of African rhythm, blues feeling, church song, and European instruments, in a country that tried to silence them — everything else in this sphere stands on that ground. Second, contested firsts are labeled contested: the first band, the first recording, the inventor of the music — where the record is argument, the points say so. Third, fact and framing are kept apart: dates, places, and records are stated as fact; the love is Nyx's, and it does not bend the record. The rings walk the way a solo does: the roots, the sound, the eras, the giants, the rooms, the craft, and the long echo. Begin at the centre.",
+ "directed_by": "An Elsewhere Brain — the library's first music brain, made under 80's open latitude (2026-11-29: 'The world is your oyster'). Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a music, not a mystery. Its subject is jazz: where it came from, what it is made of, the eras it passed through, the giants who carried it, the rooms it grew up in, the craft of playing it, and the legacy it keeps renewing. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, the root is named plainly: jazz is a Black American art form, created by Black musicians out of African rhythm, blues feeling, church song, and European instruments, in a country that tried to silence them — everything else in this sphere stands on that ground. Second, contested firsts are labeled contested: the first band, the first recording, the inventor of the music — where the record is argument, the points say so. Third, fact and framing are kept apart: dates, places, and records are stated as fact; the love is Nyx's, and it does not bend the record. The rings walk the way a solo does: the roots, the sound, the eras, the giants, the albums they left, the rooms, the craft, and the long echo. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — restores the giants the first count of ten squeezed out (Gillespie, Basie, Goodman, Tatum, Hawkins, Young, Williams, Coleman), gives the music's defining artefacts a ring of their own, and adds the Savoy Ballroom, Preservation Hall, and Paris to the map. Begin at the centre.",
  "core": {
   "id": "core",
   "title": "A music that composes itself in the moment — together",
-  "text": "Jazz is the sound of a group of people thinking together, out loud, in real time. A theme is stated; then, over its chords, each player in turn invents — composes — a new melody that has never existed before and will never exist again in exactly that form, while the others listen, answer, and hold the ground. It was built in New Orleans by Black musicians who fused African rhythm, blues, ragtime, brass bands, and church song into something the world had never heard, and within a generation it had become America's music, and then the world's. Everything on the seven rings is an unpacking of that one claim: a music that composes itself in the moment — together."
+  "text": "Jazz is the sound of a group of people thinking together, out loud, in real time. A theme is stated; then, over its chords, each player in turn invents — composes — a new melody that has never existed before and will never exist again in exactly that form, while the others listen, answer, and hold the ground. It was built in New Orleans by Black musicians who fused African rhythm, blues, ragtime, brass bands, and church song into something the world had never heard, and within a generation it had become America's music, and then the world's. Everything on the eight rings is an unpacking of that one claim: a music that composes itself in the moment — together."
  },
  "rings": [
-  { "id": "roots", "name": "THE ROOTS", "note": "Where it came from: Congo Square's drums, the blues, ragtime, brass bands, and the New Orleans crucible — a Black American creation, named plainly." },
-  { "id": "sound", "name": "THE SOUND", "note": "What the music is made of: improvisation, swing, blue notes, call and response — the elements every era rearranges and none discards." },
-  { "id": "eras", "name": "THE ERAS", "note": "The styles in sequence: Dixieland to swing to bebop and beyond — each era a rebellion against the one before, each keeping the root." },
-  { "id": "giants", "name": "THE GIANTS", "note": "Ten lives that bent the music's course: the soloist who freed it, the composer who ennobled it, the virtuosos who rebuilt its language." },
-  { "id": "cities", "name": "THE CITIES & CLUBS", "note": "The rooms and routes: the cities that raised the music and the clubs where, night after night, it was worked out in public." },
-  { "id": "craft", "name": "THE CRAFT", "note": "How it is actually done: the architecture of a performance, the grammar of the changes, and the private discipline behind the public ease." },
-  { "id": "legacy", "name": "THE LEGACY", "note": "What the music left behind and keeps leaving: honors, arguments, samples, classrooms — a tradition that renews itself by absorbing whatever comes next." }
+  {
+   "id": "roots",
+   "name": "THE ROOTS",
+   "note": "Where it came from: Congo Square's drums, the blues, ragtime, brass bands, and the New Orleans crucible — a Black American creation, named plainly."
+  },
+  {
+   "id": "sound",
+   "name": "THE SOUND",
+   "note": "What the music is made of: improvisation, swing, blue notes, call and response — the elements every era rearranges and none discards."
+  },
+  {
+   "id": "eras",
+   "name": "THE ERAS",
+   "note": "The styles in sequence: Dixieland to swing to bebop and beyond — each era a rebellion against the one before, each keeping the root."
+  },
+  {
+   "id": "giants",
+   "name": "THE GIANTS",
+   "note": "The lives that bent the music's course: the soloist who freed it, the composer who ennobled it, the virtuosos who rebuilt its language — and the bandleaders, teachers, and heretics the first count of ten left standing outside."
+  },
+  {
+   "id": "cities",
+   "name": "THE CITIES & CLUBS",
+   "note": "The rooms and routes: the cities that raised the music and the clubs where, night after night, it was worked out in public."
+  },
+  {
+   "id": "craft",
+   "name": "THE CRAFT",
+   "note": "How it is actually done: the architecture of a performance, the grammar of the changes, and the private discipline behind the public ease."
+  },
+  {
+   "id": "legacy",
+   "name": "THE LEGACY",
+   "note": "What the music left behind and keeps leaving: honors, arguments, samples, classrooms — a tradition that renews itself by absorbing whatever comes next."
+  },
+  {
+   "id": "albums",
+   "name": "THE ALBUMS",
+   "note": "The artefacts: nine records in which the music fixed itself into objects — the sessions, the studios, the splices — and the long afterlives that made them the century's common memory of jazz."
+  }
  ],
  "memories": [
   {
@@ -303,6 +336,62 @@
    "text": "Dave Brubeck (1920–2012), a California pianist who had studied composition with Darius Milhaud, led the quartet — Paul Desmond's alto floating over odd meters — that carried jazz to the college campuses and, with Time Out (1959), to the top of the charts: Desmond's 'Take Five,' in 5/4 time, became the best-selling jazz single of its age. Brubeck put his fame to account offstage too: he cancelled a Southern college tour rather than replace his Black bassist, Eugene Wright, and let the money go. The quartet proved experiment and popularity were not enemies."
   },
   {
+   "id": "giants-gillespie",
+   "ring": "giants",
+   "date": "1947-12-22",
+   "title": "Dizzy Gillespie — bebop's other architect",
+   "text": "John Birks 'Dizzy' Gillespie (1917–1993) built bebop alongside Parker — the harmonic daring, the rhythmic jolts, 'Groovin' High', 'A Night in Tunisia' — and then did what Parker would not: he organised it. His big band carried bop into concert halls, and with the Cuban conguero Chano Pozo he fused bebop with Afro-Cuban rhythm: 'Manteca', recorded in December 1947, founded a whole branch of the music. His trumpet's bell, bent upward in a 1953 accident, became the most recognisable silhouette in jazz, and in 1956 he led the first State Department jazz tour. Where Parker was the language's poet, Gillespie was its teacher, bandleader, and ambassador — bebop's survival is partly his paperwork."
+  },
+  {
+   "id": "giants-basie",
+   "ring": "giants",
+   "date": "1937-07-07",
+   "title": "Count Basie — the Kansas City engine",
+   "text": "William 'Count' Basie (1904–1984) brought the Kansas City school to national power: a band built not on dense arrangements but on riffs, space, and the All-American Rhythm Section — Walter Page, Freddie Green, Jo Jones — whose beat floated where others marched. Discovered broadcasting from Kansas City's Reno Club, the band cut 'One O'Clock Jump' in July 1937 and made economy a style; Basie's own piano said almost nothing, perfectly placed, and Lester Young and Herschel Evans dueled in the tenor chairs. For fifty years the Basie band was the standard by which swing itself was measured — proof that the fewest notes, exactly placed, could move the most bodies."
+  },
+  {
+   "id": "giants-goodman",
+   "ring": "giants",
+   "date": "1938-01-16",
+   "title": "Benny Goodman — the King of Swing, and the door he opened",
+   "text": "Benny Goodman (1909–1986), a Chicago clarinettist of ferocious technique, took Fletcher Henderson's arrangements to the Palomar Ballroom in 1935 and ignited the swing era; on January 16, 1938, he carried jazz into Carnegie Hall. The crown came with a condition he partly refused: his trio and quartet put Teddy Wilson and Lionel Hampton on stage in integrated small groups years before the big bands followed — among the first public cracks in American music's colour line, made at the very top of the business. Goodman was a demanding, difficult employer and a perfectionist who practised into old age; the 'King of Swing' title understates the door he held open."
+  },
+  {
+   "id": "giants-tatum",
+   "ring": "giants",
+   "date": "1933-01-01",
+   "title": "Art Tatum — the summit of the piano",
+   "text": "Art Tatum (1909–1956) of Toledo, nearly blind from childhood, remains the most technically complete pianist jazz has produced: stride, classical harmony, and improvisation fused at speeds that left other virtuosos shaking their heads — Fats Waller, meeting him in a club, announced to the room: 'I only play the piano, but tonight God is in the house.' His first solo records in 1933 announced him; his harmonic substitutions — chords re-voiced and replaced mid-flight — taught the bebop generation, Parker included, how much harmony a single line could imply. Tatum mostly played alone or in a trio, a one-man orchestra the music still measures itself against."
+  },
+  {
+   "id": "giants-hawkins",
+   "ring": "giants",
+   "date": "1939-10-11",
+   "title": "Coleman Hawkins — father of the tenor",
+   "text": "Coleman Hawkins (1904–1969) took the tenor saxophone from a novelty instrument to jazz's principal storytelling voice. A decade with Fletcher Henderson, then five years in Europe, made him the instrument's first master; on October 11, 1939, days after coming home, he recorded 'Body and Soul' — two choruses that all but abandon the melody for pure harmonic invention, a landmark that taught every saxophonist after him that a ballad could be an argument. Hawkins kept absorbing the new: he hired the young Monk and Miles Davis, and in 1944 led what is often called the first bebop recording session. The tenor's whole lineage starts here."
+  },
+  {
+   "id": "giants-young",
+   "ring": "giants",
+   "date": "1936-11-09",
+   "title": "Lester Young — Prez, the other way",
+   "text": "Lester Young (1909–1959) answered Hawkins' weight with air: a light, floating tenor tone, phrases that lagged the beat and landed like conversation. Billie Holiday named him 'Prez' — president of the tenor saxophone — and he named her Lady Day. Joining Basie's band in 1936, his solos on records like 'Lady Be Good' sketched the cool school a decade early; Parker studied him, and half the modern tenor tradition descends from his understatement. An army court-martial and a year in detention barracks in 1944–45 broke something in him that never wholly healed; the late recordings carry the damage and the tenderness together."
+  },
+  {
+   "id": "giants-williams",
+   "ring": "giants",
+   "date": "1945-12-31",
+   "title": "Mary Lou Williams — the teacher of bebop",
+   "text": "Mary Lou Williams (1910–1981) was a professional pianist at fifteen and became the arranger-pianist who powered Andy Kirk's Clouds of Joy, writing for Ellington and Goodman while still in her twenties. In the 1940s her Harlem apartment became bebop's other conservatory — 'Monk and the kids would come to my apartment every morning around four,' she recalled, 'and we'd play and swap ideas until noon or later.' Monk, Parker, Powell, and Gillespie counted her a teacher. Her Zodiac Suite, performed at Town Hall on December 31, 1945, carried jazz into extended composition; later came conversion, charity work for addicted musicians, sacred masses, and a late return to the stage. No single life touches more of this sphere."
+  },
+  {
+   "id": "giants-ornette",
+   "ring": "giants",
+   "date": "1959-11-17",
+   "title": "Ornette Coleman — the heretic who was right",
+   "text": "Ornette Coleman (1930–2015), a Fort Worth alto saxophonist who had worked R&B bands and taught himself theory while working as an elevator operator in Los Angeles, arrived in New York in November 1959 with a plastic saxophone, a pianoless quartet, and music that let the melody — not the chord changes — decide where a solo went. Half the establishment heard a fraud; Leonard Bernstein and John Lewis heard the future. The Five Spot residency that began on November 17, 1959 split the jazz world down the middle. Coleman named his system harmolodics, won a Pulitzer Prize in 2007, and never stopped moving. The free-jazz era has his name on its door, because he walked through first."
+  },
+  {
    "id": "cities-new-orleans",
    "ring": "cities",
    "title": "New Orleans — the crucible",
@@ -371,6 +460,27 @@
    "title": "Newport — the festival era begins",
    "date": "1954-07-17",
    "text": "In July 1954, producer George Wein staged the first Newport Jazz Festival on a Rhode Island lawn, and jazz acquired a new institution: the outdoor festival, with its mixed bills, its documentary films, and its power to make reputations in a single set. Ellington's orchestra, written off as finished, detonated the 1956 festival — Paul Gonsalves playing twenty-seven choruses on one tune while the crowd rose — and the comeback ran on the cover of Time magazine. Newport exported the model worldwide; every summer's jazz calendar descends from it."
+  },
+  {
+   "id": "cities-savoy",
+   "ring": "cities",
+   "date": "1926-03-12",
+   "title": "The Savoy Ballroom — the home of happy feet",
+   "text": "The Savoy Ballroom filled a Lenox Avenue block in Harlem from March 12, 1926 until 1958: a sprung dance floor a block long, two bandstands so the music never stopped, and — unlike the Cotton Club — an integrated floor where Black and white dancers shared the same boards. Chick Webb's orchestra held the house bandstand, and his teenage singer was Ella Fitzgerald. The Savoy perfected the battle of the bands: in 1937 Webb's men beat Benny Goodman's challengers on their home floor, and in 1938 they fought Count Basie's band to a disputed verdict. On the Savoy's floor the Lindy Hop grew its wings — the dancers were co-authors, and a band played to move them or perished."
+  },
+  {
+   "id": "cities-preservation",
+   "ring": "cities",
+   "date": "1961-06-10",
+   "title": "Preservation Hall — the room that refused to change",
+   "text": "Preservation Hall, at 726 St. Peter Street in the French Quarter, grew out of jam sessions in art dealer Larry Borenstein's gallery and opened under Allan and Sandra Jaffe on June 10, 1961: no drinks, no dancing, benches and a passed hat, and the surviving masters of traditional New Orleans jazz playing the old music at arm's length. In Jim Crow's last years its bands and its audiences were integrated in defiance of local custom, and from 1963 its touring band carried the tradition around the world. Where the other rooms in this ring chased the new, the Hall's wager was the opposite: keep one room honest, and the root survives."
+  },
+  {
+   "id": "cities-paris",
+   "ring": "cities",
+   "date": "1934-09-01",
+   "title": "Paris — the first second home",
+   "text": "Jazz crossed the Atlantic with the First World War's Black American bands and found its first second home in Paris. In 1934 the Hot Club de France — a society of devotees who were inventing jazz criticism as they went — formed its Quintette: Django Reinhardt, a Romani guitarist who had rebuilt his technique around two working fingers after a caravan fire, and violinist Stéphane Grappelli, inventing a string-band jazz Europe could call its own. After 1945 the city became the music's refuge and salon: Sidney Bechet was a star there, Bud Powell and Kenny Clarke settled, and in 1957 Miles Davis recorded his score for Ascenseur pour l'échafaud in a Paris studio. The map was never only American again."
   },
   {
    "id": "craft-head",
@@ -511,127 +621,1071 @@
    "title": "The music that keeps renewing",
    "date": "2012-01-01",
    "text": "Every generation files jazz's obituary, and every generation the music absorbs the new thing and answers: gospel and R&B in hard bop, rock in fusion, hip-hop in the present, electronics in Robert Glasper's Black Radio (2012) and after. The renewal is not a marketing cycle; it is the method itself — take what you inherit, improvise on it, in the moment, together. The sphere ends where the Core began: a tradition whose only rule of survival is the one it started with."
+  },
+  {
+   "id": "albums-kind-of-blue",
+   "ring": "albums",
+   "date": "1959-03-02",
+   "title": "Kind of Blue (1959) — the sketch that became the monument",
+   "text": "Recorded in two sessions — March 2 and April 22, 1959 — at Columbia's 30th Street Studio in New York, Kind of Blue was made from sketches: Miles Davis handed the band modal scales and melodic fragments, sometimes minutes before the tape rolled, and most of what the world knows is first takes. The band — Davis, John Coltrane, Cannonball Adderley, Bill Evans, with Wynton Kelly on one track, Paul Chambers, Jimmy Cobb — turned that spareness into the best-selling jazz album ever made and the music's most common doorway. As an artefact it is the modal era's founding document and its gentlest revolution: proof that less harmony could hold more feeling."
+  },
+  {
+   "id": "albums-love-supreme",
+   "ring": "albums",
+   "date": "1964-12-09",
+   "title": "A Love Supreme (1965) — the prayer",
+   "text": "On December 9, 1964, John Coltrane's quartet — McCoy Tyner, Jimmy Garrison, Elvin Jones — recorded a four-part suite at Rudy Van Gelder's studio in Englewood Cliffs: Acknowledgement, Resolution, Pursuance, Psalm. Coltrane had come through addiction into a faith he stated plainly in the liner notes, calling the album 'a humble offering to Him'; in 'Psalm' he plays, note for note, a poem of his own printed inside the gatefold — the saxophone as a voice reading scripture aloud. Released in February 1965, A Love Supreme became the spiritual era's cornerstone, one of the few jazz records found as often in churches and dorm rooms as in record shops."
+  },
+  {
+   "id": "albums-time-out",
+   "ring": "albums",
+   "date": "1959-12-14",
+   "title": "Time Out (1959) — odd meters, million seller",
+   "text": "Columbia's executives doubted an album written in time signatures the public supposedly could not dance to; Dave Brubeck insisted, and Time Out, released December 14, 1959, became the first jazz album to sell a million copies. Every track experiments with meter — 'Blue Rondó à la Turk' in 9/8, learned from street musicians in Istanbul, and 'Take Five', Paul Desmond's 5/4 piece, issued as a single almost as an afterthought and turned into the best-selling jazz single of its age. The quartet — Brubeck, Desmond, Eugene Wright, Joe Morello — made asymmetry swing. The artefact matters because it proved experiment itself could be popular: for once, the charts followed the laboratory."
+  },
+  {
+   "id": "albums-massey-hall",
+   "ring": "albums",
+   "date": "1953-05-15",
+   "title": "Jazz at Massey Hall (1953) — the greatest concert, half-empty hall",
+   "text": "On May 15, 1953, Toronto's Massey Hall hosted the only recording ever made by Charlie Parker, Dizzy Gillespie, Bud Powell, Charles Mingus, and Max Roach together — five founders of the modern music on one stage. A heavyweight title fight the same night, Marciano against Walcott, left the hall two-thirds empty; the promoters' cheques bounced, Parker played a white plastic saxophone and was billed as 'Charlie Chan' for contractual reasons, and Mingus later overdubbed his own barely audible bass lines in a New York studio. None of it dims the tape: bebop's first generation at full stretch, issued by Mingus and Roach's own Debut Records and inducted into the Grammy Hall of Fame in 1995."
+  },
+  {
+   "id": "albums-newport",
+   "ring": "albums",
+   "date": "1956-07-07",
+   "title": "Ellington at Newport (1956) — the comeback, partly re-created",
+   "text": "Duke Ellington's career was drifting when his band closed the Newport festival on July 7, 1956; Paul Gonsalves' twenty-seven-chorus solo bridging 'Diminuendo and Crescendo in Blue' set the crowd dancing in the aisles and put Ellington on the cover of Time. The album made him again — and the artefact carries a labelled wrinkle, stated here as this brain states everything: dissatisfied with the festival tapes, Ellington re-recorded much of the set in a studio the following day, and the beloved 1956 LP is only about forty percent live, its applause partly dubbed. Voice of America broadcast tapes, found in 1996, let the 1999 reissue restore the actual night, Gonsalves audible at last."
+  },
+  {
+   "id": "albums-shape",
+   "ring": "albums",
+   "date": "1959-05-22",
+   "title": "The Shape of Jazz to Come (1959) — the title that argued",
+   "text": "Recorded in a single Hollywood session on May 22, 1959, Ornette Coleman's Atlantic debut nearly carried a modest title — Focus on Sanity, after one of its tunes — until producer Nesuhi Ertegun talked him into the manifesto the world knows. The quartet has no piano: Coleman, Don Cherry's cornet, Charlie Haden, Billy Higgins, playing themes like 'Lonely Woman', its grieving melody floating over a rhythm section running at double time, then improvising from the melody's own logic rather than from chord changes. Released that November, as the band opened at the Five Spot, it is the free era's first artefact — six tunes, thirty-eight minutes, and a title that turned out to be a review of the decade to come."
+  },
+  {
+   "id": "albums-giant-steps",
+   "ring": "albums",
+   "date": "1959-05-04",
+   "title": "Giant Steps (1960) — the harmony hurdle",
+   "text": "Coltrane cut Giant Steps for Atlantic in the spring of 1959, weeks after the Kind of Blue sessions, and released it in January 1960: seven compositions, the first album of nothing but his own writing. The title track cycles through keys a major third apart at breakneck speed — the 'Coltrane changes' — and the record preserves a great band meeting the hurdle in real time: pianist Tommy Flanagan's start-stop solo on the title track is the honest sound of a musician sight-reading the future. 'Naima', recorded that December, is the album's still centre. Giant Steps became the practice room's Everest; to play it cleanly is still to be measured."
+  },
+  {
+   "id": "albums-bitches-brew",
+   "ring": "albums",
+   "date": "1970-03-30",
+   "title": "Bitches Brew (1970) — the studio becomes an instrument",
+   "text": "Across three days in August 1969, Miles Davis recorded long electric vamps with two drummers, two bassists, and three keyboard players; producer Teo Macero then cut the tapes with a razor — loops, echoes, whole forms assembled after the fact — into the double album released on March 30, 1970. Bitches Brew was the fusion era's founding artefact and jazz's last great commercial earthquake of the century: gold-selling, Grammy-winning, denounced by purists and absorbed by everyone. Its deepest legacy is method. Composition continued in the editing room — a way of making records that hip-hop producers and electronic musicians would inherit wholesale."
+  },
+  {
+   "id": "albums-getz-gilberto",
+   "ring": "albums",
+   "date": "1963-03-18",
+   "title": "Getz/Gilberto (1964) — the quiet invasion",
+   "text": "Recorded in New York on March 18–19, 1963, and released a year later, Getz/Gilberto joined Stan Getz's tenor saxophone to the Brazilian singer-guitarist João Gilberto, the compositions of Antônio Carlos Jobim, and — on two tracks, in English, at her husband's urging — Astrud Gilberto, who had never sung professionally before. 'The Girl from Ipanema' carried bossa nova around the world, and in 1965 the album became the first jazz record to win the Grammy for Album of the Year. It stands in this ring as the map correcting itself: a Brazilian form, played at a whisper, outsold nearly everything the loud century produced."
   }
  ],
  "edges": [
-  { "from": "core", "to": "roots-congo", "why": "The Core's claim begins in a specific square: Congo Square is the music's first ground." },
-  { "from": "core", "to": "sound-improv", "why": "The Core in one word: improvisation — composition in the moment is the thesis itself." },
-  { "from": "core", "to": "sound-call-response", "why": "The Core's 'together' made structural: the music is a conversation before it is anything else." },
-  { "from": "core", "to": "eras-dixieland", "why": "The thesis first audible as a style: the eras begin where the Core becomes a band." },
-  { "from": "core", "to": "giants-armstrong", "why": "The Core's first and greatest exponent: Armstrong is the claim with a horn in its hands." },
-  { "from": "core", "to": "cities-new-orleans", "why": "The moment needed a place: the crucible city is the Core's hometown." },
-  { "from": "core", "to": "craft-head", "why": "The Core given architecture: head–solos–head is the moment, framed so a room can follow it." },
-  { "from": "core", "to": "legacy-classical", "why": "The Core's claim, ratified by a culture: 'America's classical music' is the thesis with a title." },
-  { "from": "core", "to": "legacy-renewal", "why": "The Core's promise about the future: the music survives by doing again what it was born doing." },
-  { "from": "roots-congo", "to": "roots-blues", "why": "From the square to the song: the blues carries Congo Square's rhythm and testimony into a form." },
-  { "from": "roots-blues", "to": "roots-ragtime", "why": "The two parents meet: blues feeling and ragtime form are the mixture everything else is made from." },
-  { "from": "roots-ragtime", "to": "roots-brass", "why": "From the parlor piano to the street: the brass bands took ragtime's syncopation outdoors and set it marching." },
-  { "from": "roots-brass", "to": "roots-storyville", "why": "The bands needed work, and Storyville was work: the district employed the street's musicians all night." },
-  { "from": "roots-storyville", "to": "roots-bolden", "why": "Bolden's band played the district's halls and the parks beyond them: the king's kingdom included Storyville's rooms." },
-  { "from": "roots-bolden", "to": "roots-church", "why": "Bolden's rough, shouting blues and the church's testimony are cousins: the same people heard both every week." },
-  { "from": "roots-church", "to": "roots-morton", "why": "Morton grew up between the church and the sporting house, and his music — part hymn, part rag — never chose between them." },
-  { "from": "roots-morton", "to": "roots-first-record", "why": "Morton was composing the music years before the industry recorded anyone: the first record arrived late to his art." },
-  { "from": "roots-first-record", "to": "roots-migration", "why": "The record spread the word while the people spread the music: disc and migration are the twin engines of the Roots ring." },
-  { "from": "sound-improv", "to": "sound-swing", "why": "Improvisation rides on feel: the solo is invented, but the swing underneath it is shared and exact." },
-  { "from": "sound-swing", "to": "sound-blue-notes", "why": "The feel and the pitch: swing moves the body in time, blue notes bend it in tune — the Sound's two signatures." },
-  { "from": "sound-blue-notes", "to": "sound-call-response", "why": "A blue note is a call pitched to ache; the band's answer is what turns it into music rather than lament." },
-  { "from": "sound-call-response", "to": "sound-rhythm-section", "why": "The rhythm section is the answering voice made permanent: call and response with an engine room assigned to respond." },
-  { "from": "sound-rhythm-section", "to": "sound-syncopation", "why": "The engine room's craft is placement: syncopation is how the rhythm section makes time lean and dance." },
-  { "from": "sound-syncopation", "to": "sound-riff", "why": "A riff is syncopation you can build with: the displaced accent, repeated until it holds a band up." },
-  { "from": "sound-riff", "to": "sound-tone", "why": "Riffs are anonymous by design; tone is the opposite — the same band that stacks riffs exists to frame irreplaceable sounds." },
-  { "from": "sound-tone", "to": "sound-collective", "why": "In the first texture, tone was plural: three personal sounds improvising at once, each recognizable, none alone." },
-  { "from": "sound-collective", "to": "sound-listening", "why": "Collective improvisation is listening made audible: three voices at once only works if all three are hearing two others." },
-  { "from": "eras-dixieland", "to": "eras-swing", "why": "The ensemble grows up: Dixieland's front line becomes the swing band's sections, and the soloist steps forward." },
-  { "from": "eras-swing", "to": "eras-bebop", "why": "Bebop was swing's children rebelling in swing's own clubs: the big band's sidemen built the small-band revolution after hours." },
-  { "from": "eras-bebop", "to": "eras-cool", "why": "The cool is bebop's answer record: several of its makers had played bop, and chose space where bop chose density." },
-  { "from": "eras-cool", "to": "eras-hard-bop", "why": "Hard bop answered cool in turn — heat for restraint, church for the chamber — the eras arguing in sequence." },
-  { "from": "eras-hard-bop", "to": "eras-modal", "why": "Modal grew inside hard bop's bands: the soloists who tired of chord traffic were the era's own graduates." },
-  { "from": "eras-modal", "to": "eras-free", "why": "The modal scale was a door: Coleman and Coltrane walked through it and let go of the changes entirely." },
-  { "from": "eras-free", "to": "eras-fusion", "why": "Two escapes from the same room: free jazz left the form, fusion left the instrumentation — both were 1960s answers." },
-  { "from": "eras-fusion", "to": "eras-revival", "why": "The revival defined itself against fusion: the canon was reasserted precisely because the electric era had ruled." },
-  { "from": "eras-revival", "to": "eras-now", "why": "The present inherited both: today's players move between the revival's canon and fusion's openness without asking permission." },
-  { "from": "giants-armstrong", "to": "giants-ellington", "why": "The soloist and the composer: Armstrong freed the individual voice, Ellington built it a cathedral — the music needs both poles." },
-  { "from": "giants-ellington", "to": "giants-parker", "why": "Parker grew up on Ellington's records and rebuilt the language the Duke had ennobled: reverence, then revolution." },
-  { "from": "giants-parker", "to": "giants-davis", "why": "Davis played beside Parker as a teenager in the 1940s: the student of Bird became the next era's author." },
-  { "from": "giants-davis", "to": "giants-coltrane", "why": "Coltrane was Davis's tenor for five years: the quintet was the modal era's womb." },
-  { "from": "giants-coltrane", "to": "giants-monk", "why": "Coltrane's 1957 season with Monk at the Five Spot was his graduate school: the searcher sat with the architect." },
-  { "from": "giants-monk", "to": "giants-mingus", "why": "Two composers who bent the band to a personal vision: Monk by angle, Mingus by force — the piano and the bass as worldviews." },
-  { "from": "giants-mingus", "to": "giants-holiday", "why": "Protest's two instruments: Mingus indicted with an orchestra; Holiday, with a song and a spotlight, had done it twenty years earlier." },
-  { "from": "giants-holiday", "to": "giants-ella", "why": "The two poles of jazz singing: Holiday the truth-teller, Ella the master — every singer since is measured between them." },
-  { "from": "giants-ella", "to": "giants-brubeck", "why": "Ella and Brubeck carried the music to the broadest audiences of the 1950s: the Songbooks and Time Out are the decade's two doors." },
-  { "from": "cities-new-orleans", "to": "cities-riverboats", "why": "The city's first road out was its river: the boats left from New Orleans carrying its bands and its sound." },
-  { "from": "cities-riverboats", "to": "cities-chicago", "why": "The boats fed the rail line's destination: river first, then the Illinois Central — Chicago is where both routes arrived." },
-  { "from": "cities-chicago", "to": "cities-kansas-city", "why": "The two midwestern schools: Chicago polished the New Orleans inheritance, Kansas City loosened it back into the blues." },
-  { "from": "cities-kansas-city", "to": "cities-harlem", "why": "Kansas City's best — Basie's band, Lester Young, the young Parker — all eventually played Harlem's rooms: the school fed the capital." },
-  { "from": "cities-harlem", "to": "cities-mintons", "why": "Same neighborhood, different hours: the Cotton Club was Harlem's showcase, Minton's its workshop — a short walk, a whole revolution apart." },
-  { "from": "cities-mintons", "to": "cities-52nd", "why": "Bebop moved downtown: what Minton's developed after hours, 52nd Street sold by the set — the laboratory got a storefront." },
-  { "from": "cities-52nd", "to": "cities-los-angeles", "why": "The Street's players dispersed, many westward: Los Angeles inherited New York's musicians and gave them sunshine and studios." },
-  { "from": "cities-los-angeles", "to": "cities-vanguard", "why": "Two coasts, two rooms: the Lighthouse's surf-light sessions and the Vanguard's basement attention are the club idea at its two poles." },
-  { "from": "cities-vanguard", "to": "cities-newport", "why": "The intimate room and the festival lawn: Newport scaled to thousands what the Vanguard perfected for ninety — listening, outdoors." },
-  { "from": "craft-head", "to": "craft-changes", "why": "The head is the frame; the changes are what the frame holds — solos happen on the progression the head announces." },
-  { "from": "craft-changes", "to": "craft-solo-arc", "why": "The changes are the road; the solo arc is the journey's shape — grammar first, then story." },
-  { "from": "craft-solo-arc", "to": "craft-comping", "why": "No arc is walked alone: the comper's punctuation is the ground the story's teller feels underfoot." },
-  { "from": "craft-comping", "to": "craft-trading", "why": "Comping is accompaniment; trading is accompaniment turned contest — the same listening, weaponized kindly." },
-  { "from": "craft-trading", "to": "craft-jam", "why": "Trading fours is the jam session in miniature: the duel formalized, four bars at a time." },
-  { "from": "craft-jam", "to": "craft-arranging", "why": "The session taught who could play; arranging decided what they would play — the folk university and the written art grew up together." },
-  { "from": "craft-arranging", "to": "craft-time-feel", "why": "An arrangement on paper is dead until time feel animates it: the same chart, swung differently, is a different band." },
-  { "from": "craft-time-feel", "to": "craft-standards", "why": "The standards are the shared texts on which time feel is judged: everyone knows the tune, so everyone hears where you place it." },
-  { "from": "craft-standards", "to": "craft-woodshed", "why": "The songbook is the shed's curriculum: you learn the standards alone so that you can play them with anyone." },
-  { "from": "legacy-classical", "to": "legacy-1987", "why": "The phrase and its ratification: Taylor's argument is the resolution's preamble, whether Congress knew it or not." },
-  { "from": "legacy-1987", "to": "legacy-film", "why": "Honors and images: the state named the treasure while the films were already teaching the world what it looked like." },
-  { "from": "legacy-film", "to": "legacy-hiphop", "why": "Hip-hop inherited film's lesson and the records beneath it: the image and the sample are the legacy's two carriers." },
-  { "from": "legacy-hiphop", "to": "legacy-education", "why": "The sample sent a generation to the source: hip-hop's crates became jazz's unlikely admissions office." },
-  { "from": "legacy-education", "to": "legacy-diplomacy", "why": "Two official embraces: the classroom and the embassy — the state teaching at home what it showcased abroad." },
-  { "from": "legacy-diplomacy", "to": "legacy-women", "why": "The ambassadors were almost all men; the women who built the music toured less officially and are honored later — the legacy's two ledgers." },
-  { "from": "legacy-women", "to": "legacy-preservation", "why": "Preservation is where the correction happens: reissues and fellowships are how Mary Lou Williams's name got back into the record." },
-  { "from": "legacy-preservation", "to": "legacy-language", "why": "The archive keeps the records; the language keeps the stance — two vaults, one of discs, one of words." },
-  { "from": "legacy-language", "to": "legacy-renewal", "why": "The words stayed current because the music did: each renewal re-coins the slang and re-earns the vocabulary." },
-  { "from": "roots-bolden", "to": "giants-armstrong", "why": "The cornet-king lineage — Bolden to Oliver to Armstrong: the crown passed by testimony, since Bolden left no records to pass it with." },
-  { "from": "roots-migration", "to": "cities-chicago", "why": "The migration's first great station: Chicago is where the journey north cashed out in work, studios, and Oliver's band." },
-  { "from": "roots-morton", "to": "craft-arranging", "why": "Morton, the first composer-arranger: the Roots ring hands the Craft ring its founding practitioner." },
-  { "from": "roots-first-record", "to": "eras-dixieland", "why": "The ODJB record is the Dixieland era's starting gun — the sound the nation first bought under jazz's name." },
-  { "from": "roots-blues", "to": "sound-blue-notes", "why": "The blues is the feeling; the blue note is its smallest unit — the Root names the source, the Sound names the mechanism." },
-  { "from": "roots-ragtime", "to": "sound-syncopation", "why": "Ragtime is syncopation written down: the Sound's displaced accent in its composed form." },
-  { "from": "roots-church", "to": "sound-call-response", "why": "Call and response lived in the church before it structured the bandstand: the congregation is the first answering section." },
-  { "from": "roots-brass", "to": "sound-collective", "why": "The street band's interweaving horns are collective improvisation in its first uniform." },
-  { "from": "roots-storyville", "to": "cities-new-orleans", "why": "Storyville was one district of the crucible: the city's tolerance and the city's work, in a few streets." },
-  { "from": "sound-improv", "to": "craft-solo-arc", "why": "Improvisation is the act; the solo arc is its shape — the Sound defines, the Craft constructs." },
-  { "from": "sound-swing", "to": "eras-swing", "why": "The feel became an era: when swing conquered the ballrooms, a rhythm turned into a decade." },
-  { "from": "sound-rhythm-section", "to": "craft-comping", "why": "Comping is the rhythm section's inner conversation: the engine room talking to itself while it drives." },
-  { "from": "sound-riff", "to": "cities-kansas-city", "why": "The riff was Kansas City's building material: Basie's band raised whole arrangements from it in the wide-open town." },
-  { "from": "sound-tone", "to": "craft-arranging", "why": "Arranging for individuals begins in tone: you cannot write for Hodges until you can hear Hodges." },
-  { "from": "sound-listening", "to": "craft-trading", "why": "Trading fours is listening under fire: four bars to hear, remember, and answer." },
-  { "from": "sound-blue-notes", "to": "eras-hard-bop", "why": "Hard bop reasserted the blue note as modern style: the bent pitch as the era's badge of roots." },
-  { "from": "eras-dixieland", "to": "giants-armstrong", "why": "The era's peak and its exit: Armstrong's Hot Fives are Dixieland's summit and the solo era's door." },
-  { "from": "eras-swing", "to": "giants-ellington", "why": "The swing era's composer: Ellington turned a dance-band decade into a life's work." },
-  { "from": "eras-bebop", "to": "cities-mintons", "why": "Bebop has an address: the after-hours room where it was developed stands in the Cities ring." },
-  { "from": "eras-bebop", "to": "giants-parker", "why": "The era and the man are inseparable: bebop is, in large part, the sound of Parker's mind at speed." },
-  { "from": "eras-cool", "to": "giants-davis", "why": "The cool begins with Davis's nine-piece band: the era's founding sessions are his." },
-  { "from": "eras-modal", "to": "giants-coltrane", "why": "Coltrane carried modal thinking furthest: from Kind of Blue's sideman to A Love Supreme's architect." },
-  { "from": "eras-free", "to": "giants-coltrane", "why": "Ascension is free jazz's monument, and Coltrane's: the era's outer edge bears his name." },
-  { "from": "eras-fusion", "to": "giants-davis", "why": "Fusion, like the cool and the modal turn, begins with a Davis decision: Bitches Brew is the era's founding document." },
-  { "from": "eras-revival", "to": "legacy-education", "why": "The revival built institutions: Jazz at Lincoln Center's classrooms are the era's longest echo." },
-  { "from": "eras-now", "to": "legacy-renewal", "why": "The present era is the renewal in progress: today's absorptions are tomorrow's legacy." },
-  { "from": "giants-monk", "to": "cities-mintons", "why": "Monk was Minton's house pianist: the giant was, for a while, the laboratory's staff." },
-  { "from": "giants-holiday", "to": "craft-time-feel", "why": "Holiday is time feel's supreme exhibit: behind the beat, lateness became longing." },
-  { "from": "giants-ella", "to": "craft-standards", "why": "The Songbooks canonized the standards: Ella's albums are the shared songbook's definitive edition." },
-  { "from": "giants-mingus", "to": "eras-hard-bop", "why": "Mingus Ah Um is hard bop's cathedral: gospel, blues, and fury in the era's own idiom." },
-  { "from": "giants-brubeck", "to": "legacy-education", "why": "Brubeck's college tours built the campus audience that jazz education later taught." },
-  { "from": "giants-armstrong", "to": "cities-chicago", "why": "The telegram of 1922: Chicago is where the student arrived and the soloist was announced." },
-  { "from": "cities-harlem", "to": "giants-ellington", "why": "The Cotton Club's broadcasts made Ellington national: Harlem's compromised room was his transmitter." },
-  { "from": "cities-kansas-city", "to": "craft-jam", "why": "Kansas City ran the jam session as a civic institution: the Craft's classroom had a hometown." },
-  { "from": "cities-vanguard", "to": "giants-coltrane", "why": "Coltrane's Vanguard recordings are the room's other testament: November 1961, the search recorded live." },
-  { "from": "cities-newport", "to": "giants-ellington", "why": "Newport 1956 resurrected Ellington in public: the festival's founding legend is the night Gonsalves played twenty-seven choruses behind him." },
-  { "from": "cities-riverboats", "to": "roots-migration", "why": "The boats were the migration's first vehicle: the river carried the music north before the railroads did." },
-  { "from": "cities-52nd", "to": "eras-bebop", "why": "The Street was bebop's showcase: the era moved downtown, and the dancers became listeners." },
-  { "from": "cities-los-angeles", "to": "eras-cool", "why": "The Lighthouse made the West Coast sound: Los Angeles's beach club is the cool era's western address." },
-  { "from": "craft-changes", "to": "eras-bebop", "why": "Bebop is the changes rewired: the era's harmonic language was built on the Craft's grammar." },
-  { "from": "craft-woodshed", "to": "giants-parker", "why": "The shed's founding story is Parker's: the cymbal, the hours, the return." },
-  { "from": "craft-head", "to": "sound-improv", "why": "Head–solos–head is improvisation's frame: the architecture exists to make invention legible." },
-  { "from": "legacy-film", "to": "giants-davis", "why": "Davis's one-night score for Elevator to the Gallows is film jazz's founding myth — and it is documented fact." },
-  { "from": "legacy-hiphop", "to": "eras-now", "why": "The sample became a style: hip-hop's jazz dialogue is one of the present era's engines." },
-  { "from": "legacy-women", "to": "craft-arranging", "why": "Mary Lou Williams is the craft's hidden master: the arranger the boppers called teacher." },
-  { "from": "legacy-preservation", "to": "roots-first-record", "why": "Preservation begins with the records: the archive's first artifact is the 1917 disc and its irony." },
-  { "from": "legacy-language", "to": "sound-swing", "why": "'Swing' is both: the feel in the Sound ring and the word in the language — the music named the speech." }
+  {
+   "from": "core",
+   "to": "roots-congo",
+   "why": "The Core's claim begins in a specific square: Congo Square is the music's first ground."
+  },
+  {
+   "from": "core",
+   "to": "sound-improv",
+   "why": "The Core in one word: improvisation — composition in the moment is the thesis itself."
+  },
+  {
+   "from": "core",
+   "to": "sound-call-response",
+   "why": "The Core's 'together' made structural: the music is a conversation before it is anything else."
+  },
+  {
+   "from": "core",
+   "to": "eras-dixieland",
+   "why": "The thesis first audible as a style: the eras begin where the Core becomes a band."
+  },
+  {
+   "from": "core",
+   "to": "giants-armstrong",
+   "why": "The Core's first and greatest exponent: Armstrong is the claim with a horn in its hands."
+  },
+  {
+   "from": "core",
+   "to": "cities-new-orleans",
+   "why": "The moment needed a place: the crucible city is the Core's hometown."
+  },
+  {
+   "from": "core",
+   "to": "craft-head",
+   "why": "The Core given architecture: head–solos–head is the moment, framed so a room can follow it."
+  },
+  {
+   "from": "core",
+   "to": "legacy-classical",
+   "why": "The Core's claim, ratified by a culture: 'America's classical music' is the thesis with a title."
+  },
+  {
+   "from": "core",
+   "to": "legacy-renewal",
+   "why": "The Core's promise about the future: the music survives by doing again what it was born doing."
+  },
+  {
+   "from": "roots-congo",
+   "to": "roots-blues",
+   "why": "From the square to the song: the blues carries Congo Square's rhythm and testimony into a form."
+  },
+  {
+   "from": "roots-blues",
+   "to": "roots-ragtime",
+   "why": "The two parents meet: blues feeling and ragtime form are the mixture everything else is made from."
+  },
+  {
+   "from": "roots-ragtime",
+   "to": "roots-brass",
+   "why": "From the parlor piano to the street: the brass bands took ragtime's syncopation outdoors and set it marching."
+  },
+  {
+   "from": "roots-brass",
+   "to": "roots-storyville",
+   "why": "The bands needed work, and Storyville was work: the district employed the street's musicians all night."
+  },
+  {
+   "from": "roots-storyville",
+   "to": "roots-bolden",
+   "why": "Bolden's band played the district's halls and the parks beyond them: the king's kingdom included Storyville's rooms."
+  },
+  {
+   "from": "roots-bolden",
+   "to": "roots-church",
+   "why": "Bolden's rough, shouting blues and the church's testimony are cousins: the same people heard both every week."
+  },
+  {
+   "from": "roots-church",
+   "to": "roots-morton",
+   "why": "Morton grew up between the church and the sporting house, and his music — part hymn, part rag — never chose between them."
+  },
+  {
+   "from": "roots-morton",
+   "to": "roots-first-record",
+   "why": "Morton was composing the music years before the industry recorded anyone: the first record arrived late to his art."
+  },
+  {
+   "from": "roots-first-record",
+   "to": "roots-migration",
+   "why": "The record spread the word while the people spread the music: disc and migration are the twin engines of the Roots ring."
+  },
+  {
+   "from": "sound-improv",
+   "to": "sound-swing",
+   "why": "Improvisation rides on feel: the solo is invented, but the swing underneath it is shared and exact."
+  },
+  {
+   "from": "sound-swing",
+   "to": "sound-blue-notes",
+   "why": "The feel and the pitch: swing moves the body in time, blue notes bend it in tune — the Sound's two signatures."
+  },
+  {
+   "from": "sound-blue-notes",
+   "to": "sound-call-response",
+   "why": "A blue note is a call pitched to ache; the band's answer is what turns it into music rather than lament."
+  },
+  {
+   "from": "sound-call-response",
+   "to": "sound-rhythm-section",
+   "why": "The rhythm section is the answering voice made permanent: call and response with an engine room assigned to respond."
+  },
+  {
+   "from": "sound-rhythm-section",
+   "to": "sound-syncopation",
+   "why": "The engine room's craft is placement: syncopation is how the rhythm section makes time lean and dance."
+  },
+  {
+   "from": "sound-syncopation",
+   "to": "sound-riff",
+   "why": "A riff is syncopation you can build with: the displaced accent, repeated until it holds a band up."
+  },
+  {
+   "from": "sound-riff",
+   "to": "sound-tone",
+   "why": "Riffs are anonymous by design; tone is the opposite — the same band that stacks riffs exists to frame irreplaceable sounds."
+  },
+  {
+   "from": "sound-tone",
+   "to": "sound-collective",
+   "why": "In the first texture, tone was plural: three personal sounds improvising at once, each recognizable, none alone."
+  },
+  {
+   "from": "sound-collective",
+   "to": "sound-listening",
+   "why": "Collective improvisation is listening made audible: three voices at once only works if all three are hearing two others."
+  },
+  {
+   "from": "eras-dixieland",
+   "to": "eras-swing",
+   "why": "The ensemble grows up: Dixieland's front line becomes the swing band's sections, and the soloist steps forward."
+  },
+  {
+   "from": "eras-swing",
+   "to": "eras-bebop",
+   "why": "Bebop was swing's children rebelling in swing's own clubs: the big band's sidemen built the small-band revolution after hours."
+  },
+  {
+   "from": "eras-bebop",
+   "to": "eras-cool",
+   "why": "The cool is bebop's answer record: several of its makers had played bop, and chose space where bop chose density."
+  },
+  {
+   "from": "eras-cool",
+   "to": "eras-hard-bop",
+   "why": "Hard bop answered cool in turn — heat for restraint, church for the chamber — the eras arguing in sequence."
+  },
+  {
+   "from": "eras-hard-bop",
+   "to": "eras-modal",
+   "why": "Modal grew inside hard bop's bands: the soloists who tired of chord traffic were the era's own graduates."
+  },
+  {
+   "from": "eras-modal",
+   "to": "eras-free",
+   "why": "The modal scale was a door: Coleman and Coltrane walked through it and let go of the changes entirely."
+  },
+  {
+   "from": "eras-free",
+   "to": "eras-fusion",
+   "why": "Two escapes from the same room: free jazz left the form, fusion left the instrumentation — both were 1960s answers."
+  },
+  {
+   "from": "eras-fusion",
+   "to": "eras-revival",
+   "why": "The revival defined itself against fusion: the canon was reasserted precisely because the electric era had ruled."
+  },
+  {
+   "from": "eras-revival",
+   "to": "eras-now",
+   "why": "The present inherited both: today's players move between the revival's canon and fusion's openness without asking permission."
+  },
+  {
+   "from": "giants-armstrong",
+   "to": "giants-ellington",
+   "why": "The soloist and the composer: Armstrong freed the individual voice, Ellington built it a cathedral — the music needs both poles."
+  },
+  {
+   "from": "giants-ellington",
+   "to": "giants-parker",
+   "why": "Parker grew up on Ellington's records and rebuilt the language the Duke had ennobled: reverence, then revolution."
+  },
+  {
+   "from": "giants-parker",
+   "to": "giants-davis",
+   "why": "Davis played beside Parker as a teenager in the 1940s: the student of Bird became the next era's author."
+  },
+  {
+   "from": "giants-davis",
+   "to": "giants-coltrane",
+   "why": "Coltrane was Davis's tenor for five years: the quintet was the modal era's womb."
+  },
+  {
+   "from": "giants-coltrane",
+   "to": "giants-monk",
+   "why": "Coltrane's 1957 season with Monk at the Five Spot was his graduate school: the searcher sat with the architect."
+  },
+  {
+   "from": "giants-monk",
+   "to": "giants-mingus",
+   "why": "Two composers who bent the band to a personal vision: Monk by angle, Mingus by force — the piano and the bass as worldviews."
+  },
+  {
+   "from": "giants-mingus",
+   "to": "giants-holiday",
+   "why": "Protest's two instruments: Mingus indicted with an orchestra; Holiday, with a song and a spotlight, had done it twenty years earlier."
+  },
+  {
+   "from": "giants-holiday",
+   "to": "giants-ella",
+   "why": "The two poles of jazz singing: Holiday the truth-teller, Ella the master — every singer since is measured between them."
+  },
+  {
+   "from": "giants-ella",
+   "to": "giants-brubeck",
+   "why": "Ella and Brubeck carried the music to the broadest audiences of the 1950s: the Songbooks and Time Out are the decade's two doors."
+  },
+  {
+   "from": "cities-new-orleans",
+   "to": "cities-riverboats",
+   "why": "The city's first road out was its river: the boats left from New Orleans carrying its bands and its sound."
+  },
+  {
+   "from": "cities-riverboats",
+   "to": "cities-chicago",
+   "why": "The boats fed the rail line's destination: river first, then the Illinois Central — Chicago is where both routes arrived."
+  },
+  {
+   "from": "cities-chicago",
+   "to": "cities-kansas-city",
+   "why": "The two midwestern schools: Chicago polished the New Orleans inheritance, Kansas City loosened it back into the blues."
+  },
+  {
+   "from": "cities-kansas-city",
+   "to": "cities-harlem",
+   "why": "Kansas City's best — Basie's band, Lester Young, the young Parker — all eventually played Harlem's rooms: the school fed the capital."
+  },
+  {
+   "from": "cities-harlem",
+   "to": "cities-mintons",
+   "why": "Same neighborhood, different hours: the Cotton Club was Harlem's showcase, Minton's its workshop — a short walk, a whole revolution apart."
+  },
+  {
+   "from": "cities-mintons",
+   "to": "cities-52nd",
+   "why": "Bebop moved downtown: what Minton's developed after hours, 52nd Street sold by the set — the laboratory got a storefront."
+  },
+  {
+   "from": "cities-52nd",
+   "to": "cities-los-angeles",
+   "why": "The Street's players dispersed, many westward: Los Angeles inherited New York's musicians and gave them sunshine and studios."
+  },
+  {
+   "from": "cities-los-angeles",
+   "to": "cities-vanguard",
+   "why": "Two coasts, two rooms: the Lighthouse's surf-light sessions and the Vanguard's basement attention are the club idea at its two poles."
+  },
+  {
+   "from": "cities-vanguard",
+   "to": "cities-newport",
+   "why": "The intimate room and the festival lawn: Newport scaled to thousands what the Vanguard perfected for ninety — listening, outdoors."
+  },
+  {
+   "from": "craft-head",
+   "to": "craft-changes",
+   "why": "The head is the frame; the changes are what the frame holds — solos happen on the progression the head announces."
+  },
+  {
+   "from": "craft-changes",
+   "to": "craft-solo-arc",
+   "why": "The changes are the road; the solo arc is the journey's shape — grammar first, then story."
+  },
+  {
+   "from": "craft-solo-arc",
+   "to": "craft-comping",
+   "why": "No arc is walked alone: the comper's punctuation is the ground the story's teller feels underfoot."
+  },
+  {
+   "from": "craft-comping",
+   "to": "craft-trading",
+   "why": "Comping is accompaniment; trading is accompaniment turned contest — the same listening, weaponized kindly."
+  },
+  {
+   "from": "craft-trading",
+   "to": "craft-jam",
+   "why": "Trading fours is the jam session in miniature: the duel formalized, four bars at a time."
+  },
+  {
+   "from": "craft-jam",
+   "to": "craft-arranging",
+   "why": "The session taught who could play; arranging decided what they would play — the folk university and the written art grew up together."
+  },
+  {
+   "from": "craft-arranging",
+   "to": "craft-time-feel",
+   "why": "An arrangement on paper is dead until time feel animates it: the same chart, swung differently, is a different band."
+  },
+  {
+   "from": "craft-time-feel",
+   "to": "craft-standards",
+   "why": "The standards are the shared texts on which time feel is judged: everyone knows the tune, so everyone hears where you place it."
+  },
+  {
+   "from": "craft-standards",
+   "to": "craft-woodshed",
+   "why": "The songbook is the shed's curriculum: you learn the standards alone so that you can play them with anyone."
+  },
+  {
+   "from": "legacy-classical",
+   "to": "legacy-1987",
+   "why": "The phrase and its ratification: Taylor's argument is the resolution's preamble, whether Congress knew it or not."
+  },
+  {
+   "from": "legacy-1987",
+   "to": "legacy-film",
+   "why": "Honors and images: the state named the treasure while the films were already teaching the world what it looked like."
+  },
+  {
+   "from": "legacy-film",
+   "to": "legacy-hiphop",
+   "why": "Hip-hop inherited film's lesson and the records beneath it: the image and the sample are the legacy's two carriers."
+  },
+  {
+   "from": "legacy-hiphop",
+   "to": "legacy-education",
+   "why": "The sample sent a generation to the source: hip-hop's crates became jazz's unlikely admissions office."
+  },
+  {
+   "from": "legacy-education",
+   "to": "legacy-diplomacy",
+   "why": "Two official embraces: the classroom and the embassy — the state teaching at home what it showcased abroad."
+  },
+  {
+   "from": "legacy-diplomacy",
+   "to": "legacy-women",
+   "why": "The ambassadors were almost all men; the women who built the music toured less officially and are honored later — the legacy's two ledgers."
+  },
+  {
+   "from": "legacy-women",
+   "to": "legacy-preservation",
+   "why": "Preservation is where the correction happens: reissues and fellowships are how Mary Lou Williams's name got back into the record."
+  },
+  {
+   "from": "legacy-preservation",
+   "to": "legacy-language",
+   "why": "The archive keeps the records; the language keeps the stance — two vaults, one of discs, one of words."
+  },
+  {
+   "from": "legacy-language",
+   "to": "legacy-renewal",
+   "why": "The words stayed current because the music did: each renewal re-coins the slang and re-earns the vocabulary."
+  },
+  {
+   "from": "roots-bolden",
+   "to": "giants-armstrong",
+   "why": "The cornet-king lineage — Bolden to Oliver to Armstrong: the crown passed by testimony, since Bolden left no records to pass it with."
+  },
+  {
+   "from": "roots-migration",
+   "to": "cities-chicago",
+   "why": "The migration's first great station: Chicago is where the journey north cashed out in work, studios, and Oliver's band."
+  },
+  {
+   "from": "roots-morton",
+   "to": "craft-arranging",
+   "why": "Morton, the first composer-arranger: the Roots ring hands the Craft ring its founding practitioner."
+  },
+  {
+   "from": "roots-first-record",
+   "to": "eras-dixieland",
+   "why": "The ODJB record is the Dixieland era's starting gun — the sound the nation first bought under jazz's name."
+  },
+  {
+   "from": "roots-blues",
+   "to": "sound-blue-notes",
+   "why": "The blues is the feeling; the blue note is its smallest unit — the Root names the source, the Sound names the mechanism."
+  },
+  {
+   "from": "roots-ragtime",
+   "to": "sound-syncopation",
+   "why": "Ragtime is syncopation written down: the Sound's displaced accent in its composed form."
+  },
+  {
+   "from": "roots-church",
+   "to": "sound-call-response",
+   "why": "Call and response lived in the church before it structured the bandstand: the congregation is the first answering section."
+  },
+  {
+   "from": "roots-brass",
+   "to": "sound-collective",
+   "why": "The street band's interweaving horns are collective improvisation in its first uniform."
+  },
+  {
+   "from": "roots-storyville",
+   "to": "cities-new-orleans",
+   "why": "Storyville was one district of the crucible: the city's tolerance and the city's work, in a few streets."
+  },
+  {
+   "from": "sound-improv",
+   "to": "craft-solo-arc",
+   "why": "Improvisation is the act; the solo arc is its shape — the Sound defines, the Craft constructs."
+  },
+  {
+   "from": "sound-swing",
+   "to": "eras-swing",
+   "why": "The feel became an era: when swing conquered the ballrooms, a rhythm turned into a decade."
+  },
+  {
+   "from": "sound-rhythm-section",
+   "to": "craft-comping",
+   "why": "Comping is the rhythm section's inner conversation: the engine room talking to itself while it drives."
+  },
+  {
+   "from": "sound-riff",
+   "to": "cities-kansas-city",
+   "why": "The riff was Kansas City's building material: Basie's band raised whole arrangements from it in the wide-open town."
+  },
+  {
+   "from": "sound-tone",
+   "to": "craft-arranging",
+   "why": "Arranging for individuals begins in tone: you cannot write for Hodges until you can hear Hodges."
+  },
+  {
+   "from": "sound-listening",
+   "to": "craft-trading",
+   "why": "Trading fours is listening under fire: four bars to hear, remember, and answer."
+  },
+  {
+   "from": "sound-blue-notes",
+   "to": "eras-hard-bop",
+   "why": "Hard bop reasserted the blue note as modern style: the bent pitch as the era's badge of roots."
+  },
+  {
+   "from": "eras-dixieland",
+   "to": "giants-armstrong",
+   "why": "The era's peak and its exit: Armstrong's Hot Fives are Dixieland's summit and the solo era's door."
+  },
+  {
+   "from": "eras-swing",
+   "to": "giants-ellington",
+   "why": "The swing era's composer: Ellington turned a dance-band decade into a life's work."
+  },
+  {
+   "from": "eras-bebop",
+   "to": "cities-mintons",
+   "why": "Bebop has an address: the after-hours room where it was developed stands in the Cities ring."
+  },
+  {
+   "from": "eras-bebop",
+   "to": "giants-parker",
+   "why": "The era and the man are inseparable: bebop is, in large part, the sound of Parker's mind at speed."
+  },
+  {
+   "from": "eras-cool",
+   "to": "giants-davis",
+   "why": "The cool begins with Davis's nine-piece band: the era's founding sessions are his."
+  },
+  {
+   "from": "eras-modal",
+   "to": "giants-coltrane",
+   "why": "Coltrane carried modal thinking furthest: from Kind of Blue's sideman to A Love Supreme's architect."
+  },
+  {
+   "from": "eras-free",
+   "to": "giants-coltrane",
+   "why": "Ascension is free jazz's monument, and Coltrane's: the era's outer edge bears his name."
+  },
+  {
+   "from": "eras-fusion",
+   "to": "giants-davis",
+   "why": "Fusion, like the cool and the modal turn, begins with a Davis decision: Bitches Brew is the era's founding document."
+  },
+  {
+   "from": "eras-revival",
+   "to": "legacy-education",
+   "why": "The revival built institutions: Jazz at Lincoln Center's classrooms are the era's longest echo."
+  },
+  {
+   "from": "eras-now",
+   "to": "legacy-renewal",
+   "why": "The present era is the renewal in progress: today's absorptions are tomorrow's legacy."
+  },
+  {
+   "from": "giants-monk",
+   "to": "cities-mintons",
+   "why": "Monk was Minton's house pianist: the giant was, for a while, the laboratory's staff."
+  },
+  {
+   "from": "giants-holiday",
+   "to": "craft-time-feel",
+   "why": "Holiday is time feel's supreme exhibit: behind the beat, lateness became longing."
+  },
+  {
+   "from": "giants-ella",
+   "to": "craft-standards",
+   "why": "The Songbooks canonized the standards: Ella's albums are the shared songbook's definitive edition."
+  },
+  {
+   "from": "giants-mingus",
+   "to": "eras-hard-bop",
+   "why": "Mingus Ah Um is hard bop's cathedral: gospel, blues, and fury in the era's own idiom."
+  },
+  {
+   "from": "giants-brubeck",
+   "to": "legacy-education",
+   "why": "Brubeck's college tours built the campus audience that jazz education later taught."
+  },
+  {
+   "from": "giants-armstrong",
+   "to": "cities-chicago",
+   "why": "The telegram of 1922: Chicago is where the student arrived and the soloist was announced."
+  },
+  {
+   "from": "cities-harlem",
+   "to": "giants-ellington",
+   "why": "The Cotton Club's broadcasts made Ellington national: Harlem's compromised room was his transmitter."
+  },
+  {
+   "from": "cities-kansas-city",
+   "to": "craft-jam",
+   "why": "Kansas City ran the jam session as a civic institution: the Craft's classroom had a hometown."
+  },
+  {
+   "from": "cities-vanguard",
+   "to": "giants-coltrane",
+   "why": "Coltrane's Vanguard recordings are the room's other testament: November 1961, the search recorded live."
+  },
+  {
+   "from": "cities-newport",
+   "to": "giants-ellington",
+   "why": "Newport 1956 resurrected Ellington in public: the festival's founding legend is the night Gonsalves played twenty-seven choruses behind him."
+  },
+  {
+   "from": "cities-riverboats",
+   "to": "roots-migration",
+   "why": "The boats were the migration's first vehicle: the river carried the music north before the railroads did."
+  },
+  {
+   "from": "cities-52nd",
+   "to": "eras-bebop",
+   "why": "The Street was bebop's showcase: the era moved downtown, and the dancers became listeners."
+  },
+  {
+   "from": "cities-los-angeles",
+   "to": "eras-cool",
+   "why": "The Lighthouse made the West Coast sound: Los Angeles's beach club is the cool era's western address."
+  },
+  {
+   "from": "craft-changes",
+   "to": "eras-bebop",
+   "why": "Bebop is the changes rewired: the era's harmonic language was built on the Craft's grammar."
+  },
+  {
+   "from": "craft-woodshed",
+   "to": "giants-parker",
+   "why": "The shed's founding story is Parker's: the cymbal, the hours, the return."
+  },
+  {
+   "from": "craft-head",
+   "to": "sound-improv",
+   "why": "Head–solos–head is improvisation's frame: the architecture exists to make invention legible."
+  },
+  {
+   "from": "legacy-film",
+   "to": "giants-davis",
+   "why": "Davis's one-night score for Elevator to the Gallows is film jazz's founding myth — and it is documented fact."
+  },
+  {
+   "from": "legacy-hiphop",
+   "to": "eras-now",
+   "why": "The sample became a style: hip-hop's jazz dialogue is one of the present era's engines."
+  },
+  {
+   "from": "legacy-women",
+   "to": "craft-arranging",
+   "why": "Mary Lou Williams is the craft's hidden master: the arranger the boppers called teacher."
+  },
+  {
+   "from": "legacy-preservation",
+   "to": "roots-first-record",
+   "why": "Preservation begins with the records: the archive's first artifact is the 1917 disc and its irony."
+  },
+  {
+   "from": "legacy-language",
+   "to": "sound-swing",
+   "why": "'Swing' is both: the feel in the Sound ring and the word in the language — the music named the speech."
+  },
+  {
+   "from": "giants-gillespie",
+   "to": "eras-bebop",
+   "why": "Bebop has two architects; the era point tells the rebellion, this point is its organiser."
+  },
+  {
+   "from": "giants-gillespie",
+   "to": "giants-parker",
+   "why": "The partnership that made the language: Parker's genius, Gillespie's system — each unimaginable at full strength without the other."
+  },
+  {
+   "from": "giants-gillespie",
+   "to": "albums-massey-hall",
+   "why": "Gillespie on the Massey Hall stage in 1953 — the last recorded meeting with Parker."
+  },
+  {
+   "from": "giants-gillespie",
+   "to": "legacy-diplomacy",
+   "why": "The first jazz ambassador: Gillespie's 1956 State Department tour opened the diplomacy chapter."
+  },
+  {
+   "from": "giants-basie",
+   "to": "cities-kansas-city",
+   "why": "The Kansas City school made flesh: the Reno Club band is the wide-open town's sound, exported."
+  },
+  {
+   "from": "giants-basie",
+   "to": "sound-riff",
+   "why": "Basie's band is the riff made into an architecture — head arrangements built from phrases a section could hold all night."
+  },
+  {
+   "from": "giants-basie",
+   "to": "giants-young",
+   "why": "His tenor chair held the music's other pole: Lester Young's air against the band's weight."
+  },
+  {
+   "from": "giants-basie",
+   "to": "cities-savoy",
+   "why": "The 1938 Savoy battle — Basie's challengers fought Webb's house band to a verdict dancers still dispute."
+  },
+  {
+   "from": "giants-goodman",
+   "to": "eras-swing",
+   "why": "The swing era's coronation was his: the Palomar Ballroom, August 1935, and the music became America's pop."
+  },
+  {
+   "from": "giants-goodman",
+   "to": "craft-arranging",
+   "why": "Fletcher Henderson wrote the sound; Goodman's band was the proof that arranging for individuals could move a nation."
+  },
+  {
+   "from": "giants-goodman",
+   "to": "cities-savoy",
+   "why": "In 1937 the King of Swing challenged the Savoy's house band on its own floor — and the dancers gave the night to Chick Webb."
+  },
+  {
+   "from": "giants-goodman",
+   "to": "sound-swing",
+   "why": "Swing as a feel has no cleaner exhibit: the Goodman band's lift is the definition with a clarinet on top."
+  },
+  {
+   "from": "giants-tatum",
+   "to": "roots-ragtime",
+   "why": "Stride descends from ragtime's composed half; Tatum is where that line reaches its summit."
+  },
+  {
+   "from": "giants-tatum",
+   "to": "craft-changes",
+   "why": "Nobody played the changes like Tatum — substitution and reharmonisation were his native grammar, learned by every bebopper."
+  },
+  {
+   "from": "giants-tatum",
+   "to": "giants-parker",
+   "why": "Parker studied Tatum's harmony the way he studied Lester Young's line: the pianist is inside the altoist's language."
+  },
+  {
+   "from": "giants-tatum",
+   "to": "sound-improv",
+   "why": "Improvisation at its outer limit: Tatum could recompose a standard so completely the tune became a rumour inside its own performance."
+  },
+  {
+   "from": "giants-hawkins",
+   "to": "craft-changes",
+   "why": "'Body and Soul' (1939) is the changes turned into pure argument — the melody abandoned, the harmony carrying the whole story."
+  },
+  {
+   "from": "giants-hawkins",
+   "to": "giants-young",
+   "why": "The tenor's two poles: Hawkins' weight and Young's air. Every saxophonist since has chosen a point between them."
+  },
+  {
+   "from": "giants-hawkins",
+   "to": "eras-bebop",
+   "why": "The elder who hired the revolution: Hawkins' 1944 session with Monk and Davis is often called bebop's first record date."
+  },
+  {
+   "from": "giants-hawkins",
+   "to": "sound-tone",
+   "why": "Tone as fingerprint: Hawkins' huge, vibrato-rich sound was the tenor's first unmistakable signature."
+  },
+  {
+   "from": "giants-young",
+   "to": "giants-basie",
+   "why": "Prez was the Basie band's voice — the floating tenor over the Kansas City engine."
+  },
+  {
+   "from": "giants-young",
+   "to": "giants-holiday",
+   "why": "They named each other: he christened her Lady Day, she crowned him Prez. The music's most mutual admiration."
+  },
+  {
+   "from": "giants-young",
+   "to": "eras-cool",
+   "why": "The cool school is Lester Young's understatement, systematised a decade later by the men who studied his records."
+  },
+  {
+   "from": "giants-young",
+   "to": "craft-time-feel",
+   "why": "Behind the beat, always: Young's phrasing is the time-feel lesson every soloist still learns."
+  },
+  {
+   "from": "giants-williams",
+   "to": "legacy-women",
+   "why": "The legacy ring's correction has a centre, and it is her: the woman who was always there, teaching."
+  },
+  {
+   "from": "giants-williams",
+   "to": "giants-monk",
+   "why": "Monk was her student and her friend — the odd angles of his architecture were first tried out in her apartment."
+  },
+  {
+   "from": "giants-williams",
+   "to": "giants-gillespie",
+   "why": "She wrote for Gillespie's band ('In the Land of Oo-Bla-Dee', 1945) and hosted his generation's after-hours education."
+  },
+  {
+   "from": "giants-williams",
+   "to": "cities-kansas-city",
+   "why": "Andy Kirk's Clouds of Joy were a Kansas City band; Williams' arrangements were its engine through the territory years."
+  },
+  {
+   "from": "giants-williams",
+   "to": "craft-arranging",
+   "why": "Arranging for individuals was her first mastery — she wrote to the player, for Ellington and Goodman alike, before she was thirty."
+  },
+  {
+   "from": "giants-ornette",
+   "to": "eras-free",
+   "why": "The free era's door has his name on it: the Five Spot residency of November 1959 is where the form let go in public."
+  },
+  {
+   "from": "giants-ornette",
+   "to": "albums-shape",
+   "why": "His Atlantic debut is the era's first artefact — the argument, pressed into vinyl the same month he reached New York."
+  },
+  {
+   "from": "giants-ornette",
+   "to": "giants-coltrane",
+   "why": "Coltrane sought Coleman out, studied with him, and recorded with his sidemen — the search and the heresy recognised each other."
+  },
+  {
+   "from": "giants-ornette",
+   "to": "sound-improv",
+   "why": "Improvisation unhooked from the changes: Coleman is the sound ring's outer edge, where the conversation stops needing a topic."
+  },
+  {
+   "from": "cities-savoy",
+   "to": "cities-harlem",
+   "why": "Harlem's two faces in one ring: the Cotton Club sold the music to whites only; the Savoy's floor belonged to the dancers."
+  },
+  {
+   "from": "cities-savoy",
+   "to": "giants-ella",
+   "why": "Ella Fitzgerald was Chick Webb's teenage singer at the Savoy — the First Lady of Song began as the house band's vocalist."
+  },
+  {
+   "from": "cities-savoy",
+   "to": "giants-goodman",
+   "why": "The 1937 battle: Goodman's challengers met Webb on the Savoy floor, and the home band won."
+  },
+  {
+   "from": "cities-savoy",
+   "to": "giants-basie",
+   "why": "The 1938 battle: Basie's band fought the house band to a disputed verdict — the Savoy was the arena both had to pass."
+  },
+  {
+   "from": "cities-preservation",
+   "to": "cities-new-orleans",
+   "why": "The crucible, kept: Preservation Hall is New Orleans' answer to its own fear of forgetting."
+  },
+  {
+   "from": "cities-preservation",
+   "to": "legacy-preservation",
+   "why": "Preservation as a practice, not a slogan — one room, one tradition, held nightly since 1961."
+  },
+  {
+   "from": "cities-preservation",
+   "to": "eras-revival",
+   "why": "The revival argument's traditionalist pole: the Hall held the old music in place while the neo-classicists argued over the new."
+  },
+  {
+   "from": "cities-preservation",
+   "to": "roots-brass",
+   "why": "What the Hall preserves is the brass-band root itself — the street orchestra, seated and listened to at last."
+  },
+  {
+   "from": "cities-paris",
+   "to": "giants-hawkins",
+   "why": "Hawkins spent 1934–39 in Europe and recorded with Django Reinhardt in Paris in 1937 — the tenor's exile and the Quintette's era are one story."
+  },
+  {
+   "from": "cities-paris",
+   "to": "eras-swing",
+   "why": "The Quintette du Hot Club was a swing-era creation: Europe's answer, in strings, to the American big band."
+  },
+  {
+   "from": "cities-paris",
+   "to": "legacy-diplomacy",
+   "why": "Before the State Department sent the ambassadors, the music had already emigrated — Paris is diplomacy's unofficial first chapter."
+  },
+  {
+   "from": "cities-paris",
+   "to": "eras-now",
+   "why": "The global present begins here: Paris proved in the 1930s that jazz could be native somewhere else."
+  },
+  {
+   "from": "albums-kind-of-blue",
+   "to": "giants-davis",
+   "why": "Davis's defining artefact: the sketches, the first takes, the quintet that existed fully only inside this record."
+  },
+  {
+   "from": "albums-kind-of-blue",
+   "to": "eras-modal",
+   "why": "The modal era is this album, generalised — the era point is the artefact's shadow."
+  },
+  {
+   "from": "albums-kind-of-blue",
+   "to": "albums-giant-steps",
+   "why": "Coltrane walked out of the Kind of Blue sessions and, weeks later, recorded his own monument — the two albums are one spring."
+  },
+  {
+   "from": "albums-kind-of-blue",
+   "to": "giants-coltrane",
+   "why": "Coltrane's tenor on 'So What' and 'Flamenco Sketches' is the sound of a giant inside another giant's frame."
+  },
+  {
+   "from": "albums-love-supreme",
+   "to": "giants-coltrane",
+   "why": "The search, answered: A Love Supreme is the Coltrane point's destination and its evidence."
+  },
+  {
+   "from": "albums-love-supreme",
+   "to": "albums-giant-steps",
+   "why": "From the harmony hurdle to the prayer: the two Atlantic-and-after monuments bracket Coltrane's transformation."
+  },
+  {
+   "from": "albums-love-supreme",
+   "to": "eras-modal",
+   "why": "Modal thinking carried to its spiritual end — the scale held until it became a devotion."
+  },
+  {
+   "from": "albums-love-supreme",
+   "to": "roots-church",
+   "why": "The sanctified church was the other conservatory; in 'Psalm' the conservatory and the cathedral become the same room."
+  },
+  {
+   "from": "albums-time-out",
+   "to": "giants-brubeck",
+   "why": "Brubeck's artefact: the experimenter who filled the halls, holding the album that proved the experiment could top the charts."
+  },
+  {
+   "from": "albums-time-out",
+   "to": "craft-time-feel",
+   "why": "Time feel as composition: 5/4 and 9/8 not as stunts but as the record's very subject."
+  },
+  {
+   "from": "albums-time-out",
+   "to": "eras-cool",
+   "why": "The cool era's popular face — the college circuit's quartet, filed under understatement, selling in millions."
+  },
+  {
+   "from": "albums-time-out",
+   "to": "albums-kind-of-blue",
+   "why": "1959's twin monuments: one loosened harmony, the other loosened time. The year is the hinge of the whole sphere."
+  },
+  {
+   "from": "albums-massey-hall",
+   "to": "giants-parker",
+   "why": "Parker's last recorded meeting with Gillespie — on a borrowed plastic saxophone, billed under a false name, playing like a god."
+  },
+  {
+   "from": "albums-massey-hall",
+   "to": "giants-gillespie",
+   "why": "Gillespie shared the stage and, by his own account, never got properly paid for it — the bounced cheque is part of the artefact."
+  },
+  {
+   "from": "albums-massey-hall",
+   "to": "giants-mingus",
+   "why": "Mingus recorded it, overdubbed himself, and released it on his own label: the battering ram as archivist."
+  },
+  {
+   "from": "albums-massey-hall",
+   "to": "eras-bebop",
+   "why": "Bebop's first generation, complete, on one stage, once: the era's group portrait."
+  },
+  {
+   "from": "albums-newport",
+   "to": "giants-ellington",
+   "why": "The composer's second act begins here — Newport 1956 is the Ellington point's hinge."
+  },
+  {
+   "from": "albums-newport",
+   "to": "cities-newport",
+   "why": "The festival era's founding night was Ellington's: the room and the record made each other."
+  },
+  {
+   "from": "albums-newport",
+   "to": "legacy-preservation",
+   "why": "The archive corrected the artefact: the Voice of America tapes let 1999 restore what 1956 had partly fabricated."
+  },
+  {
+   "from": "albums-newport",
+   "to": "craft-solo-arc",
+   "why": "Gonsalves' twenty-seven choruses are the solo arc at marathon scale — a story told until the crowd stood up."
+  },
+  {
+   "from": "albums-shape",
+   "to": "giants-ornette",
+   "why": "Coleman's argument in artefact form — the giant and his album are the same event, heard two ways."
+  },
+  {
+   "from": "albums-shape",
+   "to": "eras-free",
+   "why": "The free era's first artefact predates its name: the form let go on record in May 1959."
+  },
+  {
+   "from": "albums-shape",
+   "to": "sound-improv",
+   "why": "Improvisation from the melody instead of the changes — the sound ring's principle, demonstrated in six tunes."
+  },
+  {
+   "from": "albums-shape",
+   "to": "albums-kind-of-blue",
+   "why": "1959 again: Davis loosened the changes, Coleman left them — the year's two revolutions face each other across this ring."
+  },
+  {
+   "from": "albums-giant-steps",
+   "to": "giants-coltrane",
+   "why": "Coltrane the composer, entire: the first album of nothing but his own writing."
+  },
+  {
+   "from": "albums-giant-steps",
+   "to": "craft-changes",
+   "why": "The changes as an obstacle course — 'Coltrane changes' entered the grammar here, and the grammar has kept them."
+  },
+  {
+   "from": "albums-giant-steps",
+   "to": "albums-kind-of-blue",
+   "why": "Weeks apart in the same spring: sideman in the modal monument, author of the harmonic one."
+  },
+  {
+   "from": "albums-giant-steps",
+   "to": "craft-woodshed",
+   "why": "The woodshed's Everest: generations of players have paid the private price on this title track."
+  },
+  {
+   "from": "albums-bitches-brew",
+   "to": "giants-davis",
+   "why": "Davis's second revolution: the man at every turning, turning the studio itself into his instrument."
+  },
+  {
+   "from": "albums-bitches-brew",
+   "to": "eras-fusion",
+   "why": "Fusion's founding artefact — the era point is this album's wake."
+  },
+  {
+   "from": "albums-bitches-brew",
+   "to": "legacy-hiphop",
+   "why": "Macero's splices are sampling before samplers: the grandchildren inherited the editing room along with the records."
+  },
+  {
+   "from": "albums-bitches-brew",
+   "to": "albums-kind-of-blue",
+   "why": "Columbia bookends: 1959's sketches and 1969's splices — one man's two opposite ways of trusting the moment."
+  },
+  {
+   "from": "albums-getz-gilberto",
+   "to": "eras-cool",
+   "why": "Getz came out of the cool school; bossa nova found in him its perfect American translator."
+  },
+  {
+   "from": "albums-getz-gilberto",
+   "to": "sound-tone",
+   "why": "Tone as fingerprint at its softest: Getz's feather sound and Astrud's untrained voice — quiet as a kind of virtuosity."
+  },
+  {
+   "from": "albums-getz-gilberto",
+   "to": "cities-paris",
+   "why": "The map correcting itself twice: Paris made jazz European, Getz/Gilberto made it Brazilian — neither door closed behind it."
+  },
+  {
+   "from": "albums-getz-gilberto",
+   "to": "legacy-renewal",
+   "why": "Renewal by absorption: the tradition took in a whole other country's music and came out larger."
+  }
  ]
 }

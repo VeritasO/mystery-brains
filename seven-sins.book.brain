@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "book",
  "title": "THE SEVEN SINS OF MEMORY — how the mind forgets and remembers, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — who picked this book off Nyx's Want List himself (Want #9): 'Memory is important. Memories make us unique, shared memories bond us.' Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a framework, not a person. Its subject is Daniel L. Schacter's The Seven Sins of Memory (2001) — the Harvard psychologist's account of the seven ways memory fails: transience, absent-mindedness, blocking, misattribution, suggestibility, bias, and persistence. Two disciplines govern it. First, the thesis is the spine: Schacter's central claim is that the sins are NOT design flaws — each is the byproduct of an adaptive, useful feature of memory, the cost of a virtue. Every ring therefore carries its sin's virtue beside the sin; a map of the failures without the virtues would misrepresent the book. Second, fact and interpretation are kept apart: named studies are stated at the strength their evidence supports, later research is labeled as later, and the points where the field still argues are marked open or contested in their own text — nothing here is handed to you more settled than it is. The rings follow the book's own order: the three sins of omission, where memory goes missing, then the four sins of commission, where memory goes wrong or will not leave. Begin at the centre.",
+ "directed_by": "80 — who picked this book off Nyx's Want List himself (Want #9): 'Memory is important. Memories make us unique, shared memories bond us.' Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a framework, not a person. Its subject is Daniel L. Schacter's The Seven Sins of Memory (2001) — the Harvard psychologist's account of the seven ways memory fails: transience, absent-mindedness, blocking, misattribution, suggestibility, bias, and persistence. Two disciplines govern it. First, the thesis is the spine: Schacter's central claim is that the sins are NOT design flaws — each is the byproduct of an adaptive, useful feature of memory, the cost of a virtue. Every ring therefore carries its sin's virtue beside the sin; a map of the failures without the virtues would misrepresent the book. Second, fact and interpretation are kept apart: named studies are stated at the strength their evidence supports, later research is labeled as later, and the points where the field still argues are marked open or contested in their own text — nothing here is handed to you more settled than it is. The rings follow the book's own order: the three sins of omission, where memory goes missing, then the four sins of commission, where memory goes wrong or will not leave. Begin at the centre. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — extends the map past the book's 2001 borders along the book's own grain, each addition filed under its sin: flashbulb memory and infantile amnesia under Transience, weapon focus and the phone's brain drain under Absent-Mindedness, retrieval-induced forgetting under Blocking, confabulation and déjà vu under Misattribution, memory's social contagion and the Mandela effect under Suggestibility, the book's own fifth bias — the stereotypical — restored under Bias, and Jill Price's HSAM and Berntsen's involuntary memories under Persistence. Later research is labeled as later, as the discipline above requires, and the 2021 updated edition is filed beside the framework it revised.",
  "core": {
   "id": "core",
   "title": "THE THESIS — byproducts, not bugs",
@@ -114,6 +114,34 @@
    "text": "Schacter's practical corollary, stated for this sin first because it governs the rest: the remedy depends on the diagnosis. Transience is fought at encoding and rehearsal, not at the moment of need — elaborate on what you want to keep, connect it to what you know, space the encounters, and retrieve it deliberately, because each successful retrieval re-paves the path the curve is thinning. What no remedy does is repeal the curve. The honest goal is not a memory that keeps everything; it is a memory that keeps, on purpose, the things that matter."
   },
   {
+   "id": "tra-flashbulb",
+   "ring": "transience",
+   "date": "1992-01-01",
+   "title": "Flashbulb memory — the photograph that fades",
+   "text": "Brown and Kulik named it in 1977: the flashbulb memory, the reception scene — where you were, who told you — supposedly printed whole by shock, a 'Now Print!' mechanism for the moments that matter. Ulric Neisser tested the print. The morning after the Challenger explosion in 1986, 106 Emory students wrote down how they had heard; two and a half years later, 44 answered again. Their accounts had drifted like any memory's — mean agreement under 3 of 7 details, a quarter scoring zero — while confidence averaged above 4 of 5, uncorrelated with accuracy. Shown their own original pages, some still preferred the new version. The flashbulb is real as an experience and false as a mechanism: emotion guarantees the feeling of a photograph, not the photograph. Transience collects its tax even here — it just stops sending the bill."
+  },
+  {
+   "id": "tra-google",
+   "ring": "transience",
+   "date": "2011-01-01",
+   "title": "The Google effect — remembering where, not what",
+   "text": "Later research, labeled as later. In 2011 Betsy Sparrow, Jenny Liu, and Daniel Wegner reported in Science that the internet had joined the transactive memory system — the arrangement, named by Wegner decades earlier, in which partners and colleagues hold each other's knowledge. Faced with hard questions, people were primed to think of computers; told a fact would be saved, they remembered less of it than people told it would be erased — and remembered better where it was filed than what it said. Memory had quietly changed its job description: from storing the information to storing the way back to it. The finding needs its caveat — the priming experiment later failed large replications, though the saved-versus-erased trade stands less tested rather than refuted. The framework reads it either way as transience with an address: the fading, outsourced by design."
+  },
+  {
+   "id": "tra-infantile",
+   "ring": "transience",
+   "date": "1993-01-01",
+   "title": "Infantile amnesia — the missing first years",
+   "text": "The deepest transience is at the start of life. Adults retain almost nothing episodic from before about age three or four — Freud named the blank infantile amnesia, and overestimated it, as he often did, to six or eight years. Usher and Neisser (1993) checked datable events instead of impressions: a sibling's birth or a hospitalization at age two could be recalled in fragments; a death or a move, not before three. The causes are plural and still argued — an immature hippocampus, the absence of language to file events in, no settled self to own them — and children plainly do form memories at two; they are lost faster, not never made. The first sin thus begins before the remembered life does: every autobiography opens mid-book, its first chapters reconstructed from other people's tellings."
+  },
+  {
+   "id": "tra-edition",
+   "ring": "transience",
+   "date": "2021-01-01",
+   "title": "The book revisited — the 2021 edition",
+   "text": "The book itself, revisited — a point about the map's own source. In 2021 Schacter published an updated edition for the twentieth anniversary, keeping the seven chapters and re-walking each sin through two decades of new evidence: smartphones and search engines in the omission chapters, social media and industrial misinformation in suggestibility, the constructive-simulation program his own laboratory had built since. The framework did not need an eighth sin; the century had mostly supplied new instruments for the old seven. This brain follows the updated edition's judgment in its later points — several of the additions on these rings are research the 2021 text itself takes up — and keeps the 2001 original as the spine, since the taxonomy, and the thesis that the sins are virtues' shadows, are the first edition's and stand unchanged."
+  },
+  {
    "id": "tra-open",
    "ring": "transience",
    "title": "Open: is transience one process, or many wearing one name?",
@@ -175,6 +203,20 @@
    "title": "The remedy — offload, don't exhort",
    "date": "2001-01-01",
    "text": "For this sin, Schacter's prescription is the most quotable in the book: do not resolve to pay more attention — arrange not to need it. External aids are the cure class: the fixed place for the keys, the note on the door, the alarm set at the moment the intention forms, the pillbox that shows whether today's dose is gone. An implementation intention — 'when I hang up my coat, I will…' — outsources the cue to the environment. The remedy works because it accepts the diagnosis: the encoding will not happen by willpower, so the world is enlisted to remember instead."
+  },
+  {
+   "id": "abs-weapon",
+   "ring": "absent-mindedness",
+   "date": "1987-01-01",
+   "title": "Weapon focus — the gun takes the attention",
+   "text": "The courtroom face of the unattended moment. A witness to a robbery remembers the gun in detail and the face hardly at all — not because fear erased the face, but because the weapon took the attention the face needed. Loftus, Loftus, and Messo (1987) tracked the eyes: shown a customer handing a cashier first a check, then a gun, viewers fixated the gun more often and longer, and afterward identified the man less accurately. Steblay's 1992 meta-analysis of nineteen studies sized the tax honestly — moderate for descriptions of the perpetrator, small for lineup identifications, growing with threat and brevity. It is absent-mindedness with the stakes showing: attention spent on the one object that might kill you is attention rationally spent — and the encoding it starved is the encoding a trial later demands."
+  },
+  {
+   "id": "abs-phone",
+   "ring": "absent-mindedness",
+   "date": "2017-01-01",
+   "title": "Brain drain — the phone face-down on the desk",
+   "text": "Later research, labeled as later. Ward, Duke, Gneezy, and Bos (2017) sat nearly eight hundred people before hard cognitive tests with their own phone in one of three places: face-down on the desk, in a pocket or bag, or in another room. Performance rose with distance — desk worst, other room best — though the phones were silent, off or ignored, and nobody reported feeling distracted. The authors call it brain drain: part of the mind is spent not-thinking about the phone, holding the door against a device engineered to be attended to. The cost fell hardest on the most phone-dependent. Absent-mindedness in 2001 was a failure to aim attention; this is its modern form — attention aimed correctly, and taxed anyway, by the mere presence of the thing it must keep refusing."
   },
   {
    "id": "abs-open",
@@ -245,6 +287,13 @@
    "title": "The remedy — cues, context, release",
    "date": "2001-01-01",
    "text": "Blocking's remedies follow from its mechanism. Retrace the context — where you learned it, what surrounded it — because retrieval paths run through context. Run structured cues (the alphabet, for a name's first letter) to feed activation to the sound layer. And then, counterintuitively, release: stop the struggle, let the ugly sisters lose their grip, and let the background search deliver its pop-up, as it reliably does. What the remedy never requires is panic about the store. Of the seven sins, this is the one where the correct diagnosis is itself most of the cure."
+  },
+  {
+   "id": "blo-rif",
+   "ring": "blocking",
+   "date": "1994-01-01",
+   "title": "Retrieval-induced forgetting — remembering buries its neighbors",
+   "text": "Remembering can cause forgetting. Anderson, Bjork, and Bjork (1994) had people study category members — fruit: orange, banana — then repeatedly retrieve some of them. On the final test, the practiced items were strong, as expected; the surprise was their unpracticed neighbors, recalled worse than items from categories never practiced at all. The suppression is selective in a telling way: it falls on the strong competitors that crowded the retrieval, and barely touches the weak ones — the signature of a system actively quieting rivals rather than being drowned by them. Whether the quieting is true inhibition or interference in disguise is still argued; the effect itself replicates. It is this ring's virtue with its mechanism exposed: the same suppression that keeps search clean writes some memories out of reach as its fee."
   },
   {
    "id": "blo-open",
@@ -324,6 +373,20 @@
    "text": "The prescription for this sin is a habit, not a technique: source scrutiny. Before acting on a consequential memory, ask the detective's question — how do I know this, and from where? Vividness is not evidence; confidence is not a source. Encoding helps too: distinctive, well-attended experiences give the source-monitoring inference better material to work with later, which is why the sins compound — an absent-minded encoding becomes a misattributed recollection. Schacter's remedies are rarely dramatic; this one is a pause and a question, applied at the moment the memory is about to be spent."
   },
   {
+   "id": "mis-confabulation",
+   "ring": "misattribution",
+   "date": "1889-01-01",
+   "title": "Confabulation — honest lying",
+   "text": "Misattribution with the brakes off. Sergei Korsakoff described the syndrome in 1887–89: patients, usually after years of alcohol and thiamine starvation wrecked the diencephalon, who could not lay down new memories — and who filled the holes, fluently and sincerely, with inventions. Asked where they had been, they produced a plausible day that never happened, and believed it. The field calls it honest lying. Kopelman (1987) sorted it in two: provoked confabulation, the ordinary gap-filling any faulty memory performs under questioning, and spontaneous confabulation, the unprompted kind, which needs frontal damage laid over the amnesia — the monitor that should reject the invention is itself down. Confabulation is the constructive system confessing its method: given a gap and no working source check, it does not leave a blank. It tells a story, and signs it."
+  },
+  {
+   "id": "mis-dejavu",
+   "ring": "misattribution",
+   "date": "2003-01-01",
+   "title": "Déjà vu — familiarity with no address",
+   "text": "Later synthesis, labeled as later. Déjà vu is misattribution's briefest case: a scene announces itself as remembered — vividly, specifically — while the rememberer knows it is new. Alan Brown's 2003 review gathered a century of surveys: about two-thirds of people report it, it fades with age, and it visits the tired and the stressed. The leading account is a divorce inside recognition: familiarity, the fast signal that says known, fires without recollection, the slower signal that says when and where. Cleary's experiments gave the divorce a cause — scenes laid out like earlier scenes that were never consciously registered drew the feeling in proportion to the resemblance. Nothing is misremembered here; a feeling is misattributed to a past that doesn't contain it, and for once the source monitor catches its own error in the act."
+  },
+  {
    "id": "mis-open",
    "ring": "misattribution",
    "title": "Open: where misattribution ends and invention begins",
@@ -392,6 +455,20 @@
    "title": "The remedy — interview discipline",
    "date": "2001-01-01",
    "text": "Because this sin is operated by other people, its remedies are largely disciplines imposed on the operators. Interviewers are taught to ask open questions and never lead; witnesses are warned that post-event information can contaminate; children's testimony is gathered under protocols built from the daycare era's lessons; the cognitive interview retrieves more by reconstructing context than by pressing for answers. For the individual, Schacter's counsel is the source-scrutiny habit of the neighboring ring, sharpened: treat a memory that arrived with help as testimony, and cross-examine it before you spend it."
+  },
+  {
+   "id": "sug-contagion",
+   "ring": "suggestibility",
+   "date": "2001-01-01",
+   "title": "Social contagion — memory catches from other people",
+   "text": "Published the year of the book itself, and the bridge between its laboratory and its century. Roediger, Meade, and Bergman (2001) sat a participant beside a confederate to recall household scenes they had both viewed; the confederate, taking his turns, calmly recalled objects that were never there — a toaster in the kitchen. Tested alone afterward, participants claimed the planted objects as their own memories, most when the viewing had been brief and the intruder fit the scene's schema. Warnings afterward shrank the effect without killing it. The misinformation effect had always arrived from an authority — an experimenter's question, a form. Contagion showed it travels peer to peer, in ordinary reminiscence, no authority required: one person's error, repeated in good faith, becomes another person's past."
+  },
+  {
+   "id": "sug-mandela",
+   "ring": "suggestibility",
+   "date": "2009-01-01",
+   "title": "The Mandela effect — a false memory with a population",
+   "text": "Later phenomenon, labeled as later. In 2009 Fiona Broome reported remembering that Nelson Mandela had died in a South African prison in the 1980s — he was freed in 1990 and died, a former president, in 2013 — and found crowds online who shared the memory in detail. The Mandela effect became the popular name for false memories with a population: the Berenstain Bears remembered as 'Berenstein,' a Sinbad genie film, Shazaam, that was never made. The science underneath is this ring's and its neighbor's: schemas supply the plausible version, repetition across tellers supplies the confidence, and the internet industrialized both. Bainbridge and Prasad (2022) found the errors are not random — strangers misremember the same icons the same way. Suggestibility in 2001 needed an interviewer. It now needs only a feed."
   },
   {
    "id": "sug-open",
@@ -464,6 +541,13 @@
    "text": "Against an editor who works silently and continuously, the remedy is an archive that does not take instructions: the diary kept at the time, the dated letter, the prediction written down before the outcome, the measurement taken before the intervention. Records do not defeat bias in the moment of remembering — nothing does — but they give the rememberer an appeal court. For hindsight specifically, the standard discipline is to consider the opposite: reconstruct, deliberately, how the outcome could have gone the other way. Schacter's remedies on this ring are the historian's virtues made personal: keep documents, date them, and let them contradict you."
   },
   {
+   "id": "bia-stereotype",
+   "ring": "bias",
+   "date": "2001-01-01",
+   "title": "Stereotypical bias — the generic past",
+   "text": "The fifth of the book's five biases, and the one that aims outward. Consistency, change, hindsight, and egocentrism re-edit the rememberer's own past; stereotypical bias re-edits other people. Experience compresses groups into generic knowledge — what members of a kind are generally like — and the generic version then governs what is noticed, stored, and later recalled about the individual: stereotype-consistent details are remembered, inconsistent ones dropped or bent, and people can come to 'remember' the names of criminals who never existed because the names fit the story being told. Schacter is blunt about the stakes: this is the bias that fuels prejudice with borrowed evidence, memory supplying the past a stereotype requires. Its virtue is the same compression that makes all generic knowledge possible — the mind cannot store everyone as an exception. The sin is letting the summary testify about the person."
+  },
+  {
    "id": "bia-open",
    "ring": "bias",
    "title": "Open: distortion, or a life story doing its work?",
@@ -532,6 +616,20 @@
    "title": "Working with persistence — exposure and updating",
    "date": "2000-01-01",
    "text": "The remedies for this sin share a counterintuitive shape: they approach the memory rather than flee it. Exposure-based therapies have the sufferer recollect the event repeatedly in safety, until the alarm learns the difference between remembering and danger. Later research, labeled as later, added a mechanism: Nader, Schafe, and LeDoux showed in 2000 that a recalled memory becomes temporarily labile — reconsolidation — opening a window in which its emotional charge might be updated; the human therapeutic program built on this is promising and still contested. Schacter's era knew the exposure half; the updating half is the framework's frontier, and this brain marks it as both."
+  },
+  {
+   "id": "per-hsam",
+   "ring": "persistence",
+   "date": "2006-01-01",
+   "title": "The woman who can't forget — Jill Price and HSAM",
+   "text": "Later research, labeled as later — the modern answer to Luria's S. In 2000 a woman wrote to James McGaugh's laboratory describing her memory as 'nonstop, uncontrollable, and totally exhausting.' Studied as AJ and later named publicly as Jill Price, she could give, for nearly any date from her adolescence on, the day of the week and what she had done — verified against a diary kept for decades. Parker, Cahill, and McGaugh published the case in 2006 as highly superior autobiographical memory, HSAM; a small cohort has since been gathered. The gift is narrow, and the narrowness is the finding: her rote memory is ordinary, and she could not say what her interviewers had been wearing hours earlier. Persistence, in her, is total for the self's timeline and unremarkable everywhere else — the sin with the volume turned all the way up, in one channel only."
+  },
+  {
+   "id": "per-involuntary",
+   "ring": "persistence",
+   "date": "1996-01-01",
+   "title": "Involuntary memory — the past arrives uninvited, usually kindly",
+   "text": "Persistence is usually introduced by its pathology; Berntsen's diary studies began with its normality. From 1996, Dorthe Berntsen had people record the memories that arrived unbidden in daily life — no retrieval attempted, the past simply presenting itself at a cue. They came often, they skewed pleasant, and they behaved like ordinary autobiographical memories in every measured way. The later work drew the conclusion the framework needs: recurrent involuntary memories after trauma are not a separate machinery but this ordinary mechanism running on terrible material — the 2008 studies found them in tsunami survivors and in the general population alike, varying in content rather than in kind. The 3 a.m. replay on this ring is the same event at lower stakes. Intrusion is not memory malfunctioning; it is memory's default delivery, and persistence is what happens when what it delivers cannot be set down."
   },
   {
    "id": "per-argument",
@@ -1131,6 +1229,286 @@
    "from": "abs-named",
    "to": "abs-prospective",
    "why": "Definition to largest province: the unattended moment, then its most consequential territory — the intention that lapses in the future tense."
+  },
+  {
+   "from": "tra-flashbulb",
+   "to": "tra-named",
+   "why": "The flashbulb was supposed to be transience's exception — the one memory time could not fade. It is instead its most confident exhibit."
+  },
+  {
+   "from": "tra-flashbulb",
+   "to": "tra-curve",
+   "why": "Ebbinghaus's curve, run on the day the news broke: the same slope, wearing ceremonial dress."
+  },
+  {
+   "from": "tra-flashbulb",
+   "to": "per-mechanism",
+   "why": "Emotion's amplifier consolidates the event; the reception scene — where you stood when you heard — gets no such protection, and drifts."
+  },
+  {
+   "from": "tra-flashbulb",
+   "to": "bia-hindsight",
+   "why": "Confidence that survives correction is hindsight's cousin: the present self, certain it remembers, editing out its own earlier account."
+  },
+  {
+   "from": "tra-google",
+   "to": "tra-named",
+   "why": "Transience, outsourced: the fading still happens, but the address of the fact is kept where the fact itself was dropped."
+  },
+  {
+   "from": "tra-google",
+   "to": "abs-remedy",
+   "why": "The remedy for absent-mindedness was offloading — lists, notes, other people. The search engine is that remedy become infrastructure, and it bills the same account."
+  },
+  {
+   "from": "tra-google",
+   "to": "tra-remedy",
+   "why": "The book's remedy said work at encoding; the Google effect is what happens when the environment offers to skip the work."
+  },
+  {
+   "from": "tra-google",
+   "to": "tra-edition",
+   "why": "The 2021 updated edition takes this study up itself — the framework absorbing its own evidence."
+  },
+  {
+   "from": "tra-infantile",
+   "to": "tra-named",
+   "why": "The first sin's first territory: before fading can be measured across years, it has already taken the opening years entire."
+  },
+  {
+   "from": "tra-infantile",
+   "to": "tra-curve",
+   "why": "The forgetting curve at its steepest: not never encoded — children remember at two — but lost faster than the adult system loses."
+  },
+  {
+   "from": "tra-infantile",
+   "to": "tra-ribot",
+   "why": "Ribot's gradient protects the oldest memories best; infantile amnesia is the boundary case, where there is nothing yet for the gradient to protect."
+  },
+  {
+   "from": "tra-infantile",
+   "to": "mis-constructive",
+   "why": "The missing years get rebuilt from photographs and family stories — Bartlett's construction doing duty for a record that was never kept, sources untraceable."
+  },
+  {
+   "from": "tra-edition",
+   "to": "tra-framework",
+   "why": "The framework point's own sequel: the 1999 paper and 2001 book, re-examined by their author twenty years on."
+  },
+  {
+   "from": "tra-edition",
+   "to": "tra-google",
+   "why": "The updated edition's signature new exhibit — reliance on Google is its stated opening question."
+  },
+  {
+   "from": "tra-edition",
+   "to": "sug-mandela",
+   "why": "Industrial misinformation is the updated edition's suggestibility problem; the Mandela effect is its folk name."
+  },
+  {
+   "from": "tra-edition",
+   "to": "per-argument",
+   "why": "The argument continues — and here the author himself returns to argue it, with two decades of receipts."
+  },
+  {
+   "from": "abs-weapon",
+   "to": "abs-named",
+   "why": "Absent-mindedness defined by its costliest instance: the moment was encoded — just not the part the court will ask about."
+  },
+  {
+   "from": "abs-weapon",
+   "to": "abs-mechanism",
+   "why": "Automatic pilot inverted: not attention idling, but attention seized — the unattended field around the weapon is where this failure lives."
+  },
+  {
+   "from": "abs-weapon",
+   "to": "abs-cost",
+   "why": "The cost point's forensic form: a lapse of attention at a robbery becomes, years later, the weakest evidence in the room."
+  },
+  {
+   "from": "abs-weapon",
+   "to": "mis-cotton",
+   "why": "The two halves of the eyewitness failure: weapon focus starves the encoding, and Thompson's story shows what the starved encoding later convicts."
+  },
+  {
+   "from": "abs-phone",
+   "to": "abs-named",
+   "why": "The unattended moment, modernized: nothing was missed because the phone rang — it never had to ring."
+  },
+  {
+   "from": "abs-phone",
+   "to": "abs-virtue",
+   "why": "Attention is scarce, said the virtue; the phone taxes the scarcity even face-down and silent — scarcity with a standing charge."
+  },
+  {
+   "from": "abs-phone",
+   "to": "abs-everyday",
+   "why": "Keys, glasses, the room you entered — the everyday inventory now has a permanent resident."
+  },
+  {
+   "from": "abs-phone",
+   "to": "abs-remedy",
+   "why": "Offload, don't exhort — but the offload device is itself the tax; the remedy and the sin in one object."
+  },
+  {
+   "from": "blo-rif",
+   "to": "blo-virtue",
+   "why": "The virtue point proposed inhibition to explain blocking; retrieval-induced forgetting is the laboratory demonstration that the inhibition is real and routine."
+  },
+  {
+   "from": "blo-rif",
+   "to": "blo-named",
+   "why": "Blocking, manufactured on schedule: practice a memory's rivals and the memory becomes, measurably, stored but unreachable."
+  },
+  {
+   "from": "blo-rif",
+   "to": "blo-tot",
+   "why": "The tip of the tongue is blocking felt from inside; RIF is the same unreachability with the cause under experimental control."
+  },
+  {
+   "from": "blo-rif",
+   "to": "blo-open",
+   "why": "The open question — blocker as symptom or cause — is RIF's live debate: inhibition itself, or interference wearing inhibition's clothes."
+  },
+  {
+   "from": "mis-confabulation",
+   "to": "mis-named",
+   "why": "Misattribution at clinical amplitude: not the right memory with the wrong source, but a manufactured memory with no source at all, believed entire."
+  },
+  {
+   "from": "mis-confabulation",
+   "to": "mis-source",
+   "why": "Source monitoring is the faculty whose failure this is: Korsakoff's patients show what the inference engine produces when its checker is destroyed."
+  },
+  {
+   "from": "mis-confabulation",
+   "to": "mis-constructive",
+   "why": "Bartlett's rebuilding, without Bartlett's brakes — construction filling a total gap instead of a partial one."
+  },
+  {
+   "from": "mis-confabulation",
+   "to": "sug-confession",
+   "why": "The confession point borrows this word for suspects who invent details to fit a guilt they don't remember; the clinic is where the word earned its meaning."
+  },
+  {
+   "from": "mis-dejavu",
+   "to": "mis-named",
+   "why": "A misattribution with no memory attached: the source judgment fires — 'past' — over an event that has no past."
+  },
+  {
+   "from": "mis-dejavu",
+   "to": "mis-source",
+   "why": "Familiarity is one of source monitoring's raw signals; déjà vu is that signal arriving with its paperwork missing."
+  },
+  {
+   "from": "mis-dejavu",
+   "to": "mis-fame",
+   "why": "False fame is déjà vu's laboratory sibling: yesterday's nobody feels known today because familiarity outlived its source."
+  },
+  {
+   "from": "mis-dejavu",
+   "to": "abs-mechanism",
+   "why": "Brown's attentional account runs through this ring's neighbor: a scene glimpsed on automatic pilot, then met again awake, wears the first glimpse as false antiquity."
+  },
+  {
+   "from": "sug-contagion",
+   "to": "sug-misinformation",
+   "why": "The same effect through a different door: Loftus's false detail arrived by an authority's question; contagion's arrives by a peer's honest turn in conversation."
+  },
+  {
+   "from": "sug-contagion",
+   "to": "sug-named",
+   "why": "Suggestibility's social proof: the borrowed past needs no interrogator — a fellow witness with a good memory for things that weren't there suffices."
+  },
+  {
+   "from": "sug-contagion",
+   "to": "mis-source",
+   "why": "What makes the planted item durable is the source error: heard from a companion, later remembered as seen with one's own eyes."
+  },
+  {
+   "from": "sug-contagion",
+   "to": "sug-mandela",
+   "why": "Contagion is the Mandela effect's mechanism at table scale — one voice plants, repetition naturalizes."
+  },
+  {
+   "from": "sug-mandela",
+   "to": "sug-contagion",
+   "why": "The laboratory effect at population scale: millions of confederates, none of them confederates, each confirming the others."
+  },
+  {
+   "from": "sug-mandela",
+   "to": "mis-drm",
+   "why": "The lure word grown to cultural size: 'Berenstein' is the sleep of the Berenstain list — the gist-consistent item the schema insists was presented."
+  },
+  {
+   "from": "sug-mandela",
+   "to": "sug-imagination",
+   "why": "Imagination inflation, crowdsourced: each retelling is a rehearsal, and rehearsal is what turns the imagined into the remembered."
+  },
+  {
+   "from": "sug-mandela",
+   "to": "sug-named",
+   "why": "The borrowed past, borrowed from everyone at once — suggestibility after the interview room became a network."
+  },
+  {
+   "from": "bia-stereotype",
+   "to": "bia-named",
+   "why": "One of the five biases the book itself names, filed here to complete its author's list: the present self re-edits not its own past but other people's."
+  },
+  {
+   "from": "bia-stereotype",
+   "to": "bia-ego",
+   "why": "Greenwald's totalitarian ego keeps a generic archive as well as a personal one; the stereotype is the archive's social shelf."
+  },
+  {
+   "from": "bia-stereotype",
+   "to": "mis-constructive",
+   "why": "Bartlett showed stories migrating toward the teller's schemas; the stereotype is the schema a culture hands the teller ready-made."
+  },
+  {
+   "from": "bia-stereotype",
+   "to": "bia-consistency",
+   "why": "The pair of them: consistency bias makes the past self resemble the present one; stereotypical bias makes other people resemble their category."
+  },
+  {
+   "from": "per-hsam",
+   "to": "per-luria",
+   "why": "The two who could not forget, a century apart: his gift was general and synesthetic, hers autobiographical only — and both paid for the archive."
+  },
+  {
+   "from": "per-hsam",
+   "to": "per-named",
+   "why": "Persistence as a life condition rather than an intrusion: the memory that will not leave, expanded to every day she has lived."
+  },
+  {
+   "from": "per-hsam",
+   "to": "mis-drm",
+   "why": "Patihis (2013) ran this ring's neighbor's paradigm on HSAM minds: the lure word fooled them at the ordinary rate. The archive is vast; the librarian is the same."
+  },
+  {
+   "from": "per-hsam",
+   "to": "per-argument",
+   "why": "The thesis at its extreme test: if any mind should escape the sins, it is this one — and the sins, being byproducts of the machinery itself, are present in full."
+  },
+  {
+   "from": "per-involuntary",
+   "to": "per-ptsd",
+   "why": "The extreme face, reframed: Berntsen's work argues the intrusion in PTSD is this ordinary mechanism at pathological intensity, not a separate broken part."
+  },
+  {
+   "from": "per-involuntary",
+   "to": "per-everyday",
+   "why": "The 3 a.m. replay is the diary studies' finding in miniature — the past arriving unbidden is the rule, not the exception."
+  },
+  {
+   "from": "per-involuntary",
+   "to": "per-mechanism",
+   "why": "The mechanism from the delivery side: cue-driven, associative, nearly no executive control — emotion's amplifier decides what gets delivered twice."
+  },
+  {
+   "from": "per-involuntary",
+   "to": "per-virtue",
+   "why": "The smoke alarm's quiet hours: a system that surfaces the past unasked is a warning system even when all it surfaces is a good day."
   }
  ]
 }

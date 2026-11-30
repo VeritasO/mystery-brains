@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "space",
  "title": "APOLLO 11 — the first footsteps on another world, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing, under 80's open brain latitude (2026-11-29): Apollo 11 joins the Elsewhere shelf, the library's subjects beyond its cases. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an event, not a mystery. Its subject is Apollo 11: the race that demanded it, the machine that flew it, the three men who rode it and the 400,000 who built it, the landing of July 20, 1969, the world that watched it happen live, the science it carried home, and the legacy it has never stopped casting. There are no suspects here and nothing to solve; there is only the record, organized. Where the record itself is argued over — a single letter inside the most famous sentence ever spoken, the exact seconds of fuel that remained — the argument is mapped honestly and labeled as debated. Every point stands on a ring; every connection says why it exists. Begin at the centre.",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing, under 80's open brain latitude (2026-11-29): Apollo 11 joins the Elsewhere shelf, the library's subjects beyond its cases. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an event, not a mystery. Its subject is Apollo 11: the race that demanded it, the machine that flew it, the three men who rode it and the 400,000 who built it, the landing of July 20, 1969, the world that watched it happen live, the science it carried home, and the legacy it has never stopped casting. There are no suspects here and nothing to solve; there is only the record, organized. Where the record itself is argued over — a single letter inside the most famous sentence ever spoken, the exact seconds of fuel that remained — the argument is mapped honestly and labeled as debated. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — adds the record's missing machinery and witnesses: Luna 15 and the Zond tortoises; Apollo 9's first free flight of the lander; Deke Slayton, who chose the crews; the backup crew; the insurance covers; Armstrong's flying-bedstead ejection; Aldrin's communion and the goodwill disc, given points of their own; the missing 'a', argued in full; the mascons; the restored Mission Control room; the open question of Eagle's fate; and the rocket re-projected on the Washington Monument at fifty years. Every point stands on a ring; every connection says why it exists. Begin at the centre.",
  "core": {
   "id": "core",
   "title": "TRANQUILITY BASE — the whole world held its breath",
@@ -121,6 +121,27 @@
    "text": "Kennedy's charge named no crew, no rocket, and no method — only a goal and a date: before the decade was out. Apollo 11 landed on July 20, 1969, five months inside the deadline, eight years and two months after the charge was given. Kennedy did not live to see it; he was assassinated in November 1963. The mission that fulfilled his sentence carried, among its silent cargo, the knowledge that the man who set the clock had not heard it finish — it was President Nixon, not Kennedy, who took the telephone call to the Moon."
   },
   {
+   "id": "rac-zond",
+   "ring": "race",
+   "date": "1968-09-18",
+   "title": "Zond — the tortoises that went first",
+   "text": "The first living creatures to travel to the Moon and back were not men but two Russian steppe tortoises. On September 14, 1968, the Soviet Union launched Zond 5 — an uncrewed test of the 7K-L1, the ship built to carry cosmonauts around the Moon — with the tortoises, wine flies, worms and plants aboard. On September 18 it swung 1,950 kilometres above the lunar far side; on September 21 it splashed down in the Indian Ocean, off course but intact, its passengers alive and about a tenth lighter. The flight did not cause Apollo 8's gamble — NASA had taken that decision in August, on intelligence and on the lunar module's delays — but it proved the fear behind the gamble was rational: the circumlunar ship worked, and the next one might carry men. The tortoises had gone where no life had been, three months before Borman, Lovell and Anders followed."
+  },
+  {
+   "id": "rac-apollo9",
+   "ring": "race",
+   "date": "1969-03-03",
+   "title": "Apollo 9 — Spider flies free",
+   "text": "Between Apollo 8's Christmas and Apollo 10's rehearsal stands the flight that proved the lander. Apollo 9 (March 3–13, 1969) carried James McDivitt, David Scott and Russell Schweickart in the first complete Apollo stack: command module Gumdrop and lunar module Spider. On March 7, McDivitt and Schweickart flew Spider free — up to some 180 kilometres from Gumdrop — and brought her back: the first flight of a crewed spacecraft that could never survive return through an atmosphere, flown on faith in rendezvous. Schweickart, sick for two days with space motion sickness, had his planned spacewalk cut down to standing on Spider's porch in gold-painted foot restraints while Scott watched from Gumdrop's hatch. The descent engine fired, the ascent engine fired, the backpack worked. After Apollo 9, only one thing about the landing remained untested: the landing."
+  },
+  {
+   "id": "rac-luna15",
+   "ring": "race",
+   "date": "1969-07-13",
+   "title": "Luna 15 — the other ship at the Moon",
+   "text": "Apollo 11 did not go to the Moon alone. On July 13, 1969 — three days before the Saturn V — the Soviet Union launched Luna 15, a robot sample-return ship meant to scoop lunar soil and bring it home before the Americans could, and so steal the landing's thunder with a machine. It entered lunar orbit on July 17 and waited there, changing orbit, while Eagle descended. Fearing its transmissions might interfere, NASA did something the race had never seen: Apollo 8's Frank Borman — fresh from a goodwill visit to Moscow — telephoned Academician Mstislav Keldysh, and the Soviet Academy telegraphed Luna 15's orbital details to Borman's home and to the White House. Terrain worries held the probe an extra day. On July 21, at 15:50 UTC, Luna 15 began its descent and crashed into the Sea of Crises at some 480 kilometres an hour, roughly 550 kilometres from Tranquility Base — two hours before Eagle lifted off. The race's last act was a wreck no one announced."
+  },
+  {
    "id": "mac-saturn",
    "ring": "machine",
    "title": "Saturn V — the tallest fire",
@@ -189,6 +210,13 @@
    "title": "Splashdown — the machine's last test",
    "date": "1969-07-24",
    "text": "Columbia re-entered the atmosphere on July 24, 1969 at nearly 40,000 kilometres per hour, its heat shield enduring roughly 2,760 degrees Celsius before three parachutes lowered it into the Pacific near Hawaii. Recovery swimmers from the USS Hornet attached a flotation collar; the crew emerged wearing isolation garments, against the remote possibility of lunar contagion, and went straight into a quarantine van. The machine had done everything asked of it. The men inside were home — and formally, for 21 days, still not allowed to touch anyone."
+  },
+  {
+   "id": "mac-rollout",
+   "ring": "machine",
+   "date": "1969-05-20",
+   "title": "The slowest miles — rollout to the pad",
+   "text": "Before the Saturn V flew 384,000 kilometres, it had to travel five and a half. On May 20, 1969, the assembled Apollo 11 stack — 363 feet of rocket on its mobile launcher — rode out of the Vehicle Assembly Building atop a crawler-transporter, among the largest self-propelled land vehicles ever built, and inched down the purpose-built crawlerway to Launch Pad 39A at about a mile an hour, the whole journey taking most of a day. The crawler's hydraulics kept the tower level on the crawlerway's grade, holding the rocket upright against its own enormous leverage. It was the mission's first public appearance and its slowest: a skyscraper moved like furniture, while Apollo 10 — the dress rehearsal — was still on its way to the Moon. Everything after this was faster."
   },
   {
    "id": "crw-armstrong",
@@ -261,6 +289,34 @@
    "text": "Behind the three names everyone knows stood some 400,000 others: the seamstresses who sewed the suits, the 'Little Old Ladies' who wove the computer's memory, the technicians who fuelled Saturn V in the Florida night, the trackers in Australia who caught the signal. Apollo was the largest peacetime technological undertaking in history, and most of its crew never saw their names in a headline. This brain's structure is their monument: three men at the sharp end of a pyramid of hundreds of thousands."
   },
   {
+   "id": "crw-slayton",
+   "ring": "crew",
+   "date": "1969-01-09",
+   "title": "Deke Slayton — the man who chose the crews",
+   "text": "Donald 'Deke' Slayton (1924–1993) was one of the Mercury Seven, grounded in March 1962 — weeks before his own orbital flight — by an irregular heartbeat, idiopathic atrial fibrillation. NASA made him instead the keeper of everyone else's flights: first chief of the Astronaut Office, then director of flight crew operations, the man who made every Mercury, Gemini and Apollo crew assignment. His instrument was a rotation: a crew backed up one mission and flew as prime three missions later. That system is why Apollo 11 was commanded by Apollo 8's backup commander — Armstrong's seat was decided by a rota, not a contest — and on January 9, 1969, Slayton's choices were announced to the world. It was also Slayton who told Aldrin to keep his communion remarks general. Cleared at last in 1972, he flew in 1975 on Apollo–Soyuz, aged 51, sixteen years after his selection — the Mercury astronaut who had to wait for détente to reach space."
+  },
+  {
+   "id": "crw-backups",
+   "ring": "crew",
+   "date": "1969-07-16",
+   "title": "The backup crew — the men who stood ready",
+   "text": "Behind Armstrong, Collins and Aldrin stood a second crew, trained to the same standard and ready to fly the mission if illness or accident intervened: commander James Lovell, command module pilot William Anders, lunar module pilot Fred Haise. Lovell and Anders had just flown Apollo 8; they came straight from circling the Moon to standing behind the men who would land on it. Anders had already decided to leave NASA that August for the National Aeronautics and Space Council, so Ken Mattingly trained in parallel beside him in case the launch slipped past July. By Slayton's rotation, a backup crew was a prime crew in waiting, three missions down the line — and so this shadow crew duly rotated forward: Lovell, Haise and Mattingly became the prime crew of Apollo 13, the mission that would need everything the backup system had taught them about being ready."
+  },
+  {
+   "id": "crw-insurance",
+   "ring": "crew",
+   "date": "1969-07-16",
+   "title": "The insurance covers — autographs against disaster",
+   "text": "The three men of Apollo 11 could not buy life insurance at any price a government salary could pay — no underwriter would price a first landing on the Moon. So in the quiet hours of their pre-flight quarantine they manufactured their own: hundreds of postal covers, signed by all three, which a trusted friend, Al Bishop, had postmarked at Kennedy Space Center on launch day and in Houston on landing day, and which were divided evenly among the three families. If the crew did not come home, the widows could sell the covers, one by one, to collectors, for years. The covers were never needed. They survive as artifacts — Aldrin's own provenance letters, written when his came to auction, tell the arrangement plainly — and the practice outlived the mission: every Apollo crew through Apollo 16 signed its insurance before it flew."
+  },
+  {
+   "id": "crw-llrv",
+   "ring": "crew",
+   "date": "1968-05-06",
+   "title": "The flying bedstead — Armstrong's closest call",
+   "text": "Fourteen months before the landing, Neil Armstrong nearly died a mile from his desk. The Lunar Landing Research Vehicle — the 'flying bedstead', an open frame whose jet engine cancelled five-sixths of its weight so a pilot could rehearse the descent's final minutes in something like lunar gravity — was the only true rehearsal for hand-flying the lander. On May 6, 1968, over Ellington Field, a helium leak silently drained the propellant feeding Armstrong's attitude thrusters; at about 200 feet the bedstead rolled beyond recovery, and he ejected a fraction of a second before it struck the ground and burned. His only injury was a bitten tongue. Within the hour, Alan Bean found him at his office desk doing paperwork: 'I just heard the funniest story — that you bailed out of the LLRV an hour ago.' 'Yeah, I did. I lost control and had to bail out of the darn thing.' The calm that landed Eagle had been tested here first."
+  },
+  {
    "id": "lan-undock",
    "ring": "landing",
    "title": "Powered descent — the point of no return",
@@ -329,6 +385,27 @@
    "title": "The speech that was never given",
    "date": "1969-07-18",
    "text": "In the White House files sat a contingency address, written by speechwriter William Safire 'In Event of Moon Disaster,' to be read if the landing stranded the crew: 'Fate has ordained that the men who went to the Moon to explore in peace will stay on the Moon to rest in peace.' It was never broadcast. The file — memo, text, and the plan to cut communications and commend the men's souls to 'the deepest of the deep' — surfaced thirty years later, the mission's shadow document: proof that the triumph had been planned alongside its elegy."
+  },
+  {
+   "id": "lan-communion",
+   "ring": "landing",
+   "date": "1969-07-20",
+   "title": "Communion at Tranquility — the first meal on the Moon",
+   "text": "In the stillness after touchdown, before the moonwalk, Buzz Aldrin kept an appointment. Aldrin was an elder of Webster Presbyterian Church, outside Houston; its pastor, Dean Woodruff, had given him a small silver chalice, and in his personal preference kit he carried a wafer and a little wine. He radioed Houston: 'I would like to request a few moments of silence... to invite each person listening in, wherever and whomever he may be, to contemplate for a moment the events of the past few hours and to give thanks in his or her own way.' Then, off the air, he read John 15:5 from a handwritten card — 'I am the vine, you are the branches' — and ate and drank, while Armstrong watched in silence. Deke Slayton had asked him to keep his words general: Madalyn Murray O'Hair's lawsuit over Apollo 8's Genesis reading was still working through the courts, and NASA wanted no second controversy. Aldrin wrote later that in the Moon's one-sixth gravity 'the wine curled slowly and gracefully up the side of the cup' — the first liquid ever poured on the Moon, and the first food eaten there, were the elements of communion. His church still marks Lunar Communion Sunday every year."
+  },
+  {
+   "id": "lan-disc",
+   "ring": "landing",
+   "date": "1969-07-21",
+   "title": "The goodwill disc — seventy-three nations in a half-dollar",
+   "text": "Near the end of the moonwalk, Armstrong reminded Aldrin of the small bag in his sleeve pocket. In it, among memorial items — an Apollo 1 patch, and medals honouring Gagarin and Komarov that Frank Borman had brought back from Moscow — was a disc of silicon the size of a half-dollar, in an aluminium case. Etched into it by the Sprague Electric Company, using the photolithography of integrated circuits, at two-hundred-fold reduction, were goodwill messages from the leaders of 73 countries, statements of four American presidents, and the names of Congress's and NASA's leadership; around its rim: 'From Planet Earth — July 1969.' Aldrin tossed it onto the dust; Armstrong nudged it with his boot. It is the plaque's microscopic twin: the world speaking to the Moon in letters too small to read without a microscope, left in the same dust as the footprints."
+  },
+  {
+   "id": "lan-missinga",
+   "ring": "landing",
+   "date": "1969-07-21",
+   "title": "The missing 'a' — the most debated syllable in history",
+   "text": "DEBATED — the record is presented, not settled. Armstrong said he composed the line after landing, and maintained for the rest of his life that he spoke it as intended: 'That's one small step for a man.' The transmission the world heard carries no audible 'a', and NASA's transcript prints it bracketed — [a] — supplied, not heard. In 2006, Australian programmer Peter Shann Ford's waveform analysis found a roughly 35-millisecond trace where the syllable should be, evidence, he argued, that it was spoken but swallowed by the radio link; Armstrong called the conclusion 'persuasive.' In 2009, forensic linguist John Olsson, working from a re-digitised tape, found no room for the syllable at all; other linguists agreed the acoustics were against Ford. In 2013, researchers at Michigan State and Ohio State showed that speakers from Armstrong's native central Ohio habitually blend 'for a' into a single 'frrr(uh)' — and that the duration of Armstrong's 'for' sits inside the overlap, consistent with the word being there and being unhearable. Armstrong's own closing word on it, to his biographer: 'I would hope that history would grant me leeway for dropping the syllable and understand that it was certainly intended, even if it wasn't said — although it actually might have been.'"
   },
   {
    "id": "wat-600m",
@@ -401,6 +478,13 @@
    "text": "Ask anyone old enough and they can tell you where they watched: the living room, the barracks, the hospital ward, the street outside the television shop. The landing became one of the small set of events by which a generation files its own biography — a 'flashbulb memory' studied by psychologists ever since. That sharedness was the mission's unplanned payload: not just that humans reached the Moon, but that humans watched it together, and knew that they were watching it together."
   },
   {
+   "id": "wat-launch",
+   "ring": "watching",
+   "date": "1969-07-16",
+   "title": "Launch morning — a million people looked up",
+   "text": "The watching began in person. On July 16, 1969, an estimated one million people — several times Brevard County's own population — packed the beaches, causeways, riverbanks and boats around Cape Kennedy, in heat that began before dawn; windows rattled in Cocoa Beach when the Saturn V lit. The guest lists mixed the republic's two eras of flight: former President Lyndon Johnson and Vice President Spiro Agnew watched from the VIP stands, while Charles Lindbergh — who had crossed the Atlantic alone forty-two years before, and had come as Armstrong's guest — shunned the stands and watched with his wife from a nearby sand dune. At 13:32 UTC the rocket rose, and for eight minutes the crowd felt the launch as much as saw it, in the chest and through the ground. The landing's 600 million would watch on screens; the first audience watched with their feet in the sand."
+  },
+  {
    "id": "sci-samples",
    "ring": "science",
    "title": "21.55 kilograms of another world",
@@ -471,6 +555,13 @@
    "text": "In 2008, new instruments re-examined Apollo volcanic glass beads and found water locked inside them — overturning the post-Apollo consensus that the Moon is bone dry and pointing to a wetter lunar interior than the 1969 samples were once read as proving. It is the standing lesson of the collection: the rocks have not changed since 1969; the questions and instruments have. A curated sample is a message to future scientists, and Apollo's curators in Houston still allocate grams of it, year after year, to experiments their collectors could not have imagined."
   },
   {
+   "id": "sci-mascons",
+   "ring": "science",
+   "date": "1968-08-16",
+   "title": "The lumpy Moon — mascons",
+   "text": "In August 1968, Science carried a discovery made from radio signals: Paul Muller and William Sjogren of the Jet Propulsion Laboratory, reducing Doppler tracking of the Lunar Orbiter probes, found the spacecraft repeatedly speeding up as they crossed the Moon's ringed seas. Beneath the great lava basins sit mass concentrations — mascons — slabs of dense basalt filling the old impact bowls, pulling measurably harder than the crust around them; over the largest, gravity runs about half a percent strong. The Moon's gravity is lumpy, and everything flown low over it is tugged off its predicted path — a perturbation later Apollo orbiters and subsatellites would be dragged down by, and one of the causes the record names for Apollo 11's descent orbit delivering Eagle miles beyond its aiming point, over the boulder field Armstrong had to overfly. The navigators had found the Moon's hidden weights less than a year before men had to land between them."
+  },
+  {
    "id": "leg-apollo17",
    "ring": "legacy",
    "title": "Apollo 17 — the last footsteps, 1972",
@@ -539,6 +630,27 @@
    "title": "The next first step — who, and when",
    "date": "2026-01-01",
    "text": "The question Apollo 11 leaves open is literal: whose boot makes the next first print, and in what year? Artemis aims to answer it this decade; other nations and private companies are building their own lunar roads. Whoever goes will land in a world that watches differently — on phones, in fragments — and will walk out past sites already old enough to be heritage. The 1969 landing will then become what it has always been becoming: not the end of a story, but the first chapter of one."
+  },
+  {
+   "id": "leg-missioncontrol",
+   "ring": "legacy",
+   "date": "2019-06-28",
+   "title": "The room restored — Mission Control as it was",
+   "text": "The room where the landing was directed has been rebuilt into its own past. The Apollo Mission Operations Control Room, on the third floor of Building 30 at the Johnson Space Center — a National Historic Landmark since 1985 — was decommissioned in 1992 and left to fade. Between 2017 and 2019, a restoration of more than five million dollars — the city of Webster contributing 3.5 million, thousands of donors the rest — returned it to exactly July 20, 1969: the consoles live again with the landing's own data, the big board lit, and the surfaces dressed with rotary phones, flight-plan binders, coffee cups and ashtrays, the wallpaper and carpet matched from surviving original swatches. It reopened in June 2019, days before the fiftieth anniversary. Gene Kranz sat down at his flight director's console and said he could hear the controllers talking, fifty years gone. The tapes of the voices were rescued separately; this is the room they were spoken in, rescued the same way."
+  },
+  {
+   "id": "leg-eagle",
+   "ring": "legacy",
+   "date": "2021-05-20",
+   "title": "Where is Eagle? — the ascent stage's unknown fate",
+   "text": "OPEN QUESTION — an argument, labeled as one; no observation supports it yet. When Armstrong and Aldrin had transferred to Columbia, Eagle's ascent stage was cast loose, at 23:41 UTC on July 21, 1969, into a retrograde lunar orbit, last tracked at about 99 by 117 kilometres. Later lunar modules were deliberately crashed for seismology; Eagle was simply let go. The standard account says its orbit decayed and it struck the Moon long ago — but no one saw it fall, no crater has been identified, and NASA's catalogue lists its location as unknown. In 2021, independent researcher James Meador published simulations, built on the GRAIL mission's gravity map, showing that an orbit like Eagle's can be quasi-periodically stable — eccentricity and apsidal precession feeding back on each other — and argued that the ascent stage might still be circling the Moon today, detectable by radar if it survives. The caveats stand in his own paper: leaking propellant or slow breakup could have destroyed it at any time in fifty years. Of all Apollo 11's artifacts, the one that carried men off the Moon is the one whose address is missing."
+  },
+  {
+   "id": "leg-apollo50",
+   "ring": "legacy",
+   "date": "2019-07-19",
+   "title": "A rocket on the Monument — Apollo 50",
+   "text": "In July 2019, fifty years on, Washington staged the landing again — at full scale. For three nights a 363-foot Saturn V stood projected onto the east face of the Washington Monument, and on July 19 and 20 the National Air and Space Museum's show 'Apollo 50: Go for the Moon' replayed the launch and the landing in seventeen minutes of projection mapping and archival film, beside a forty-foot recreation of the Kennedy Space Center countdown clock. Congress had passed a joint resolution to allow the monument to be used; across the five nights, more than half a million people came to the National Mall to watch. The audience of 1969 had gathered around television sets; the audience of 2019 gathered under the open sky, watching a rocket made of light climb a column of stone — the mission's afterlife as public ceremony, performed for a generation that inherits it as story."
   }
  ],
  "edges": [
@@ -1131,6 +1243,301 @@
    "from": "leg-apollo17",
    "to": "leg-artemis",
    "why": "Cernan's 'we shall return' is Artemis's founding sentence: the last footsteps and the next ones are one promise."
+  },
+  {
+   "from": "rac-zond",
+   "to": "rac-apollo8",
+   "why": "The fear made flesh: Zond 5's tortoises proved a crewed circumlunar attempt could come at any time — the gamble Apollo 8 took that Christmas was the right shape of fear."
+  },
+  {
+   "from": "rac-zond",
+   "to": "rac-sputnik",
+   "why": "The same program that opened the race with a beep was still racing eleven years on — this time to the Moon's far side, with tortoises."
+  },
+  {
+   "from": "rac-zond",
+   "to": "rac-soviet",
+   "why": "The Soviet Union's two answers to Apollo: the circumlunar ship, flown by tortoises, and the giant N1, never flown by men at all."
+  },
+  {
+   "from": "rac-apollo9",
+   "to": "rac-dress",
+   "why": "The two rehearsals bracket the real thing: Spider proved the machine in Earth orbit, Snoopy walked the approach at the Moon."
+  },
+  {
+   "from": "rac-apollo9",
+   "to": "mac-eagle",
+   "why": "The lunar module's first crewed flight: Eagle's design, flown free for the first time as Spider."
+  },
+  {
+   "from": "rac-apollo9",
+   "to": "rac-rebuild",
+   "why": "The rebuilt program's proof: the discipline bought after the fire produced a machine that could fly free of its mother ship and come back."
+  },
+  {
+   "from": "rac-apollo9",
+   "to": "lan-ascent",
+   "why": "The ascent engine and the rendezvous Spider proved in Earth orbit were the ones Eagle's crew would bet their lives on."
+  },
+  {
+   "from": "rac-luna15",
+   "to": "rac-soviet",
+   "why": "The race's two Soviet endings in a single month: the N1's fireball on July 3, Luna 15's crash on July 21."
+  },
+  {
+   "from": "rac-luna15",
+   "to": "wat-soviet",
+   "why": "The Watching ring records the crash as the audience saw it — silence and respect; the race's own ring keeps the flight itself."
+  },
+  {
+   "from": "rac-luna15",
+   "to": "sci-samples",
+   "why": "The prize both ships raced for was soil: Luna 15 meant to bring it home first, by robot, and lost by hours."
+  },
+  {
+   "from": "rac-luna15",
+   "to": "lan-ascent",
+   "why": "Two hours apart on the race's last day: Luna 15 crashed at 15:50 UTC; Eagle lifted off at 17:54."
+  },
+  {
+   "from": "mac-rollout",
+   "to": "mac-saturn",
+   "why": "The rocket's first journey was five kilometres at walking pace, before its 384,000-kilometre one."
+  },
+  {
+   "from": "mac-rollout",
+   "to": "rac-dress",
+   "why": "Rollout happened while Apollo 10 was still flying: one Saturn V coming home from the Moon's doorstep, the next already standing on the pad."
+  },
+  {
+   "from": "mac-rollout",
+   "to": "wat-launch",
+   "why": "The launch audience began gathering, in a sense, in May — the rollout was the crowd's first sight of the mission."
+  },
+  {
+   "from": "mac-rollout",
+   "to": "rac-400k",
+   "why": "The crawler's drivers and the VAB's stackers: the 400,000 at their most literal, moving a skyscraper by hand-guided machine."
+  },
+  {
+   "from": "crw-slayton",
+   "to": "crw-armstrong",
+   "why": "Slayton's rotation made Armstrong the commander: Apollo 8's backup commander was always going to command Apollo 11."
+  },
+  {
+   "from": "crw-slayton",
+   "to": "crw-backups",
+   "why": "The rotation's other half: the men Slayton named to stand behind the prime crew, and to inherit later missions."
+  },
+  {
+   "from": "crw-slayton",
+   "to": "lan-communion",
+   "why": "Slayton's other Apollo 11 instruction: go ahead and have communion — but keep your comments more general."
+  },
+  {
+   "from": "crw-slayton",
+   "to": "crw-kranz",
+   "why": "The two men who ran the human system from opposite ends: one chose the crews, the other directed them in flight."
+  },
+  {
+   "from": "crw-backups",
+   "to": "crw-slayton",
+   "why": "Their existence was his system: named by Slayton, sequenced by his rotation."
+  },
+  {
+   "from": "crw-backups",
+   "to": "leg-apollo13",
+   "why": "The rotation fulfilled: Apollo 11's backups became Apollo 13's prime crew — the shadow crew inherited the program's most famous rescue."
+  },
+  {
+   "from": "crw-backups",
+   "to": "crw-collins",
+   "why": "Collins's surgery had already proved why backups exist: Apollo 8's crew changed when his spine gave out, and the machine absorbed it."
+  },
+  {
+   "from": "crw-backups",
+   "to": "rac-apollo8",
+   "why": "Lovell and Anders came straight from Apollo 8's Christmas flight to stand behind Apollo 11."
+  },
+  {
+   "from": "crw-insurance",
+   "to": "crw-families",
+   "why": "The covers were for them: the families' financial contingency, signed in quarantine and postmarked on the days themselves."
+  },
+  {
+   "from": "crw-insurance",
+   "to": "lan-speech",
+   "why": "The mission's two private hedges against disaster: a speech in a White House file, and envelopes in a friend's hands."
+  },
+  {
+   "from": "crw-insurance",
+   "to": "crw-armstrong",
+   "why": "Armstrong's signature was the asset: the world's most wanted autograph, held as insurance by the man least interested in fame."
+  },
+  {
+   "from": "crw-llrv",
+   "to": "crw-armstrong",
+   "why": "The commander nearly died fourteen months before the landing, a mile from his desk — and went back to his paperwork."
+  },
+  {
+   "from": "crw-llrv",
+   "to": "lan-boulders",
+   "why": "The skill that saved the landing was bought here: hand-flying a wallowing machine in simulated lunar gravity."
+  },
+  {
+   "from": "crw-llrv",
+   "to": "mac-eagle",
+   "why": "The bedstead was Eagle's understudy: a jet engine cancelling five-sixths of its weight so pilots could rehearse flying in the Moon's one-sixth."
+  },
+  {
+   "from": "lan-communion",
+   "to": "crw-aldrin",
+   "why": "The Crew ring tells the man; this point is the act itself, in the landing's own first hour."
+  },
+  {
+   "from": "lan-communion",
+   "to": "lan-touchdown",
+   "why": "It happened in the stillness after the landing, before the steps: the mission's first private act on the Moon."
+  },
+  {
+   "from": "lan-communion",
+   "to": "rac-apollo8",
+   "why": "Apollo 8's Genesis reading is why this was whispered: the lawsuit it provoked taught NASA to keep the sacred quiet."
+  },
+  {
+   "from": "lan-communion",
+   "to": "wat-vatican",
+   "why": "The Pope blessed the landing aloud; Aldrin's rite was the same impulse, performed in silence inside the spacecraft."
+  },
+  {
+   "from": "lan-disc",
+   "to": "lan-plaque",
+   "why": "The two messages left behind: the plaque for the naked eye, the disc for a microscope — one bolted to the ladder, one tossed in the dust."
+  },
+  {
+   "from": "lan-disc",
+   "to": "leg-names",
+   "why": "The Legacy ring counts the disc among the names on the Moon; here is the object itself, and how it nearly stayed in Aldrin's pocket."
+  },
+  {
+   "from": "lan-disc",
+   "to": "rac-fire",
+   "why": "The disc did not travel alone: the same sleeve-pocket bundle carried an Apollo 1 patch — the fire's dead, remembered on the surface."
+  },
+  {
+   "from": "lan-disc",
+   "to": "wat-global",
+   "why": "Seventy-three nations' leaders spoke on it: the watching world's words, left where the watching world could not follow."
+  },
+  {
+   "from": "lan-missinga",
+   "to": "lan-firststeps",
+   "why": "The debate lives inside the most famous sentence ever spoken: this point is the argument the first-steps point records as debated."
+  },
+  {
+   "from": "lan-missinga",
+   "to": "leg-telemetry",
+   "why": "The argument is only possible because the audio survived: the preserved voices carry even the syllable that may not be there."
+  },
+  {
+   "from": "lan-missinga",
+   "to": "crw-armstrong",
+   "why": "Armstrong's own testimony is the debate's first exhibit: he maintained to the end of his life that he said it."
+  },
+  {
+   "from": "lan-missinga",
+   "to": "leg-tapes",
+   "why": "The archive's two faces: the television tapes were erased, but the voice recording survived to be re-analysed for a single letter."
+  },
+  {
+   "from": "wat-launch",
+   "to": "wat-600m",
+   "why": "The watching began in person: a million people at the Cape before the 600 million on screens."
+  },
+  {
+   "from": "wat-launch",
+   "to": "mac-saturn",
+   "why": "What the crowd felt through the ground was this machine: the rocket as a physical event before it was a broadcast."
+  },
+  {
+   "from": "wat-launch",
+   "to": "wat-poverty",
+   "why": "The protesters were there too — and, by contemporary accounts, stood down with everyone else to gaze skyward when it lit."
+  },
+  {
+   "from": "wat-launch",
+   "to": "crw-families",
+   "why": "Janet, Joan and Pat watched their husbands leave from the same shore: the families' vigil began at the launch, not the landing."
+  },
+  {
+   "from": "sci-mascons",
+   "to": "lan-boulders",
+   "why": "One reason the ground under Eagle was wrong: the lumpy gravity field had been tugging at the descent orbit all the way down."
+  },
+  {
+   "from": "sci-mascons",
+   "to": "sci-dating",
+   "why": "Two kinds of lunar history read by instruments: the ages written in the rocks, and the buried basins written in the gravity."
+  },
+  {
+   "from": "sci-mascons",
+   "to": "mac-rendezvous",
+   "why": "Rendezvous over the Moon was flown through this field: every orbit the plan depended on was perturbed by buried mass."
+  },
+  {
+   "from": "sci-mascons",
+   "to": "leg-eagle",
+   "why": "The GRAIL-sharpened gravity map that portraits the mascons is the same tool Meador used to argue Eagle still orbits."
+  },
+  {
+   "from": "leg-missioncontrol",
+   "to": "crw-kranz",
+   "why": "Kranz's room, restored to the hour of his landing shift — down to the coffee cups on the consoles."
+  },
+  {
+   "from": "leg-missioncontrol",
+   "to": "leg-telemetry",
+   "why": "Two rescues of the same record: the voices digitized and released, and the room they were spoken in rebuilt."
+  },
+  {
+   "from": "leg-missioncontrol",
+   "to": "leg-apollo50",
+   "why": "The fiftieth anniversary's twin acts of restoration: the room rebuilt in Houston, the rocket re-projected in Washington."
+  },
+  {
+   "from": "leg-eagle",
+   "to": "mac-eagle",
+   "why": "The Machine ring says the ascent stage was cast away, 'eventually to fall to the surface'; the record cannot actually say where it is — this point keeps the question open, as an argument."
+  },
+  {
+   "from": "leg-eagle",
+   "to": "sci-mascons",
+   "why": "The argument runs on GRAIL's gravity map: the mascons' modern portrait is what makes the simulation possible."
+  },
+  {
+   "from": "leg-eagle",
+   "to": "sci-footprints",
+   "why": "The descent stage is photographed heritage at a known address; the ascent stage is the mission's one major artifact with none."
+  },
+  {
+   "from": "leg-apollo50",
+   "to": "leg-missioncontrol",
+   "why": "2019's paired restorations: Houston rebuilt the room; Washington re-raised the rocket."
+  },
+  {
+   "from": "leg-apollo50",
+   "to": "wat-600m",
+   "why": "The crowd on the Mall in 2019 was the 600 million's grandchildren: the watching, re-enacted as commemoration."
+  },
+  {
+   "from": "leg-apollo50",
+   "to": "mac-columbia",
+   "why": "Columbia's keeper staged it: the Smithsonian that holds the capsule projected its rocket onto the Monument."
+  },
+  {
+   "from": "leg-apollo50",
+   "to": "leg-next",
+   "why": "The next first step will be watched by the generation that watched a projection: the audience is already rehearsing."
   }
  ]
 }

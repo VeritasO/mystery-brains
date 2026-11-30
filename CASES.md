@@ -15,9 +15,9 @@ Picked next by 80's word; this list is the menu, not a schedule.
 - **The Zodiac — 1968–69.** Published 2026-11-28 (launch); **redone 2026-11-28** —
   rebuilt to the current standard. 90 points, 172 connections,
   7 rings. `zodiac-brain.html`
-- **Jack the Ripper — London, 1888.** Published 2026-11-28. 72 points, 125 connections,
+- **Jack the Ripper — London, 1888.** Published 2026-11-28. 85 points, 168 connections,
   7 rings. `ripper-brain.html`
-- **Amelia Earhart — the Pacific, 1937.** Published 2026-11-28. 71 points, 116 connections,
+- **Amelia Earhart — the Pacific, 1937.** Published 2026-11-28. 81 points, 157 connections,
   7 rings. `earhart-brain.html`
 - **The Somerton Man (Taman Shud) — Adelaide, 1948.** Published 2026-11-28. 76 points,
   104 connections, 7 rings. `somerton-brain.html`
