@@ -10,27 +10,32 @@ Picked next by 80's word; this list is the menu, not a schedule.
 ## Published
 
 - **D.B. Cooper — 1971.** Published 2026-11-28 (launch); **redone 2026-11-28** —
-  rebuilt to the current standard. 70 points, 120 connections,
+  rebuilt to the current standard. 71 points, 120 connections,
   7 rings. `db-cooper-brain.html`
 - **The Zodiac — 1968–69.** Published 2026-11-28 (launch); **redone 2026-11-28** —
-  rebuilt to the current standard. 76 points, 120 connections,
+  rebuilt to the current standard. 77 points, 120 connections,
   7 rings. `zodiac-brain.html`
-- **Jack the Ripper — London, 1888.** Published 2026-11-28. 71 points, 125 connections,
+- **Jack the Ripper — London, 1888.** Published 2026-11-28. 72 points, 125 connections,
   7 rings. `ripper-brain.html`
-- **Amelia Earhart — the Pacific, 1937.** Published 2026-11-28. 70 points, 116 connections,
+- **Amelia Earhart — the Pacific, 1937.** Published 2026-11-28. 71 points, 116 connections,
   7 rings. `earhart-brain.html`
-- **The Somerton Man (Taman Shud) — Adelaide, 1948.** Published 2026-11-28. 75 points,
+- **The Somerton Man (Taman Shud) — Adelaide, 1948.** Published 2026-11-28. 76 points,
   104 connections, 7 rings. `somerton-brain.html`
-- **Dyatlov Pass — the Urals, 1959.** Published 2026-11-28. 70 points, 112 connections,
+- **Dyatlov Pass — the Urals, 1959.** Published 2026-11-28. 71 points, 112 connections,
   7 rings. `dyatlov-brain.html`
-- **Hinterkaifeck — Bavaria, 1922.** Published 2026-11-28. 70 points, 113 connections,
+- **Hinterkaifeck — Bavaria, 1922.** Published 2026-11-28. 71 points, 113 connections,
   7 rings. `hinterkaifeck-brain.html`
-- **The Roanoke Colony — Virginia, 1590.** Published 2026-11-28. 72 points,
+- **The Roanoke Colony — Virginia, 1590.** Published 2026-11-28. 73 points,
   118 connections, 7 rings. `roanoke-brain.html`
-- **The Gardner Museum Heist — Boston, 1990.** Published 2026-11-28. 71 points,
+- **The Gardner Museum Heist — Boston, 1990.** Published 2026-11-28. 72 points,
   117 connections, 7 rings. `gardner-brain.html`
-- **Villisca — Iowa, 1912.** Published 2026-11-28. 70 points,
+- **Villisca — Iowa, 1912.** Published 2026-11-28. 71 points,
   114 connections, 7 rings. `villisca-brain.html`
+- **The Sodder Children — Fayetteville, West Virginia, 1945.** Published 2026-11-29 —
+  wave 2, in the Kit v3 flood. 71 points, 118 connections,
+  7 rings. `sodder-brain.html`
+- **Mary Celeste — the Atlantic, 1872.** Published 2026-11-30. 71 points,
+  119 connections, 7 rings. `mary-celeste-brain.html`
 
 ## Candidates
 

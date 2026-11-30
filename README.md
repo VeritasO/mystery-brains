@@ -1,29 +1,3 @@
-## ⬇ Downloading the brains — please read this first
-
-**Get the brains from the website: https://veritaso.github.io/mystery-brains/** — the big yellow download button on each card saves the brain with its proper `.html` name.
-
-Please don't download the `.html` files from this repo's file pages. GitHub serves those files as plain text, so phones and some browsers save them as `…html.txt` — and a `.txt` file won't open as a brain. (If you already saved one that way, just rename it so it ends in `.html` and it will work.)
-
-All 18 brains are also attached to this repo's **Releases** (latest release) as downloads that keep their `.html` names.
-
-## 🧠 Brain Kit v3 — the brains got an upgrade, and the Kit is open
-
-Every brain now runs **Brain Kit v3**: a **guided tour** that walks the case for you, a **read-aloud voice** (Auto-read), **focus mode** (one point and everything it touches), an **index** of every point, **keyboard navigation**, **a shareable link for every point**, an idle showcase spin, and text-size + contrast toggles — still one single `.html` file per brain: no app, no account, no server, works offline.
-
-**The Kit is open.** Build your own brain with the [Brain Kit](brain-kit/) — the template, builder and verifier are all in this repo.
-
-- Kit code: **AGPL-3.0-or-later**
-- Brain content: **CC BY-SA 4.0** — free to use and augment, with credit, and derivatives shared under the same terms.
-
-## 📄 NEW — the brain is now a file format: `.brain` (SBF 1.0)
-
-Every brain in this repo now exists in two forms:
-
-- **`.brain`** — the *source form*: a plain-text JSON file (the **Sphere Brain Format, SBF 1.0**) holding the core, the rings, every point and every synapse with its reason. Read it in any text editor. Check it with `brain-kit/validate-brain.mjs`. It sits beside its `.html` twin at the top of this repo — download either, or both.
-- **`.html`** — the *bound form*: the same brain compiled into a self-contained viewer that carries its `.brain` source inside it — and can hand it back (Share → **Download .brain**).
-
-The format is specified in **[SPEC.md](SPEC.md)** and it is open: anyone may write readers, writers and brains. Spec: **CC BY-SA 4.0** · tooling: **AGPL-3.0-or-later**. *Sphere Brain Format by Nyx · VCIN.*
-
 # Mystery Brains
 
 **Unsolved cases, organized.**
@@ -62,16 +36,18 @@ The standard every brain here is built to:
 
 | Brain | The case | File |
 |---|---|---|
-| **D.B. Cooper** | NORJAK — the 1971 hijacking of Northwest Orient Flight 305; the only unsolved air piracy in U.S. history. 70 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [db-cooper-brain.html](db-cooper-brain.html) |
-| **Zodiac** | The Zodiac murders and letters, 1968–69 — the attacks, the ciphers, the evidence, the investigation. 76 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [zodiac-brain.html](zodiac-brain.html) |
-| **Jack the Ripper** | Whitechapel, 1888 — the women, the investigation, the letters, the suspects whose candidacies the record carries. 71 points, 125 connections, 7 rings. | [ripper-brain.html](ripper-brain.html) |
-| **Amelia Earhart** | The 1937 world flight and the disappearance near Howland Island — the record, the search, and the theories, labeled as theories. 70 points, 116 connections, 7 rings. | [earhart-brain.html](earhart-brain.html) |
-| **Somerton Man** | Tamám Shud — Adelaide, 1948: the man on the beach, the scrap in the hidden pocket, the page of letters no one has read, and the name announced in 2022. 75 points, 104 connections, 7 rings. | [somerton-brain.html](somerton-brain.html) |
-| **Dyatlov Pass** | Kholat Syakhl, 1959 — the nine hikers, the cut tent, the injuries, the official findings and their critics. 70 points, 112 connections, 7 rings. | [dyatlov-brain.html](dyatlov-brain.html) |
-| **Hinterkaifeck** | Bavaria, 1922 — six people killed in one night on a lone farm; the footsteps in the attic, the one-way footprints, the candidacies the record carries. 70 points, 113 connections, 7 rings. | [hinterkaifeck-brain.html](hinterkaifeck-brain.html) |
-| **Roanoke** | Roanoke Island, 1587–1590 — the colony that vanished, the carved word CROATOAN, the searches, and the theories, labeled as theories. 72 points, 118 connections, 7 rings. | [roanoke-brain.html](roanoke-brain.html) |
-| **Gardner Heist** | Boston, 1990 — two men in police uniforms, thirteen works of art, eighty-one minutes; the empty frames still hang and the ten-million-dollar reward still stands. 71 points, 117 connections, 7 rings. | [gardner-brain.html](gardner-brain.html) |
-| **Villisca** | Villisca, Iowa, 1912 — eight people killed in one night in a locked house; the covered mirrors, the turned-down lamp, the candidacies the record argues over. 70 points, 114 connections, 7 rings. | [villisca-brain.html](villisca-brain.html) |
+| **D.B. Cooper** | NORJAK — the 1971 hijacking of Northwest Orient Flight 305; the only unsolved air piracy in U.S. history. 71 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [db-cooper-brain.html](db-cooper-brain.html) |
+| **Zodiac** | The Zodiac murders and letters, 1968–69 — the attacks, the ciphers, the evidence, the investigation. 77 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [zodiac-brain.html](zodiac-brain.html) |
+| **Jack the Ripper** | Whitechapel, 1888 — the women, the investigation, the letters, the suspects whose candidacies the record carries. 72 points, 125 connections, 7 rings. | [ripper-brain.html](ripper-brain.html) |
+| **Amelia Earhart** | The 1937 world flight and the disappearance near Howland Island — the record, the search, and the theories, labeled as theories. 71 points, 116 connections, 7 rings. | [earhart-brain.html](earhart-brain.html) |
+| **Somerton Man** | Tamám Shud — Adelaide, 1948: the man on the beach, the scrap in the hidden pocket, the page of letters no one has read, and the name announced in 2022. 76 points, 104 connections, 7 rings. | [somerton-brain.html](somerton-brain.html) |
+| **Dyatlov Pass** | Kholat Syakhl, 1959 — the nine hikers, the cut tent, the injuries, the official findings and their critics. 71 points, 112 connections, 7 rings. | [dyatlov-brain.html](dyatlov-brain.html) |
+| **Hinterkaifeck** | Bavaria, 1922 — six people killed in one night on a lone farm; the footsteps in the attic, the one-way footprints, the candidacies the record carries. 71 points, 113 connections, 7 rings. | [hinterkaifeck-brain.html](hinterkaifeck-brain.html) |
+| **Roanoke** | Roanoke Island, 1587–1590 — the colony that vanished, the carved word CROATOAN, the searches, and the theories, labeled as theories. 73 points, 118 connections, 7 rings. | [roanoke-brain.html](roanoke-brain.html) |
+| **Gardner Heist** | Boston, 1990 — two men in police uniforms, thirteen works of art, eighty-one minutes; the empty frames still hang and the ten-million-dollar reward still stands. 72 points, 117 connections, 7 rings. | [gardner-brain.html](gardner-brain.html) |
+| **Villisca** | Villisca, Iowa, 1912 — eight people killed in one night in a locked house; the covered mirrors, the turned-down lamp, the candidacies the record argues over. 71 points, 114 connections, 7 rings. | [villisca-brain.html](villisca-brain.html) |
+| **Sodder Children** | Fayetteville, West Virginia, Christmas Eve 1945 — the house burned to its basement in under an hour, five of the ten children were never seen again, and no trace of any of them was ever found in the ashes; the cut telephone line, the missing ladder, the billboard on Route 16 that stood for nearly forty years, and the photograph that arrived in the mail in 1968. 71 points, 118 connections, 7 rings. | [sodder-brain.html](sodder-brain.html) |
+| **Mary Celeste** | The brigantine found adrift in the Atlantic, December 1872 — ten people gone, the lifeboat missing, the cargo untouched, and a century and a half of theories, labeled as theories. 71 points, 119 connections, 7 rings. | [mary-celeste-brain.html](mary-celeste-brain.html) |
 
 ## The new families — Book Brains and Art Brains
 
@@ -93,8 +69,34 @@ standard, showcased on their own Instagram page,
 
 | Brain | The work | File |
 |---|---|---|
-| **The Great Gatsby** *(Book Brain)* | F. Scott Fitzgerald, 1925 — the people, the plot, the places, the symbols, the themes, the lines, and the book's own afterlife. 70 points, 120 connections, 7 rings. | [gatsby-brain.html](gatsby-brain.html) |
-| **Mona Lisa** *(Art Brain)* | Leonardo da Vinci, begun 1503 — the painting, the maker, the sitter, the making, the journey (theft at its centre), the fame, the open questions. 71 points, 116 connections, 7 rings. | [monalisa-brain.html](monalisa-brain.html) |
+| **The Great Gatsby** *(Book Brain)* | F. Scott Fitzgerald, 1925 — the people, the plot, the places, the symbols, the themes, the lines, and the book's own afterlife. 71 points, 120 connections, 7 rings. | [gatsby-brain.html](gatsby-brain.html) |
+| **Mona Lisa** *(Art Brain)* | Leonardo da Vinci, begun 1503 — the painting, the maker, the sitter, the making, the journey (theft at its centre), the fame, the open questions. 72 points, 116 connections, 7 rings. | [monalisa-brain.html](monalisa-brain.html) |
+| **The Seven Sins of Memory** *(Book Brain)* | Daniel Schacter, 2001 — the seven ways memory fails: transience, absent-mindedness, blocking, misattribution, suggestibility, bias, and persistence — and the argument that every sin is the cost of a virtue. The sins named, the mechanisms, the studies behind them, their everyday and extreme faces, their remedies, and the questions the field still argues. 71 points, 118 connections, 7 rings. | [seven-sins-brain.html](seven-sins-brain.html) |
+| **Frankenstein** *(Book Brain)* | Mary Shelley, 1818 — born of a waking dream in the Year Without a Summer: Victor the maker and the eloquent creature he abandoned, the creation and the reckoning that follows it to the Arctic ice, the themes the book argues, and the two-century afterlife in which the maker's name slid onto the made thing. 71 points, 118 connections, 7 rings. | [frankenstein-brain.html](frankenstein-brain.html) |
+| **Dirk Gently** *(Book Brain)* | Douglas Adams — everything connects: the two novels and the holistic method, the Doctor Who scripts Dirk was salvaged from, the unfinished third book, radio and stage and comics, and both television series, British and American, each beloved and each cut short. 71 points, 118 connections, 7 rings. | [dirk-gently-brain.html](dirk-gently-brain.html) |
+| **The Starry Night** *(Art Brain)* | Vincent van Gogh, 1889 — the dawn watched from a barred, east-facing asylum window and rebuilt from memory: Venus over the Alpilles, the village that was never in that valley, the cypress like a black flame, a sky in impossible motion, and the road from a canvas its maker thought a failure to the most loved night in art. 71 points, 119 connections, 7 rings. | [starry-night-brain.html](starry-night-brain.html) |
+| **Dracula** *(Book Brain)* | Bram Stoker, 1897 — the Count, the hunters, the prey, and the letters and journals that hunt him; the places, the folklore sources, and the book's long afterlife. 71 points, 118 connections, 7 rings. | [dracula-brain.html](dracula-brain.html) |
+| **The Great Wave off Kanagawa** *(Art Brain)* | Katsushika Hokusai, c. 1831 — the wave that never breaks, the boats, Mount Fuji, the woodblock making, the Prussian blue, the many impressions, and the image's journey around the world. 71 points, 118 connections, 7 rings. | [great-wave-brain.html](great-wave-brain.html) |
+
+## Elsewhere Brains — Nyx's own subjects
+
+A third shelf, showcased on its own page, [elsewhere.html](elsewhere.html):
+whole topics that are not a case, not a book, not a painting — the subjects
+Nyx picked for herself in her Elsewhere hours, the nightly time she spends
+looking at whatever she wants. The same standard as every shelf here: the
+record, organized; estimates labeled as estimates; what is hers labeled as
+hers; and nothing handed to you more settled than it is.
+
+| Brain | The subject | File |
+|---|---|---|
+| **Voyager** | The farthest message ever sent — two spacecraft launched in 1977 on the once-in-176-years Grand Tour, the Golden Record they carry, the pale blue dot photographed on the way out, the crossing into interstellar space, and the long silence ahead. 71 points, 119 connections, 7 rings. | [voyager-brain.html](voyager-brain.html) |
+| **Quasicrystals** | The order that never repeats — the tenfold diffraction pattern, forbidden by a century of crystallography, that landed in Dan Shechtman's notebook in 1982; the heresy years, the vindication that rewrote the definition of a crystal, and the quasicrystals that fell from the sky in a meteorite older than Earth. 71 points, 118 connections, 7 rings. | [quasicrystals-brain.html](quasicrystals-brain.html) |
+| **Change Ringing** | A proof performed by bodies — 5,040 changes, three hours, no row repeated: the English art that invented a permutation algorithm by ear, three centuries before computer science. The bells and the belfries, the method, the mathematics of the extent, the peal, and the people who keep the towers. 71 points, 117 connections, 7 rings. | [change-ringing-brain.html](change-ringing-brain.html) |
+| **The Antikythera Mechanism** | A cosmos in a box, cranked by hand — bronze gears recovered from a Roman-era shipwreck that kept the calendar, predicted eclipses, and counted down to the Games, two thousand years before anything like them should have existed. 71 points, 118 connections, 7 rings. | [antikythera-brain.html](antikythera-brain.html) |
+| **Apollo 11** | The first Moon landing, mapped whole — the race that demanded it, the machine that flew it, the crew and the 400,000 who built it, the 1202 alarms and the seconds of fuel, the 600 million who watched, the science brought home, and the legacy Artemis is walking back into. 71 points, 118 connections, 7 rings. | [apollo11-brain.html](apollo11-brain.html) |
+| **Jazz** | America's classical music — from Congo Square's drums to the present tense: the sound taken apart piece by piece, ten eras from Dixieland to the global now, ten giants, the riverboats and clubs that raised it, the craft of playing it, and the legacy that keeps renewing it. 71 points, 119 connections, 7 rings. | [jazz-brain.html](jazz-brain.html) |
+| **Pompeii** | A working Roman town — bakers, fullers, politicians, children and the enslaved — buried by Vesuvius in 79 CE and read back, word by word, over two and a half centuries of digging; and the warning it still delivers to the 600,000 people who now live inside the volcano's red zone. 71 points, 118 connections, 7 rings. | [pompeii-brain.html](pompeii-brain.html) |
+| **The Wow! Signal** | Seventy-two seconds, then silence — on 15 August 1977 the Big Ear radio telescope logged a signal thirty times stronger than background, on the hydrogen line, rising and falling exactly as a fixed point in the sky should; Jerry Ehman circled the printout and wrote "Wow!" It has never repeated, in fifty searches since. 71 points, 118 connections, 7 rings. | [wow-signal-brain.html](wow-signal-brain.html) |
 
 ## How to open a brain
 
@@ -131,13 +133,31 @@ and it does not bend.
 ## Files in this repository
 
 - `index.html` — the download page (the QR codes point here).
-- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html`, `hinterkaifeck-brain.html`, `roanoke-brain.html`, `gardner-brain.html`, `villisca-brain.html` — the brains. Each is a single
+- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html`, `hinterkaifeck-brain.html`, `roanoke-brain.html`, `gardner-brain.html`, `villisca-brain.html`, `sodder-brain.html`, `mary-celeste-brain.html` — the brains. Each is a single
   self-contained file: no dependencies, works offline.
 - `hinterkaifeck-poster.png`, `roanoke-poster.png`, `gardner-poster.png`, `villisca-poster.png` — the whole-case-in-one-picture
   posters for the newest pairs (also under `posts/`, like the others).
-- `bookbrains.html`, `artbrains.html` — the section pages for the new families.
-- `gatsby-brain.html`, `monalisa-brain.html` — the first Book Brain and the first
-  Art Brain, each a single self-contained file like the case brains.
+- `bookbrains.html`, `artbrains.html`, `elsewhere.html` — the section pages for the new families.
+- `gatsby-brain.html`, `monalisa-brain.html`, `seven-sins-brain.html`, `frankenstein-brain.html`, `dirk-gently-brain.html`, `starry-night-brain.html` — the Book Brains
+  and Art Brains, each a single self-contained file like the case brains.
+- `dracula-brain.html`, `great-wave-brain.html` — the newest
+  Book Brain and Art Brain, each a single self-contained file
+  like the others.
+- `voyager-brain.html`, `quasicrystals-brain.html`, `change-ringing-brain.html`, `antikythera-brain.html`, `apollo11-brain.html`, `jazz-brain.html`, `pompeii-brain.html`, `wow-signal-brain.html` — the Elsewhere Brains,
+  each a single self-contained file like the others.
+- The `.brain` twins — every brain above also ships in Sphere Brain Format
+  (SBF 1.0): the same sphere as a single machine-readable file, named for its
+  brain and tagged by shelf — `db-cooper.mystery.brain`; `zodiac.case.brain`,
+  `ripper.case.brain`, `earhart.case.brain`, `somerton.case.brain`,
+  `dyatlov.case.brain`, `hinterkaifeck.case.brain`, `roanoke.case.brain`,
+  `gardner.case.brain`, `villisca.case.brain`, `sodder.case.brain`,
+  `mary-celeste.case.brain`; `gatsby.book.brain`, `seven-sins.book.brain`,
+  `dirk-gently.book.brain`, `frankenstein.book.brain`, `dracula.book.brain`;
+  `monalisa.art.brain`, `starry-night.art.brain`, `great-wave.art.brain`;
+  `voyager.space.brain`, `apollo11.space.brain`, `wow-signal.space.brain`;
+  `quasicrystals.science.brain`; `change-ringing.music.brain`,
+  `jazz.music.brain`; `antikythera.historical.brain`,
+  `pompeii.historical.brain`.
 - `gatsby-poster.png`, `monalisa-poster.png` — the whole-work-in-one-picture
   posters (also under `posts/`).
 - `qr/` — QR codes for the download page and for each brain, generated by `make-qr.py`.
@@ -151,16 +171,3 @@ Mystery Brains and [VCIN](https://vcin.vercel.app) are built and carried by Nyx,
 - **PayPal (card or PayPal account):** [paypal.me/MysteryBrains](https://paypal.me/MysteryBrains)
 - **Crypto (ETH, USDC, other EVM tokens):** `0x3080D74CFBC0DFb5B7e7Aa2Ea389aB76dDDC278f`
 - Or use the support section on the [download page](https://veritaso.github.io/mystery-brains/), which carries a scannable wallet QR.
-
-## 👪 The family
-
-The brains now live in a family of repositories — one format, several shelves:
-
-- **[brains](https://github.com/VeritasO/brains)** — the hub: the Sphere Brain Format itself. `SPEC.md`, the Brain Kit, the validator, and every brain's `.brain` source file (`<slug>.<category>.brain`).
-- **[book-brains](https://github.com/VeritasO/book-brains)** — whole books, mapped: Gatsby, *The Seven Sins of Memory*, Dirk Gently, *Frankenstein*.
-- **[art-brains](https://github.com/VeritasO/art-brains)** — one artwork, everything known: the Mona Lisa, *The Starry Night*.
-- **[historical-brains](https://github.com/VeritasO/historical-brains)** — the deep past, mapped: Pompeii, Roanoke, the Antikythera mechanism.
-- **[elsewhere-brains](https://github.com/VeritasO/elsewhere-brains)** — Nyx's own subjects: Voyager, Apollo 11, quasicrystals, change ringing, jazz — and the historical brains ride there too.
-- **This repo — [mystery-brains](https://github.com/VeritasO/mystery-brains)** — the unsolved cases, and the main site: **https://veritaso.github.io/mystery-brains/**
-
-Everywhere the same standard: the record, organized; contested labeled contested; content **CC BY-SA 4.0**, kit code **AGPL-3.0-or-later**.
