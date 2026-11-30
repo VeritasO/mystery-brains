@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "case",
  "title": "THE VILLISCA CASE BRAIN — the eight of 508 East 2nd Street, 1912: the people, the record, the open questions",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — case brain for the Mystery Brains project: the same discipline on the Villisca axe murders, Villisca, Iowa, 1912 — Hinterkaifeck's American contemporary, a new addition to the queue in CASES.md. (2026-11-28)",
- "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the killings of eight people — the six Moores and the two Stillinger sisters — in the family's house at 508 East 2nd Street, Villisca, Iowa, on the night of 9–10 June 1912, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the surviving investigation record as carried by the State Historical Society of Iowa's published summary, Lawson & Atkinson's review essay in The Annals of Iowa, Zenor's 'Iowa Gothic,' the coroner's inquest record, the 1916–1917 grand jury and trial reporting, and the modern scholarship — cross-checked against each other, with their disagreements carried, not smoothed. This brain does not say who killed the eight of Villisca. One man was tried, and a jury acquitted him; no one else was ever charged; and this brain charges no one: every suspect in it is a candidacy, labeled contested, with the evidence offered for the candidacy and the record's answer to it standing in the same point. The haunting talk that now attaches to the house is carried as what it is — folklore and commerce, never evidence. Enter at the centre for the case in one breath; at THE PEOPLE for the eight, who come first; at THE EVENING for the Children's Day service and the walk home in the dark; at THE OPEN QUESTIONS for what a century has not answered. Nothing in this brain is invented. Where the record ends, the points say so.",
+ "directed_by": "80 — case brain for the Mystery Brains project: the same discipline on the Villisca axe murders, Villisca, Iowa, 1912 — Hinterkaifeck's American contemporary, a new addition to the queue in CASES.md. (2026-11-28) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the killings of eight people — the six Moores and the two Stillinger sisters — in the family's house at 508 East 2nd Street, Villisca, Iowa, on the night of 9–10 June 1912, held as points on rings around one centre, joined by synapses that must state their reason. Sources: the surviving investigation record as carried by the State Historical Society of Iowa's published summary, Lawson & Atkinson's review essay in The Annals of Iowa, Zenor's 'Iowa Gothic,' the coroner's inquest record, the 1916–1917 grand jury and trial reporting, and the modern scholarship — cross-checked against each other, with their disagreements carried, not smoothed. This brain does not say who killed the eight of Villisca. One man was tried, and a jury acquitted him; no one else was ever charged; and this brain charges no one: every suspect in it is a candidacy, labeled contested, with the evidence offered for the candidacy and the record's answer to it standing in the same point. The haunting talk that now attaches to the house is carried as what it is — folklore and commerce, never evidence. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — gives the alleged series its cases: Colorado Springs, Monmouth, Ellsworth and Paola filed as cases in their own right, their facts kept separate from the linkage theory that binds them; and it adds the modern archive — Dr. Edgar V. Epperly's sixty years of research, the 2004 film that opened the sealed grand jury testimony, and the centennial's census of what survives. Enter at the centre for the case in one breath; at THE PEOPLE for the eight, who come first; at THE EVENING for the Children's Day service and the walk home in the dark; at THE OPEN QUESTIONS for what a century has not answered. Nothing in this brain is invented. Where the record ends, the points say so.",
  "core": {
   "id": "core",
   "title": "THE CASE — one breath",
@@ -41,12 +41,12 @@
   {
    "id": "the-candidacies",
    "name": "THE CANDIDACIES",
-   "note": "Every candidacy the record produced, each labeled with its status and carrying the record's answer in the same point: the minister, the senator, the hired man, the transient, the series — and the one acquittal."
+   "note": "Every candidacy the record produced, each labeled with its status and carrying the record's answer in the same point: the minister, the senator, the hired man, the transient, the series — and the one acquittal. Filed as cases in their own right, with their own facts and their own outcomes: the four houses the series theory rests on — Colorado Springs, Monmouth, Ellsworth, Paola."
   },
   {
    "id": "the-open-questions",
    "name": "THE OPEN QUESTIONS",
-   "note": "What a century has not answered: the waiting attic, the unwaking house, the bacon, the coverings — and the house itself, still standing, still asked."
+   "note": "What a century has not answered: the waiting attic, the unwaking house, the bacon, the coverings — and the house itself, still standing, still asked. And the century's own record: the archive one man built, the film that opened the sealed testimony, and what physically survives."
   }
  ],
  "memories": [
@@ -457,6 +457,34 @@
    "text": "A LITERARY THEORY — two authors', labeled with its nature. In The Man from the Train (2017), Bill James and Rachel McCarthy James proposed Paul Mueller, a German emigrant who had worked as a farmhand and was sought in connection with the 1897 axe murders of the Newton family near West Brookfield, Massachusetts, as a serial killer of families in farmhouses near railroads across two decades — with Villisca among his crimes, and Hinterkaifeck, in the same book, rated a toss-up for the same hand. It is McClaughry's pattern argument rebuilt a century later on a different name: the same rhymes — the farm tool, the whole household, the covered faces, the railroad — arranged into a single travelling killer. Its strength is pattern; its weakness is everything else — no evidence places Mueller in Villisca in 1912. It is carried here because the case's literature carries it, and because it closes the circle this brain opened with: the theory of Villisca and the theory of Hinterkaifeck are, in the end, one theory, told about two farmhouses an ocean apart."
   },
   {
+   "id": "c-colorado",
+   "ring": "the-candidacies",
+   "date": "1911-09-17",
+   "title": "Colorado Springs, 1911 — the Wayne and Burnham houses",
+   "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the single hand is the theory of the series point, not a fact of this one. On the night of Sunday 17 September 1911, in two houses a few steps apart where Dale Street meets Harrison Place in Colorado Springs, six people were killed in their sleep: Henry F. Wayne, his wife Blanche, and their baby daughter, in the house at 743 Harrison Place; and Alice May Burnham and her two small children, Alice and John, in the house on Dale Street, the Wayne house directly behind it. Both families were in the city for the Modern Woodmen tuberculosis sanatorium north of town — Wayne a patient whose term had lately ended, Burnham an employee of the place. The skulls of all six were crushed with the blunt side of an axe, and the faces were covered with bedsheets. The axe had been borrowed days before from a neighbour, J. R. Evans, by Mrs. Wayne; Mrs. Evans found it bloodstained by the Wayne back door on the Monday and set it aside, thinking it had been used to kill chickens. No one knew anything was wrong until Wednesday 20 September, when Mrs. Burnham's sister forced the door. Arthur J. Burnham — the one survivor of the two households, who slept at the sanatorium where he worked — was arrested within the hour and cleared on his employers' word that he had been there all night. No one was ever charged. The record's own lists do not quite agree — some print the name as H. C. Wayne, and the ages shift from paper to paper — and this brain carries the disagreement rather than a tidied version. What is not in dispute: two households, one night, covered faces, a borrowed axe, a railroad city. It is where the alleged series begins."
+  },
+  {
+   "id": "c-monmouth",
+   "ring": "the-candidacies",
+   "date": "1911-09-30",
+   "title": "Monmouth, 1911 — the Dawsons, and the pipe",
+   "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the linkage is theory. On the night of Saturday 30 September 1911, in the house at 1008 South First Street, Monmouth, Illinois — south of the railroad tracks — William E. Dawson, his wife Charity, and their daughter Georgia were killed in their beds, their skulls crushed. Dawson was the custodian of the First Presbyterian Church, a man with a prison past for horse theft who had, by every account, reformed; he was found because on Sunday morning he did not come to unlock the church. Cash and jewellery lay untouched by the bodies. The barn axe was examined and set aside — it carried chicken feathers. The weapon surfaced a fortnight later, when a chicken-wire fence came down in the yard: an eighteen-inch length of gas pipe, with blood and hair on it — the crack in the pattern this brain carries openly, since a pipe is not an axe. In the same yard lay a pocket flashlight inscribed 'Lovey' and 'Colo. Springs, Sept. 4, '11' — a thing, not an inference: something in the Dawson yard pointed back at Colorado Springs. Monmouth built its own answers, as Villisca would: a grudge theory (Dawson had once testified against a man); Charles Marzyck, the Ellsworth suspect, who had worked in a Monmouth cigar factory; an arrest in St. Louis in 1915, announced as a solution and doubted at once by Monmouth's own police chief. And Monmouth is the one case of the string that ends in a conviction: John Wesley Knight, a Black labourer, was convicted in 1918 and sentenced to nineteen years at Joliet — a verdict the town's own historians have questioned ever since, and which this brain files as they file it: a conviction the record does not let stand unexamined. Whether the Dawsons died by the series' hand or by a local one is exactly what the record cannot say."
+  },
+  {
+   "id": "c-ellsworth",
+   "ring": "the-candidacies",
+   "date": "1911-10-15",
+   "title": "Ellsworth, 1911 — the Showman family",
+   "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the linkage is theory. On the night of Sunday 15 October 1911, in a two-room cabin at 9th and Park in west Ellsworth, Kansas — a few hundred yards from the nearest neighbour, at the junction of the Kansas Pacific and the Frisco railroads — William Showman, a chauffeur, his wife Pauline, and their three small children, Lester, Fern and Fenton, were killed in their beds, their heads crushed with the blunt side of an axe. The family had spent the evening visiting a neighbour, Mrs. O. W. Snook; it was Mrs. Snook who found them, at about five the next afternoon. The killer had come in through a window, its screen removed; the door was jammed; the blinds were drawn; the windows and the telephone were covered; the lamp's chimney had been taken off and left under a kitchen chair; the axe was wiped clean with a rag and left in the room; the heads were covered. Pauline's body had been drawn to the foot of the bed and posed — the detail the Ellsworth Reporter circled in print and would not describe, beyond saying it showed an abnormal hatred. Nothing was taken. Bloodhounds took the scent from the rag and ran it to the junction of the two rail lines, where it ended. Ellsworth built its answer on kinship and grievance: Charles Marzyck, Pauline's former brother-in-law, an ex-convict whose forgery conviction the Showmans' testimony had helped to win; his divorced wife told the officers he had been in Colorado Springs and knew Monmouth, and for a season the whole string hung on her word. He was hunted across the Midwest; the record shows no trial for Ellsworth. Within four days the Ellsworth Reporter was printing Colorado Springs, Monmouth and Ellsworth side by side as near-identical — the pattern was not a later invention; contemporaries saw it in the month it happened. The case is unsolved, and Ellsworth's historical society was still presenting new research on it in 2026."
+  },
+  {
+   "id": "c-paola",
+   "ring": "the-candidacies",
+   "date": "1912-06-05",
+   "title": "Paola, 1912 — Rollin and Anna Hudson",
+   "text": "A CASE IN THE ALLEGED SERIES — filed as a case; the linkage is theory. On the night of Wednesday 5 June 1912 — four days before Villisca — Rollin Hudson, twenty-one, and his wife Anna were killed in their bed in Paola, Kansas, a town at the crossing of two railroads, some seventy miles southwest of Kansas City. They had been in Paola a matter of weeks, come, by the town's account, to save a failing marriage; the town knew almost nothing else of them. They were found when Rollin did not come to work. The blows had been struck through the comforter drawn over the bodies. The wire reports filed Paola among the axe murders, and it has been counted one since; the closer record names a coal pick, its broken handle found in an empty lot — a second crack in the pattern, carried here as Monmouth's pipe is carried. The entry was by a back window, its screen pried away; the curtains were drawn; a coal-oil lamp without its chimney stood by the bed; valuables lay untouched; and the Miami Republican raised, as a possibility only, chloroform. The same night, an intruder pried the screen at the Longmeyer house nearby, knocked down a lamp chimney, and fled when Mrs. Longmeyer woke — the string's one interrupted visit, in the record. Neighbours had seen a stranger in a dark suit and a straw boater at the Hudson porch that evening, a man who had asked about the family through the town; the police named him a suspect at once, and the record carries him no further. A Kansas City detective ran Anna's former sweetheart, Roy 'Hookey' Adams, to Akron, Ohio, and cleared him on the strength of a job application made the night of the murders. The sheriff's printed opinion was that the man who had spent a year killing whole families across the country had come to Paola. Wilkerson — the Burns detective who built Villisca's hired-killer theory — would in time lay Paola, too, at William Mansfield's door; no charge followed, there or anywhere. The Hudsons are the series' quietest dead: two people, newly come, almost unremembered by their town, and argued over ever since by men who never knew them."
+  },
+  {
    "id": "c-grand-juries",
    "ring": "the-candidacies",
    "title": "The grand juries — one indictment in a decade",
@@ -532,6 +560,27 @@
    "title": "The house today — museum, and the haunting talk",
    "date": "1995-01-01",
    "text": "The house at 508 East 2nd Street still stands. Restored in the 1990s to its 1912 appearance — no electricity, the rooms as they were — it is kept as the Villisca Axe Murder House: a museum, with tours by day and overnight stays for those who want the night. Around it has grown the modern folklore of the case: hauntings, recordings, presences in the children's room. This brain carries that reputation exactly as it carries Hinterkaifeck's devil — as folklore and commerce, evidence of what the living bring to a house, not of anything in it. The eight deserve the distinction: their deaths were a crime, investigated and unsolved, not an atmosphere. And yet the house's survival is also the record's luck — the one case among its kind whose scene can still be walked, measured, and stood inside, asking its questions in the rooms where they were made."
+  },
+  {
+   "id": "q-epperly",
+   "ring": "the-open-questions",
+   "date": "1955-01-01",
+   "title": "Dr. Edgar V. Epperly — the modern archive",
+   "text": "The case's second investigation was one man's life. Edgar V. Epperly came to Villisca first in 1955, a college student who drove out with two friends and interviewed Dr. Cooper, the first physician to examine the victims — beginning a method he kept for more than sixty years: find the living while they still lived, and write down what they said. He became a professor of education at Luther College in Decorah, served as a governor-appointed member of the State Historical Society of Iowa's board, and built, piece by piece, the case's modern archive: essays and articles, and a photographic archive of the case now housed at the Iowa State Archives. He was the primary consultant and on-screen historian of the 2004 film, and in 2021 he set the research of a lifetime down in a book, Fiend Incarnate: Villisca Axe Murders of 1912. His discipline was subtraction. Of the whole physical scene, his census is short: the house, the axe, and a handful of photographs survive as originals — the furnishings dispersed, the bedding burned, the house cleaned and repapered within days. And he corrected the legend layer in print, against the grain of the case's retelling: no evidence of a half-eaten meal left at the scene; and the mark on Lena Stillinger's arm, so often told as a defensive wound, was blood that washed off when her body was prepared for burial. Much of what this brain can check, it can check because Epperly kept it. The archive is his answer to the first morning's destruction: what the town trampled in an hour, he spent sixty years gathering back."
+  },
+  {
+   "id": "q-documentary",
+   "ring": "the-open-questions",
+   "date": "2004-06-10",
+   "title": "'Villisca: Living with a Mystery' — the film (2004)",
+   "text": "The case's modern telling is a film, and its title is its thesis: not solving the mystery, but living with it. Villisca: Living with a Mystery, by Kelly and Tammy Rundle of Fourth Wall Films, premiered in Des Moines on 10 June 2004 — ninety-two years to the day after the bodies were found — after ten years in the making. The Rundles gathered more than fifty interviews: historians, forensic experts including the former FBI profiler Robert K. Ressler, townspeople, and eyewitnesses who had been children in the Villisca of 1912. They also did archival work of the first order: they unearthed a forgotten Bureau of Criminal Investigation case file, and successfully petitioned a judge for access to five thousand pages of secret grand jury testimony. They travelled to the other houses of the alleged series — the film screened in Ellsworth in 2004, and in Red Oak in the very courtroom where the trials of 1916 and 1917 were held. The film argues the series reading and reveals, as its own candidate, a man who had served time in the Kansas State Reformatory — the Henry Lee Moore direction of McClaughry's old theory; that is the film's argument, filed here as an argument, not adopted as this brain's. It played in more than sixty cities, qualified for the 2005 Academy Award competition for documentary features, reached DVD in 2006, and drew some eighty thousand Iowa viewers in three public-television showings. Between the museum in the house and this film, the case has two modern doors; the film is the one that opens the record."
+  },
+  {
+   "id": "q-centennial",
+   "ring": "the-open-questions",
+   "date": "2012-06-09",
+   "title": "What survives — the axe, and the centennial",
+   "text": "What physically survives of the night of 9–10 June 1912 can be listed, on Dr. Epperly's census, in one sentence: the house, the axe, and a handful of photographs. Everything else — the furniture, the bedding, the bowl, the lamp as it stood — was dispersed, burned, or cleaned away in the days after, by a town burying its dead. The axe itself, taken from the scene by the authorities on 10 June 1912, stayed in official keeping for a century: formally donated to the historical society in 2006, it is held in the collection of the Montgomery County History Center in Red Oak. On the weekend of 9–10 June 2012, a hundred years on, the commemoration was held not in Villisca but in Red Oak, the town of the trials: the axe displayed on loan, Dr. Epperly answering questions, the Rundles previewing AXMAN, their short film about Epperly himself, and the collection of Dr. Bruce Stillians — a former Villisca resident with family ties to the story, and another man who gave the case decades — set out for view. A century after the funerals shut the town down, the county gathered around the one object that was in the room. The record's survival is that narrow, and that real: a house that still stands, an axe in a case in Red Oak, some photographs, and the paper — the inquest, the trials, the archive one student began in 1955. The rest is memory, and memory is what this brain exists to check."
   },
   {
    "id": "q-answer",
@@ -1111,6 +1160,176 @@
    "from": "p-horton",
    "to": "t-villisca",
    "why": "The watchman and the town: one man was the whole night watch of two thousand people."
+  },
+  {
+   "from": "c-colorado",
+   "to": "c-series",
+   "why": "The first entry on McClaughry's list — the pattern's opening verse, from which the theory was built."
+  },
+  {
+   "from": "c-colorado",
+   "to": "c-henry-lee-moore",
+   "why": "McClaughry laid this house, too, at Henry Lee Moore's door — attribution only; no charge ever followed."
+  },
+  {
+   "from": "c-colorado",
+   "to": "c-monmouth",
+   "why": "A flashlight found in the Monmouth yard was inscribed with this city's name and a September date."
+  },
+  {
+   "from": "c-colorado",
+   "to": "t-railroad",
+   "why": "A railroad and sanatorium city: strangers arrived by train and were gone the same way."
+  },
+  {
+   "from": "c-colorado",
+   "to": "q-series",
+   "why": "The rhyme begins here — covered faces, a household's borrowed axe, a town on the rails."
+  },
+  {
+   "from": "c-monmouth",
+   "to": "c-series",
+   "why": "Second on McClaughry's list, a fortnight after Colorado Springs."
+  },
+  {
+   "from": "c-monmouth",
+   "to": "c-colorado",
+   "why": "The flashlight in the Dawson yard pointed back to Colorado Springs by name."
+  },
+  {
+   "from": "c-monmouth",
+   "to": "c-mueller",
+   "why": "The Jameses count Monmouth in Mueller's string as McClaughry counted it in Moore's — the same houses, a different hand."
+  },
+  {
+   "from": "c-monmouth",
+   "to": "q-series",
+   "why": "The pipe is the pattern's standing crack: whatever happened here, the weapon was not an axe."
+  },
+  {
+   "from": "c-monmouth",
+   "to": "c-henry-lee-moore",
+   "why": "McClaughry's construction covers this house; the conviction the case actually produced was Knight's, not Moore's."
+  },
+  {
+   "from": "c-ellsworth",
+   "to": "c-series",
+   "why": "Third on McClaughry's list; the case whose details rhyme most closely with Villisca's own."
+  },
+  {
+   "from": "c-ellsworth",
+   "to": "c-monmouth",
+   "why": "Charles Marzyck, Ellsworth's suspect, had worked in Monmouth — the two towns' answers reached for the same man."
+  },
+  {
+   "from": "c-ellsworth",
+   "to": "c-colorado",
+   "why": "The Ellsworth Reporter printed the two cases side by side within the week, as near-identical."
+  },
+  {
+   "from": "c-ellsworth",
+   "to": "q-series",
+   "why": "The wiped axe, the covered telephone, the lamp's chimney under a chair — the rhyme at its most exact, and still only a rhyme."
+  },
+  {
+   "from": "c-ellsworth",
+   "to": "q-documentary",
+   "why": "The filmmakers travelled to this house's town, and the film screened in Ellsworth in 2004."
+  },
+  {
+   "from": "c-paola",
+   "to": "c-series",
+   "why": "Last before Villisca on McClaughry's list — four days before, and the sheriff said so in print at the time."
+  },
+  {
+   "from": "c-paola",
+   "to": "c-mansfield",
+   "why": "Wilkerson laid Paola at William Mansfield's door, as he laid Villisca — an attribution no charge ever followed."
+  },
+  {
+   "from": "c-paola",
+   "to": "c-wilkerson",
+   "why": "The same Burns detective's hand in both attributions."
+  },
+  {
+   "from": "c-paola",
+   "to": "t-railroad",
+   "why": "Paola stood at the crossing of two railroads; the Longmeyer intruder and the stranger in the boater both belong to the rails' traffic."
+  },
+  {
+   "from": "c-paola",
+   "to": "q-series",
+   "why": "A coal pick, not an axe, on the closest reading — the pattern's second crack, carried like Monmouth's pipe."
+  },
+  {
+   "from": "q-epperly",
+   "to": "d-coroner",
+   "why": "His first interview, in 1955, was with Dr. Cooper — the first physician in the house, a living voice from this ring."
+  },
+  {
+   "from": "q-epperly",
+   "to": "q-evidence-lost",
+   "why": "The archive is the standing answer to the first morning: what was trampled in an hour, gathered back over sixty years."
+  },
+  {
+   "from": "q-epperly",
+   "to": "q-lena",
+   "why": "His printed correction stands against this question's legend: the mark was blood that washed off, not a wound."
+  },
+  {
+   "from": "q-epperly",
+   "to": "q-documentary",
+   "why": "The film's primary consultant and on-screen historian — the archive given a voice."
+  },
+  {
+   "from": "q-epperly",
+   "to": "q-house-today",
+   "why": "His census of what survives begins with the house itself."
+  },
+  {
+   "from": "q-documentary",
+   "to": "c-grand-juries",
+   "why": "The filmmakers petitioned a judge and opened five thousand pages of this testimony to the record."
+  },
+  {
+   "from": "q-documentary",
+   "to": "c-series",
+   "why": "The film argues the series reading outright — its Villisca is one house among several."
+  },
+  {
+   "from": "q-documentary",
+   "to": "c-henry-lee-moore",
+   "why": "Its revealed candidate came out of the Kansas State Reformatory — the Moore direction of the old theory."
+  },
+  {
+   "from": "q-documentary",
+   "to": "q-house-today",
+   "why": "The case's two modern doors: the museum in the house, and this film of the record."
+  },
+  {
+   "from": "q-documentary",
+   "to": "q-centennial",
+   "why": "At the centennial the Rundles previewed AXMAN, their short portrait of the film's own historian."
+  },
+  {
+   "from": "q-centennial",
+   "to": "e-axe",
+   "why": "The object at the centennial's centre is this one — the family's own axe, out of the yard."
+  },
+  {
+   "from": "q-centennial",
+   "to": "q-epperly",
+   "why": "He answered questions there, fifty-seven years after he began; the previewed film was his portrait."
+  },
+  {
+   "from": "q-centennial",
+   "to": "q-house-today",
+   "why": "The other survivor of Epperly's census — the house, still standing in Villisca while its axe rests in Red Oak."
+  },
+  {
+   "from": "q-centennial",
+   "to": "t-cemetery",
+   "why": "A century on, the commemoration's visitors still walk out to these graves."
   }
  ]
 }

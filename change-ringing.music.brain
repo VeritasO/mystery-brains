@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "music",
  "title": "CHANGE RINGING — the art of the changes, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: change ringing was the fourth subject of her Elsewhere journal (Entry #4, 2026-11-27) — the English art of ringing tuned church bells through every possible permutation, in order, without repeating a row. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an art, not a mystery. Its subject is change ringing: the English practice, four centuries old, of ringing tuned church bells through long sequences of permutations — every bell sounding once in each row, no row ever repeated, the whole sequence generated from a short memorised rule called a method and performed by a band of ringers standing in a circle, each holding one rope. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: the established record — dates, rules, numbers, named feats — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this subject, lives only where it is labeled as hers. Second, estimates and soft counts are labeled as such: the number of methods in the library, the share of women among new ringers, the recruitment figures of 2018 — where the record is a reckoning rather than a register, the points say so. Third, open questions are carried as open — the last ring is made of them. The rings walk from the instrument outward: the bells, the method, the mathematics under both, the named canon, the peal, the people, and what is still unsettled. Begin at the centre.",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: change ringing was the fourth subject of her Elsewhere journal (Entry #4, 2026-11-27) — the English art of ringing tuned church bells through every possible permutation, in order, without repeating a row. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an art, not a mystery. Its subject is change ringing: the English practice, four centuries old, of ringing tuned church bells through long sequences of permutations — every bell sounding once in each row, no row ever repeated, the whole sequence generated from a short memorised rule called a method and performed by a band of ringers standing in a circle, each holding one rope. There are no suspects here and nothing to solve; there is only the record, organized. Three disciplines govern it. First, fact and framing are kept apart: the established record — dates, rules, numbers, named feats — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this subject, lives only where it is labeled as hers. Second, estimates and soft counts are labeled as such: the number of methods in the library, the share of women among new ringers, the recruitment figures of 2018 — where the record is a reckoning rather than a register, the points say so. Third, open questions are carried as open — the last ring is made of them. The rings walk from the instrument outward: the bells, the method, the mathematics under both, the named canon, the peal, the people, and what is still unsettled. Begin at the centre. A note on the map's growth: in November 2026 this brain was expanded under the family's no-cap ruling, to the size its record honestly carries. The additions stand where the record left branches unmapped: the named great bells at the instrument's extreme, the first book of the changes, the longest-lengths record tradition, the College Youths and the Central Council at full length, the handbell branch of the art, and the wartime silence of 1940–43. Nothing already mapped was rewritten.",
  "core": {
   "id": "core",
   "title": "THE CHANGES — a proof performed by bodies",
@@ -119,6 +119,13 @@
    "title": "Open: the inherited instrument",
    "date": "2000-01-01",
    "text": "The bells ring's open question, and it is structural. A band does not choose its instrument. The ring it inherits may be older than the church's congregation, cast by a foundry that no longer exists, heavier or lighter or worse tuned than the band would wish — and it is the only instrument there will ever be; towers are rehung and bells are occasionally recast, but in the ordinary life of a parish the bells are a given, like the weather of the place. What does it do to an art when the instrument cannot be replaced, only kept — when mastery means fidelity to a voice chosen by the dead? The map records the question because the ringers ring inherits it: the people change completely, every generation, around an instrument that changes almost not at all."
+  },
+  {
+   "id": "bel-great",
+   "ring": "bells",
+   "date": "1881-01-01",
+   "title": "Great Paul and Great Peter — the named extremes",
+   "text": "At the top of the scale the bells stop being a band and become individuals, with names like ships. Great Paul, in the south-west tower of St Paul's Cathedral, was cast by John Taylor & Co in 1881: 334 hundredweight and more — sixteen and three-quarter tons of bronze, note E-flat, the largest bell in the kingdom still in use and the second largest ever cast in the British Isles. It was never hung for the changes; it is swung slowly and tolled on the nation's great occasions. An automatic mechanism sounded it daily from 1971 until the mechanism failed around 2009; after a silent decade, ropes were refitted in 2021 and it is rung by hand again. Great Peter, York Minster's bourdon, was first cast in 1845 by Mears of Whitechapel at 215 hundredweight — then the largest bell in the kingdom — and recast by Taylor in 1927 at a shade under eleven tons; it strikes the hours over York. The working tenors of the art top out near four tons. Beyond that line a bell leaves the circle and joins the state: named, tolled, and heard by a whole city at once."
   },
   {
    "id": "met-change",
@@ -331,6 +338,13 @@
    "text": "The named ring's open question, argued in ringing rooms for as long as there have been ringing rooms. Some ringers prize musical rows — the moments when the back bells roll home in the order ears love, the tenors together, the music in the changes. Some prize difficulty, and the honour of holding a hard line for three hours. Some prize structural elegance: a method beautiful in its place notation, invisible to every listener in the churchyard. The criteria are partly mathematics, partly music, partly athletics, and they are stated completely nowhere. The map leaves the argument where the art keeps it — permanently, cheerfully open."
   },
   {
+   "id": "nam-tintinnalogia",
+   "ring": "named",
+   "date": "1668-01-01",
+   "title": "Tintinnalogia (1668) — the first book of the changes",
+   "text": "In 1668 the art got its first book: Tintinnalogia, or The Art of Ringing, published anonymously — 'by a lover of that art' — written by Richard Duckworth, rector of St Martin's, Carfax, Oxford, and seen through the press by the young Fabian Stedman. It is dedicated to the Noble Society of Colledge-Youths, and it walks the whole ladder: plain changes on three and four bells, then the cross peals — Doubles and Singles on four, the ancestor of Plain Bob Minimus — then nine cross peals on five, with Grandsire praised as 'the best and most ingenious Peal that ever was composed', Grandsire Bob on six, changes on eight, and a closing chapter on how to hang a bell. Its preface boasts that within fifty or sixty years changes had gone from unknown to ringable, in its phrase, ad infinitum. A second printing followed within a year. Before this book the art was carried in memory and word of mouth; after it, the art had a literature — and Campanalogia, nine years later, had something to surpass."
+  },
+  {
    "id": "pea-1715",
    "ring": "peal",
    "title": "Norwich, 1715 — the first true peal",
@@ -401,6 +415,13 @@
    "text": "The peal ring's open question, and the one the whole brain keeps circling. A concert is not voided by one wrong note; a novel is not unwritten by one misprint. A peal is voided by one repeated row in 5,040. The absoluteness is the art's own choice, renewed by every generation that could quietly have relaxed it and did not — renewed, specifically, by the Painswick band, who had every human reason to round their eleven hours up to a record and instead carved the exact truth. What the standard protects — the meaning of the feat, the trustworthiness of every board in every tower, the difference between ringing long and ringing true — is worth stating precisely because it is written down completely nowhere. The map leaves it open, in the art's own keeping."
   },
   {
+   "id": "pea-longest",
+   "ring": "peal",
+   "date": "1963-07-27",
+   "title": "The longest lengths — the record tradition",
+   "text": "Beside the ordinary peal stands a record book kept in lengths. The College Youths pioneered it — 10,080 changes of Plain Bob Major in 1728, the first long length — and in 1868 their 15,840 of Treble Bob Major at St Matthew's, Bethnal Green, nine hours and twelve minutes, was the longest one band had held. The summit was the extent on eight. James Barham's men completed the 40,320 at Leeds in Kent in 1761, in twenty-seven hours — but fourteen men relieved one another, and by the modern law, which allows no relief, it does not stand. The lawful summit came on 27 July 1963, in the tower of Taylor's bell foundry at Loughborough: 40,320 changes of Plain Bob Major, composed by C. Kenneth Lewis, conducted by Robert B. Smith, rung by one band in seventeen hours and fifty-eight minutes before eight umpires, at the ninth attempt in as many years. It remains the greatest number of changes ever rung to tower bells, and no second band has done it. In hand the ceiling moved further: the College Youths rang the extent of Major on handbells in 1977, in fifteen hours fifty-nine, and on 6 May 2007 three of their members — Philip Earis, Andrew Tibbetts and David Pipe, two bells apiece — rang 72,000 changes of Treble Dodging Minor in a hundred methods, in twenty-four hours and nine minutes: the longest peal yet rung."
+  },
+  {
    "id": "rin-band",
    "ring": "ringers",
    "title": "The band — a temporary republic",
@@ -469,6 +490,34 @@
    "title": "Open: who keeps a folk mathematics?",
    "date": "2000-01-01",
    "text": "The ringers ring's open question. The art has no conservatoire, no ministry, no market, no audience it depends on. It is kept by whoever climbs the tower stairs on practice night — by affection, habit, friendship, and the wish to be, for an evening, a working part of a beautiful machine. Its survival across four centuries is evidence that a practice can be carried by those things alone. But the same fact has a shadow side, which the last ring counts: the towers that have fallen silent did not lose their bells. They lost their Tuesdays. The map leaves the keeping of the art where the art leaves it — with whoever turns up."
+  },
+  {
+   "id": "rin-ascy",
+   "ring": "ringers",
+   "date": "1637-11-05",
+   "title": "The College Youths — the society of 1637",
+   "text": "The art's oldest institution is a society. The Society of College Youths is said to have been founded on 5 November 1637, with Lord William Brereton as its first Master — taking its name, by the usual account, from College Hill in the City, where Dick Whittington's college stood. Its first recorded ringing, about 1642, was 'a plain six-score on five bells'. Robert Roan, Master in 1652, is credited with Grandsire Doubles and Plain Bob Minor; Fabian Stedman was its steward in 1677 and its Master in 1682. The society rang three 720s back to back at Southwark in 1684, and the first peal on twelve bells — 5,060 Grandsire Cinques at St Bride's, Fleet Street — in January 1725. When a junior company briefly took the plain name in the nineteenth century, the old society prefixed 'Ancient', and keeps it still. It admitted women only in 1998. Today it provides ringers for St Paul's Cathedral and Westminster Abbey, keeps St Mary-le-Bow and five other City towers, and holds four seats on the Central Council: a company older than the Royal Society, still electing its members, still ringing."
+  },
+  {
+   "id": "rin-council",
+   "ring": "ringers",
+   "date": "1891-03-28",
+   "title": "The Central Council — the art gives itself a constitution",
+   "text": "On Easter Tuesday, 28 March 1891, at the Inns of Court Hotel in London, the art acquired a parliament. The Central Council of Church Bell Ringers — driven into being by Sir Arthur Heywood, who wanted one phraseology, one set of rules, one voice for the exercise — is a federation, not a headquarters: the societies affiliate, send representatives, and keep their independence. Its first meeting debated the definition of a peal, the argument it still referees; the definition in this brain's peal ring is its text. It keeps the standard library of methods, publishes The Ringing World, and holds the art's census: Dove's Guide, begun by Ronald Dove as a book in 1950 and transferred to the Council in 1994, now a living database of more than 14,000 buildings and 60,000 bells. At its 1921 meeting the names of over a thousand ringers killed in the Great War were read aloud into its Rolls of Honour. A voluntary folk art, answerable to nobody, wrote itself a constitution anyway — and a library, and a roll of its dead."
+  },
+  {
+   "id": "rin-handbells",
+   "ring": "ringers",
+   "date": "1700-01-01",
+   "title": "Handbells — the art in the parlour",
+   "text": "The tower has a parlour twin. Between 1696 and 1724 the brothers Robert and William Cor of Aldbourne in Wiltshire turned the small latten bell into a tuned instrument with a hinged, one-way clapper, and change ringers bought sets of six to twelve to rehearse the changes where the tower could not follow: the warmth of the pub against the cold of the belfry, the band's enthusiasm against the neighbours' patience. The rehearsal became a second art. Rung 'in hand' — a bell in each hand, two bells to a ringer — the same methods obey the same law of truth, and handbell peals are reported in the same paper as tower peals. Because hands are quicker than wheels, the in-hand branch holds the art's extreme records: the extent of Major in 1977, and the longest peal ever rung, 72,000 changes in 2007. A melodic cousin — the handbell choir, playing tunes — branched away in the nineteenth century and is another country. The change-ringing line stayed what it began as: the method, practised at arm's length."
+  },
+  {
+   "id": "rin-wartime",
+   "ring": "ringers",
+   "date": "1940-06-13",
+   "title": "The wartime silence — 1940 to 1943",
+   "text": "On 13 June 1940 the order went out across Britain: no church bell was to sound, by day or night, the clock bells included. The bells were reserved for a single message — invasion. A rung bell would mean enemy paratroopers had landed, and so the nation's oldest broadcast medium fell silent, carrying one unsent signal for two and a half years. The silence broke once. After the victory at El Alamein, Churchill announced the suspension, and on Sunday 15 November 1942 the bells rang out over the whole country — for most people, the first bells heard in two and a half years. Christmas and Easter followed, and from Easter Sunday, 25 April 1943, ringing for services was restored; within weeks every restriction was lifted. The bands that climbed the towers again were short-handed — the ringers were at the war, as their fathers had been before them. The still-open ring measures 2020's silence against this one; this is the silence itself."
   },
   {
    "id": "opn-new",
@@ -1126,6 +1175,156 @@
    "from": "nam-stages",
    "to": "mat-factorial",
    "why": "Vocabulary to count: the stage names count the bells; the factorial sizes the room those bells can make."
+  },
+  {
+   "from": "bel-great",
+   "to": "bel-weights",
+   "why": "The weights point ends at the heaviest tenor rung to changes; this point is what lies past that line."
+  },
+  {
+   "from": "bel-great",
+   "to": "bel-bronze",
+   "why": "The same bronze as every bell in this ring — cast by the same founders — at a scale where ringing becomes tolling."
+  },
+  {
+   "from": "bel-great",
+   "to": "bel-muffled",
+   "why": "Great bells are the nation's muffled voice: tolled for mourning at a weight no band could swing through changes."
+  },
+  {
+   "from": "bel-great",
+   "to": "rin-nation",
+   "why": "The nation's bells have names at the top: Paul and Peter are the loudest instruments of the civic memory the ringers keep."
+  },
+  {
+   "from": "nam-tintinnalogia",
+   "to": "nam-stedman",
+   "why": "Stedman saw it through the press; nine years later he wrote the deeper book, Campanalogia, alone."
+  },
+  {
+   "from": "nam-tintinnalogia",
+   "to": "nam-grandsire",
+   "why": "The book's prize exhibit: Grandsire on five bells, praised in print as the most ingenious peal ever composed."
+  },
+  {
+   "from": "nam-tintinnalogia",
+   "to": "mat-plain-changes",
+   "why": "The plain changes it prints first are the algorithm the mathematics ring dates to the same generation."
+  },
+  {
+   "from": "nam-tintinnalogia",
+   "to": "rin-ascy",
+   "why": "Its dedication page names its audience — 'the Noble Society of Colledge-Youths', the society the ringers' ring holds at full length."
+  },
+  {
+   "from": "pea-longest",
+   "to": "pea-40320",
+   "why": "The 1963 summit is that point's feat; this point is the tradition around it — the attempts, the reliefs, the records in hand."
+  },
+  {
+   "from": "pea-longest",
+   "to": "pea-definition",
+   "why": "The no-relief clause is the law that judges the record book: it is why 1761 is honoured and not counted."
+  },
+  {
+   "from": "pea-longest",
+   "to": "pea-reports",
+   "why": "Every record here stands because it was printed and checked — the report is the record's other half."
+  },
+  {
+   "from": "pea-longest",
+   "to": "rin-ascy",
+   "why": "One society runs through the record book: the first long length, the 1868 mark, the handbell extent, the 72,000."
+  },
+  {
+   "from": "pea-longest",
+   "to": "rin-handbells",
+   "why": "The two longest entries in the book were rung in hand — the parlour branch outran the tower."
+  },
+  {
+   "from": "rin-ascy",
+   "to": "rin-societies",
+   "why": "In the societies point it is one clause among many; here it stands at full length, as the map's oldest institution."
+  },
+  {
+   "from": "rin-ascy",
+   "to": "nam-stedman",
+   "why": "Its steward in 1677 and its Master in 1682: the art's first author was this society's officer."
+  },
+  {
+   "from": "rin-ascy",
+   "to": "nam-tintinnalogia",
+   "why": "The first book of the changes was dedicated to this society — the art's literature begins with its name."
+  },
+  {
+   "from": "rin-ascy",
+   "to": "pea-longest",
+   "why": "The record tradition is largely its own: 1728, 1868, 1977 and 2007 all carry its name."
+  },
+  {
+   "from": "rin-ascy",
+   "to": "rin-council",
+   "why": "Four of its members sit on the Central Council — the oldest society inside the art's parliament."
+  },
+  {
+   "from": "rin-council",
+   "to": "rin-societies",
+   "why": "The societies point ends at 1891 with the Council standing over the whole; this point is that sentence, unfolded."
+  },
+  {
+   "from": "rin-council",
+   "to": "pea-definition",
+   "why": "The peal's modern definition is the Council's text — debated at its first meeting and kept by it since."
+  },
+  {
+   "from": "rin-council",
+   "to": "rin-ringing-world",
+   "why": "The art's newspaper is the Council's own weekly — the diary and the constitution under one roof."
+  },
+  {
+   "from": "rin-council",
+   "to": "rin-remembers",
+   "why": "The Rolls of Honour read in 1921 are the grandparent of 2018's Ringing Remembers — the art counting its dead, twice."
+  },
+  {
+   "from": "rin-handbells",
+   "to": "bel-bronze",
+   "why": "The Cor brothers' bells are this ring's bronze at hand size — the same metal, the same tuning, a fraction of the weight."
+  },
+  {
+   "from": "rin-handbells",
+   "to": "rin-learning",
+   "why": "Handbells began as the learning point's other classroom: the method rehearsed where no tower could hear it."
+  },
+  {
+   "from": "rin-handbells",
+   "to": "pea-longest",
+   "why": "The parlour branch holds the summit records — the extent in hand in 1977, and the 72,000 of 2007."
+  },
+  {
+   "from": "rin-handbells",
+   "to": "opn-machines",
+   "why": "The simulator is the handbell's modern heir: practice carried out of the tower, the performance left untouched."
+  },
+  {
+   "from": "rin-wartime",
+   "to": "rin-nation",
+   "why": "The nation's broadcast medium, conscripted: for two and a half years its only permitted programme was an alarm that never came."
+  },
+  {
+   "from": "rin-wartime",
+   "to": "opn-silence-2020",
+   "why": "The 2020 point measures its silence against this one; here is the silence itself, at full length."
+  },
+  {
+   "from": "rin-wartime",
+   "to": "bel-muffled",
+   "why": "War gave the muffled bell its century: mourning at home, silence in the tower, one Sunday of thanksgiving between."
+  },
+  {
+   "from": "rin-wartime",
+   "to": "rin-council",
+   "why": "The Council's Rolls of Honour carry the earlier war's thousand names — the institution that counted the ringers the wars took."
   }
  ]
 }

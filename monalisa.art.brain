@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "art",
  "title": "THE MONA LISA ART BRAIN — five centuries of one painting: the record, the theft, the science, the questions",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80",
- "preamble": "An art brain is a history dive on one artwork: everything known about the piece, mapped as a sphere of connected points. This one is the most famous painting on earth — oil on a poplar panel, 77 by 53 centimetres, begun in Florence in 1503 and never finished, never delivered, carried by its maker over the Alps and into the keeping of a king. It was famous to artists for centuries; a two-year theft made it famous to everyone. Science has now read it layer by layer, a few micrometres at a time, and the record is remarkably solid — but the woman is still argued about, and every argument in this brain is labelled as one, in the point itself, with its claimant and its disputant named. Nothing here convicts, canonises or settles what the record leaves open.",
+ "directed_by": "80 — expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too)",
+ "preamble": "An art brain is a history dive on one artwork: everything known about the piece, mapped as a sphere of connected points. This one is the most famous painting on earth — oil on a poplar panel, 77 by 53 centimetres, begun in Florence in 1503 and never finished, never delivered, carried by its maker over the Alps and into the keeping of a king. It was famous to artists for centuries; a two-year theft made it famous to everyone. Science has now read it layer by layer, a few micrometres at a time, and the record is remarkably solid — but the woman is still argued about, and every argument in this brain is labelled as one, in the point itself, with its claimant and its disputant named. Nothing here convicts, canonises or settles what the record leaves open. The November 2026 expansion — grown under the family's no-cap ruling, to the size the record carries — adds the record's newest layers: the 2023 synchrotron reading that found plumbonacrite in her ground; the 2015 experiments that named the uncatchable smile; the hunt for Lisa's bones at Sant'Orsola and its inconclusive end; the thumbprint that was already on file in 1911; the geologist's 2024 claim for Lecco, filed as a claim; the contested nude cartoon at Chantilly; and the 2025 decision to build her a room of her own.",
  "core": {
   "id": "core",
   "title": "THE PAINTING",
@@ -247,6 +247,13 @@
    "text": "Isabella d'Este, Marchioness of Mantua, pursued a painting from Leonardo for years with an aristocrat's persistence. Her agent's letters of April 1501 describe the artist's workshop and habits in precious detail — and record no portrait of her. She received, at most, a cartoon. Her name attaches to the Mona Lisa in popular lists of alternative sitters, but there is no evidence Leonardo ever painted her portrait. The thread is kept in this brain precisely to mark it as a dead end the record itself closes."
   },
   {
+   "id": "s-remains",
+   "ring": "sitter",
+   "date": "2015-09-23",
+   "title": "The hunt for her bones — Sant'Orsola, 2011–2015",
+   "text": "Lisa died at the Convent of Sant'Orsola in 1542 and was buried there, not in the Giocondo family tomb. In 2011 a team led by the historian Silvano Vinceti, with Giorgio Gruppioni, the University of Bologna's forensic anthropologist, began exhuming the convent's dead to find her — hoping for a skull whose face could be reconstructed against the portrait, and for DNA to set against her children's remains in the family vault at Santissima Annunziata. A dozen skeletons came up. Carbon dating cleared most as too old; fragments from a common tomb in use between 1521 and 1545 — a femur, a shinbone, an ankle — dated to her lifetime, and the convent's records name no other laywoman buried there in those years. In September 2015 Vinceti announced the remains probably hers, and conceded in the same breath that proof could not be completed: the family vault had flooded across the centuries and the children's bones had crumbled beyond testing, and no skull had been found. Gruppioni's scientific verdict was narrower — the fragments cannot be excluded, and cannot be confirmed. The claim and its answer stand together here, exactly as the record left them."
+  },
+  {
    "id": "s-standing",
    "ring": "sitter",
    "title": "Where the identification stands",
@@ -322,6 +329,20 @@
    "title": "The Prado twin — painted beside the master",
    "date": "2012-02-01",
    "text": "The Prado's copy hung in Madrid from 1819, dismissed for two centuries as a dull later copy, its landscape hidden under black overpaint. Restored in 2011–12 for the Louvre's Saint Anne exhibition, it emerged transformed: the black gone (it had been added after 1750), the landscape revealed, and — decisively — infrared reflectography showing the same underdrawing corrections as the Louvre original. The two museums' conclusion: it was painted at the same time as the original, in Leonardo's own workshop, by a pupil working beside the master and following his changes as he made them. The candidates named are Salai and Francesco Melzi. Not a rival — a twin, and a witness."
+  },
+  {
+   "id": "k-plumbonacrite",
+   "ring": "making",
+   "date": "2023-10-11",
+   "title": "Plumbonacrite in the ground — the 2023 synchrotron reading",
+   "text": "In October 2023 a team led by Victor Gonzalez, of France's CNRS, published in the Journal of the American Chemical Society the deepest chemical reading yet of how this painting begins. A microsample of the ground layer — a speck taken from a hidden edge of the panel, behind the frame — was read with high-resolution synchrotron X-ray diffraction and infrared spectroscopy. The ground is not the period's usual gesso: it is a strongly saponified oil, heavily loaded with lead, its lead white depleted of cerussite — and it carries plumbonacrite, a rare lead compound stable only in alkaline conditions, never before found in an Italian Renaissance painting. The authors' reading: Leonardo most likely worked lead oxide into the oil to lay a thick, fast-drying ground — an experiment, not a standard recipe, and his manuscripts, searched for it, mention lead oxide only ambiguously. Fragments of the Last Supper told the same story, adding a compound detected in a historical painting for the first time. The chemistry is published and checkable; what Leonardo meant by the mixture is inference, and is filed as such."
+  },
+  {
+   "id": "k-uncatchable",
+   "ring": "making",
+   "date": "2015-08-01",
+   "title": "The uncatchable smile — the 2015 experiments",
+   "text": "In 2015 Alessandro Soranzo and Michael Newberry, of Sheffield Hallam University, gave the smile's vanishing act a name: the uncatchable smile. Working from La Bella Principessa, an earlier Leonardo portrait whose mouth performs the same trick, they blurred and sharpened digital images to imitate what different parts of the eye receive, and measured the mouth's slant — and with it the sitter's apparent contentment — as viewing distance and blur changed. At a distance, or with the gaze held elsewhere, the mouth smiles; close up and looked at directly, it flattens. Published in Vision Research, their conclusion was that the gaze-dependent effect is real in both portraits and, given Leonardo's command of sfumato, quite conceivably intended. Conceivably is their word, and this brain keeps it: the experiments prove the mechanism repeats across his portraits; they do not prove he built it as a trap."
   },
   {
    "id": "j-crossing",
@@ -401,6 +422,13 @@
    "text": "Three times in seventy years Paris emptied its treasures ahead of armies, and three times this panel went with them: away during the Franco-Prussian War, to Toulouse in the First World War, and in 1939 on the most documented journey of all. Packed on 27 August 1939 in a tailor-made double-thick poplar crate marked with three red dots — the only work in the evacuation so marked — it travelled on a stretcher in an ambulance: to Chambord, then Louvigny, Chauvigny and the abbey of Loc-Dieu, Montauban, and from March 1943 the Château de Montal, as the front moved and moved again. It came home to Paris in June 1945, unharmed. The chain is the documented one (Gerri Chanel's Saving Mona Lisa); some popular accounts add stops the documents don't — the register keeps the difference."
   },
   {
+   "id": "j-thumbprint",
+   "ring": "journey",
+   "date": "1911-08-22",
+   "title": "The thumbprint that was already on file",
+   "text": "The investigation held its answer from the first week and never knew it. Peruggia left a clear thumbprint on the glass of the case he had stripped from the painting — and his prints were already in the Paris police files, taken after an earlier arrest, his photograph made in 1909 by Alphonse Bertillon himself. But the print on the glass was his left thumb, and Bertillon's bureau catalogued right-hand prints: searched against the files, it matched nothing. Nor was the gap closed by hand. The Louvre's staff were fingerprinted; Peruggia — a former employee who had helped build this very case — was never called in to give his, though the curators had named the glaziers the obvious suspects and the examining judge had ordered that lead followed. Instead he was questioned twice, his flat visited, his trunk left unopened. The system built to name a man from a single print failed on which hand it kept."
+  },
+  {
    "id": "f-artists",
    "ring": "fame",
    "title": "Artists' fame — Pater and the Romantics",
@@ -478,6 +506,13 @@
    "text": "Five hundred years after Leonardo's death, the Louvre's great retrospective of October 2019 drew the world's Leonardo scholarship to Paris — and left her in her own room, too fragile and too besieged to move even within her own museum, receiving instead a virtual-reality double: Mona Lisa: Beyond the Glass, which let visitors step past the barrier and meet her at reading distance. The same year her case was renewed — clearer, stronger glass. The quincentenary's verdict was the modern one: the original stays behind glass; the encounters multiply around it."
   },
   {
+   "id": "f-new-room",
+   "ring": "fame",
+   "date": "2025-01-28",
+   "title": "A room of her own — the 2025 decision",
+   "text": "On 28 January 2025, standing in the Salle des États beside the painting itself, President Emmanuel Macron announced the Louvre's 'Nouvelle Renaissance': a new entrance by the Seine, a decade of works costed at up to €800 million — and at the plan's centre, a room built for this painting alone. She is to move beneath the Cour Carrée into a gallery reached independently of the rest of the museum, by timed ticket: the crowd that now defines the encounter is to be designed away. The announcement followed a leaked memorandum from the museum's president-director, Laurence des Cars, warning of degraded galleries and failing infrastructure; an international architecture competition followed in 2025, with completion aimed at 2031. It is a plan, not a fact — she hangs where she hangs until the works are done — but it is the first time the museum has answered her fame by rebuilding itself around her."
+  },
+  {
    "id": "q-sitter",
    "ring": "questions",
    "title": "OPEN: who sat — and what would settle it",
@@ -539,6 +574,20 @@
    "title": "CLAIMS: the doctors' diagnoses",
    "date": "2018-01-01",
    "text": "A modern genre: physicians reading the portrait as a patient. A fatty spot at the inner eye has been read as xanthelasma — cholesterol (2004). A 2018 paper in Mayo Clinic Proceedings proposed hypothyroidism, from the hair, the skin's tone, the neck. Dermatologists have since proposed scarring hair loss; the yellow skin that grounds several readings may be nothing but old varnish — a caution the Belfast authors themselves raised, noting that the era's cosmetics explain the bare brow better than disease does. These are published claims by named researchers, and they are carried here as claims: a painting is not a patient, and five hundred years of varnish is not a symptom. None is diagnosable from paint. The genre says as much about our century's way of looking as about hers."
+  },
+  {
+   "id": "q-lecco",
+   "ring": "questions",
+   "date": "2024-05-11",
+   "title": "CLAIM: Lecco — the geologist's landscape (2024)",
+   "text": "In May 2024 the geologist and Renaissance scholar Ann Pizzorusso presented the newest answer to the landscape question — the first to rest on rock rather than architecture. The place, she argues, is Lecco, on the south-eastern arm of Lake Como: the bridge is the fourteenth-century Azzone Visconti bridge, the water is the Adda running toward Lake Garlate, and the grey-white sawtooth crags behind the sitter are Lecco's limestone — where the rival sites, she says, have the wrong geology entirely. 'A bridge is fungible,' she told the Guardian; bridges like it stand all over Italy, and only the geology can discriminate. Leonardo knew that country from his Milanese years, when he studied Lombardy's rivers and canals. The claim is filed as a claim. Martin Kemp, the leading Leonardo scholar, calls the geological hunt fanciful and holds to the composite reading; other historians answer that naming the place would change little. The rocks are real. That they are these rocks is Pizzorusso's argument, unproven."
+  },
+  {
+   "id": "q-vanna",
+   "ring": "questions",
+   "date": "2017-09-28",
+   "title": "CONTESTED: the nude cartoon at Chantilly",
+   "text": "At the Musée Condé in Chantilly hangs a charcoal drawing of a nude woman in this painting's pose — the Monna Vanna, bought in 1862 as a Leonardo and later demoted to his studio. In September 2017 the Louvre's own laboratory, the C2RMF, announced months of examination: the paper is of Leonardo's lifetime, made between Florence and Venice; the sheet is the painting's size and pierced like a cartoon meant for transfer; and under the microscope the hatching runs left-handed almost everywhere — Leonardo's hand — except near the head, where a right-handed assistant seems to have worked. The Chantilly curator Mathieu Deldicque's verdict was careful: a very strong possibility that Leonardo made most of the drawing, almost certainly a preparation for an oil painting — and no certainty, perhaps ever. That painting is lost, if it existed: Salai's inventory of 1525 lists a meza nuda, a half-nude, among Leonardo's works, and some twenty nude versions by other hands survive. Whether the cartoon's sitter was Lisa at all is doubted — she reads more plausibly as an idealised Venus. Contested, and left contested."
   },
   {
    "id": "q-unknowns",
@@ -1128,6 +1177,136 @@
    "from": "q-unknowns",
    "to": "m-purchase",
    "why": "The purchase route is one of the honest list's named items."
+  },
+  {
+   "from": "k-pigments",
+   "to": "k-plumbonacrite",
+   "why": "The materials point calls nothing exotic; the 2023 chemistry found the exception hiding underneath, in the ground itself."
+  },
+  {
+   "from": "k-glazes",
+   "to": "k-plumbonacrite",
+   "why": "The 2010 team measured the glazes from the surface; the 2023 team read the ground from a single speck — the science descending layer by layer."
+  },
+  {
+   "from": "p-panel",
+   "to": "k-plumbonacrite",
+   "why": "The sample came from a hidden edge of this panel, behind its frame — the one place a speck could be spared."
+  },
+  {
+   "from": "m-notebooks",
+   "to": "k-plumbonacrite",
+   "why": "The manuscripts were searched for the recipe and answered ambiguously — the ground keeps a secret the notebooks never wrote down."
+  },
+  {
+   "from": "k-sfumato",
+   "to": "k-uncatchable",
+   "why": "The technique's most tested effect: Soranzo and Newberry blurred and sharpened the portraits to mimic the eye itself."
+  },
+  {
+   "from": "p-smile",
+   "to": "k-uncatchable",
+   "why": "Livingstone explained this smile; the Sheffield Hallam experiments asked whether the trick was a habit of the hand — and found it in an earlier portrait too."
+  },
+  {
+   "from": "q-perception",
+   "to": "k-uncatchable",
+   "why": "One of the measurements the open question rests on: the effect repeats across Leonardo's portraits, which is what makes intention arguable."
+  },
+  {
+   "from": "k-cotte",
+   "to": "k-uncatchable",
+   "why": "Another instrument turned on the same face — psychophysics this time, not cameras: what the eye does with the paint, measured."
+  },
+  {
+   "from": "s-lisa",
+   "to": "s-remains",
+   "why": "She was buried at Sant'Orsola, away from the family tomb; five centuries later they dug for her there."
+  },
+  {
+   "from": "s-standing",
+   "to": "s-remains",
+   "why": "The hunt was meant to test this identification with a reconstructed face and a DNA match; the state of the bones refused both."
+  },
+  {
+   "from": "q-sitter",
+   "to": "s-remains",
+   "why": "A proposed way to settle who sat — her own bones as the document. It produced a probability, not a document."
+  },
+  {
+   "from": "s-remains",
+   "to": "q-unknowns",
+   "why": "The honest list keeps her grave among the unknowns: probably found, never proven."
+  },
+  {
+   "from": "j-theft",
+   "to": "j-thumbprint",
+   "why": "He left one clear clue on the glass of the case he had once helped to build — and it was the clue that failed."
+  },
+  {
+   "from": "j-missing",
+   "to": "j-thumbprint",
+   "why": "Part of why the two missing years were farce: the answer sat in the police files the whole time, filed under the other hand."
+  },
+  {
+   "from": "j-trial",
+   "to": "j-thumbprint",
+   "why": "The trial heard the patriot claim; it never heard that a day's filing error in 1911 had given him his two years."
+  },
+  {
+   "from": "j-thumbprint",
+   "to": "f-theft-fame",
+   "why": "Because the match was missed, the absence lasted two years — and the fame, which fed on the absence, lasted with it."
+  },
+  {
+   "from": "f-room",
+   "to": "f-new-room",
+   "why": "The room she has held since 2005 is to be succeeded by one built for her alone — the museum's answer to the eighty per cent."
+  },
+  {
+   "from": "f-loans",
+   "to": "f-new-room",
+   "why": "She almost never travels; the new plan completes the logic — if the painting cannot go to the world, the museum rebuilds itself around her staying."
+  },
+  {
+   "from": "f-2019",
+   "to": "f-new-room",
+   "why": "In 2019 the glass was renewed and a virtual double sent out in her place; the next answer is architectural."
+  },
+  {
+   "from": "q-landscape",
+   "to": "q-lecco",
+   "why": "The newest candidate marched past the picture — the first to argue from the rocks and let the bridge follow."
+  },
+  {
+   "from": "p-landscape",
+   "to": "q-lecco",
+   "why": "This is the view the claim reads as Lecco: the arched bridge, the water, the sawtooth limestone dissolving into haze."
+  },
+  {
+   "from": "q-unknowns",
+   "to": "q-lecco",
+   "why": "The landscape stays on the honest list of unknowns; Lecco is the latest name filed against it, labelled a claim."
+  },
+  {
+   "from": "k-underdrawing",
+   "to": "q-vanna",
+   "why": "Another drawn beginning — this one full-size, in charcoal, and possibly for a painting that no longer exists."
+  },
+  {
+   "from": "k-prado",
+   "to": "q-vanna",
+   "why": "The Prado twin is the workshop's witness in paint; the Chantilly sheet is its contested witness in charcoal."
+  },
+  {
+   "from": "s-salai",
+   "to": "q-vanna",
+   "why": "Salai's name touches the cartoon too: his 1525 inventory lists a meza nuda among Leonardo's works — the lost painting the drawing may have prepared."
+  },
+  {
+   "from": "q-vanna",
+   "to": "q-beneath",
+   "why": "Two hidden pictures, differently hidden: one argued beneath this paint, one argued beside it, on paper."
   }
  ]
 }

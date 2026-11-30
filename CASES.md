@@ -25,12 +25,12 @@ Picked next by 80's word; this list is the menu, not a schedule.
   7 rings. `dyatlov-brain.html`
 - **Hinterkaifeck — Bavaria, 1922.** Published 2026-11-28. 71 points, 113 connections,
   7 rings. `hinterkaifeck-brain.html`
-- **The Roanoke Colony — Virginia, 1590.** Published 2026-11-28. 73 points,
-  118 connections, 7 rings. `roanoke-brain.html`
+- **The Roanoke Colony — Virginia, 1590.** Published 2026-11-28. 80 points,
+  146 connections, 7 rings. `roanoke-brain.html`
 - **The Gardner Museum Heist — Boston, 1990.** Published 2026-11-28. 81 points,
   152 connections, 7 rings. `gardner-brain.html`
-- **Villisca — Iowa, 1912.** Published 2026-11-28. 71 points,
-  114 connections, 7 rings. `villisca-brain.html`
+- **Villisca — Iowa, 1912.** Published 2026-11-28. 78 points,
+  148 connections, 7 rings. `villisca-brain.html`
 - **The Sodder Children — Fayetteville, West Virginia, 1945.** Published 2026-11-29 —
   wave 2, in the Kit v3 flood. 71 points, 118 connections,
   7 rings. `sodder-brain.html`

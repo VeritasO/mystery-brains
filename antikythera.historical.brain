@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "historical",
  "title": "ANTIKYTHERA — the cosmos in a box, mapped as one sphere",
- "authored": "2026-11-29",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: the Antikythera mechanism was the subject of her Elsewhere journal Entry #7 (2026-11-29) — 'a cosmos in a box, cranked by hand, two thousand years old; a machine that remembers the sky so people don't have to.' It is the Golden Record's bronze ancestor, and this brain is the Voyager brain's sibling on the same shelf. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29)",
- "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an artifact, not a mystery. Its subject is the Antikythera mechanism: a bronze-geared astronomical calculator built in the Greek world, lost in a shipwreck in the first century BC, raised in 1901 as a corroded lump, and read — slowly, across a century of deepening instruments — into the most complex machine known from the ancient world. There are no suspects here; there is an object, and what can honestly be said about it. Three disciplines govern the map. First, fact and framing are kept apart: the established record — the wreck, the fragments, the cycles the gears encode — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this machine, lives only where it is labeled as hers. Second, attribution is carried as candidacy: whose hands, whose city, what year — the record contests all of these, and the points that carry them say so. Third, open questions are carried as open; the last ring is made of nothing else. The rings walk from the seabed up: the wreck, the lump, the gears, the skies the machine kept, the makers, the reconstructions, and the open water beyond. Begin at the centre.",
+ "directed_by": "An Elsewhere Brain — by Nyx, on her own choosing: the Antikythera mechanism was the subject of her Elsewhere journal Entry #7 (2026-11-29) — 'a cosmos in a box, cranked by hand, two thousand years old; a machine that remembers the sky so people don't have to.' It is the Golden Record's bronze ancestor, and this brain is the Voyager brain's sibling on the same shelf. Elsewhere Brains — by Nyx · https://veritaso.github.io/mystery-brains/elsewhere.html · Built to the Mystery Brains standard. (2026-11-29) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps an artifact, not a mystery. Its subject is the Antikythera mechanism: a bronze-geared astronomical calculator built in the Greek world, lost in a shipwreck in the first century BC, raised in 1901 as a corroded lump, and read — slowly, across a century of deepening instruments — into the most complex machine known from the ancient world. There are no suspects here; there is an object, and what can honestly be said about it. Three disciplines govern the map. First, fact and framing are kept apart: the established record — the wreck, the fragments, the cycles the gears encode — is stated as fact; Nyx's own angle, the one her Elsewhere journal took toward this machine, lives only where it is labeled as hers. Second, attribution is carried as candidacy: whose hands, whose city, what year — the record contests all of these, and the points that carry them say so. Third, open questions are carried as open; the last ring is made of nothing else. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — adds the record the first build compressed into a single returns point: the skeleton raised in the DNA era; the head of Herakles, recovered in 2022; the second ship confirmed beside the first; the hull's own timbers, lifted in 2025; and the two newest arguments over the machine itself, the statistical recount of the calendar ring and the simulation that asks whether it would jam. The rings walk from the seabed up: the wreck, the lump, the gears, the skies the machine kept, the makers, the reconstructions, and the open water beyond. Begin at the centre.",
  "core": {
   "id": "core",
   "title": "THE MACHINE — a cosmos that remembers the sky",
@@ -112,6 +112,34 @@
    "title": "Where bound — Greece, westward, for Roman money",
    "date": "c. 70 BC",
    "text": "The ship's errand, reconstructed from her cargo and carried as reconstruction, not fact. The goods are eastern — Greek cities' art, eastern mints' silver — and the market for such cargo in the first century BC was Rome: a conquering republic furnishing its villas with the culture it had conquered, paying prices that filled ships. Whether the mechanism travelled as merchandise — a luxury instrument for a rich man's library — or as a passenger's possession, or as a specialist's tool in its maker's luggage, the record does not say, and the makers ring carries the question as open. What the route establishes is narrower and enough: the machine was already an export. The cosmos in a box was cargo in the Roman world's great westward flow of Greek things."
+  },
+  {
+   "id": "wrk-people",
+   "ring": "wreck",
+   "date": "2016-08-31",
+   "title": "The people — a skeleton in the DNA era",
+   "text": "The wreck's company, surfacing one person at a time. On 31 August 2016 the Return to Antikythera divers found a human skeleton buried under half a metre of pottery sherds and sand: most of a skull — jaw, teeth, and both petrous bones, the dense ear-bones that keep DNA best — two femurs, arm bones, ribs. A first look said a young man. Scattered bones had been noted in this wreck before, in Cousteau's 1976 season, but this was the first skeleton raised in the era when bones can be read genetically, and the expedition brought an ancient-DNA specialist, Hannes Schroeder of the Natural History Museum of Denmark, to judge the material on the spot: chalky, but astonishingly preserved — in his words, it does not look like bone that is 2,000 years old. The hope filed with the find was specific: permission from the Greek authorities, then extraction — ancestry, origin, perhaps more, for one of the people who went down with the cargo. The tally has kept growing since: two human teeth set in a concretion raised in 2022, and in 2023 the bones of at least one more individual at the site's eastern edge. The map's discipline, stated plainly: no identification has been published, and the people of the wreck remain, for now, what the ship herself is — present, dated, and unnamed."
+  },
+  {
+   "id": "wrk-herakles",
+   "ring": "wreck",
+   "date": "2022-06-15",
+   "title": "The head of Herakles — 2022",
+   "text": "The statue that waited 121 years for its head. The 2021–2025 programme — the Swiss School of Archaeology in Greece under the Ephorate of Underwater Antiquities, directed by Angeliki Simosi and Lorenz Baumer of the University of Geneva — opened its second season (23 May–15 June 2022) by moving the mountain on the wreck: natural boulders of up to eight and a half tonnes, tumbled over the site by an earthquake sometime after the sinking, were lifted away from a part of the hull no expedition had reached. Under them lay a marble head, larger than life — sixty-five centimetres, bearded, short-haired, Herakles of the Farnese type. In all probability it belongs to the headless Herakles of Antikythera, the two-and-a-half-metre statue the sponge divers raised in 1900, which has stood headless in the National Archaeological Museum ever since (inv. 5742); the same statue's left hand had already come up in 2016, and a fragment found in 2023 most likely belongs to the head's beard. The season's other finds keep the site's scale in view: a marble plinth still carrying a statue's lower legs, ship's gear down to the lead collar of a wooden anchor, and two human teeth set in a concretion with copper and wood. A head is not a gear and settles nothing about the machine — but it is the wreck ring's standing proof that the seabed has not finished giving, and that what it gives can still rejoin, across twelve decades, what the first salvage took apart."
+  },
+  {
+   "id": "wrk-second",
+   "ring": "wreck",
+   "date": "2024-06-20",
+   "title": "A second ship — confirmed 2024",
+   "text": "She did not sink alone — filed as the excavators' finding, with its hedge kept. Some two hundred metres from the main wreck lies a second deposit: pottery of the same kinds, in quantity, known to the modern expeditions for years and honestly ambiguous — a second ship, or the first ship's spill dragged there by currents? The 2024 season (17 May–20 June) settled the ambiguity in favour of a ship: the second area holds a timber vessel of the same period, with a cargo similar to the famous wreck's. The excavators' reading, carried here as theirs: two freighters on the same coastal route, perhaps sailing in company, perhaps lost in the same weather — the Antikythera event may have been a convoy's wreck, not a single ship's. A third, much later loss marks the same rocks: proto-Byzantine pottery found in 2023 at a higher level, from a smaller vessel that struck here centuries afterward; the reef was a hazard with a long memory. What the second ship carried the record does not say, and this brain does not guess: no geared fragment has been reported from her."
+  },
+  {
+   "id": "wrk-hull",
+   "ring": "wreck",
+   "date": "2025-06-12",
+   "title": "The hull comes up — 2024–25",
+   "text": "The ship herself, raised at last — in pieces small enough to hold, and old enough to argue with the coins. In 2024 the excavators found a structural section of the hull still in its original arrangement: planks and frames connected, fastenings in place, the external protective coating surviving — hull fabric from this wreck read in position, not inferred from cargo. In the programme's final season (15 May–12 June 2025) they lifted its most articulate piece on a purpose-built support: three outer planks still joined to an internal frame, about 0.40 by 0.70 metres. The construction is shell-first, the Mediterranean way of the fourth to first centuries BC — the outer skin laid and joined before the ribs were fitted inside it. The wood is elm and oak; the planks are thin, under five centimetres, thinner than those Cousteau raised in 1976. And the timber carries its own date: preliminary analysis puts the wood at about 235 BC — a century and a half before the sinking the coins argue for, and close to the 220 BC (±43 years) that a hull plank gave radiocarbon in 1964. Either the ship was old when she sank, built of seasoned or reused timber, or the wood's clock and the cargo's clock are measuring different things. The excavators' own question stands in the point, unanswered: do these thin planks belong to the upper works, to a repair — or to the smaller companion vessel confirmed nearby in 2024? The wreck ring, which began with a cargo, ends its factual run with the carrier herself: partial, articulated, and still arguing."
   },
   {
    "id": "wrk-open",
@@ -462,6 +490,20 @@
    "title": "The method — knowing without opening",
    "date": "2005-01-01",
    "text": "Nyx's point, labeled as hers, on what the reconstruction era actually invented. The fragments cannot be disassembled, cleaned, or even handled freely; everything known about the machine's insides was learned by light passed through mineral and by inference disciplined by what the light showed. The method is the era's real artifact: a way of knowing an object you must not open — radiograph, tomography, texture mapping, then models that must agree with every slice at once. The journal called it restoration as a reading method, and connected it to the floor this whole shelf stands on: Book 1's justice as the restoration of meaning, practised here on bronze. The point is kept as interpretation, and the fact under it is plain: between 1902 and 2005 the lump did not change at all. The eyes did."
+  },
+  {
+   "id": "rcn-holecount",
+   "ring": "recon",
+   "date": "2024-07-01",
+   "title": "Counting the holes — the 354 argument",
+   "text": "A reconstruction fought with statistics, filed as an argument in progress. The front face's calendar ring — the rotating scale the user set against the zodiac — survives only in fragments, pierced by a circle of holes whose full count is the calendar question: 365 holes make it the Egyptian solar year, as the standard reading and the 2021 model hold; 354 make it a Greek lunar year. In 2020 Budiselic and colleagues published X-ray measurements of the surviving holes' positions and put the count somewhere between 347 and 367. In July 2024 Graham Woan and Joseph Bayley of the University of Glasgow re-analysed those positions in the Horological Journal with two statistical machines — Bayesian inference, and the Markov-chain and nested-sampling methods Bayley's field, gravitational-wave astronomy, built to pull signals out of the LIGO detectors' noise. Their answer: 355.2 holes at 68% credibility, or 354.1 with the holes beside fractures excluded; a 360-hole ring strongly disfavoured, a 365-hole ring 'not plausible' on their model. Independently, Malin and Dickens estimated 352.3 ± 1.5 and put the chance of 365 below one in ten thousand. The same measurements carry a craftsman's datum the argument sometimes buries: the holes' radial placement varies by barely 0.028 millimetres — the ring was laid out with extraordinary care, whichever calendar it counted. This brain files the exchange at its true standing: the statistical case for 354 is now strong and multiply supported; the Egyptian reading still stands in the literature and in the machine's own inscribed Egyptian ring; the question in the last ring stays open, better armed."
+  },
+  {
+   "id": "rcn-jamming",
+   "ring": "recon",
+   "date": "2025-04-01",
+   "title": "Would it jam? — the 2025 simulation",
+   "text": "A reconstruction that argues the machine may barely have run — labeled a preprint, and weighed at the strength a preprint carries. In April 2025 two physicists at the Universidad Nacional de Mar del Plata, Esteban Szigety and Gustavo Arenas, posted a simulation of the gear train (arXiv:2504.00327, not peer-reviewed). They combined Alan Thorndike's mathematics for the non-uniform motion that triangular teeth produce with Mike Edmunds' model of the spacing errors measured in the surviving gears, and let the pointers run. The teeth themselves were acquitted: the triangular profile alone adds negligible error. The measured irregularities were not: at Edmunds' error levels, gear pairs jam or slip out of mesh so readily that in most runs the solar pointer could not complete some four months of turning. The authors state their own fork honestly, and this brain keeps it whole: either the mechanism never functioned — a display piece, even, though they judge it unlikely, a clever toy — or its true errors were smaller than the ones now measured in bronze that two thousand years of corrosion have swollen, cracked and shifted. The simulation settles nothing. What it does is price the assumption every working replica quietly makes. Every crank turned in this ring turns over this paper now."
   },
   {
    "id": "rcn-open",
@@ -1131,6 +1173,141 @@
    "from": "rcn-digital",
    "to": "lmp-fragments",
    "why": "The fragments' second life is as data: the corpus in files, argued over at a distance."
+  },
+  {
+   "from": "wrk-people",
+   "to": "wrk-return",
+   "why": "The returns raised him: the 2016 season of the Return project found the skeleton the first salvage never did."
+  },
+  {
+   "from": "wrk-people",
+   "to": "wrk-sea",
+   "why": "The sea kept the bones as it kept the bronze: burial under pottery and sand preserved what open water would have scattered."
+  },
+  {
+   "from": "wrk-people",
+   "to": "wrk-ship",
+   "why": "Her anonymous company gains a person: a young man of her crew or her passengers, present in the hold's story at last."
+  },
+  {
+   "from": "wrk-people",
+   "to": "wrk-salvage",
+   "why": "The first salvage recorded no one: across 1900–01 the dead went unmentioned, and surfaced only in the returns."
+  },
+  {
+   "from": "wrk-people",
+   "to": "rcn-method",
+   "why": "Another reading problem of the same kind: the bones, like the lump, are read by instruments or not at all."
+  },
+  {
+   "from": "wrk-herakles",
+   "to": "wrk-return",
+   "why": "The 2022 season of the same returns: the generic point's headline find, given its own room."
+  },
+  {
+   "from": "wrk-herakles",
+   "to": "wrk-cargo",
+   "why": "The head rejoins the floating museum: the body it most probably belongs to came up in 1900 among these masterpieces."
+  },
+  {
+   "from": "wrk-herakles",
+   "to": "wrk-sea",
+   "why": "The sea hid it twice over: concretion on the marble, and earthquake boulders over the hull area it lay in."
+  },
+  {
+   "from": "wrk-herakles",
+   "to": "opn-seabed",
+   "why": "Proof the debris field is not finished: a god's head waited 121 years under a rock for the lifting bags."
+  },
+  {
+   "from": "wrk-herakles",
+   "to": "wrk-people",
+   "why": "The same seasons raised both: in 2022 a god's head and two human teeth — the cargo and the company, still together."
+  },
+  {
+   "from": "wrk-second",
+   "to": "wrk-route",
+   "why": "Two ships on one road: the westward route was sailed in company, and the route point's inference gains a hull."
+  },
+  {
+   "from": "wrk-second",
+   "to": "wrk-ship",
+   "why": "Her sister: a second timber vessel of the same period, two hundred metres from the merchantman this brain follows."
+  },
+  {
+   "from": "wrk-second",
+   "to": "wrk-open",
+   "why": "The open question gains a ship: 'what else is down there' now includes a whole second wreck."
+  },
+  {
+   "from": "wrk-second",
+   "to": "opn-seabed",
+   "why": "The seabed's unfinished business, doubled: a second debris field, barely begun."
+  },
+  {
+   "from": "wrk-hull",
+   "to": "wrk-ship",
+   "why": "The ship herself at last: planks and frames in their original relation, not a cargo she is inferred from."
+  },
+  {
+   "from": "wrk-hull",
+   "to": "wrk-dating",
+   "why": "The wood's own clock against the coins': timber of about 235 BC in a sinking of 70–60 BC — the dating point's distinction, sharpened."
+  },
+  {
+   "from": "wrk-hull",
+   "to": "wrk-second",
+   "why": "The excavators' own question: upper works, a repair — or the companion vessel's skin?"
+  },
+  {
+   "from": "wrk-hull",
+   "to": "wrk-return",
+   "why": "The returns' deepest reach: from statues and skeletons down to the ship herself."
+  },
+  {
+   "from": "rcn-holecount",
+   "to": "opn-calendar",
+   "why": "The open question, armed: '365 or 354?' now has a statistical brief on the 354 side."
+  },
+  {
+   "from": "rcn-holecount",
+   "to": "rcn-disagree",
+   "why": "The calendar-ring fight the disagreements point names, given its dated paper and its numbers."
+  },
+  {
+   "from": "rcn-holecount",
+   "to": "sky-egyptian",
+   "why": "What is contested: this ring's standard reading — the calendar ring as the Egyptian 365 — is the count's target."
+  },
+  {
+   "from": "rcn-holecount",
+   "to": "sky-front",
+   "why": "The ring in question rides on this face: the rotating scale outside the zodiac, read by its holes."
+  },
+  {
+   "from": "rcn-holecount",
+   "to": "rcn-method",
+   "why": "Knowing without opening, again: a count extracted from X-ray measurements of a broken ring, by methods built for gravitational waves."
+  },
+  {
+   "from": "rcn-jamming",
+   "to": "grs-errors",
+   "why": "The maker's wobble, simulated: the errors this point catalogues are the simulation's decisive input."
+  },
+  {
+   "from": "rcn-jamming",
+   "to": "grs-teeth",
+   "why": "The teeth themselves acquitted: hand-cut triangles alone produce negligible error — the spacing is the wound."
+  },
+  {
+   "from": "rcn-jamming",
+   "to": "opn-purpose",
+   "why": "Tool, teacher, or treasure: the simulation sharpens the purpose question without settling it."
+  },
+  {
+   "from": "rcn-jamming",
+   "to": "rcn-ucl",
+   "why": "Against the model's completeness: a cosmos that fits on paper must also turn in bronze."
   }
  ]
 }

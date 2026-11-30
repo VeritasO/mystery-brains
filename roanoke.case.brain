@@ -3,10 +3,10 @@
  "sbf": "1.0",
  "category": "case",
  "title": "THE ROANOKE CASE BRAIN — the colony of 1587: the people, the record, the open questions",
- "authored": "2026-11-28",
+ "authored": "2026-11-30",
  "author": "Nyx",
- "directed_by": "80 — seventh case brain for the Mystery Brains project, after D.B. Cooper, the Zodiac, Jack the Ripper, Amelia Earhart, the Somerton Man, and Dyatlov Pass: the same discipline on the Roanoke Colony of 1587–1590. (2026-11-28)",
- "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the English colony planted on Roanoke Island in 1587 and found gone in 1590, held as points on rings around one centre, joined by synapses that must state their reason. Sources: John White's own narrative of the voyages (published by Hakluyt, 1600), Thomas Harriot's Briefe and True Report (1588), Ralph Lane's account of the 1585–86 colony, John Smith's Generall Historie (1624) and William Strachey's Historie (c. 1610–12), John Lawson's New Voyage to Carolina (1709), the 1998 tree-ring drought study in Science, and the modern archaeology — the First Colony Foundation at Site X and Site Y, the Croatoan Archaeological Society at Cape Creek, the British Museum's reading of White's patched map. This brain does not say what became of the colonists. It organizes what is documented — the people, the voyages, the colony, the parting, the return — and sets the explanations beside it labeled for what they are: theories with their evidence and their weaknesses named, reports attributed to their reporters, and one famous set of stones labeled with the judgment the record has passed on them. Contested claims are marked contested inside the points themselves, with claimant and disputant named. Enter at the centre for the case in one breath; at THE PEOPLE for the colonists and the nations among whom they landed, who come first; at THE RETURN for the morning of August 1590; at THE THEORIES for the argument that has run for more than four hundred years. Nothing in this brain is invented. Where the record ends, the points say so.",
+ "directed_by": "80 — seventh case brain for the Mystery Brains project, after D.B. Cooper, the Zodiac, Jack the Ripper, Amelia Earhart, the Somerton Man, and Dyatlov Pass: the same discipline on the Roanoke Colony of 1587–1590. (2026-11-28) Expanded 2026-11-30 under 80's brain-size ruling (no point cap; scope ruled the same day: grow the existing brains too).",
+ "preamble": "READ ME FIRST — this is a case brain, built in the Sphere Standard: the documented record of the English colony planted on Roanoke Island in 1587 and found gone in 1590, held as points on rings around one centre, joined by synapses that must state their reason. Sources: John White's own narrative of the voyages (published by Hakluyt, 1600), Thomas Harriot's Briefe and True Report (1588), Ralph Lane's account of the 1585–86 colony, John Smith's Generall Historie (1624) and William Strachey's Historie (c. 1610–12), John Lawson's New Voyage to Carolina (1709), the 1998 tree-ring drought study in Science, and the modern archaeology — the First Colony Foundation at Site X and Site Y, the Croatoan Archaeological Society at Cape Creek, the British Museum's reading of White's patched map. This brain does not say what became of the colonists. It organizes what is documented — the people, the voyages, the colony, the parting, the return — and sets the explanations beside it labeled for what they are: theories with their evidence and their weaknesses named, reports attributed to their reporters, and one famous set of stones labeled with the judgment the record has passed on them. Contested claims are marked contested inside the points themselves, with claimant and disputant named. The November 2026 expansion — made under the family's no-cap ruling, grown to the size the record carries — adds the modern record's dated layers to THE OPEN QUESTIONS: the Site X seasons of digging and the Augsburg cloth seal; Site Y under the spade in December 2019; Scott Dawson's 2020 Hatteras synthesis; the two digs' public convergence on a split colony that same autumn; the Algonquian village of Roanoac identified on Roanoke Island itself in 2023–24; the hammerscale announced on Hatteras in 2025, filed as announced and not yet peer-reviewed; and the First Colony Foundation's published verdict of 2026, carried as its makers' claim against the standard this brain keeps for what would settle it. Enter at the centre for the case in one breath; at THE PEOPLE for the colonists and the nations among whom they landed, who come first; at THE RETURN for the morning of August 1590; at THE THEORIES for the argument that has run for more than four hundred years. Nothing in this brain is invented. Where the record ends, the points say so.",
  "core": {
   "id": "core",
   "title": "THE CASE — one breath",
@@ -46,7 +46,7 @@
   {
    "id": "the-open-questions",
    "name": "THE OPEN QUESTIONS",
-   "note": "The modern record: two archaeological sites, a patched map, a missing grave, and the honest account of what is not known and what would settle it."
+   "note": "The modern record: two archaeological sites and their seasons of digging, a patched map, a Native town identified on the island itself, a synthesis, an announced smith's waste, a verdict claimed by the excavators, a missing grave — and the honest account of what is not known and what would settle it."
   }
  ],
  "memories": [
@@ -553,6 +553,55 @@
    "title": "The empty centre — what is not known",
    "date": "1590-08-18",
    "text": "This brain leaves the space empty on purpose. Not known: where the colony went when it took down its houses, or in what year; whether it travelled whole or in parties; whether Virginia Dare lived to adulthood, and under what name, and among what people; whether any of the 115 saw England's sails again, or wanted to. The record ends with a governor singing English songs into an empty wood, and a word carved five feet up a palisade post by hands that expected to be read. They were read. The reading is all the rescue the case has ever had — and the reason the questions in this ring remain, deliberately, questions."
+  },
+  {
+   "id": "q-sitex-seasons",
+   "ring": "the-open-questions",
+   "date": "2015-11-01",
+   "title": "Site X — the seasons of digging, 2012–2018",
+   "text": "THE DIGGING, AS A RECORD. Site X was not found in a moment; it was made, season by season. The parcel at Salmon Creek had been surveyed before the Foundation came to it, and a few English sherds of possible sixteenth-century date sat in its collected finds among later material — the Foundation's artifact experts went looking for exactly that thread, on ground the Algonquian town of Mettaquem had stood near. From 2012 the Foundation excavated under strict control: every layer and feature measured, drawn, and photographed, access to the site restricted, everything unearthed preserved for study. The public announcement came in 2015, with the assemblage the investigators' report published: twenty-seven sherds of Surrey-Hampshire Border ware from perhaps four vessels, three sherds of a North Devon baluster jar, a tenterhook, priming pans from early guns, a clothing aglet, an iron buckle fragment — and a thumb-sized lump of lead that close examination identified as a late-sixteenth-century cloth seal from Augsburg, Germany, of the kind that closed bales of traded cloth. The Foundation reads the seal as pointing to civilian colonists rather than to Lane's soldiers; the reading is theirs, and is labeled so. The seasons ran to 2018. What they produced is a scatter with a method behind it — finds, recovered in order, at the standard by which the case's inland evidence will be judged."
+  },
+  {
+   "id": "q-sitey-dig",
+   "ring": "the-open-questions",
+   "date": "2019-12-01",
+   "title": "Site Y excavated — December 2019",
+   "text": "THE SECOND SITE, UNDER THE SPADE. Ground-penetrating radar had marked the ground two miles upstream from Site X; in December 2019 the Foundation dug it. Site Y yielded Surrey-Hampshire Border ware in greater quantity than Site X itself, with ceramics from several parts of Europe — and, in the excavators' emphasis, vessels for preparing and storing food: the equipment of people keeping house, not of a shore party or a trading visit. The Foundation reads the two sites together as the largest collection of Elizabethan artifacts yet found in America, and Site Y as the ground of three or four times Site X's small party. Those are the excavators' readings, and this brain files them as such: the ceramics are fact; their census of the dead is inference. The Foundation revisited Site Y in 2024, after the pandemic hiatus, and reported still more sixteenth-century English ceramics. A single scatter can be an accident of trade; a second, larger scatter of household ware along the river the colonists said they meant to ascend is the inland theory's strongest modern fact — and it remains, as all of this remains, an argument about objects whose owners left no names in the ground."
+  },
+  {
+   "id": "q-dawson",
+   "ring": "the-open-questions",
+   "date": "2020-06-01",
+   "title": "The Hatteras synthesis — Dawson's book, 2020",
+   "text": "AN ARGUMENT, BETWEEN COVERS. In June 2020 Scott Dawson — Hatteras-born teacher, firefighter, and founder of the Croatoan Archaeological Society — published The Lost Colony and Hatteras Island (The History Press), gathering a decade of the Society's excavations under the University of Bristol's Mark Horton into one sustained case: the colony was never lost. On Dawson's reading, the carved word was simply an address; the colonists went to Croatoan as they said they would, were taken in, and were absorbed — and the 'lost colony' itself, the vanishing without a trace, is a twentieth-century manufacture laid over an ordinary, documented kind of survival. The book's evidence is the Cape Creek assemblage this brain carries in its own point — the signet ring, the rapier hilt, the writing slate — read as a people's belongings rather than a trade route's leavings. That reading is contested in the same breath the record gives it: every object at Cape Creek has a trade, gift, or salvage road open to it, and the First Colony Foundation's James Horn answered for the inland camp that Hatteras was a destination most historians had allowed for fifty years — but unlikely to have held them all. The synthesis is filed here as what it is: the strongest single statement of the carving's own theory, made by the man who has dug its ground longest."
+  },
+  {
+   "id": "q-split-2020",
+   "ring": "the-open-questions",
+   "date": "2020-11-06",
+   "title": "The split reading — the two digs converge, 2020",
+   "text": "THE YEAR THE ARGUMENT NARROWED. Through the autumn of 2020, the case's two digging camps said in public what the evidence had been suggesting to both: the colony need not have gone anywhere together. James Horn of the First Colony Foundation allowed that possibly a small group went to Croatoan Island in the fall or winter of 1587, to wait for John White's return, while the remainder moved inland; Nicholas Luccketti, the Foundation's archaeologist, put some on Hatteras, others at Site X, and perhaps another group somewhere else. Horton, for Hatteras, held that the historical evidence already said where they went, and was preparing his island findings for peer review. The convergence matters because of who converged: not commentators, but the excavators of the two rival grounds, each conceding the other's site a party of the missing. The 1587 hypothesis this brain carries as the split party — two carvings, two roads — acquired in 2020 the standing of the modern record's working centre: not proven, not provable yet, but the shape both spades now dig inside."
+  },
+  {
+   "id": "q-roanoac-village",
+   "ring": "the-open-questions",
+   "date": "2024-05-10",
+   "title": "The village of Roanoac — identified on the island, 2023–24",
+   "text": "THE OTHER TOWN. The island digs in this brain record a disciplined nothing for the English town of 1587 — but Roanoke Island held another town, and in 2023–24 the First Colony Foundation identified it. Excavating at the Elizabethan Gardens and within Fort Raleigh National Historic Site, Eric Klingelhofer's team found sixteenth-century Algonquian pottery across the ground and, in the summer of 2023, a ring of drawn copper wire; by the spring of 2024 the Foundation reported the village of Roanoac taking shape as its first English visitors had described it — a palisaded elite centre with farmsteads around it — and Archaeology Magazine carried the identification of a palisade and nine houses, matching the 'nine houses, built of cedar, and fortified round with sharp trees' that Amadas and Barlowe wrote home in 1584. In April 2024 the Foundation turned to the wooded dunes west of the theater, hunting Lane's 1585 fort. The village is not the colony, and this point claims nothing for the colonists' fate: it fixes the hosts. The people who received the first English in 1584 now have their town on the map this case is drawn on — found by digging not for the lost, but for the found."
+  },
+  {
+   "id": "q-hammerscale",
+   "ring": "the-open-questions",
+   "date": "2025-06-01",
+   "title": "Hammerscale on Hatteras — the smith's waste, announced 2025",
+   "text": "ANNOUNCED — NOT YET PEER-REVIEWED, AND FILED AT THAT VALUE. In 2025 Scott Dawson and Mark Horton announced the find their decade on Hatteras had been building toward: two large deposits of hammerscale — the tiny flakes of iron oxide that fall from hot metal under a smith's hammer — recovered from a pit beneath a thick shell midden at the Society's dig sites near Buxton and Frisco, in ground that otherwise held almost no European material, with radiocarbon dates from the surrounding soil fitting the colony's years. Hammerscale is waste: it is not traded, gifted, or carried home as a curio, and that is the whole of the presenters' argument — someone worked iron on Croatoan, in quantity, and the Croatoan did not smith iron. 'The hammerscale shows that English settlers lived among the Croatoans on Hatteras and were ultimately absorbed into their community,' Horton said; Dawson called it the empirical, physical evidence the case had lacked. The discipline this brain keeps: the announcement was made in speeches and in the press — Live Science carried it in June 2025, with other specialists, Charles Ewen among them, answering that more evidence is needed — and at the time of this brain's growth no peer-reviewed publication had appeared. The flakes are a find. What they prove awaits the publication the settle-point asks for."
+  },
+  {
+   "id": "q-fcf-claim",
+   "ring": "the-open-questions",
+   "date": "2026-06-04",
+   "title": "The Foundation's verdict — 'found', 2026",
+   "text": "THE EXCAVATORS' VERDICT — A CLAIM, FILED AS A CLAIM. In June 2026 the First Colony Foundation published its conclusion in its own words: 'The Lost Colony is Found.' The Foundation calls Site X 'the first Elizabethan settlement found on the American mainland', states that it has 'proven' the two Chowan River sites were part of 'a larger, dispersed settlement of farms' along that river, and presents the inland removal as the case's answer. This brain records the verdict because the verdict is part of the record — and holds it at the distance its own makers once kept: the same Foundation, publishing its first Site X report in 2015, wrote that it did 'not contend' that Site X on its own represented the relocation site for the majority of the 1587 colonists — a discipline the 2026 statement does not repeat. Between the claim and the field's proof stands the standard this brain's settle-point states: no grave, building, or structure anywhere has yet been tied certainly to the colonists, and the leading scholarly reading — dispersal and absorption, in more than one direction — is a reading, not a recovery. The excavators have earned the hearing their seasons bought. What they have announced is a conclusion; what would settle it remains what it was."
   }
  ],
  "edges": [
@@ -1145,6 +1194,146 @@
    "from": "q-unknown",
    "to": "th-questions",
    "why": "Guarded by: the checklist is the unknown's fence — every theory must climb it before entering the empty centre."
+  },
+  {
+   "from": "q-sitex-seasons",
+   "to": "q-sitex",
+   "why": "Excavates: the summary point's ground, season by season — the scatter was not found in a day but dug, sieved, and argued over for six years."
+  },
+  {
+   "from": "q-sitex-seasons",
+   "to": "q-patch",
+   "why": "Sent by: the patched map chose the creek; the seasons were the hidden fort's argument tested with a spade."
+  },
+  {
+   "from": "q-sitex-seasons",
+   "to": "q-sitey-dig",
+   "why": "Extended by: the seasons' method — radar first, then the spade — walked two miles upstream and found Site Y."
+  },
+  {
+   "from": "q-sitex-seasons",
+   "to": "q-fcf-claim",
+   "why": "Hardened into: this assemblage, and Site Y's, is what the Foundation's 2026 verdict of 'found' rests on."
+  },
+  {
+   "from": "q-sitey-dig",
+   "to": "q-sitesy",
+   "why": "Excavates: the second scatter under the spade — the summary point's December 2019 season."
+  },
+  {
+   "from": "q-sitey-dig",
+   "to": "th-inland",
+   "why": "Feeds: cooking and storage vessels in quantity are the inland theory's strongest new fact — as the excavators read them, residents, not visitors."
+  },
+  {
+   "from": "q-sitey-dig",
+   "to": "q-sitex-seasons",
+   "why": "Follows: found by radar walking out from Site X — the second site is the first site's method, repeated upstream."
+  },
+  {
+   "from": "q-sitey-dig",
+   "to": "q-fcf-claim",
+   "why": "Rests on: the verdict of 2026 stands half on this season's ceramics."
+  },
+  {
+   "from": "q-dawson",
+   "to": "q-capecreek",
+   "why": "Gathers: the book is Cape Creek's decade of digging between covers — the ring, the rapier, the slate, given one argument."
+  },
+  {
+   "from": "q-dawson",
+   "to": "th-croatoan",
+   "why": "Argues: the synthesis is the carving's own theory with a spade behind it — they went where the post said."
+  },
+  {
+   "from": "q-dawson",
+   "to": "th-lawson",
+   "why": "Descends from: Dawson's continuity case leans on the same Hatteras thread Lawson recorded in 1701 — ancestors who could 'talk in a book'."
+  },
+  {
+   "from": "q-dawson",
+   "to": "q-hammerscale",
+   "why": "Continued by: five years on, the hammerscale announcement returned to make the book's argument with a new kind of evidence."
+  },
+  {
+   "from": "q-split-2020",
+   "to": "th-split",
+   "why": "Converges on: the 1587 split-party hypothesis is where the two rival digs publicly met in 2020."
+  },
+  {
+   "from": "q-split-2020",
+   "to": "q-dawson",
+   "why": "Replies to: months after Dawson's book claimed the whole colony for Hatteras, the inland camp's answer conceded him a party — and kept the rest."
+  },
+  {
+   "from": "q-split-2020",
+   "to": "q-sitex",
+   "why": "Weighs: Site X's small scatter is the split reading's inland half — a party, not a town."
+  },
+  {
+   "from": "q-split-2020",
+   "to": "q-capecreek",
+   "why": "Weighs: Cape Creek's absorbed English goods are the split reading's island half — a party waiting, or absorbed."
+  },
+  {
+   "from": "q-roanoac-village",
+   "to": "v-recon",
+   "why": "Answers: the palisade and nine houses answer the 1584 description — Amadas and Barlowe's 'nine houses, built of cedar', found in the ground."
+  },
+  {
+   "from": "q-roanoac-village",
+   "to": "c-island",
+   "why": "Digs at: the town stood in the island's own ground — the colony ring's place, holding its first hosts."
+  },
+  {
+   "from": "q-roanoac-village",
+   "to": "q-islanddig",
+   "why": "Revises: the island digs' disciplined nothing was the English town's absence; the Native town was there to be identified all along."
+  },
+  {
+   "from": "q-roanoac-village",
+   "to": "c-country",
+   "why": "Names: Roanoac gives the sounds' nations a fixed address — the village that received the first English in 1584."
+  },
+  {
+   "from": "q-hammerscale",
+   "to": "q-capecreek",
+   "why": "Extends: found beyond Cape Creek, in the wider town ground toward Buxton and Frisco — the Hatteras evidence grows a second kind."
+  },
+  {
+   "from": "q-hammerscale",
+   "to": "th-croatoan",
+   "why": "Offered for: hammerscale is presented by its finders as the assimilation theory's physical proof — waste that could not travel by trade; filed as their claim."
+  },
+  {
+   "from": "q-hammerscale",
+   "to": "q-dawson",
+   "why": "Follows from: the announcement is Dawson's 2020 synthesis returning with the evidence it said it needed."
+  },
+  {
+   "from": "q-hammerscale",
+   "to": "q-settle",
+   "why": "Tests: a dated, published, peer-reviewed account of the smith's waste is exactly what the settle-point asks for — and has not yet had."
+  },
+  {
+   "from": "q-fcf-claim",
+   "to": "q-sitex",
+   "why": "Claims: the verdict gathers Site X's scatter and calls it a settlement found."
+  },
+  {
+   "from": "q-fcf-claim",
+   "to": "q-settle",
+   "why": "Measured by: the settle-point's standard — a structure or grave certainly the colonists' — is the distance between the Foundation's claim and the field's proof."
+  },
+  {
+   "from": "q-fcf-claim",
+   "to": "q-unknown",
+   "why": "Held against: the empty centre stands until the claim is carried by more than its makers' confidence."
+  },
+  {
+   "from": "q-fcf-claim",
+   "to": "q-sitey-dig",
+   "why": "Rests on: the December 2019 Site Y season is the verdict's second leg."
   }
  ]
 }
