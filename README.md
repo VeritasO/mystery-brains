@@ -36,8 +36,8 @@ The standard every brain here is built to:
 
 | Brain | The case | File |
 |---|---|---|
-| **D.B. Cooper** | NORJAK — the 1971 hijacking of Northwest Orient Flight 305; the only unsolved air piracy in U.S. history. 71 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [db-cooper-brain.html](db-cooper-brain.html) |
-| **Zodiac** | The Zodiac murders and letters, 1968–69 — the attacks, the ciphers, the evidence, the investigation. 77 points, 120 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [zodiac-brain.html](zodiac-brain.html) |
+| **D.B. Cooper** | NORJAK — the 1971 hijacking of Northwest Orient Flight 305; the only unsolved air piracy in U.S. history. 81 points, 158 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [db-cooper-brain.html](db-cooper-brain.html) |
+| **Zodiac** | The Zodiac murders and letters, 1968–69 — the attacks, the ciphers, the evidence, the investigation. 90 points, 172 connections, 7 rings. *(Rebuilt to the current standard 2026-11-28.)* | [zodiac-brain.html](zodiac-brain.html) |
 | **Jack the Ripper** | Whitechapel, 1888 — the women, the investigation, the letters, the suspects whose candidacies the record carries. 72 points, 125 connections, 7 rings. | [ripper-brain.html](ripper-brain.html) |
 | **Amelia Earhart** | The 1937 world flight and the disappearance near Howland Island — the record, the search, and the theories, labeled as theories. 71 points, 116 connections, 7 rings. | [earhart-brain.html](earhart-brain.html) |
 | **Somerton Man** | Tamám Shud — Adelaide, 1948: the man on the beach, the scrap in the hidden pocket, the page of letters no one has read, and the name announced in 2022. 76 points, 104 connections, 7 rings. | [somerton-brain.html](somerton-brain.html) |

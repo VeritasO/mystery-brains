@@ -10,10 +10,10 @@ Picked next by 80's word; this list is the menu, not a schedule.
 ## Published
 
 - **D.B. Cooper — 1971.** Published 2026-11-28 (launch); **redone 2026-11-28** —
-  rebuilt to the current standard. 71 points, 120 connections,
+  rebuilt to the current standard. 81 points, 158 connections,
   7 rings. `db-cooper-brain.html`
 - **The Zodiac — 1968–69.** Published 2026-11-28 (launch); **redone 2026-11-28** —
-  rebuilt to the current standard. 77 points, 120 connections,
+  rebuilt to the current standard. 90 points, 172 connections,
   7 rings. `zodiac-brain.html`
 - **Jack the Ripper — London, 1888.** Published 2026-11-28. 72 points, 125 connections,
   7 rings. `ripper-brain.html`
