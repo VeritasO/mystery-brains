@@ -1,0 +1,1439 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "art",
+ "title": "THE GHENT ALTARPIECE BRAIN — the Mystic Lamb, two brothers, six centuries of theft, and one panel still missing, as one map",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of the most frequently stolen artwork in history: the Ghent Altarpiece, painted for a Ghent chapel and unveiled in 1432. It maps the work itself, the two brothers the frame's verse names, the patrons who paid, the centuries of hiding, seizure, sale and theft that scattered and reassembled it, the 1934 theft of the Just Judges panel — still missing, its police file still open — and the modern restoration that gave the Lamb back its original face. Where the record is a claim, a theory, or a debate, the point says so in its first lines. The brain organises evidence and open questions; it accuses no one. What the police concluded, what a dying man confessed, and what scholars still argue are three different kinds of statement, and they are filed as such.",
+ "core": {
+  "id": "core",
+  "title": "The picture that would not stay stolen",
+  "date": "1432-05-06",
+  "text": "On 6 May 1432, in a family chapel in the church of St John in Ghent, a hinged wooden altarpiece was shown complete: twelve oak panels painted in oil by Hubert van Eyck, who began it, and his brother Jan, who finished it after Hubert's death, for the patrician Jodocus Vijd and his wife Elisabeth Borluut. Open, it assembles heaven around a lamb bleeding into a chalice; closed, it shows the Annunciation and the two donors kneeling before stone saints. Almost everything that can happen to a painting has happened to this one. It has been hidden from iconoclasts in a tower, locked in a town hall, stripped of its nudes by an emperor's prudery, carted to Paris by revolutionaries, sold off wing by wing to Berlin, sawn apart, named in a peace treaty, stolen for ransom in 1934 — one panel never came back — seized for Hitler, buried in a salt mine, and rescued by the Monuments Men. Since 2012 it has been restored in public, centimetre by centimetre, and the Lamb at its centre has recovered the strange, direct, almost human face that a sixteenth-century painter covered over. This sphere maps the whole file: the work, the makers, the patrons, the wanderings, the missing panel, the restoration, and the questions that remain open — including the oldest one in Belgian policing: where is the Just Judges?"
+ },
+ "rings": [
+  {
+   "id": "work",
+   "name": "The Work",
+   "title": "The Work"
+  },
+  {
+   "id": "eyck",
+   "name": "The Van Eycks",
+   "title": "The Van Eycks"
+  },
+  {
+   "id": "patrons",
+   "name": "The Patrons",
+   "title": "The Patrons"
+  },
+  {
+   "id": "wanderings",
+   "name": "The Wanderings",
+   "title": "The Wanderings"
+  },
+  {
+   "id": "missing",
+   "name": "The Missing Panel",
+   "title": "The Missing Panel"
+  },
+  {
+   "id": "restoration",
+   "name": "The Restoration",
+   "title": "The Restoration"
+  },
+  {
+   "id": "questions",
+   "name": "The Open Questions",
+   "title": "The Open Questions"
+  }
+ ],
+ "memories": [
+  {
+   "id": "wrk-polyptych",
+   "ring": "work",
+   "title": "Twelve panels, two faces",
+   "date": "1432-05-06",
+   "text": "The Ghent Altarpiece is a polyptych: twelve oak panels, eight of them hinged shutters painted on both sides, forming a single piece of liturgical furniture about 3.5 metres high and 4.6 metres wide when open. Opened, it shows heaven in two registers; closed, it shows the world before the Incarnation — prophets, sibyls, the Annunciation, and the donors. The shutters were opened and closed with the calendar of feasts, so the work had a weekday face and a festival face. Every later event in this brain — the hidings, the sales, the sawing, the theft — was made easier by this construction: the most famous painting in the North was built to come apart."
+  },
+  {
+   "id": "wrk-adoration",
+   "ring": "work",
+   "title": "The Adoration of the Mystic Lamb",
+   "date": "1432-05-06",
+   "text": "The great lower centre panel illustrates the Book of Revelation almost verse by verse. On a green altar in a flowered meadow stands the Lamb, its breast opened, blood running into a chalice, while angels bearing the instruments of the Passion attend it. In the foreground the Fountain of Life pours; from the four sides of the panel the redeemed converge in ordered companies; on the horizon rises a skyline of towers, among them the Dom tower of Utrecht — long suspected of being a later addition, and proved by the modern restoration to be Van Eyck's own. It is the panel that gives the whole work its second name, and the one the French carted to Paris in 1794."
+  },
+  {
+   "id": "wrk-deesis",
+   "ring": "work",
+   "title": "The upper register — the Deësis",
+   "date": "1432-05-06",
+   "text": "Above the Adoration, three enthroned figures form the centre of the open altarpiece: a crowned figure in crimson holding a crystal sceptre, flanked by the Virgin Mary and John the Baptist, both reading, both interceding — the grouping theologians call a Deësis. The central figure's identity is genuinely debated: God the Father, say most; Christ the King, say others, pointing to the crown laid at his feet and the priestly-kingly regalia. The debate is filed on the Open Questions ring; what is not debated is the painting — brocades built up in tin relief and glaze, a crown of goldsmith's work rendered in oil, and a stillness that organises everything beneath it."
+  },
+  {
+   "id": "wrk-angels",
+   "ring": "work",
+   "title": "The singing and music-making angels",
+   "date": "1432-05-06",
+   "text": "Between the enthroned figures and Adam and Eve stand two choirs. On one side, angels sing from a great choir book on a lectern, their faces differentiated by the note each is producing — open mouths, furrowed brows, the physics of song made visible. On the other, angels make music: a small organ played by one angel and pumped by another, a harp, a lute-like instrument. No angel has wings; heaven's musicians are robed figures in brocade, as solid as courtiers. The panels are among the most studied images of medieval music — organologists have reconstructed the little organ from the painting — and their tin-relief brocades are among the most fragile passages the restorers now face."
+  },
+  {
+   "id": "wrk-adameve",
+   "ring": "work",
+   "title": "Adam and Eve",
+   "date": "1432-05-06",
+   "text": "At the far ends of the upper register, in narrow niches, stand Adam and Eve — the first monumental nudes of Northern painting, painted with an unflinching attention to skin, hair, and weight that still startles. Adam steps forward as if caught mid-stride; Eve holds the forbidden fruit, her body modelled without idealisation. Above each, in small grisaille scenes, their sons enact the sequel: Cain and Abel offering, Cain killing Abel. These two panels have their own biography inside the altarpiece's: withdrawn from view for the nudes' supposed indecency, sold to Brussels in 1861, and replaced in Ghent for sixty years by copies in which the pair wear animal skins. The Wanderings ring carries that story."
+  },
+  {
+   "id": "wrk-closed",
+   "ring": "work",
+   "title": "The closed view — the Annunciation",
+   "date": "1432-05-06",
+   "text": "Closed, the altarpiece is a quieter, greyer object. Across the upper shutters runs the Annunciation: the angel Gabriel in one panel, the Virgin in another, and between them an empty room with a window giving onto a city street — a view often read as Ghent itself. Above, in lunettes, prophets and sibyls who foretold the event lean from painted architecture. The colour is restrained, the light wintry: the world in expectation. The contrast is the work's theology in carpentry — shut, it is Lent; open, it is Easter. The exterior was restored first, in 2012–2016, and it was on the exterior frames that the famous quatrain was found in 1823."
+  },
+  {
+   "id": "wrk-donors",
+   "ring": "work",
+   "title": "The donors and the stone saints",
+   "date": "1432-05-06",
+   "text": "The lower register of the closed altarpiece holds its makers' patrons. At the centre-left and centre-right, painted as grey stone statues in niches, stand St John the Baptist and St John the Evangelist — the two Johns of the church's dedication. Between and beside them kneel the living: Jodocus Vijd and Elisabeth Borluut, in contemporary dress, hands joined in prayer, their faces portraits of disarming plainness. The arrangement is a contract in paint: two childless burghers purchase perpetual prayer, and place themselves forever at the threshold of the heaven the shutters reveal. Their panels survived every dispersal in Ghent — the donors never left home, even when the heaven behind them did."
+  },
+  {
+   "id": "wrk-lamb",
+   "ring": "work",
+   "title": "The Lamb",
+   "date": "1432-05-06",
+   "text": "The still centre of the Adoration is a white lamb standing on the altar, alive and bleeding — the Agnus Dei of Revelation, 'the Lamb that was slain', whose blood, caught in a chalice, is the Eucharist made visible. Around it the whole composition turns: the fountain below, the dove of the Holy Spirit above in a shaft of light, the companies converging. The Lamb's face is the most argued-over square centimetre of the work. The sixteenth-century overpainter gave it a placid, naturalistic head; the restoration of 2016–2019 removed his work and recovered the original: a frontal face with two forward-looking eyes and an expression the restoration's director described as an intense interaction with the onlooker. The Restoration ring carries the finding, and the debate, in full."
+  },
+  {
+   "id": "wrk-crowds",
+   "ring": "work",
+   "title": "The companies of the blessed",
+   "date": "1432-05-06",
+   "text": "The Adoration's meadow is populated like a census of the saved. To the Lamb's right come the prophets and patriarchs of the Old Testament, kneeling; the apostles and confessors; to its left, popes, bishops, martyrs with their palms, and the holy virgins carrying lilies and crowns. Each company is a portrait gallery — dozens of individualised heads, some of them, scholars have proposed, likenesses of contemporaries, though such identifications are readings, not documents, and this brain files them as such. The painting's deepest claim is demographic: heaven is crowded, ordered, and open on all four sides, and the four lower wing panels extend the procession beyond the centre's edges."
+  },
+  {
+   "id": "wrk-sidepanels",
+   "ring": "work",
+   "title": "The four processions",
+   "date": "1432-05-06",
+   "text": "The lower wings continue the Adoration's convergence. From the left come the Just Judges, ten riders in contemporary dress, and the Knights of Christ, armoured saints and princes under banners — among them the banner of St George. From the right come the Hermits, led by St Anthony, with Mary Magdalene and Mary of Egypt among them, and the Pilgrims, headed by the giant St Christopher wading forward with his staff. The four panels turn the centre's meadow into a landscape that runs unbroken across five panels — one of the earliest great unified landscapes in European painting. The leftmost of the four, the Just Judges, is the panel this brain's Missing Panel ring is about: what hangs in its place today is a copy."
+  },
+  {
+   "id": "wrk-frame",
+   "ring": "work",
+   "title": "The lost frame",
+   "date": "1432-05-06",
+   "text": "The altarpiece's original frame — a carved and polychromed structure that carried inscriptions, including the quatrain verse — did not survive the work's nineteenth-century dismantling; the frames of the wing panels were stripped, sawn, and dispersed with the panels themselves, and what the quatrain was found on in 1823 was already a fragment of the whole. The frame the work wears today is a successor, not the original. The loss matters beyond carpentry: the frame was the work's title page, the place where its makers and patrons spoke in the first person. Everything scholarship knows from it survives because one verse, painted on the lower exterior frames, was itself painted over and thereby preserved."
+  },
+  {
+   "id": "wrk-technique",
+   "ring": "work",
+   "title": "Oil on oak — the new painting",
+   "date": "1432-05-06",
+   "text": "The altarpiece is painted in oil on oak panels prepared with a chalk ground, built up in translucent glazes over a detailed underdrawing. The technique — refined to a pitch contemporaries found miraculous — is what makes the work's effects possible: fur and gold thread, glass and water, distant cities and the veins in a hand, all in one consistent light. Later legend credited Jan van Eyck with inventing oil painting itself; the claim is a myth — oil media are older — and this brain files it as one, on the Van Eycks ring. What the brothers did was not invention but perfection, and this polyptych was its public demonstration: within a generation, the Eyckian manner had reset the standard for painting across Europe."
+  },
+  {
+   "id": "wrk-coxcie",
+   "ring": "work",
+   "title": "The doubles — Coxcie's copy",
+   "date": "1559-01-01",
+   "text": "The altarpiece's first great double was made a century after it. Philip II of Spain coveted the original for his own collections and, failing to obtain it, commissioned the painter Michiel Coxcie to copy it full-scale, panel by panel, in 1557–1559. Coxcie's copy is a document in its own right — it records the work before the overpaint campaigns and dispersals — and it had a wandering life of its own: the copy was later dismembered and its panels are now scattered among museums in Brussels, Berlin, and Munich, with modern exhibitions reuniting them for the first time in centuries. The copy matters to this brain twice over: Ghent received Coxcie's wing copies in the 1861 settlement, and in the 1940s the copyist of the stolen Just Judges worked partly from Coxcie's version of the lost panel."
+  },
+  {
+   "id": "eyc-hubert",
+   "ring": "eyck",
+   "title": "Hubert van Eyck",
+   "date": "1426-09-18",
+   "text": "Hubert — Hubrecht, Ubrecht, Luberecht in the records — is the elder brother and the brain's founding enigma. Ghent's archives place a painter of his name working in the city in the 1420s, with a workshop and apprentices; the quatrain calls him the greatest painter ever found and says he began the altarpiece. He died on 18 September 1426, while the work was in progress, and was buried, it is believed, in the crypt of the very chapel the altarpiece was made for. His tombstone survives in St Bavo's as a worn slab, its inlaid inscription stripped — probably in the troubles of 1578. No other painting is securely his. Everything else about Hubert must be read out of the altarpiece itself, which is what two centuries of scholarship have attempted."
+  },
+  {
+   "id": "eyc-jan",
+   "ring": "eyck",
+   "title": "Jan van Eyck",
+   "date": "1441-07-09",
+   "text": "Jan, the younger brother (c. 1390–1441), is the documented career: painter and valet de chambre to Philip the Good, Duke of Burgundy, based first at Lille and then at Bruges, sent on confidential diplomatic journeys for the duke, and author of a small, datable body of signed works that includes the Arnolfini Portrait of 1434. The quatrain calls him 'second in art' to Hubert — a ranking the centuries have reversed, since Jan's is the hand the world can verify. What is certain is the completion: by 6 May 1432 the altarpiece stood finished, and the six years between Hubert's death and that date are Jan's, whether as finisher of his brother's design or as the work's presiding master. He died at Bruges in July 1441 and was buried at St Donatian's."
+  },
+  {
+   "id": "eyc-quatrain",
+   "ring": "eyck",
+   "title": "The quatrain",
+   "date": "1432-05-06",
+   "text": "On the frames of the closed altarpiece's lower wings runs a Latin verse in four lines, its numeral letters picked out in red so that they form a chronogram: 1432. In translation: 'The painter Hubert van Eyck, a greater than whom was never found, began this work. His brother Jan, second in art, completed the weighty task at the request of Jodocus Vijd. He invites you with this verse, on the sixth of May [1432], to look at what has been done.' It is at once a signature, a dedication, and a date — the single most consequential inscription in Northern art. What it settles and what it does not are different lists: it names a beginner and a finisher, but it does not say which passages either man painted, and it was written to be read as the patrons' monument as much as the painters'."
+  },
+  {
+   "id": "eyc-discovery",
+   "ring": "eyck",
+   "title": "1823 — the verse under the paint",
+   "date": "1823-01-01",
+   "text": "The quatrain was invisible for centuries, covered by a dull green overpaint on the frames. It came to light in Berlin in 1823, when the curator Gustav Friedrich Waagen had the overpaint on the wing frames removed and the verse emerged. The discovery detonated in scholarship: here was documentary proof, in the work's own words, of a second, greater Van Eyck — a master with no other surviving work. The 'Hubert problem' that followed occupied art history for two hundred years, and it began as an accident of cleaning: had the frames not travelled to Berlin, and had Waagen not ordered them stripped, the elder brother might have remained a name in a tombstone inscription and a line in Karel van Mander's Schilder-boeck of 1604."
+  },
+  {
+   "id": "eyc-debate",
+   "ring": "eyck",
+   "title": "The Hubert problem",
+   "date": "1900-01-01",
+   "text": "For two centuries the quatrain's authority was fought over. If Hubert began the work, which parts are his? Proposals have assigned him everything from the whole design to nothing at all. A persistent minority position held that the verse itself was a later fabrication — painted onto the frames in the sixteenth century or later, to give the work a grander pedigree — and some writers went further and treated Hubert as a near-fiction, a name without an oeuvre. The mainstream of scholarship always accepted his existence, on the Ghent records and the tombstone; what it could not settle was his share. The debate is filed here at its standing before the modern restoration: real, unresolved, and — on the question of the verse's authenticity — about to be closed by evidence rather than argument."
+  },
+  {
+   "id": "eyc-authentic",
+   "ring": "eyck",
+   "title": "2020 — the verse is original",
+   "date": "2020-01-01",
+   "text": "The restoration settled the oldest part of the argument. Technical examination during the KIK-IRPA campaign — of the frame's paint layers, the lettering, and its polychromy — demonstrated that the quatrain is authentic: original to the frame, not a later addition. The team also recovered the frame inscription's original polychromy. The finding, announced in 2020, retired the fabrication theory: the verse is what it purports to be, a statement of 1432. What it does not do — and the restorers are careful about this — is apportion the painting between the brothers. Authenticity of the claim is one question; the division of hands is another, and it was the second phase's imaging, not the frame, that moved that question."
+  },
+  {
+   "id": "eyc-underpainting",
+   "ring": "eyck",
+   "title": "Hubert's hand, found underneath",
+   "date": "2021-01-01",
+   "text": "Analysis of the second restoration phase's data — X-radiography, infrared reflectography, and macro photography, studied by KIK-IRPA with the University of Antwerp's imaging group — identified an underlying painting beneath the lower register's finished surface and attributed it to Hubert. The differences are compositional, not merely graphic: at the centre, where Jan's finished panel sets the Fountain of Life, Hubert's underlying design had a natural spring. The researchers mapped the heads of the Adoration figure by figure — painted by Hubert, painted by Jan, begun by Hubert and reworked by Jan — and announced the result as the precise contribution of each brother made visible for the first time. The finding opens, in the Institute's words, a new chapter: the search for other paintings by Hubert van Eyck."
+  },
+  {
+   "id": "eyc-workshop",
+   "ring": "eyck",
+   "title": "The workshop",
+   "date": "1430-01-01",
+   "text": "A polyptych of twenty painted faces, some 3.5 by 4.6 metres, is not two men's unaided work. The Van Eyck enterprise was a workshop: assistants prepared panels and grounds, ground pigments, and executed subordinate passages under the masters' direction, in a division of labour the records barely name. The altarpiece's surfaces carry the evidence — passages of supreme refinement beside passages of efficient routine — and modern technical study reads the object as a team's product organised by two brothers. This brain keeps the point because the quatrain's tidy two-name story can mislead: 'Hubert began, Jan completed' is a dedication's summary of a workshop's six years, not a payroll. The unnamed hands are part of the record, as they are in every brain in this library."
+  },
+  {
+   "id": "eyc-archive",
+   "ring": "eyck",
+   "title": "The silent archive",
+   "date": "1432-05-06",
+   "text": "No contract for the altarpiece survives. No payment record, no commission letter, no workshop account has come down — for the most famous painting of the fifteenth-century North, the paper trail is a tombstone, a verse on a frame, scattered mentions of Hubert in Ghent's civic records, and the duke's accounts for Jan's salary and journeys, which never mention the work. Almost everything known about the making has been extracted from the object itself: its underdrawing, its layers, its frames. This is why the restoration's imaging mattered so much — for this painting, the archive is the paint. The silence also disciplines this brain: where a point rests on the object alone, it says so; where it rests on a document, the document is named."
+  },
+  {
+   "id": "eyc-vasari",
+   "ring": "eyck",
+   "title": "The invention myth — filed as a myth",
+   "date": "1550-01-01",
+   "text": "Giorgio Vasari's Lives of the Artists (1550, enlarged 1568) credited 'Giovanni da Bruggia' — Jan van Eyck — with the invention of oil painting, and the story ran for centuries: the alchemist-painter who stumbled on the medium and gave it to the world. It is not true. Oil binders were used in Northern painting before Jan was born; what he and his circle achieved was a refinement of oil technique — slow-drying glazes, layered translucency — that made the medium do new things. This brain files the myth because the myth is itself a historical force: it made Jan the founding father of Northern painting in the European imagination, and it shaped how the altarpiece was valued, coveted, and stolen for. A legend about a work is part of the work's record, provided it is labelled. This one is."
+  },
+  {
+   "id": "eyc-inscriber",
+   "ring": "eyck",
+   "title": "Jan the inscriber",
+   "date": "1434-01-01",
+   "text": "Jan van Eyck wrote on his paintings as no Northern artist before him: mottoes in Greek letters, signatures in legalistic Latin — 'Als ich can', 'as I can' — and, on the Arnolfini Portrait of 1434, the famous graffito 'Johannes de Eyck fuit hic', 'Jan van Eyck was here', lettered on the wall like a witness's attestation. The habit matters to this brain because the quatrain belongs to it: the altarpiece's frame verse is the grandest of the Eyckian inscriptions, a text meant to be read as testimony. Whether Jan composed it, the patrons commissioned it, or Hubert's memory demanded it, the verse speaks in the family's epigraphic voice — the painting testifying about itself, in the first person plural of its makers."
+  },
+  {
+   "id": "eyc-share",
+   "ring": "eyck",
+   "title": "What the verse does not settle",
+   "date": "1432-05-06",
+   "text": "It is worth stating the open residue plainly. The quatrain, now known to be authentic, establishes that Hubert began the altarpiece and Jan completed it at Vijd's request by May 1432. It does not establish the design's authorship panel by panel; it does not date the beginning (Hubert may have been at work since the early 1420s); it does not say whether Jan repainted, continued, or merely finished what he found; and its superlative for Hubert — 'a greater than whom was never found' — is a brother's or a patron's rhetoric, not a measurement. The underpainting research has begun to convert these questions from rhetoric to evidence. Until it finishes, the division of the most famous partnership in Northern art remains, in detail, an open file — and it is filed as one on the Open Questions ring."
+  },
+  {
+   "id": "vij-joos",
+   "ring": "patrons",
+   "title": "Jodocus Vijd",
+   "date": "1439-01-01",
+   "text": "Jodocus — Joos — Vijd (d. 1439) was among the richest and most powerful burghers of Ghent: a patrician of the city's governing class, holder of civic office, and the last legitimate male heir of his line, as the quatrain scholarship notes. His wealth founded the chapel and commissioned the altarpiece; his childlessness shaped both — the foundation was to be his dynasty's memorial and its engine of intercession. He appears on the closed altarpiece kneeling in a fur-trimmed robe, his face painted without flattery: heavy, watchful, ordinary. It is one of the great burgher portraits of the century, and it has outlasted everything else his money bought."
+  },
+  {
+   "id": "vij-lysbette",
+   "ring": "patrons",
+   "title": "Elisabeth Borluut",
+   "date": "1443-01-01",
+   "text": "Elisabeth — Lysbette — Borluut (d. 1443) was Vijd's wife and co-founder: the chapel and its altarpiece were the couple's joint foundation, and she kneels opposite her husband on the exterior, before the Evangelist, in a green-lined robe and white headdress. Foundations of this scale were legal and spiritual partnerships; her presence on the work is not decorative but constitutive — the prayers the altarpiece solicited were for both their souls. She outlived her husband by some four years. Like him, she is remembered by the world almost entirely through this one commission: two faces, seen by millions, attached to names almost no visitor can pronounce."
+  },
+  {
+   "id": "vij-chapel",
+   "ring": "patrons",
+   "title": "The Vijd Chapel",
+   "date": "1420-01-01",
+   "text": "The altarpiece was made for a specific room: the funerary chapel the Vijds founded on the south side of the choir of the collegiate church of St John in Ghent — the church that would become St Bavo's Cathedral. The chapel was their burial place and the theatre of their perpetual masses; the altarpiece, standing over its altar, was the foundation's centrepiece and its argument — a vision of the heaven the founders hoped to enter, populated by the saints whose prayers they were purchasing in perpetuity. Hubert, by the record's best reading, was buried in the same chapel's crypt: the painter inside his patrons' tomb, under his own picture. The work hung in the Vijd Chapel, with interruptions, for nearly six centuries, until its move within the cathedral in 2021."
+  },
+  {
+   "id": "vij-unveiling",
+   "ring": "patrons",
+   "title": "6 May 1432",
+   "date": "1432-05-06",
+   "text": "The quatrain's final line fixes the day: 'He invites you with this verse, on the sixth of May, to look at what has been done' — the chronogram's letters giving the year 1432. The date is read as the work's presentation or consecration in the chapel. The modern chronology of the altarpiece adds a resonance: 6 May 1432 is also recorded as the day of the baptism of Philip the Good's infant son Joos — a ducal namesake for the patron Joos Vijd — which would have made the unveiling part of a larger festivity in a city the duke was visiting. That conjunction is filed as the chronology records it; what the verse itself guarantees is the day, the month, and the year, and an invitation that has now been accepted by six centuries of viewers."
+  },
+  {
+   "id": "vij-church",
+   "ring": "patrons",
+   "title": "St John's becomes St Bavo's",
+   "date": "1559-01-01",
+   "text": "The altarpiece's home changed its name around it. The collegiate church of St John the Baptist — hence the two St Johns on the closed shutters — became a cathedral in 1559, when the bishopric of Ghent was founded, and took the name of St Bavo from the city's suppressed abbey of St Bavo, whose community and dedication transferred to it. The work thus sits in 'St Bavo's Cathedral' in every modern account, though no Bavo appears in its panels and its patrons knew the building as St John's. The renaming is a small point with a long shadow: the cathedral that guards the work today is, institutionally, a different church from the one that received it in 1432 — the third identity, after parish church and collegiate church, of the same stones."
+  },
+  {
+   "id": "vij-ghent",
+   "ring": "patrons",
+   "title": "Ghent, c. 1430",
+   "date": "1430-01-01",
+   "text": "The city that paid for the altarpiece was one of the largest north of the Alps — a cloth metropolis of perhaps fifty thousand people, rich, fractious, and jealous of its liberties against its own duke. The Vijds' foundation was civic as much as private: in a city where great families competed in chapels, tombs, and endowments, the altarpiece announced its patrons' standing in the most public medium there was. The work's later history cannot be understood without the city's character: Ghent's Calvinist regime would hide and nearly give it away, Ghent's churchwardens would sell its wings, Ghent's bishop would be blackmailed for its panel, and Ghent's police still keep its file. The altarpiece is the city's portrait of itself, commissioned by two of its citizens."
+  },
+  {
+   "id": "vij-tomb",
+   "ring": "patrons",
+   "title": "The founders' tomb, the painter's slab",
+   "date": "1426-09-18",
+   "text": "The chapel was a tomb as well as a theatre. The Vijds were buried there, beneath the image they had founded; and by the record's best reading Hubert van Eyck was buried in the chapel's crypt, an honour that measures the patrons' regard for their painter. What survives is uneven: the founders' monument is gone, but Hubert's tombstone remains in the cathedral — a large slab whose brass inlay, carrying a rhymed Flemish epitaph ('Hubrecht van Eyck was I named; now food for worms, once known, highly honoured in painting'), was stripped out, probably during the iconoclast troubles of 1578, leaving the stone a ghost of itself. The epitaph's text survives because the antiquary Marcus van Vaernewijck transcribed it before the stripping. Even the painter's grave reaches us as a copy of a lost original — the altarpiece's whole history in miniature."
+  },
+  {
+   "id": "vij-afterlife",
+   "ring": "patrons",
+   "title": "The patrons' afterlife",
+   "date": "2020-01-01",
+   "text": "The Vijds had no children, and their line ended with them; what they bought with the foundation was memory, and the purchase has performed beyond any reasonable expectation. Their portraits — kneeling, plain, middle-aged — are among the most reproduced faces of the fifteenth century, printed in every history of art, while the dukes and kings who coveted their altarpiece are known to fewer people than they are. There is a final turn: the couple kneel on the outside of the work, in the closed view, the weekday face. For most of the year, across most of the centuries, the altarpiece stood shut — and the faces Ghent actually lived with were not the Lamb's but theirs."
+  },
+  {
+   "id": "wan-1566",
+   "ring": "wanderings",
+   "title": "1566 — up the tower",
+   "date": "1566-08-22",
+   "text": "The altarpiece's quiet first century ended with the Beeldenstorm, the iconoclast fury that swept the Low Countries in August 1566. When the mob broke into St Bavo's to destroy the pinnacle of Catholic image-making, they found it gone: the church's guardians had dismantled the polyptych panel by panel and winched it up into the cathedral tower. The hiding is the founding episode of the work's second life — the moment the altarpiece became something that had to be protected from its own public. It worked. The panels survived the storm that gutted hundreds of churches, and the tower rescue became the first entry in a six-century ledger of escapes, each one narrower than the last."
+  },
+  {
+   "id": "wan-townhall",
+   "ring": "wanderings",
+   "title": "1566–1584 — the town hall years",
+   "date": "1584-01-01",
+   "text": "The tower was a hiding place, not a home. Through the years of Ghent's Calvinist regime the altarpiece was kept under lock and key at the town hall — safe from mobs, but in the custody of a city government whose faith officially despised it. The Calvinist council is reported to have considered presenting it to Elizabeth I of England, a diplomatic gift that was never made; this brain files the episode as the record's tradition rather than its certainty. What is documented is the outcome: when Catholic worship was restored in Ghent in 1584, after the Spanish reconquest, the altarpiece returned to the Vijd Chapel and was reinstalled. The work had spent eighteen of its first 152 years as a prisoner of safekeeping."
+  },
+  {
+   "id": "wan-1781",
+   "ring": "wanderings",
+   "title": "1781 — the emperor and the nudes",
+   "date": "1781-01-01",
+   "text": "In 1781 the Emperor Joseph II visited Ghent and viewed the altarpiece. Tradition — repeated by the cathedral's own accounts — holds that he was scandalised by the naked Adam and Eve, and that to spare imperial blushes the two panels were taken down and put away in the cathedral's keeping. Modern scholarship notes that the panels' withdrawal from view in this era is documented while the emperor's personal role rests on the tradition; this brain files both, labelled as such. Either way, the effect was long: Adam and Eve spent decades out of sight, in store, while the rest of the work hung without them — the altarpiece's first experience of being incomplete, and a rehearsal for 1934."
+  },
+  {
+   "id": "wan-1794",
+   "ring": "wanderings",
+   "title": "1794 — by cart to Paris",
+   "date": "1794-01-01",
+   "text": "The French Revolution reached Ghent with an army and an inventory. In 1794 French troops confiscated the altarpiece's four central panels — including the Adoration itself — and carted them to Paris, where they were displayed in the Musée Central des Arts, the future Louvre, as trophies of the Republic's liberation of art. The wings, and the stored Adam and Eve, remained in Ghent. The seizure established the pattern of the next century and a half: the altarpiece as a prize of war, its possession a statement about who ruled Europe. It also made the work famous in a new way — in Paris it hung where all Europe's artists came to copy, and its reputation, when the panels came home, was larger than when they left."
+  },
+  {
+   "id": "wan-1815",
+   "ring": "wanderings",
+   "title": "1815 — the Waterloo return",
+   "date": "1815-01-01",
+   "text": "Napoleon's fall reversed the flow. After Waterloo, the allies compelled the return of the looted collections of Paris, and the Ghent central panels were among the celebrated restitutions of 1815–1816, restored to the cathedral under King Louis XVIII's returns. The homecoming was brief and partial in ways nobody yet grasped: the work was whole for a matter of months, for the first time in two decades and the last time for more than a century. The restitution is also the seed of the 1934 theft's false flag — for the wings' later German chapter began the moment the centre came home, and the note the 1934 thieves left invoked exactly this history of seizure and return."
+  },
+  {
+   "id": "wan-1816",
+   "ring": "wanderings",
+   "title": "1816 — the wings are sold",
+   "date": "1816-01-01",
+   "text": "In 1816, within months of the centre's return, the churchwardens of St Bavo's sold the altarpiece's six wing panels — all but Adam and Eve — to the Brussels dealer L. J. Nieuwenhuys. The sale, made by the work's own guardians for the fabric fund, passed the wings to the English collector Edward Solly, who in 1821 sold them to King Frederick William III of Prussia. For a century the wings were showpieces of Berlin's Kaiser Friedrich Museum, while Ghent kept the centre and the stored first parents. The dispersal is the wound at the centre of the work's modern history: not a theft but a sale, legal in form, lamented ever since — and the reason a verse on a frame had to be discovered in Berlin, not Ghent."
+  },
+  {
+   "id": "wan-1822",
+   "ring": "wanderings",
+   "title": "1822 — the fire and the split panel",
+   "date": "1822-01-01",
+   "text": "In 1822 fire threatened the cathedral, and in the rush to carry the panels to safety the great central panel of the lower register — the Adoration itself — split along its width. The episode survives in the cathedral's own telling of the work's adventures, and the scar is a matter of the object's physical record: the central panel bears the history of its rescue in its structure. The point is filed for what it demonstrates about the work's material life. The altarpiece's enemies were never only thieves and armies; fire, haste, and gravity have taken their share, and every rescue has charged the object a price."
+  },
+  {
+   "id": "wan-berlin",
+   "ring": "wanderings",
+   "title": "Berlin — the sawn wings",
+   "date": "1894-01-01",
+   "text": "Berlin treated its Van Eycks as a museum treats a treasure: the wings were among the Kaiser Friedrich Museum's glories, studied, published, and — in a decision with long consequences — sawn apart. In 1894 the double-sided wing panels were cut lengthwise through their thickness so that front and back could be framed and hung side by side: the Just Judges on one board, its reverse, the grisaille St John the Baptist, on another. The sawing was conservation practice by the standards of the day and vandalism by the standards of ours. It also, four decades later, made a theft possible: in 1934 the two halves of the lower-left panel could be lifted separately from their frames, and one of them could be posted back like a parcel."
+  },
+  {
+   "id": "wan-1861",
+   "ring": "wanderings",
+   "title": "1861 — Adam and Eve to Brussels",
+   "date": "1861-01-01",
+   "text": "In 1861 the Belgian state persuaded the cathedral to sell it the original Adam and Eve panels for 50,000 francs, for the national museum in Brussels. The settlement had a baroque completeness: the state gave Ghent Michiel Coxcie's sixteenth-century copies of the wings in exchange, and paid the painter Victor Lagye to copy Adam and Eve decently — which he did, clothing them in animal skins, in deference to the same prudery that had hidden the originals since the age of Joseph II. The altarpiece now existed in three cities: centre in Ghent, first parents in Brussels, wings in Berlin, with copies standing in for what was gone. Lagye's clothed pair hung in the cathedral, unlabelled, until the originals came home — and they hang in St Bavo's still, a footnote in paint."
+  },
+  {
+   "id": "wan-wwi",
+   "ring": "wanderings",
+   "title": "1914–1918 — divided in the Great War",
+   "date": "1914-01-01",
+   "text": "When the First World War began, the altarpiece was already in three cities — Ghent, Brussels, Berlin — and the war froze the division into enmity: the wings were now the property of the enemy's national museum. In Ghent, the central panels passed the occupation hidden, under the guardianship of Canon Gabriel Van den Gheyn, the cathedral's canon and the work's self-appointed wartime keeper, who concealed them from the occupying power's art-protection apparatus — a bureaucracy that catalogued what it did not take. The Berlin wings survived the war in their museum. Peace would treat the division as a wrong to be righted in the treaty's text itself."
+  },
+  {
+   "id": "wan-1920",
+   "ring": "wanderings",
+   "title": "1920 — Versailles brings them home",
+   "date": "1920-01-01",
+   "text": "The Treaty of Versailles named the altarpiece. Article 247 required Germany to return the Berlin wings to Belgium — framed explicitly as reparation, in part for the destruction of the library of Leuven — and in 1920 the wings came home. The Brussels Adam and Eve returned in the same settlement of accounts, and for the first time since 1816 the altarpiece stood whole in St Bavo's: centre, wings, and first parents reunited, Lagye's clothed copies retired the following year. The reunion made the work a symbol of restitution itself — art returned by treaty, as damages for cultural war. It is this return that the 1934 thieves' note invoked: 'Taken from Germany by the Treaty of Versailles' was a lie told in the treaty's own language."
+  },
+  {
+   "id": "wan-1940",
+   "ring": "wanderings",
+   "title": "1940 — the road to Pau",
+   "date": "1940-05-01",
+   "text": "In May 1940, as Germany invaded, Belgium moved the altarpiece south for safekeeping. The panels were entrusted to Jacques Jaujard, director of the French National Museums, and stored at the Château de Pau in the Pyrenean foothills, among evacuated works of the Louvre. Some accounts describe the convoy as bound ultimately for the Vatican, diverted when Italy entered the war; what is documented is the destination reached: Pau, under French museum custody, under an understanding among the French, Belgian, and German authorities that the work would not be moved without consent. It stayed two years. The understanding did not."
+  },
+  {
+   "id": "wan-1942",
+   "ring": "wanderings",
+   "title": "1942 — the seizure",
+   "date": "1942-07-01",
+   "text": "In the summer of 1942, on Hermann Göring's order, Ernst Buchner, director of the Bavarian state museums, arrived at Pau with a truck and took the altarpiece, receipt notwithstanding, consent or none. It travelled first to Paris, then to Neuschwanstein Castle in Bavaria, the regime's great art depot, where it was treated by a conservator; the regime's plans destined it ultimately for Hitler's projected Führermuseum at Linz. The seizure was dressed in a legalism the Nazis found convenient — the Versailles return of 1920 recast as a wrong to be corrected — which makes the altarpiece one of the few works stolen twice under the same argument, once by note and once by order."
+  },
+  {
+   "id": "wan-altaussee",
+   "ring": "wanderings",
+   "title": "1944–1945 — the salt mine",
+   "date": "1944-09-01",
+   "text": "As air raids made Neuschwanstein untenable, the altarpiece was moved in the late summer or autumn of 1944 to the salt mine at Altaussee in Austria — a vast underground repository holding thousands of looted works: paintings by the thousand, sculpture, tapestries, the Bruges Madonna of Michelangelo among them. Salt mines keep art well; they also concentrate it for catastrophe. In April 1945, as the regime collapsed, the mine's contents came within days of destruction: demolition charges were prepared under orders to deny the hoard to the enemy, and the Austrian resistance — the commando operation associated with Albrecht Gaiswinkler — with the miners themselves frustrated the plan until the Americans arrived. The altarpiece survived its burial by the width of that delay."
+  },
+  {
+   "id": "wan-monuments",
+   "ring": "wanderings",
+   "title": "May 1945 — the Monuments Men",
+   "date": "1945-05-18",
+   "text": "The Third U.S. Army secured Altaussee on 8 May 1945. On 18 May, Captain Robert K. Posey and Corporal Lincoln Kirstein — Monuments, Fine Arts and Archives officers — inspected the mine and found, among its thousands of cases and leaning panels, the disassembled Ghent Altarpiece, alongside the Bruges Madonna and Vermeer's Astronomer. George Stout, the conservator who had done more than anyone to invent their profession, came to consult on the repositories of the region. The panels went to the Allied collecting point in Munich, catalogued and guarded. Of everything in the mine, the altarpiece was among the first great works sent home — Posey accompanied it on its flight back to Belgium on 21 August 1945 and received Belgium's highest honours for his service to its heritage."
+  },
+  {
+   "id": "wan-home",
+   "ring": "wanderings",
+   "title": "1945 — homecoming",
+   "date": "1945-10-01",
+   "text": "In October 1945 the altarpiece returned to St Bavo's Cathedral — to a work one panel short, as it had been since 1934, and to a city for whom its survival had become a parable of its own. The eleven original panels were reinstalled; Jef Van der Veken's copy of the Just Judges, completed that year, took the empty place in 1945–46, and the altarpiece resumed its life as a working object of devotion and the city's emblem. The wanderings did not end — a move within the cathedral in 1986 and the great restoration lay ahead — but the age of exile did. Since 1945 the work has never again left Ghent. Everything since has happened at home, in public, under glass."
+  },
+  {
+   "id": "mis-night",
+   "ring": "missing",
+   "title": "The night of 10–11 April 1934",
+   "date": "1934-04-10",
+   "text": "On the night of 10 April 1934, someone forced the lock of the Vijd Chapel door in St Bavo's Cathedral, unscrewed the iron hinges holding the lower-left wing of the altarpiece, and took the Just Judges — together with its sawn-off reverse, the grisaille St John the Baptist. The panels were removed with care; nothing else was damaged. In the empty place the thief left a note in French: 'Taken from Germany by the Treaty of Versailles.' The note was a false flag — it pointed at German revenge for 1920, and the police initially had to reckon with it — but it was also a signature of literacy in the work's history: whoever wrote it knew exactly where the panels had been, and how they had come home."
+  },
+  {
+   "id": "mis-discovery",
+   "ring": "missing",
+   "title": "The morning after",
+   "date": "1934-04-11",
+   "text": "The sexton Van Volsem found the forced door on his morning round of 11 April and raised the alarm through Canon Van den Gheyn — the same canon who had hidden the central panels in the Great War. Commissioner Patijn investigated: the hinges had been removed, the panels lifted out of their frames, and no fingerprints or traces of the perpetrators were found. The theft was front-page news across Belgium within the day, and the empty space in the altarpiece became a national wound — the masterpiece Belgium had recovered by treaty, mutilated in its own cathedral fourteen years later. The police kept their investigation quiet for nineteen days. Then the bishop's mail broke the silence."
+  },
+  {
+   "id": "mis-sawn",
+   "ring": "missing",
+   "title": "Why the panel could be stolen twice",
+   "date": "1894-01-01",
+   "text": "The 1934 theft had an enabling condition forty years old. In Berlin in 1894 the double-sided wing panels had been sawn lengthwise, so the Just Judges and its reverse the Baptist existed as two separate boards in two frames. A thief therefore did not need to take one awkward double-sided object; he could take two flat panels — and, decisively, he could give one back. The return of the Baptist as a good-faith gesture, the hinge of the whole ransom negotiation, was possible only because a Berlin museum workshop had divided the panel in the age of Kaiser Wilhelm. The Wanderings ring carries the sawing in its place; it is filed here too, because without it the crime of 1934 has a different shape — or does not happen."
+  },
+  {
+   "id": "mis-dua",
+   "ring": "missing",
+   "title": "The D.U.A. letters",
+   "date": "1934-04-30",
+   "text": "On 30 April 1934, nineteen days after the theft, Bishop Coppieters of Ghent received a ransom demand: one million Belgian francs for the panels' return, with destruction threatened if the church refused. The letter was signed with three initials: D.U.A. The bishop was willing to pay; the public prosecutor and the Minister of Justice refused permission — a national treasure, the government argued, could not be ransomed by its diocese. So the bishop negotiated without intending to pay, and the correspondence ran on: at least eleven further letters through October 1934, courteous, detailed, and increasingly elaborate in their arrangements. The meaning of the initials D.U.A. has never been established; proposed readings exist, and none is proven. The Open Questions ring keeps the file."
+  },
+  {
+   "id": "mis-baptist",
+   "ring": "missing",
+   "title": "The Baptist comes back",
+   "date": "1934-05-01",
+   "text": "With his third letter the ransomer sent a receipt for a left-luggage office — the cathedral's account names the Brussels-North station. The parcel collected against it was the grisaille St John the Baptist: the reverse half of the stolen panel, returned as proof of possession and good faith. The station clerk remembered the man who had left it: about fifty, with a pointed beard. The return was a masterpiece of criminal theatre — it proved the thief had the panels, demonstrated he could move them through public infrastructure undetected, and halved the altarpiece's loss while doubling its torment: now only the Just Judges was hostage, and its price was unchanged. The police read the return as weakness and pressed harder. The letters continued."
+  },
+  {
+   "id": "mis-negotiation",
+   "ring": "missing",
+   "title": "The negotiation",
+   "date": "1934-10-01",
+   "text": "The summer and autumn of 1934 produced one of the strangest correspondences in Belgian criminal history. The ransomer proposed intermediaries — a named priest, Father Henri Meulepas of Antwerp, was designated to hand over the money — and proofs of identity built from a newspaper page torn in half, the matching half to identify the collector. The bishop's side, directed by the police, played for time and for a mistake. None came. The money was never paid; the trap, if there was one, never closed; and in October the letters stopped. Whoever D.U.A. was, he had conducted a seven-month negotiation with a bishopric and a police force, returned half his loot on schedule, and vanished with the other half. The file's centre of gravity then shifted, in November, to a deathbed in Dendermonde."
+  },
+  {
+   "id": "mis-goedertier",
+   "ring": "missing",
+   "title": "Arsène Goedertier",
+   "date": "1876-12-23",
+   "text": "Arsène Goedertier (1876–1934) was a stockbroker from Wetteren, a town east of Ghent, and — this is the detail that gives the case its flavour — a man woven into the cathedral's own social fabric, a familiar of its clergy and ceremonies. Police concluded after his death that he was the thief; the carbon copies in his desk made the conclusion available. His motive has never been established. He was not, at death, a ruined man — one of his bank accounts was found comfortably loaded, as The Art Newspaper's account notes. A theory published in the literature holds that the theft was an attempt to recover losses from a failed investment scheme involving church funds, without exposing the investors; it is filed here as a theory, not a finding. Goedertier himself offered the record nothing but a confession of knowledge, not of method."
+  },
+  {
+   "id": "mis-deathbed",
+   "ring": "missing",
+   "title": "The deathbed confession",
+   "date": "1934-11-25",
+   "text": "On 25 November 1934 Goedertier collapsed at a Catholic political meeting and was carried, dying, to his brother-in-law's house in Dendermonde. He summoned his lawyer, Georges de Vos, and spoke with him alone for some fifteen minutes. What de Vos reported him saying has become the case's scripture: that he alone knew where the Mystic Lamb was; that he would take the secret to his grave; and that the information lay in the drawer on the right of his writing table, in an envelope marked 'mutualité'. Then he died. Every element of the scene is as de Vos reported it — which is to say, the confession reaches us through one witness, a lawyer, speaking of a dead client. The police treated it as genuine; the desk's contents, below, are the reason they could."
+  },
+  {
+   "id": "mis-envelope",
+   "ring": "missing",
+   "title": "The envelope marked 'mutualité'",
+   "date": "1934-12-01",
+   "text": "De Vos found what the dying man had promised: in the desk drawer, carbon copies of the ransom letters — the physical link between Goedertier and D.U.A. — and one more letter, written and never sent. Its sentence is the case's riddle and this brain's north star: the panel, it said, 'rests in a place where neither I, nor anybody else, can take it away without arousing the attention of the public.' De Vos waited a month before telling the police any of it. The police concluded that Goedertier had been the thief. But the unsent letter's claim deserves its exact weight: it is a statement by the ransomer about the hiding place's character — public, conspicuous, unremovable in secret — not a location. Ninety years of searching have been, in essence, attempts to read that sentence."
+  },
+  {
+   "id": "mis-copy",
+   "ring": "missing",
+   "title": "The copy — Jef Van der Veken",
+   "date": "1945-01-01",
+   "text": "The empty place in the altarpiece is filled by a copy, and the copy has its own file. Jef Van der Veken, a Ghent restorer and copyist of formidable gifts — gifts that also made him a successful forger — began the replacement Just Judges in 1939, working from photographs of the original and from Michiel Coxcie's sixteenth-century copy of the panel. He completed it in 1945, and it was installed with the recovered panels in 1945–46, where it hangs today, labelled in the cathedral's interpretation as what it is. Van der Veken aged his panel to sit among the originals, and it sits well — well enough that a fringe theory, filed on the Open Questions ring as a theory, holds that his copy conceals or derives from the original itself. The documented record is simpler and stranger: the most famous absence in Belgian art is marked by the work of a forger, honestly signed by history."
+  },
+  {
+   "id": "mis-search",
+   "ring": "missing",
+   "title": "Ninety years of searching",
+   "date": "2024-04-10",
+   "text": "The search for the Just Judges has never officially ended. Tips, theories, and periodic investigations have run from 1934 to the present: sites in and around Ghent proposed and examined, the cathedral itself the perennial candidate — the unsent letter's 'place' that cannot be emptied without public attention has been read as pointing inside the building the panel was stolen from. As the case passed its ninetieth anniversary in 2024, reporting confirmed what Ghent takes pride in: a detective of the Ghent police remains assigned to the file, and the file remains open. The panel is believed by some investigators to have been destroyed; belief is not evidence, and the case's formal state is the one this brain records: missing, sought, unresolved."
+  },
+  {
+   "id": "mis-theories",
+   "ring": "missing",
+   "title": "The theories — labelled as theories",
+   "date": "2000-01-01",
+   "text": "THEORIES. The missing panel has attracted a population of explanations, and this point files the principal ones at their standing — none endorsed, none established. That the panel was destroyed, during the war or by the thief's design: the working belief of some investigators, unsupported by physical evidence. That it survives hidden in a public place — a church, a tomb, a monument — per the unsent letter's riddle. That Goedertier had accomplices who outlived him and moved or kept the panel: plausible to many, documented for none. That Van der Veken's copy is implicated in the original's fate: a fringe claim resting on the copy's quality. That the theft was commissioned by a collector or a political interest: the Versailles note's misdirection keeps the suspicion alive without evidence. The brain's discipline is the file's: the theories are part of the record of the search, and they are labelled so that no reader mistakes them for its findings."
+  },
+  {
+   "id": "res-overpaint",
+   "ring": "restoration",
+   "title": "The sixteenth-century veil",
+   "date": "1550-01-01",
+   "text": "The restoration's first discovery was that the altarpiece the world knew was substantially a repaint. Sometime in the mid-sixteenth century — the restorers' dating, from the materials and manner — painters had covered large parts of the work with overpaint that imitated Van Eyck's design while flattening it: eventually some 70 percent of the closed view's surface and about half of the central Adoration panel lay under it. The overpaint aged alongside the original, cracked like it, and hid beneath yellowed varnish, which is why generations of connoisseurs studied the work without suspecting how much of it they were not seeing. Why it was done — repair, taste, Counter-Reformation decorum — is not documented. The veil is itself now part of the record: for four and a half centuries, the famous Ghent Altarpiece was partly a sixteenth-century picture of a fifteenth-century one."
+  },
+  {
+   "id": "res-1986",
+   "ring": "restoration",
+   "title": "1986 — the Villa Chapel",
+   "date": "1986-01-01",
+   "text": "Between the homecoming and the restoration, the altarpiece's display changed once more. In 1986 the work was moved within the cathedral to a purpose-adapted chapel — remembered as the Villa Chapel — where it could be shown under controlled, secure conditions rather than in the Vijd Chapel it was painted for. The move ended the work's residence in its original room after five and a half centuries, give or take its exiles. It also set the pattern of the modern era: the altarpiece as a guarded treasure inside its own church, viewed on the church's terms — the necessary precondition for the open, glass-walled restoration that followed, and for the crowds that now file past it daily."
+  },
+  {
+   "id": "res-2012",
+   "ring": "restoration",
+   "title": "2012 — the glass studio",
+   "date": "2012-10-01",
+   "text": "In October 2012 the Royal Institute for Cultural Heritage (KIK-IRPA), commissioned by St Bavo's churchwardens, began the modern conservation campaign at the Museum of Fine Arts Ghent (MSK) — in two exhibition rooms rebuilt as a studio behind glass, so the public could watch the work being done. The initial brief was modest: clean, consolidate, remove oxidised varnish and recent retouching. The discovery of the vast sixteenth-century overpaint transformed the project into one of the century's great restorations, advised by an international committee of experts and funded chiefly by the Flemish government with the Baillet Latour Fund; the first two phases cost some 2.2 million euros. The method — microscope, scalpel, solvent, square centimetre by square centimetre — was as public as the studio: every stage documented and published."
+  },
+  {
+   "id": "res-phase1",
+   "ring": "restoration",
+   "title": "Phase 1 — the closed view (2012–2016)",
+   "date": "2016-10-01",
+   "text": "The first phase treated the eight panels of the closed altarpiece. Test windows and laboratory analysis — by KIK-IRPA with the universities of Ghent and Antwerp — established that the overpaint sat on an original surface protected by an early varnish layer, and could be lifted without harming Van Eyck's paint; the international committee advised uncovering, and every party agreed. What emerged, in October 2016, was a revelation in the literal sense: the Annunciation, the donors, and the stone saints in a freshness of colour unseen for nearly five hundred years, the frames' original polychromy recovered — the same frames whose quatrain the campaign would prove authentic. The praise, in Belgium and internationally, was unanimous, and it authorised the harder question: whether to do the same to the open altarpiece's heart."
+  },
+  {
+   "id": "res-phase2",
+   "ring": "restoration",
+   "title": "Phase 2 — the lower register (2016–2019)",
+   "date": "2019-12-01",
+   "text": "The second phase, from November 2016 to December 2019, treated the five lower panels of the open altarpiece, including the Adoration itself. On the central panel the overpaint covered around half the original surface; it came away to reveal Van Eyck's meadow, water, architecture, and crowds in a state the restorers describe as overwhelming — and, beneath the finished surface, the imaging found Hubert's underlying composition, the restoration's scholarly dividend, filed on the Van Eycks ring. The panels returned to St Bavo's on 24 January 2020, in time for Ghent's Van Eyck year. With phase 2 the campaign's character was set: this was no longer cleaning but recovery — of a painting, and of evidence about its making that no archive held."
+  },
+  {
+   "id": "res-lamb",
+   "ring": "restoration",
+   "title": "The Lamb's face",
+   "date": "2019-12-18",
+   "text": "Phase 2's emblematic finding was the Lamb's head. The sixteenth-century overpainter had given the animal a placid, naturalistic face — ears set for a profile, a gaze directed along its body. Beneath it, the restorers uncovered Van Eyck's original: a frontal face, both eyes looking straight out at the viewer, the ears set high at the sides of the head — a countenance the project's director, Hélène Dubois, described as having a far more intense interaction with the onlookers, and as intentional in the underdrawing, not an accident of survival. KIK-IRPA issued a formal statement on the Lamb's appearance alongside the unveiling. The theological reading writes itself — the Lamb who regards you — but the Institute's discipline is the one this brain keeps: the face is documented; its meaning is debated, on the next point and on the Open Questions ring."
+  },
+  {
+   "id": "res-debate",
+   "ring": "restoration",
+   "title": "The debate — filed as a debate",
+   "date": "2020-01-01",
+   "text": "DEBATE. The recovered face became, within days of the January 2020 unveiling, one of the most argued-over images in the world: news on four continents, and a flood of irreverent comparison online, where the frontal Lamb was found uncanny, cartoonish — a word the restoration's own director had used descriptively — or quietly disturbing. Against the mockery stood the scholars' and theologians' case: that the confronting gaze is the image's whole point, the sacrificed Lamb presented as a living presence who meets the worshipper's eye, consistent with the panel's Eucharistic programme and with the underdrawing's evidence of intention. Neither the unease nor the exegesis has closed. This brain files the episode as what it is — a live argument about a recovered original — and notes the irony the file insists on: the face the world debated in 2020 was the face of 1432; the familiar one had been the impostor."
+  },
+  {
+   "id": "res-tower",
+   "ring": "restoration",
+   "title": "The Utrecht tower — a myth dispelled",
+   "date": "2019-12-01",
+   "text": "Among phase 2's quieter findings: the slender church tower on the Adoration's horizon, long identified as the Dom tower of Utrecht and long suspected of being a sixteenth-century addition by the overpainter, is Van Eyck's own work, part of the original composition. KIK-IRPA calls the contrary belief a 'stubborn myth', and its dispelling is a model of what the campaign did to the literature: a century of footnote suspicion retired by a cross-section and a photograph. The point earns its place because the altarpiece's scholarship is full of such accretions — plausible, repeated, and wrong — and the restoration's deepest effect has been to re-found the field on the object: what is original, what is overpaint, what is damage, in that order."
+  },
+  {
+   "id": "res-closer",
+   "ring": "restoration",
+   "title": "Closer to Van Eyck — the open archive",
+   "date": "2012-01-01",
+   "text": "The restoration published itself. The Closer to Van Eyck platform — the KIK-IRPA documentation project at closertovaneyck.kikirpa.be — puts the altarpiece online at a resolution no gallery visit can match: the panels in visible light, infrared reflectography, X-radiography, and macro photography, aligned so that any square centimetre can be compared across the whole technical record. For a painting whose archive is its own paint, this is the archive made public: the underdrawing, the changes of mind, Hubert's spring beneath Jan's fountain, available to any scholar or citizen with a browser. The brain regards the platform as part of the work's modern biography — the moment the most stolen painting in history became, in its documentation, the most open."
+  },
+  {
+   "id": "res-return",
+   "ring": "restoration",
+   "title": "2020 — the return of the Lamb",
+   "date": "2020-01-24",
+   "text": "The restored lower register came home to ceremony. From 24 January 2020 the panels were shown at St Bavo's in the exhibition The Return of the Lamb, while the restored exterior panels went on exceptional loan to the MSK's Van Eyck: An Optical Revolution — the largest Van Eyck exhibition ever mounted, which opened on 1 February 2020 and was closed by the pandemic on 12 March, six weeks into its run, its tickets refunded in the millions of euros. The sequence is filed because it is characteristic: even the altarpiece's homecoming year was interrupted, and the work's public life resumed, as it always has, after the interruption. The Van Eyck year's scholarship — the optical revolution argument, the reunited oeuvre — nonetheless reset the field's centre of gravity to Ghent."
+  },
+  {
+   "id": "res-home",
+   "ring": "restoration",
+   "title": "The Sacrament Chapel — the work today",
+   "date": "2021-03-01",
+   "text": "Since March 2021 the altarpiece has stood in the cathedral's Sacrament Chapel, in a purpose-built, climate-controlled glass case, at the end of a visitor centre that begins in the crypt and uses the restoration's imaging — including an augmented-reality tour — to prepare the encounter. The shutters are still opened and closed daily, so the work keeps its two faces; the Van der Veken copy stands in the Just Judges' place, identified as a copy; and while the upper register is away for phase 3, high-quality photographs hold its panels' places, openly labelled as stand-ins. The arrangement is the modern settlement of an old tension: a working altarpiece that is also the most guarded object in Belgium, in the church it was made for, one chapel away from its first home."
+  },
+  {
+   "id": "res-phase3",
+   "ring": "restoration",
+   "title": "Phase 3 — the upper register (2023– )",
+   "date": "2023-05-02",
+   "text": "The third and final phase, begun in spring 2023 at the MSK, treats the seven upper panels of the open altarpiece: the enthroned figures, the two angel choirs, Adam and Eve. The restorers expected overpaint there too, and found it; the phase's particular challenges are the fragile tin-relief brocades of the thrones and robes, and polychromy on silver and gold. The work proceeds behind glass, watchable, as before. Its timetable has moved in the reporting: completion was first projected for April 2026, and current visitor guidance speaks of the panels' return in spring 2027, with the cathedral showing photographs meanwhile. This brain files the phase as open and in progress — the restoration, like the search for the panel, is a file that has not closed, and its last chapter will be written by the same public method as the first two."
+  },
+  {
+   "id": "qst-where",
+   "ring": "questions",
+   "title": "Where is the Just Judges?",
+   "date": "1934-11-25",
+   "text": "OPEN. The master question, ninety years old. The evidence is a sentence: the panel 'rests in a place where neither I, nor anybody else, can take it away without arousing the attention of the public.' Read literally, it describes somewhere conspicuous and watched — a church, a public building, a tomb in use — and the searches have followed the reading, returning again and again to Ghent itself and to the cathedral the panel was stolen from. Read sceptically, it is a dead man's flourish, designed to keep the search alive and the secret safe. Both readings are live. What is documented is only this: a sawn oak panel, painted on one side with ten horsemen, has not been seen since April 1934, and no claimed sighting has ever been verified."
+  },
+  {
+   "id": "qst-survives",
+   "ring": "questions",
+   "title": "Does it survive?",
+   "date": "1945-01-01",
+   "text": "OPEN. Oak panels are durable — the altarpiece itself survived a salt mine — and a hidden panel in a dry, undisturbed place could easily outlast ninety years. Against survival: the panel was sawn thin in 1894, was moved at least once in 1934, and passed through a war in a country that was fought over twice; and some investigators, as the record notes, believe it destroyed. For survival: the ransomer's unsent letter speaks of the panel in the present tense, as resting somewhere; the good-faith return of the Baptist suggests a man managing an asset, not destroying one; and no fragment, no burning record, no deathbed addendum has ever surfaced. The honest position is the file's: survival is plausible, destruction is possible, and neither has evidence enough to close the other."
+  },
+  {
+   "id": "qst-hubert",
+   "ring": "questions",
+   "title": "How much is Hubert's?",
+   "date": "2021-01-01",
+   "text": "OPEN — narrowing. The quatrain is authentic; the underpainting is attributed; the heads of the Adoration have been mapped hand by hand. What remains open is the full account: which panels Hubert designed, which he painted, where Jan's completion became re-creation, and whether works elsewhere in the world, currently given to followers or to Jan himself, are the lost oeuvre of the 'greatest painter ever found'. The question has changed character — from whether Hubert existed as a painter, which the evidence has settled, to the cartography of his hand, which phase 3's data on the upper register may extend. It is the happiest open question in this brain: the only one being closed by evidence rather than by time."
+  },
+  {
+   "id": "qst-god",
+   "ring": "questions",
+   "title": "God the Father, or Christ the King?",
+   "date": "1432-05-06",
+   "text": "OPEN. The enthroned centre of the upper register wears a papal tiara and holds a crystal sceptre; an imperial crown lies at his feet; his right hand blesses. Read as God the Father, the register shows the Deësis — Mary and John interceding with the Father at the end of time. Read as Christ the King, the figure completes the panel below: the Lamb slain, and the same Christ enthroned in glory, the altarpiece's two registers locked into one person. The iconography supports both readings with genuine evidence, and scholarship has argued each for generations without a knockout. The ambiguity may be the design's intention — a figure who is deliberately both — in which case the open question is not a gap in the record but a feature of the work, and this brain files it as such."
+  },
+  {
+   "id": "qst-dua",
+   "ring": "questions",
+   "title": "What does D.U.A. mean?",
+   "date": "1934-04-30",
+   "text": "OPEN. The ransomer signed twelve letters with three unexplained initials. Readings have been proposed — initials of a name or a motto, a Latin tag, a private joke of Goedertier's — and none has been established; the literature records the proposals without a verdict. The detail matters beyond curiosity: the signature is the one piece of the correspondence its author chose as a mask, and masks in this case have consistently been literate — the Versailles note, the torn newspaper, the priest intermediary. If D.U.A. decodes, it may say who else, if anyone, the letters were written for. Until then it stands as the file's smallest open question and its most taunting: three letters, ninety years, no answer."
+  },
+  {
+   "id": "qst-motive",
+   "ring": "questions",
+   "title": "Why did he do it — and was he alone?",
+   "date": "1934-11-25",
+   "text": "OPEN. Police concluded Goedertier was the thief; the record does not establish why, or whether the 'he' is singular. The money theory limps — his accounts were not empty. The published theory of a failed investment scheme involving church funds, the theft a desperate recovery that would spare the investors exposure, fits his cathedral intimacy but rests on inference. Accomplices are a standing question: the theft itself — hinges unscrewed, two panels carried through a cathedral at night, a parcel left at a Brussels station — is comfortably within one careful man's powers, and comfortably within two men's. The deathbed claim 'I alone know' answers the question of knowledge, not of hands. This brain files motive and company as open, and notes that the confession's design — total on knowledge, silent on everything else — may itself be the answer's shape."
+  },
+  {
+   "id": "qst-lamb",
+   "ring": "questions",
+   "title": "Why does the Lamb look at us?",
+   "date": "2020-01-01",
+   "text": "OPEN — a debate, filed as one. The recovered original face is frontal, wide-eyed, and deliberate in the underdrawing. The theological reading: the Lamb of Revelation is not a sheep in a landscape but a presence, and the frontal gaze is the Eucharistic point — the sacrifice that regards the worshipper. The sceptical reading asks whether a fifteenth-century workshop would risk so strange a face, and whether intention has been over-read into a damaged survival. The restorers' position is documented — the face is original, its directness designed — and the argument since 2020 has been about meaning, not authenticity. This brain takes no side; it notes only that the sixteenth-century overpainter, who gave the Lamb a conventional head, may have been the first reader to find the original too strange to leave alone."
+  },
+  {
+   "id": "qst-frame",
+   "ring": "questions",
+   "title": "What did the whole frame say?",
+   "date": "1823-01-01",
+   "text": "OPEN. The quatrain survives because it was painted over; the rest of the original frame — its carving, its polychromy, its other inscriptions — was dismantled, sawn, and dispersed in the nineteenth century, and the record of it is partial. The frame mattered: it was the work's architecture and its title page, the structure that told a viewer in 1432 how to read what the shutters showed, and its verses framed the donors' and makers' claims in the plural. What has been recovered since 2012 — the quatrain's authenticity, the frames' original polychromy on the surviving elements — shows how much information the wood carried. How much more it carried is unrecoverable in full; the question stands as this brain's emblem for every open file: the evidence was there, and the centuries handled it carelessly, and the search goes on anyway."
+  }
+ ],
+ "edges": [
+  {
+   "from": "wrk-polyptych",
+   "to": "wrk-closed",
+   "why": "The shutters that show heaven open are the same boards that, closed, show the Annunciation: one object, two faces."
+  },
+  {
+   "from": "wrk-polyptych",
+   "to": "wrk-adoration",
+   "why": "The Adoration is the centre the whole construction exists to reveal."
+  },
+  {
+   "from": "wrk-polyptych",
+   "to": "core",
+   "why": "The Core states the whole file; the object's construction is where that file begins."
+  },
+  {
+   "from": "wrk-adoration",
+   "to": "wrk-lamb",
+   "why": "The Lamb stands at the Adoration's centre; the panel is unintelligible without it."
+  },
+  {
+   "from": "wrk-adoration",
+   "to": "wrk-crowds",
+   "why": "The companies of the blessed fill the Adoration's meadow; they are its population."
+  },
+  {
+   "from": "wrk-adoration",
+   "to": "wrk-deesis",
+   "why": "The two registers are one vision: the Lamb below, the enthroned figure above, on a single vertical axis."
+  },
+  {
+   "from": "wrk-deesis",
+   "to": "wrk-angels",
+   "why": "The angel choirs flank the enthroned figures; heaven's court and heaven's music are one arrangement."
+  },
+  {
+   "from": "wrk-angels",
+   "to": "wrk-adameve",
+   "why": "Adam and Eve close the upper register that the angels open: the court's outer edge is fallen humanity, restored."
+  },
+  {
+   "from": "wrk-adameve",
+   "to": "wan-1781",
+   "why": "The nudes' history in the work is the history of their removal: the emperor's era took them down."
+  },
+  {
+   "from": "wrk-adameve",
+   "to": "wan-1861",
+   "why": "The originals' exile ends in a sale: Brussels bought what Ghent had hidden."
+  },
+  {
+   "from": "wrk-closed",
+   "to": "wrk-donors",
+   "why": "The donors kneel in the closed view's lower register; shut, the work's public face is theirs."
+  },
+  {
+   "from": "wrk-closed",
+   "to": "eyc-quatrain",
+   "why": "The quatrain runs on the frames of the closed view's lower wings — the weekday face carries the signature."
+  },
+  {
+   "from": "wrk-donors",
+   "to": "vij-joos",
+   "why": "The kneeling man in grey stone's company is Joos Vijd himself, portrait from life."
+  },
+  {
+   "from": "wrk-donors",
+   "to": "vij-lysbette",
+   "why": "The kneeling woman opposite him is Elisabeth Borluut, co-founder, portrayed with the same plainness."
+  },
+  {
+   "from": "wrk-lamb",
+   "to": "res-lamb",
+   "why": "The Lamb's original face was recovered by the restoration; the iconography and its recovery are one story."
+  },
+  {
+   "from": "wrk-lamb",
+   "to": "qst-lamb",
+   "why": "Why the Lamb looks out at the viewer is an open question, filed where open questions live."
+  },
+  {
+   "from": "wrk-crowds",
+   "to": "wrk-sidepanels",
+   "why": "The centre's companies overflow into the wings: the processions are the crowds, continued."
+  },
+  {
+   "from": "wrk-crowds",
+   "to": "eyc-underpainting",
+   "why": "The crowds' heads are the very passages the imaging mapped hand by hand — Hubert's, Jan's, both."
+  },
+  {
+   "from": "wrk-sidepanels",
+   "to": "mis-night",
+   "why": "The leftmost procession is the Just Judges: the panel taken in the night of 10 April 1934."
+  },
+  {
+   "from": "wrk-sidepanels",
+   "to": "wan-berlin",
+   "why": "The processions hung in Berlin for a century, and were sawn apart there."
+  },
+  {
+   "from": "wrk-frame",
+   "to": "eyc-quatrain",
+   "why": "The quatrain is the lost frame's surviving voice; the frame point and the verse point are one evidence."
+  },
+  {
+   "from": "wrk-frame",
+   "to": "eyc-discovery",
+   "why": "What was found in 1823 was found on the frame: the discovery belongs to the frame's biography."
+  },
+  {
+   "from": "wrk-frame",
+   "to": "wan-1816",
+   "why": "The frame was dismantled in the same nineteenth-century dispersal that sold the wings it belonged to."
+  },
+  {
+   "from": "wrk-technique",
+   "to": "wrk-polyptych",
+   "why": "Oil on oak is the object's material definition; the technique point glosses the polyptych point."
+  },
+  {
+   "from": "wrk-technique",
+   "to": "res-overpaint",
+   "why": "The glazes' survival under the overpaint — buffered by an early varnish — is why the restoration could succeed."
+  },
+  {
+   "from": "wrk-technique",
+   "to": "eyc-vasari",
+   "why": "The technique generated the myth: Vasari's invention story is the medium's legend, filed beside the medium."
+  },
+  {
+   "from": "wrk-coxcie",
+   "to": "wan-1861",
+   "why": "Coxcie's copies of the wings came to Ghent in the 1861 settlement, standing in for the Berlin exiles."
+  },
+  {
+   "from": "wrk-coxcie",
+   "to": "mis-copy",
+   "why": "Van der Veken painted the replacement Just Judges partly from Coxcie's copy of the lost panel."
+  },
+  {
+   "from": "wrk-coxcie",
+   "to": "res-overpaint",
+   "why": "Coxcie copied the work before the overpaint's full campaign was old: his panels are a witness to the earlier state."
+  },
+  {
+   "from": "eyc-hubert",
+   "to": "eyc-quatrain",
+   "why": "The verse is Hubert's principal document: it names him first, greatest, and beginner."
+  },
+  {
+   "from": "eyc-hubert",
+   "to": "vij-tomb",
+   "why": "The painter's slab lies in his patrons' church, its epitaph transcribed before the inlay was stripped."
+  },
+  {
+   "from": "eyc-hubert",
+   "to": "eyc-underpainting",
+   "why": "The underpainting attribution is the first physical evidence for the man the records barely hold."
+  },
+  {
+   "from": "eyc-jan",
+   "to": "eyc-quatrain",
+   "why": "The verse ranks Jan second and credits him with the completion: his most consequential signature."
+  },
+  {
+   "from": "eyc-jan",
+   "to": "eyc-inscriber",
+   "why": "The inscriber point is Jan's: the quatrain's voice is the voice of his signed walls and mottoes."
+  },
+  {
+   "from": "eyc-jan",
+   "to": "eyc-underpainting",
+   "why": "Jan's completion was partly re-creation: his Fountain stands where Hubert's spring ran."
+  },
+  {
+   "from": "eyc-quatrain",
+   "to": "eyc-discovery",
+   "why": "The verse's modern life begins with its uncovering in Berlin in 1823."
+  },
+  {
+   "from": "eyc-quatrain",
+   "to": "eyc-authentic",
+   "why": "The authenticity question is the verse's own: asked of it for two centuries, answered in 2020."
+  },
+  {
+   "from": "eyc-quatrain",
+   "to": "vij-unveiling",
+   "why": "The verse's last line is the unveiling's date: the inscription is the ceremony's record."
+  },
+  {
+   "from": "eyc-discovery",
+   "to": "eyc-debate",
+   "why": "The 1823 discovery created the Hubert problem: a greater master with no oeuvre demanded explanation."
+  },
+  {
+   "from": "eyc-discovery",
+   "to": "wan-1816",
+   "why": "The verse was found in Berlin because the sale of 1816 had put the frames there."
+  },
+  {
+   "from": "eyc-debate",
+   "to": "eyc-authentic",
+   "why": "The debate's oldest strand — was the verse faked? — is the one the restoration closed."
+  },
+  {
+   "from": "eyc-debate",
+   "to": "qst-hubert",
+   "why": "What the debate could not settle is filed open: the division of the brothers' hands."
+  },
+  {
+   "from": "eyc-authentic",
+   "to": "res-phase1",
+   "why": "The verse's authentication came from the campaign that treated its frames, in phase 1."
+  },
+  {
+   "from": "eyc-underpainting",
+   "to": "res-phase2",
+   "why": "The underpainting was found in the second phase's imaging data: the restoration produced the evidence."
+  },
+  {
+   "from": "eyc-underpainting",
+   "to": "qst-hubert",
+   "why": "The finding narrows the open question from existence to cartography."
+  },
+  {
+   "from": "eyc-workshop",
+   "to": "eyc-archive",
+   "why": "The workshop is invisible in the archive: the records name two men for a team's six years."
+  },
+  {
+   "from": "eyc-workshop",
+   "to": "wrk-technique",
+   "why": "The technique was a shop's practice before it was a legend: many hands, one standard."
+  },
+  {
+   "from": "eyc-archive",
+   "to": "eyc-quatrain",
+   "why": "In the absence of a contract, the verse is the archive: the work testifies about itself."
+  },
+  {
+   "from": "eyc-archive",
+   "to": "res-closer",
+   "why": "Closer to Van Eyck is the archive the painting never had, built from its own layers."
+  },
+  {
+   "from": "eyc-vasari",
+   "to": "eyc-jan",
+   "why": "The myth is about Jan: Vasari's inventor is the younger brother, promoted by legend past the verse's ranking."
+  },
+  {
+   "from": "eyc-vasari",
+   "to": "wan-1794",
+   "why": "The founding-father legend raised the work's value as a trophy: Paris took a myth as well as a painting."
+  },
+  {
+   "from": "eyc-inscriber",
+   "to": "eyc-archive",
+   "why": "Jan's inscriptions are the documents the archive does hold: his walls testify where his contracts are lost."
+  },
+  {
+   "from": "eyc-share",
+   "to": "eyc-quatrain",
+   "why": "The share point is the verse point read negatively: everything the authentic text does not say."
+  },
+  {
+   "from": "eyc-share",
+   "to": "eyc-underpainting",
+   "why": "The underpainting is converting the share question from rhetoric to evidence, panel by panel."
+  },
+  {
+   "from": "eyc-share",
+   "to": "qst-hubert",
+   "why": "The residue the verse leaves is the open question, stated in the same terms."
+  },
+  {
+   "from": "vij-joos",
+   "to": "vij-lysbette",
+   "why": "The foundation was a marriage's work: the couple commissioned, endowed, and were buried together."
+  },
+  {
+   "from": "vij-joos",
+   "to": "vij-chapel",
+   "why": "The chapel is Joos Vijd's foundation: his wealth built the room the altarpiece was painted for."
+  },
+  {
+   "from": "vij-lysbette",
+   "to": "vij-chapel",
+   "why": "Elisabeth is co-founder of the chapel; her kneeling figure balances her husband's across the shutters."
+  },
+  {
+   "from": "vij-chapel",
+   "to": "vij-unveiling",
+   "why": "The chapel received the work on the verse's date: room and object were dedicated together."
+  },
+  {
+   "from": "vij-chapel",
+   "to": "vij-tomb",
+   "why": "The chapel was the founders' tomb: the room's purpose was burial and perpetual prayer."
+  },
+  {
+   "from": "vij-chapel",
+   "to": "vij-church",
+   "why": "The chapel stands in the church that changed its name around it, from St John's to St Bavo's."
+  },
+  {
+   "from": "vij-unveiling",
+   "to": "vij-ghent",
+   "why": "The unveiling was a civic event in a ducal city: the chronology ties the day to a ducal baptism."
+  },
+  {
+   "from": "vij-church",
+   "to": "wan-1566",
+   "why": "The renamed church is the building the iconoclasts broke into in 1566."
+  },
+  {
+   "from": "vij-church",
+   "to": "res-home",
+   "why": "The same church, in its third identity, houses the work today in the Sacrament Chapel."
+  },
+  {
+   "from": "vij-ghent",
+   "to": "vij-joos",
+   "why": "Vijd is Ghent's governing class in one man: the city's wealth and the patron's are the same fact."
+  },
+  {
+   "from": "vij-ghent",
+   "to": "wan-1816",
+   "why": "The city's own churchwardens sold the wings: Ghent's custody of its treasure was never simple."
+  },
+  {
+   "from": "vij-tomb",
+   "to": "wan-townhall",
+   "why": "The slab's inlay was stripped in the Calvinist troubles — the same years the altarpiece spent at the town hall."
+  },
+  {
+   "from": "vij-afterlife",
+   "to": "wrk-closed",
+   "why": "The patrons' afterlife runs on the closed view: the weekday face of the work was theirs."
+  },
+  {
+   "from": "vij-afterlife",
+   "to": "res-home",
+   "why": "Millions now file past the founders' portraits in the visitor centre: the purchase of memory still paying out."
+  },
+  {
+   "from": "wan-1566",
+   "to": "wan-townhall",
+   "why": "The tower was a night's expedient; the town hall was the hiding that lasted eighteen years."
+  },
+  {
+   "from": "wan-1566",
+   "to": "wrk-polyptych",
+   "why": "The rescue worked because the work comes apart: panel by panel up the tower stairs."
+  },
+  {
+   "from": "wan-townhall",
+   "to": "wan-1781",
+   "why": "The wanderings resume with the next removal: the nudes withdrawn in the emperor's era."
+  },
+  {
+   "from": "wan-townhall",
+   "to": "wan-wwi",
+   "why": "Safekeeping is the work's recurring condition: a city's strongroom in 1566, a canon's hiding in 1914."
+  },
+  {
+   "from": "wan-1781",
+   "to": "wan-1794",
+   "why": "The stored panels stayed stored while the centre went to Paris: the dispersal widened."
+  },
+  {
+   "from": "wan-1781",
+   "to": "wan-1861",
+   "why": "What prudery hid, the state eventually bought: the stored Adam and Eve were sold to Brussels."
+  },
+  {
+   "from": "wan-1794",
+   "to": "wan-1815",
+   "why": "Seizure and restitution are one episode in two acts: Paris took in 1794 what Waterloo returned."
+  },
+  {
+   "from": "wan-1794",
+   "to": "wan-1940",
+   "why": "France figures twice in the file: as the seizor of 1794 and the refuge of 1940."
+  },
+  {
+   "from": "wan-1815",
+   "to": "wan-1816",
+   "why": "The centre came home to a work about to be divided: the sale followed the return within months."
+  },
+  {
+   "from": "wan-1815",
+   "to": "mis-night",
+   "why": "The 1934 note was written in this history's language: 'Taken from Germany by the Treaty of Versailles.'"
+  },
+  {
+   "from": "wan-1816",
+   "to": "wan-berlin",
+   "why": "The sale's destination was Berlin: the wings' century in the Kaiser Friedrich Museum."
+  },
+  {
+   "from": "wan-1816",
+   "to": "wan-1822",
+   "why": "The Ghent remnant's own troubles continued at home: fire, six years after the sale."
+  },
+  {
+   "from": "wan-1822",
+   "to": "wrk-adoration",
+   "why": "The panel that split in the rescue was the Adoration itself: the centre bears the scar."
+  },
+  {
+   "from": "wan-1822",
+   "to": "res-phase2",
+   "why": "The split panel's structure is part of what the second phase's conservators inherited and treated."
+  },
+  {
+   "from": "wan-berlin",
+   "to": "wan-1920",
+   "why": "Berlin's custody ended by treaty: the wings were named in Versailles' text."
+  },
+  {
+   "from": "wan-berlin",
+   "to": "mis-sawn",
+   "why": "The sawing was Berlin's museum practice; its consequences belong to the theft's file."
+  },
+  {
+   "from": "wan-1861",
+   "to": "wan-1920",
+   "why": "Brussels' panels returned in the same reckoning as Berlin's: 1920 gathered all three cities' shares."
+  },
+  {
+   "from": "wan-wwi",
+   "to": "wan-1920",
+   "why": "The war froze the division; the treaty thawed it into restitution."
+  },
+  {
+   "from": "wan-wwi",
+   "to": "mis-discovery",
+   "why": "The canon who raised the alarm in 1934 was the keeper who had hidden the panels in the Great War."
+  },
+  {
+   "from": "wan-1920",
+   "to": "wan-1940",
+   "why": "Twenty years after the treaty reunion, the work fled Ghent again — this time by its guardians' choice."
+  },
+  {
+   "from": "wan-1920",
+   "to": "mis-night",
+   "why": "The reunion is the note's pretext: without 1920 there is no Versailles grievance to forge."
+  },
+  {
+   "from": "wan-1940",
+   "to": "wan-1942",
+   "why": "The refuge failed by order: Göring's seizure undid Pau's custody in a summer."
+  },
+  {
+   "from": "wan-1942",
+   "to": "wan-altaussee",
+   "why": "Neuschwanstein was a waystation: the mine was the seizure's final address."
+  },
+  {
+   "from": "wan-1942",
+   "to": "wan-1920",
+   "why": "The seizure's legalism recast the 1920 return as the wrong to be corrected: the same argument as the 1934 note."
+  },
+  {
+   "from": "wan-altaussee",
+   "to": "wan-monuments",
+   "why": "The mine's survival and the Monuments Men's arrival are one story told from two sides of the shaft."
+  },
+  {
+   "from": "wan-altaussee",
+   "to": "core",
+   "why": "Altaussee is the file's nearest approach to total loss: the Core's survival story turns on those weeks."
+  },
+  {
+   "from": "wan-monuments",
+   "to": "wan-home",
+   "why": "The Monuments Men's work ends at the cathedral door: recovery is only complete at homecoming."
+  },
+  {
+   "from": "wan-monuments",
+   "to": "wan-1940",
+   "why": "Posey and Kirstein recovered what Pau's custody could not keep: the two points bookend the exile."
+  },
+  {
+   "from": "wan-home",
+   "to": "mis-copy",
+   "why": "The copy's installation belongs to the homecoming: the eleven originals and their stand-in, reassembled."
+  },
+  {
+   "from": "wan-home",
+   "to": "res-1986",
+   "why": "After 1945 the story moves indoors: from exile to display, the Villa Chapel the next chapter."
+  },
+  {
+   "from": "mis-night",
+   "to": "mis-discovery",
+   "why": "The crime and its finding are one morning apart: hinges off at night, the sexton's round at dawn."
+  },
+  {
+   "from": "mis-night",
+   "to": "mis-sawn",
+   "why": "The theft's method was written in 1894: two boards, two frames, lift and go."
+  },
+  {
+   "from": "mis-discovery",
+   "to": "mis-dua",
+   "why": "The investigation's silence broke with the bishop's mail: the ransom letter was the case's second act."
+  },
+  {
+   "from": "mis-sawn",
+   "to": "mis-baptist",
+   "why": "The sawing made the good-faith return possible: one half could be posted back."
+  },
+  {
+   "from": "mis-dua",
+   "to": "mis-baptist",
+   "why": "The Baptist's return was the correspondence's third letter made physical."
+  },
+  {
+   "from": "mis-dua",
+   "to": "mis-negotiation",
+   "why": "The letters are the negotiation: twelve of them, April to October, bishop to ransomer."
+  },
+  {
+   "from": "mis-dua",
+   "to": "qst-dua",
+   "why": "The signature is the open question: three initials, never explained."
+  },
+  {
+   "from": "mis-baptist",
+   "to": "mis-negotiation",
+   "why": "The returned half raised the negotiation's stakes: proof of possession, proof of reach."
+  },
+  {
+   "from": "mis-negotiation",
+   "to": "mis-deathbed",
+   "why": "The letters stop in October; in November the case moves to a deathbed in Dendermonde."
+  },
+  {
+   "from": "mis-goedertier",
+   "to": "mis-deathbed",
+   "why": "The confession is the man's last act: everything known of Goedertier gathers at his deathbed."
+  },
+  {
+   "from": "mis-goedertier",
+   "to": "mis-envelope",
+   "why": "The desk corroborated the dying words: the carbons were where he said the secret lay."
+  },
+  {
+   "from": "mis-goedertier",
+   "to": "qst-motive",
+   "why": "The motive is the man's unopened room: the file closes on his identity and opens on his reasons."
+  },
+  {
+   "from": "mis-deathbed",
+   "to": "mis-envelope",
+   "why": "The confession pointed at the drawer; the drawer is the confession's evidence."
+  },
+  {
+   "from": "mis-envelope",
+   "to": "mis-search",
+   "why": "Ninety years of searching are attempts to read one sentence in an unsent letter."
+  },
+  {
+   "from": "mis-envelope",
+   "to": "qst-where",
+   "why": "The sentence is the master question's only text: a place no one can empty unnoticed."
+  },
+  {
+   "from": "mis-envelope",
+   "to": "core",
+   "why": "The unsent letter is the brain's north star: the whole sphere is organised around an unanswered sentence."
+  },
+  {
+   "from": "mis-copy",
+   "to": "mis-theories",
+   "why": "The copy's uncanny quality feeds the fringe theory filed among the theories."
+  },
+  {
+   "from": "mis-copy",
+   "to": "res-home",
+   "why": "The copy still stands in the Sacrament Chapel display, labelled as what it is."
+  },
+  {
+   "from": "mis-search",
+   "to": "qst-survives",
+   "why": "The search's premise is the survival question: detectives do not hunt ashes for ninety years."
+  },
+  {
+   "from": "mis-search",
+   "to": "qst-where",
+   "why": "The search and the question are the same file at different temperatures."
+  },
+  {
+   "from": "mis-theories",
+   "to": "mis-goedertier",
+   "why": "Every theory orbits the stockbroker: accomplice, avenger, debtor, or myth."
+  },
+  {
+   "from": "mis-theories",
+   "to": "mis-search",
+   "why": "The theories drive the search's geography: each generation digs where its theory points."
+  },
+  {
+   "from": "res-overpaint",
+   "to": "res-2012",
+   "why": "The veil's discovery transformed a cleaning into a recovery: the campaign exists because of the overpaint."
+  },
+  {
+   "from": "res-overpaint",
+   "to": "res-phase1",
+   "why": "Phase 1 was the veil's first lifting: the closed view came out from under it."
+  },
+  {
+   "from": "res-1986",
+   "to": "res-home",
+   "why": "The Villa Chapel was the Sacrament Chapel's predecessor: the work's guarded life in two rooms."
+  },
+  {
+   "from": "res-1986",
+   "to": "res-2012",
+   "why": "The display era and the restoration era meet in 2012: the guarded object became the studied object."
+  },
+  {
+   "from": "res-2012",
+   "to": "res-phase1",
+   "why": "The glass studio's first subject was the closed view: the campaign began with the weekday face."
+  },
+  {
+   "from": "res-2012",
+   "to": "res-closer",
+   "why": "The open archive is the glass studio's other half: documentation as public as the treatment."
+  },
+  {
+   "from": "res-phase1",
+   "to": "res-phase2",
+   "why": "Phase 1's success authorised phase 2: the exterior's revelation raised the centre's question."
+  },
+  {
+   "from": "res-phase2",
+   "to": "res-lamb",
+   "why": "The face is phase 2's emblem: the centre panel's recovery concentrated in one square centimetre."
+  },
+  {
+   "from": "res-phase2",
+   "to": "res-tower",
+   "why": "The tower's vindication is phase 2's footnote: a myth retired by the same data."
+  },
+  {
+   "from": "res-phase2",
+   "to": "res-return",
+   "why": "The treated panels' destination was the homecoming exhibition of January 2020."
+  },
+  {
+   "from": "res-lamb",
+   "to": "qst-lamb",
+   "why": "The face's meaning is the open question its recovery created."
+  },
+  {
+   "from": "res-debate",
+   "to": "res-lamb",
+   "why": "The debate is about the face: mockery and theology contend over the same square centimetre."
+  },
+  {
+   "from": "res-debate",
+   "to": "wrk-lamb",
+   "why": "The debated face belongs to the work's still centre: the iconography point holds what the debate argues over."
+  },
+  {
+   "from": "res-tower",
+   "to": "wrk-adoration",
+   "why": "The tower stands in the Adoration's horizon: the finding is a detail of the centre panel, verified."
+  },
+  {
+   "from": "res-tower",
+   "to": "eyc-archive",
+   "why": "Imaging settled what documents could not: the tower case is the archive-of-paint argument in miniature."
+  },
+  {
+   "from": "res-closer",
+   "to": "res-phase3",
+   "why": "The open archive continues into phase 3: the upper register is being published as it is treated."
+  },
+  {
+   "from": "res-closer",
+   "to": "wrk-polyptych",
+   "why": "The platform publishes the object itself: every face of the polyptych at microscopic resolution."
+  },
+  {
+   "from": "res-return",
+   "to": "res-home",
+   "why": "The return exhibition was a waystation: the Sacrament Chapel is the panels' settled home."
+  },
+  {
+   "from": "res-return",
+   "to": "res-phase3",
+   "why": "After the lower register's return, the campaign turned to the last untreated territory: the upper."
+  },
+  {
+   "from": "res-return",
+   "to": "wrk-adoration",
+   "why": "The Adoration's homecoming was the Van Eyck year's centrepiece: the centre panel, seen new."
+  },
+  {
+   "from": "res-home",
+   "to": "wrk-closed",
+   "why": "The daily opening and closing continue in the new chapel: the work still keeps its two faces."
+  },
+  {
+   "from": "res-phase3",
+   "to": "wrk-angels",
+   "why": "The angels' tin-relief brocades are phase 3's stated challenge: the choir's robes are the conservators' problem."
+  },
+  {
+   "from": "res-phase3",
+   "to": "res-home",
+   "why": "While the upper panels are at the museum, photographs hold their places in the chapel — openly labelled."
+  },
+  {
+   "from": "qst-where",
+   "to": "mis-theories",
+   "why": "The candidate answers to the master question are filed, labelled, among the theories."
+  },
+  {
+   "from": "qst-survives",
+   "to": "mis-theories",
+   "why": "Destruction is one of the theories: the survival question is the theories' sorting office."
+  },
+  {
+   "from": "qst-survives",
+   "to": "wan-altaussee",
+   "why": "The work survived a salt mine and a demolition order: oak, glue, and luck have form in this file."
+  },
+  {
+   "from": "qst-god",
+   "to": "wrk-angels",
+   "why": "The enthroned figure's court is the angels' choirs: the identity question is asked in their company."
+  },
+  {
+   "from": "qst-god",
+   "to": "vij-chapel",
+   "why": "The founders prayed before this figure: the question was first asked by the patrons, on their knees."
+  },
+  {
+   "from": "qst-dua",
+   "to": "mis-goedertier",
+   "why": "The initials are the man's mask: if they decode, they decode him."
+  },
+  {
+   "from": "qst-dua",
+   "to": "mis-envelope",
+   "why": "The mask and the riddle were kept in the same drawer: the carbons and the unsent letter."
+  },
+  {
+   "from": "qst-motive",
+   "to": "mis-dua",
+   "why": "The ransom letters are the motive's only documents: twelve performances of a reason never stated."
+  },
+  {
+   "from": "qst-frame",
+   "to": "wrk-frame",
+   "why": "The question is the frame point asked forward: what else did the lost structure say?"
+  },
+  {
+   "from": "qst-frame",
+   "to": "eyc-discovery",
+   "why": "The verse survived by being hidden; the frame question asks what else the hiding saved or cost."
+  },
+  {
+   "from": "qst-frame",
+   "to": "vij-chapel",
+   "why": "The frame belonged to the chapel's furnishing: its loss is the room's loss as well as the work's."
+  },
+  {
+   "from": "wrk-deesis",
+   "to": "qst-god",
+   "why": "The enthroned figure carries its own open question: the Deësis point states the debate, the Questions ring files it."
+  },
+  {
+   "from": "wrk-deesis",
+   "to": "res-phase3",
+   "why": "The enthroned figures are phase 3's centre: the upper register's treatment is their first cleaning in centuries."
+  },
+  {
+   "from": "eyc-workshop",
+   "to": "eyc-hubert",
+   "why": "The workshop was Hubert's before it was the brothers': Ghent's records place his shop in the city in the 1420s."
+  },
+  {
+   "from": "eyc-inscriber",
+   "to": "wrk-frame",
+   "why": "Jan's inscriptions live on frames and walls: the frame is the altarpiece's page for the family's epigraphic voice."
+  },
+  {
+   "from": "vij-afterlife",
+   "to": "wrk-donors",
+   "why": "The patrons' afterlife is their portraits: two kneeling figures, seen by everyone, named by few."
+  },
+  {
+   "from": "res-debate",
+   "to": "res-return",
+   "why": "The debate erupted at the return unveiling of January 2020: the homecoming and the argument are one news cycle."
+  },
+  {
+   "from": "res-debate",
+   "to": "qst-lamb",
+   "why": "The public debate is the open question in its loud form: the Questions ring files what the unveiling shouted."
+  },
+  {
+   "from": "qst-motive",
+   "to": "mis-negotiation",
+   "why": "If there were accomplices, the negotiation is where they would show: intermediaries, parcels, a torn newspaper."
+  }
+ ]
+}

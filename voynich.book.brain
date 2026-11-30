@@ -1,0 +1,1411 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "book",
+ "title": "THE VOYNICH MANUSCRIPT — the book no one can read, mapped as one sphere",
+ "authored": "2026-11-30",
+ "author": "Nyx",
+ "directed_by": "80 — a book brain for the Mystery Brains project, made under 80's open brain latitude (2026-11-30): 'Create more brains. On any subject.' Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a book and its record. The book is the Voynich manuscript (Beinecke MS 408): a small vellum codex of the early fifteenth century, filled with drawings of plants that match nothing, women bathing in tubes, zodiac rings, and some thirty-eight thousand words in a script found in no other document on earth. Nobody has ever demonstrably read it. One discipline runs through the map. What laboratories and archives have established is stated as fact. Every claimed decipherment is filed as a CLAIM, with its reception attached — most were rebutted, none has been verified. Provenance that survives only as hearsay stands labeled at its exact standing: REPORTED, SPECULATION, or REFUTED. Hypotheses about what the book is are labeled HYPOTHESIS and left open, because the record leaves them open. This brain presents no solution, because there is none to present. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "A real book that no one can read",
+  "text": "The Voynich manuscript is not a rumour; it is an object. Its parchment is calfskin made between 1404 and 1438, its inks and paints are the ordinary materials of the fifteenth century, and about 240 of its pages survive in Yale's Beinecke Library, where anyone may examine them. Everything about the book is documented except the one thing that matters: what its text says. The pictures sketch a half-familiar world — a herbal, a zodiac, a pharmacy, a book of starred recipes — but the words beside them are written in a script, and apparently a language, known from nowhere else. From the 1600s the book passed through the hands of an emperor's chemist, two Prague alchemists, and the great Jesuit Athanasius Kircher, none of whom could read it. Since 1912, when the bookseller Wilfrid Voynich bought it and gave it his name, a century of cryptographers — including the codebreakers who broke real wartime ciphers — have failed to extract a single verified sentence. It may be a lost language in an invented alphabet, a cipher no one has found the key to, a constructed language, or an elaborate, beautiful fraud. This sphere holds the whole record: the codex, the pictures, the script, the owners, the claims, the scholarship, and the questions that remain genuinely open."
+ },
+ "rings": [
+  {
+   "id": "the-codex",
+   "name": "THE CODEX",
+   "note": "The physical book: calfskin, ink, quires and foldouts — what the laboratories have established about the object itself."
+  },
+  {
+   "id": "the-pictures",
+   "name": "THE PICTURES",
+   "note": "Six sections sorted by eye, since the text cannot be read: the herbal, the stars, the zodiac, the bathing women, the pharmacy, and the starred recipes."
+  },
+  {
+   "id": "the-script",
+   "name": "THE SCRIPT",
+   "note": "Voynichese: some twenty-five signs, thirty-eight thousand words, and a statistical fingerprint unlike any known language — the evidence every theory must answer."
+  },
+  {
+   "id": "the-owners",
+   "name": "THE OWNERS",
+   "note": "The documented chain from Prague to New Haven — with the hearsay links (an emperor, an English magus, a friar) labeled at their exact standing."
+  },
+  {
+   "id": "the-claims",
+   "name": "THE CLAIMS",
+   "note": "A century of announced solutions, each filed as a CLAIM with its reception: rebutted, rejected, provisional, or unverified. None has survived checking."
+  },
+  {
+   "id": "the-scholarship",
+   "name": "THE SCHOLARSHIP",
+   "note": "The sober work: the Friedmans' study groups, the NSA's survey, the statisticians, the hoax models, and the field's shared library — measurement before meaning."
+  },
+  {
+   "id": "the-questions",
+   "name": "THE OPEN QUESTIONS",
+   "note": "What the record does not settle: whether it is a language at all, who wrote it, what it was for, where it was made, and what would count as solving it."
+  }
+ ],
+ "memories": [
+  {
+   "id": "cod-object",
+   "ring": "the-codex",
+   "title": "Beinecke MS 408 — the object itself",
+   "date": "1404-01-01",
+   "text": "Begin with the thing itself. The Voynich manuscript is a small codex, about 23.5 by 16.2 centimetres and 5 thick — a modern hardback's footprint — containing some 240 surviving pages of calfskin parchment covered in flowing handwriting and hundreds of drawings. It is named for Wilfrid Voynich, the Polish-born London bookseller who bought it in 1912; since 1969 it has been catalogued as MS 408 in Yale University's Beinecke Rare Book and Manuscript Library, which has digitised every page in high resolution for anyone to inspect. Nothing about its existence is in dispute. The parchment is medieval, the writing is real ink laid down by practised hands, and the book has a traceable life of four centuries. The mystery is narrower and stranger than the legend suggests: this is a genuine old book whose text, alone among the books of its century, no one has ever been able to read."
+  },
+  {
+   "id": "cod-dating",
+   "ring": "the-codex",
+   "title": "1404–1438 — the one hard date",
+   "date": "2009-01-01",
+   "text": "The single firmest fact in the whole record is a date, and it dates the skin, not the writing. In 2009 a team led by Greg Hodgins at the University of Arizona's accelerator mass spectrometry laboratory radiocarbon-dated four small parchment samples, taken from folios 8, 26, 47 and 68. All four agreed, placing the parchment's manufacture between 1404 and 1438 at 95 per cent probability — a range narrowed by a fortunate steepness in the period's atmospheric carbon curve. The result disciplines everything else in this brain. It kills the claim that Roger Bacon, dead around 1292, wrote the book; it kills the claim that Wilfrid Voynich forged it; and it sets any theory of the book's making inside the early fifteenth century. What it cannot do is date the ink: a scribe could in principle write on older stored parchment, and the honest statement of the finding is that the material is early-fifteenth-century, with the writing presumed close behind it."
+  },
+  {
+   "id": "cod-vellum",
+   "ring": "the-codex",
+   "title": "Calfskin, and never a palimpsest",
+   "date": "2014-01-01",
+   "text": "The writing surface has been examined as carefully as the writing. Protein analysis carried out in 2014 confirmed the parchment is calfskin, and codicologists estimate it took at least fourteen or fifteen whole skins to make the book — a serious material investment, not a scrap. The skins are of ordinary to below-average quality, with natural flaws left unrepaired, which sits oddly with the idea of a luxury commission and comfortably with a working book. Multispectral analysis the same year established that the parchment was blank when the scribes began: the manuscript is not a palimpsest, written over an erased earlier text. That matters more than it sounds. It means the book was planned as this book — its makers bought or prepared fresh skins for it — and it removes a whole family of theories in which the strange text is a later addition to an older, innocent volume."
+  },
+  {
+   "id": "cod-ink",
+   "ring": "the-codex",
+   "title": "Ink and paint behave like the 1400s",
+   "date": "2009-01-01",
+   "text": "In 2009, alongside the radiocarbon work, the firm McCrone Associates analysed the manuscript's inks and paints. The writing ink is an iron-gall ink of the kind used across medieval Europe; the paints are period materials — among them azurite blue, red ochre and minium, and a copper-based green — applied in ways consistent with fifteenth-century practice. Nothing anachronistic was found: no modern pigment, no synthetic binder, no material that would betray a later fabrication. Analysis cannot prove a negative absolutely, and this brain does not claim it does. But the burden the finding sets is real: anyone arguing the book is a fake must now argue for a fake made on genuinely old parchment, in genuinely period inks, by hands trained in a genuinely period manner — a forgery indistinguishable from the real thing by every material test applied so far."
+  },
+  {
+   "id": "cod-quires",
+   "ring": "the-codex",
+   "title": "Eighteen quires of twenty",
+   "date": "1912-01-01",
+   "text": "The book's skeleton can still be counted. Its leaves were gathered into twenty quires — the folded bundles a binder sews together — of which eighteen survive; two entire quires and at least six individual bifolia are gone. A later hand numbered the quires 1 to 20 in a corner of each gathering's last page, and another numbered the leaves up to 116, though only about 102 leaves remain. Reconstructing from the numbering, the book originally held about 272 pages, of which roughly 240 — some 88 per cent — survive. The losses are old: the foliation was already skipping missing leaves before Voynich bought the book in 1912, so the gaps cannot be blamed on the modern trade. What the missing pages held — whether more plants, more stars, or the one page that would have explained everything — is unknowable, and this brain leaves the gaps as gaps."
+  },
+  {
+   "id": "cod-foldouts",
+   "ring": "the-codex",
+   "title": "Pages that unfold",
+   "date": "1420-01-01",
+   "text": "Several of the manuscript's leaves are not single pages but foldouts — double, triple, and in one case six-panel sheets that open out to several times the book's size. They carry some of its most ambitious drawings: circular astronomical diagrams too large for a page, and the great nine-medallion sheet of the cosmological section. The foldouts are why every honest description of the book says 'about 240 pages': the count depends on whether each panel of a foldout is reckoned a page. They are also evidence of ambition. Foldout sheets are expensive in parchment and awkward to bind; a maker includes them because the design needs the room. Whatever this book was for, its makers were not cutting corners — the physical object argues for a planned, resourced production, whoever stood behind it."
+  },
+  {
+   "id": "cod-binding",
+   "ring": "the-codex",
+   "title": "A later skin",
+   "date": "1912-01-01",
+   "text": "The cover the book wears today is not the cover it was made in. The present binding is a plain limp vellum wrapper — a later replacement, added at some point in the book's centuries of travel, giving no evidence about its first home. Bound in with the manuscript, and far more informative, is a letter: the 1665 or 1666 letter from Johannes Marcus Marci of Prague to Athanasius Kircher in Rome, which accompanied the book on its journey south and was still tucked inside when Voynich acquired it in 1912. That letter is the book's oldest surviving document of itself, and much of the provenance ring of this brain hangs on it — including its most repeated and least verifiable stories, which are filed there at their exact standing."
+  },
+  {
+   "id": "cod-yale",
+   "ring": "the-codex",
+   "title": "At Yale since 1969",
+   "date": "1969-01-01",
+   "text": "The book's modern home is a glass tower in New Haven. The dealer H. P. Kraus, unable to sell the manuscript, gave it to Yale University in 1969, and the Beinecke Library has held it since as MS 408. It has left the building only once: a loan to the Folger Shakespeare Library in Washington for an exhibition in 2014–15. In every other sense it has travelled everywhere — the Beinecke has published complete high-resolution scans in its digital collections, so the manuscript that defeated four centuries of owners can now be opened, page by page, by anyone with a browser. The library's own catalogue description is a model of the discipline this brain follows: written, it says, in an unidentified script by an unknown author. After a century of claimed solutions, the institution that owns the book still says exactly that."
+  },
+  {
+   "id": "cod-multispectral",
+   "ring": "the-codex",
+   "title": "Light the eye can't see",
+   "date": "2024-01-01",
+   "text": "The book still yields facts to new instruments. Ultraviolet photography long ago recovered an erased owner's signature on the first page — the name of Jacobus de Tepenec, filed in the owners ring — and the Beinecke's recent multispectral imaging programme has gone further, photographing the leaves across many wavelengths to lift writing that time, erasure, or fading hid from ordinary light. Among what such imaging recovers are early owners' own marginal struggles: attempts, in the centuries of the Prague owners, to copy and puzzle over the script. The significance is double. Materially, each campaign adds small hard facts to a record that has few. Humanly, it shows the book defeating its readers in real time — the seventeenth century's scholars annotating their failure in the margins, in ink we needed physics to read."
+  },
+  {
+   "id": "cod-facsimile",
+   "ring": "the-codex",
+   "title": "The book anyone can own",
+   "date": "2016-01-01",
+   "text": "In 2016 Yale University Press published the first complete facsimile of the manuscript, edited by Raymond Clemens with essays by the scholars who know the object best — its parchment, its pigments, its scribes, its history. A Spanish publisher, Siloé, went further and produced a near-perfect clone edition, replicating even the parchment's feel, so that collectors could own the unreadable book itself. There is a pleasing honesty in the facsimile trade: it sells the one thing about the Voynich manuscript that is fully available — its appearance. Every claim in this brain can be checked against those reproductions, page by page, which is more than can be said for the claims in the claims ring. The original stays in New Haven; its image now sits in thousands of studies, still unread in all of them."
+  },
+  {
+   "id": "pic-sections",
+   "ring": "the-pictures",
+   "title": "Six sections, sorted by eye",
+   "date": "1420-01-01",
+   "text": "Because the text cannot be read, the book has always been organised by its pictures. Scholars divide it into six sections by illustration type: a herbal of plant drawings; astronomical folios of circular diagrams; a zodiac sequence; a so-called biological section of nude women in pools and tubes; cosmological pages, including the great foldout of medallions; a pharmaceutical section of plant parts and jars; and a final run of dense text paragraphs, each marked with a star, usually called the recipes. The division is an inference from the images, and this brain files it as exactly that — the book's own table of contents, if it has one, is locked in the unread text. Still, the inference is strong: the sections are visually unmistakable, they follow one another in blocks, and the script's own statistics shift between them, as the script ring records. The pictures are not decoration on the text. Until the text can be read, they are the only guide to what the book is — which is why claimants have always begun with them, and why their evidence must be handled with care."
+  },
+  {
+   "id": "pic-herbal",
+   "ring": "the-pictures",
+   "title": "The herbal — plants that match nothing",
+   "date": "1420-01-01",
+   "text": "The largest section, some 126 pages, is a herbal: page after page of plant drawings, usually one plant to a page, shown whole — roots, stem, leaves and flowers together — with paragraphs of text flowing around the drawing. A medieval herbal is a tool for identification, and these drawings defeat the tool's purpose: of the hundred-plus plants depicted, almost none can be securely matched to a real species. A few come tantalisingly close — a drawing often compared to a pansy, another to a sunflower — but each proposed identification dissolves on details: the roots belong to one plant, the leaves to another, the flowers to a third. The failure is itself a fact of the record. Either the drawings were copied and recopied until they drifted from life, or they were assembled from parts, or they depict plants their makers imagined. Which of those is true matters enormously, and the pictures alone cannot say."
+  },
+  {
+   "id": "pic-phantom",
+   "ring": "the-pictures",
+   "title": "Plants assembled from parts",
+   "date": "1420-01-01",
+   "text": "Look closely at the herbal drawings and a pattern emerges that researchers have remarked for decades: many plants appear composite. A root system drawn with one species' character supports a stem of another's, crowned with flowers that belong to neither. Some drawings mix features no single living plant combines; a few include elements — a root shaped like an animal, tendrils ending in small heads — that read as deliberate invention or as the drift of copyists who no longer knew what they were copying. This point files the observation, not a verdict. Composite plants are consistent with several very different books: a copy of copies, degraded over generations; a herbal of a tradition whose conventions we no longer share; or a work of imagination wearing a herbal's clothes. The decipherment claims that rest on identifying the plants — and several famous ones do — stand on this uncertain ground, and the claims ring grades them accordingly."
+  },
+  {
+   "id": "pic-astro",
+   "ring": "the-pictures",
+   "title": "Circles of sun, moon and stars",
+   "date": "1420-01-01",
+   "text": "Seventeen or so folios carry circular diagrams: roundels with suns, moons and stars at their centres, rings of text and small star-figures around them, spokes dividing the circles into segments. They are conventionally called the astronomical section, and the name is an inference from the imagery — wheels of the heavens, calendars, or astrological charts are the natural medieval readings of such figures, but the unread labels cannot confirm which. Some diagrams sit on foldout sheets, given room to spread. What can be said plainly is that the imagery belongs to the visual world of the fifteenth century: nothing in these wheels requires knowledge its century lacked, and nothing in them has ever yielded the astronomical breakthrough — a dated configuration, an identifiable sky — that would anchor the book in time and place. They remain what they were drawn as: beautiful, structured, and mute."
+  },
+  {
+   "id": "pic-zodiac",
+   "ring": "the-pictures",
+   "title": "The zodiac — twelve signs, thirty women apiece",
+   "date": "1420-01-01",
+   "text": "The most famous images in the book are its zodiac diagrams. Twelve survive — one for most signs of the zodiac, with Aries and Taurus each given two diagrams and others lost with the missing folios. Each is a pair of concentric rings: the sign at the centre, and around it some thirty small female figures, most partly nude, each holding or standing beside a star and accompanied by a short label in the unreadable script. The figures are usually read as the thirty degrees of the sign, or the days of its month — again, an inference from the structure, filed as such. Beside many of the figures, in ordinary Latin letters and a different hand, stand names of the months; that separate, readable annotation has its own point in this ring, because it is one of the few geographic clues the book offers. The zodiac pages show the book at its most systematic: whatever the text says, its makers were organising knowledge in the standard frames of their century."
+  },
+  {
+   "id": "pic-months",
+   "ring": "the-pictures",
+   "title": "Month names in another hand",
+   "date": "1420-01-01",
+   "text": "Against the zodiac figures, someone wrote the names of the months — not in the manuscript's script, but in ordinary Latin letters, in a hand that is not any of the main scribes'. The forms are the treasure here: they resemble the month names of the medieval French and Occitan south — 'abril' for April among them — rather than the Latin of the church or the Italian of the peninsula's cities. Scholars treat these annotations as among the book's few hard geographic clues, pointing toward a maker, an owner, or an annotator formed in the French-speaking or Catalan-Occitan world. The clue is real but narrow: it dates and places an annotation, not necessarily the book's making, and the hand may belong to an early owner rather than a scribe. This brain files it as the record files it — a genuine trace, pointing southwest, that no theory of the book may ignore and none may over-read."
+  },
+  {
+   "id": "pic-biological",
+   "ring": "the-pictures",
+   "title": "The biological pages — women, water, tubes",
+   "date": "1420-01-01",
+   "text": "About twenty pages carry the book's strangest imagery: small nude women, dozens of them, standing in pools and tubs, climbing through tubes and pipes that join vessel to vessel, some holding objects, some gesturing, all of them surrounded by dense text. The section is conventionally called biological, and its imagery has been read as anatomy, as alchemy, as bathing culture, as gynaecology — each reading an inference from pictures whose captions cannot be read, and each filed in this brain as inference, not fact. What is documented is the imagery's strangeness and its care: the figures are drawn with the same practised hand as the rest of the book, the plumbing is elaborate and consistent, and the section's text belongs statistically to the manuscript's second dialect. Whatever system these pages describe, their makers had a definite one in mind. The pictures' refusal to resolve into a known medieval genre is one of the book's deepest puzzles, and this brain leaves it unresolved."
+  },
+  {
+   "id": "pic-rosettes",
+   "ring": "the-pictures",
+   "title": "The rosettes — a foldout of nine worlds",
+   "date": "1420-01-01",
+   "text": "The book's largest single image spreads across a six-panel foldout: nine circular medallions — the rosettes — joined by causeways and bands of text, dotted with castles, towers and walled towns, one medallion holding what looks like a volcano or a fountain of rays. It is often called a map, and the word should be handled carefully: INTERPRETATION. The drawing resembles, in turn, a cosmological diagram of spheres, a mappaemundi, an alchemical scheme, and a board of nine cities; nothing in it has been securely matched to a real place or a known medieval diagram. What is documented is the sheet itself — the book's most expensive gesture, six panels of parchment given to one design — and its position among the cosmological pages. If the manuscript has a centrepiece, this is it; and like everything else in the book, it declines to say what it is a picture of."
+  },
+  {
+   "id": "pic-pharma",
+   "ring": "the-pictures",
+   "title": "The pharmacy — roots, leaves and a hundred jars",
+   "date": "1420-01-01",
+   "text": "One section reads like an apothecary's shelf. Its pages are laid out in a grid: on one side, small drawings of plant parts — roots, leaves, sprigs, each with its short label; down the margins, drawings of vessels, about a hundred of them, in the shapes of the jars and flasks of a medieval pharmacy, some plain, some ornate, a few like little castles. The layout is the message the pictures can give: parts of plants paired with the containers their preparations would be stored in, the raw material and the finished shelf of a medical practice. It is the strongest visual support for reading the whole book as a medical manual — support this brain files as inference from layout, not as a reading of text. The jars have been compared with surviving pharmaceutical ware of the period and found plausible; the plant parts, characteristically, match nothing securely."
+  },
+  {
+   "id": "pic-recipes",
+   "ring": "the-pictures",
+   "title": "The recipes — three hundred starred paragraphs",
+   "date": "1420-01-01",
+   "text": "The book ends in text. Its final section is page after page of short paragraphs — more than three hundred of them — each one headed by a small drawn star, with no illustrations beyond those marks. By analogy with medieval practice the section is called the recipes: if the herbal identifies the plants and the pharmacy stores them, the starred paragraphs are where the instructions would live. The analogy is reasonable and unprovable, and it is filed here as such. Structurally, the stars matter beyond the analogy: they segment the text into discrete, comparable units, which is why this section has been a favourite laboratory for the statistical work in the scholarship ring. The last page of the book belongs to this section, and carries the few lines in Latin letters that have been called the manuscript's key. They have their own point in the script ring, where the key is tried, and found to open nothing."
+  },
+  {
+   "id": "pic-labels",
+   "ring": "the-pictures",
+   "title": "Captions in the unreadable tongue",
+   "date": "1420-01-01",
+   "text": "Nearly every drawing in the book is captioned: a word or short phrase in the manuscript's script stands beside each plant, each zodiac figure, each jar. These labels are the shortest texts in the book and the most fought over. A label beside a picture invites a guess — name the thing pictured, and the glyphs beside it become a crib, a first foothold for decipherment. That invitation produced the most careful modern claim in the claims ring, Stephen Bax's picture-led readings of 2014, and it produced Nicholas Gibbs's ligature readings and Gerard Cheshire's plant names as well. The discipline this brain applies is the record's own: a caption is a caption only if the text is language and the word names the drawing — two assumptions, neither proven. The labels are documented; what they say is not. Filed as the hinge between the pictures and the claims, which is where the record puts them."
+  },
+  {
+   "id": "pic-style",
+   "ring": "the-pictures",
+   "title": "A fifteenth-century hand, probably Italianate",
+   "date": "1420-01-01",
+   "text": "The drawings' style has been made to testify about where the book was made. The women's hairstyles and the figures' dress have been compared with early-fifteenth-century Italian painting; the castles in the rosettes foldout carry swallowtail merlons — the forked battlements associated with Ghibelline, northern Italian strongholds — and that detail is the most-cited single argument for an Italian origin. Other readers have argued for German or central-European hands on the same class of evidence. This brain files the whole matter as art-historical argument, not measurement: the radiocarbon dates the skin, but style is a judgement, and judgements here have pointed both ways across the Alps. The month names point southwest; the merlons point south; the parchment is silent about where it was written on. The open question of origin has its own point in the questions ring, where this evidence is weighed together."
+  },
+  {
+   "id": "scr-voynichese",
+   "ring": "the-script",
+   "title": "Voynichese — a script from nowhere else",
+   "date": "1420-01-01",
+   "text": "The writing itself is the mystery's core. The manuscript's script — nicknamed Voynichese — is a fluent, looping hand of some twenty to thirty signs, written left to right in justified paragraphs that flow around the drawings. It is found in this book and nowhere else: no other document, inscription, or graffito in the script has ever been identified. The hand is not hesitant. Whoever wrote it wrote it the way you write your own language — evenly, quickly, with the confidence of long practice — across some thirty-eight thousand words without, almost anywhere, stopping to correct a mistake. Every theory of the book must begin here, with a paradox of fluency: a writing system practised enough to be written at speed, in a book meant, apparently, to be read, that no reader outside its makers' circle has ever demonstrably understood. Whether it encodes a known language, an unknown one, an invented one, or nothing at all is the question the rest of this brain holds open."
+  },
+  {
+   "id": "scr-glyphs",
+   "ring": "the-script",
+   "title": "About twenty-five signs do nearly all the work",
+   "date": "1978-01-01",
+   "text": "The script's inventory is small and strange. Roughly twenty to twenty-five common glyphs account for nearly all of the text; beyond them trails a long tail of rare signs, some occurring only once or twice in the whole book. Most glyphs are made of one or two pen strokes. The inventory's shape has resisted every simple story told about it. It is larger than a pure cipher alphabet needs to be and smaller than a syllabary; the rare signs might be abbreviations, decorations, errors, or letters of a real alphabet used seldom. Mary D'Imperio's 1978 survey for the National Security Agency, An Elegant Enigma, catalogued the character set with the care it still receives, and every transcription since has had to decide — as hers did — exactly where one glyph ends and another begins. That decision, made before any statistics begin, quietly shapes every result in the scholarship ring."
+  },
+  {
+   "id": "scr-gallows",
+   "ring": "the-script",
+   "title": "The gallows letters",
+   "date": "1967-01-01",
+   "text": "Four of the script's signs tower over the rest: tall characters whose loops rise above the line like little gallows, and which researchers — in the plain descriptive language of the field — call the gallows letters. They behave unlike ordinary letters. They favour certain positions, especially the starts of paragraphs and lines, where they are sometimes drawn larger, like decorated initials; some appear almost only there. John Tiltman's 1967 assessment of the manuscript catalogued such positional habits with a cryptanalyst's patience: in Voynichese, where a glyph may stand is as rule-bound as which glyphs exist. That rigidity is a clue of the first rank. Natural handwriting is messier than this; ciphers usually are too. A script whose letters keep strict places suggests either a language with an unusual phonology, a code built on a grid, or a generating process with rules of its own — the three doors the questions ring holds open."
+  },
+  {
+   "id": "scr-wordshape",
+   "ring": "the-script",
+   "title": "Words built like little machines",
+   "date": "1999-01-01",
+   "text": "Take any Voynichese word apart and it falls into the same three-piece shape. Certain glyphs appear only at a word's start, others only in its middle, others only at its end; the vocabulary is generated as if prefixes, cores and suffixes were being assembled from small trays. The computer scientist Jorge Stolfi, who anatomised the script's statistics in the late 1990s, formalised the pattern as a word grammar — a crust and a core, assembled by rules. The pattern is the script's most distinctive fingerprint and its most argued-over. Read one way, it is what an agglutinative language or a carefully designed phonetic alphabet might produce. Read another, it is what no natural language quite does — real words are not this regular — and it is exactly what a mechanical generating process, of the kind the hoax models propose, would leave behind. The shape of the words is fact; what made the shape is the open question."
+  },
+  {
+   "id": "scr-words",
+   "ring": "the-script",
+   "title": "Thirty-eight thousand words",
+   "date": "2013-01-01",
+   "text": "The corpus is big enough to interrogate. Transcriptions of the manuscript count roughly thirty-seven to thirty-eight thousand word tokens, built from some eight and a half thousand distinct word forms. The commonest word, transliterated daiin, occurs around eight hundred times. The frequency ranking of the words obeys Zipf's law — the same rough curve that natural languages follow, in which a few words do most of the work and a long tail of rare words follows. That obedience has been quoted on both sides of the book's great argument: as evidence that the text behaves like real language, and, by the hoax modellers, as a pattern their generators can also produce. Both quotations are accurate, which is why this brain files Zipf's law as a measurement, not a verdict. The numbers are what they are; the argument is about what could have made them."
+  },
+  {
+   "id": "scr-repetition",
+   "ring": "the-script",
+   "title": "Words that repeat, and almost repeat",
+   "date": "1976-01-01",
+   "text": "Two habits of the text strike every reader who works with the transcription. The first is immediate repetition: the same word twice or three times in a row, far more often than ordinary prose allows. The second is stranger — clouds of almost-identical words, differing by a single glyph, occurring near one another, as if the text were riffing on its own vocabulary. Prescott Currier, the American cryptologist who mapped the manuscript's two dialects in the 1970s, documented both habits; they have been confirmed by every analysis since. Together they poison the simplest decipherment methods: a plain substitution cipher over a normal language does not produce neighbourhoods of near-duplicate words like this. They are, however, exactly what a scribe copying and varying his own earlier words might produce — the self-citation model in the scholarship ring — and exactly what certain real languages with rich word-building also produce. The habits are facts. Their meaning is contested, and filed as contested."
+  },
+  {
+   "id": "scr-entropy",
+   "ring": "the-script",
+   "title": "The entropy problem",
+   "date": "1976-01-01",
+   "text": "The single hardest number in the record is an entropy. In 1976 the cryptologist William Bennett measured the manuscript's conditional character entropy — how unpredictable each glyph is, given the one before it — and found it around two bits, far below the roughly three-to-four bits of ordinary European languages. Later work, notably Luke Lindemann and Claire Bowern's comparisons across hundreds of languages and historical texts in 2020, confirmed the anomaly: Voynichese words are, letter by letter, much more predictable than the words of any known European tongue. A language can be unusual; this is unusual in a specific direction, toward rigidity. Defenders of a natural-language reading answer that the comparison class may be wrong — the underlying language, if any, is unknown, and some of the world's languages run lower than Europe's. The hoax modellers answer that their generators produce the same lowness for free. The number itself is not in dispute. It is the wall every decipherment claim eventually walks into."
+  },
+  {
+   "id": "scr-lines",
+   "ring": "the-script",
+   "title": "The line behaves as a unit",
+   "date": "1976-01-01",
+   "text": "Currier noticed something else, subtler than dialects: in this manuscript, the line of writing behaves like a functional unit. The words that begin lines differ statistically from words elsewhere; in the manuscript's second dialect especially, the final glyph of one word constrains the first glyph of the next, as if the text were composed line by line rather than word by word. Later analysts have confirmed and extended the finding. Its significance cuts in an uncomfortable direction for everyone. A scribe copying an exemplar letter by letter would not naturally produce line-level patterning; a scribe composing freely might. A generator filling lines from a table would produce it automatically. The line effects are among the strongest reasons the field takes generative models seriously — and among the strongest reasons other scholars insist the text's maker was doing something more deliberate than copying. Filed as a measurement with two live readings, which is the record's own position."
+  },
+  {
+   "id": "scr-corrections",
+   "ring": "the-script",
+   "title": "The scribe who never corrected",
+   "date": "1420-01-01",
+   "text": "Across some 240 pages there are almost no corrections: no scratched-out words, no interlinear second thoughts, no margins full of fixes — in an age when every working scribe corrected constantly. The observation is old and undisputed, and it has been made to argue in three directions. If the scribes were composing sense, the fluency implies they understood what they wrote as they wrote it — an argument against the book being one man's gibberish performance. If they were copying, the exemplar was copied with a fidelity that borders on the mechanical. If they were generating text by rule, no correction would ever be needed, because no word could be wrong. The manuscript's cleanliness cannot choose among these; but it rules out the picture of a hesitant inventor feeling his way. Whoever held these pens had a system, and the system, whatever it was, ran smoothly for two hundred and forty pages."
+  },
+  {
+   "id": "scr-dialects",
+   "ring": "the-script",
+   "title": "Currier A and Currier B",
+   "date": "1976-01-01",
+   "text": "In the 1970s Prescott Currier demonstrated that the text is not one statistical population but two. The pages fall into two varieties — still called Currier A and Currier B — distinguished by which words are common, how often certain glyphs appear, and how lines behave. The split is not random: it maps onto the book's sections and, as later palaeography showed, onto different scribal hands. The herbal pages divide between A and B; the biological and recipes sections run in B. The discovery is one of the few in the field that has never been seriously challenged, and it restructured the problem. A decipherment must now explain not one text but a family of related texts; a hoax model must explain why its generator changed its habits between sections. Any theory that treats the manuscript as uniform is, since Currier, simply out of date — a grading this brain applies in the claims ring without exception."
+  },
+  {
+   "id": "scr-hands",
+   "ring": "the-script",
+   "title": "Five scribes, not one",
+   "date": "2020-01-01",
+   "text": "The book was a workshop product. In 2020 the palaeographer Lisa Fagin Davis, comparing letterforms page by page, distinguished the hands of five different scribes in the manuscript — a finding now widely accepted. Two of them share the herbal section, alternating sheet by sheet, their gatherings shuffled together in the binding, so that the book's largest section is a duet. The finding kills the romance of the lone author — a single friar, magus, or forger writing his secret book — and replaces it with something more interesting: an organised production, in which several trained writers executed a shared system over what must have been a substantial commission of time and parchment. Five scribes also sharpen every other question. A hoax performed by five people is a conspiracy; a language written by five people is a community; a cipher used by five people is an institution. The hands are documented. Which of those they were is not."
+  },
+  {
+   "id": "scr-eva",
+   "ring": "the-script",
+   "title": "EVA — transcribing the unreadable",
+   "date": "1998-01-01",
+   "text": "Before the text can be studied it must be typed, and typing it is already interpretation. The field's standard tool is EVA, the Extensible Voynich Alphabet, devised by Gabriel Landini and René Zandbergen in the late 1990s: an assignment of ordinary letters to the script's glyphs, so that Voynichese can be stored, searched, and counted. Kuniyoshi Takahashi's complete EVA transcription is the corpus most statistics in this brain rest on, exchanged in a standard format (IVTFF) maintained on Zandbergen's site. The honesty the record requires is this: every entropy figure, every dialect split, every word count is computed on a transcription — on human decisions about where glyphs divide and which squiggles are the same sign. Those decisions are careful, published, and revisable; they are also, unavoidably, a lens. The statistics are real measurements of the transcription, and the transcription is a faithful, but not a perfect, mirror of the page."
+  },
+  {
+   "id": "scr-keypage",
+   "ring": "the-script",
+   "title": "The last page — a key that opens nothing",
+   "date": "1420-01-01",
+   "text": "The manuscript's final page, folio 116v, is unlike any other: among its lines of Voynichese stand a few lines written largely in ordinary Latin letters, in a hand different from the scribes', mixing in words that look almost readable — fragments that generations of readers have hoped were the key, left by an early owner who had cracked the book or begun to. The hope has never been rewarded. The lines have been transcribed many ways; none has yielded a key that reads a single further page, and the scholarly consensus is that they are an early reader's notes or attempts — precious as evidence that the book was already defeating its owners centuries ago, worthless as a solution. This brain files the page as the record files it: the nearest thing to a key anyone has ever found in the book, and a demonstration that finding marks that look like answers is not the same as finding one."
+  },
+  {
+   "id": "own-silence",
+   "ring": "the-owners",
+   "title": "Two centuries of silence",
+   "date": "1600-01-01",
+   "text": "Between the parchment's making, 1404 to 1438, and the first traces of ownership around 1600, the book leaves no documentary trace at all: no catalogue entry, no letter, no inventory names it. The silence is not itself suspicious — most medieval codices have no continuous provenance, and survival of records is chance — but it must be stated plainly, because everything romantic in the book's story rushes to fill it. What fills it in the popular telling — an emperor, a famous friar, two English magi — comes from a single letter written in 1665, reporting at second hand what another man recalled of events sixty years before. This ring therefore proceeds in the record's own order: first the traces that survive in ink and parchment, then the documents, and the famous stories filed at exactly the standing their evidence earns — REPORTED, SPECULATION, REFUTED — never upgraded by repetition."
+  },
+  {
+   "id": "own-tepenec",
+   "ring": "the-owners",
+   "title": "A name written, then erased",
+   "date": "1608-01-01",
+   "text": "The earliest physical trace of an owner is a signature that someone tried to remove. On the manuscript's first page, under ultraviolet light, an erased inscription becomes legible: the name Jacobus Horčický de Tepenec — a Prague chemist and physician who served Emperor Rudolf II and received his noble name 'de Tepenec' in 1608. The form of the signature dates his ownership to after that year. Tepenec is the first owner the book itself testifies to: not a story about the book, but a mark in it. How the book reached Rudolf's court chemist is not recorded, and the signature cannot say whether he could read what he owned — owners of unreadable books are, as this ring shows, the book's normal condition. But the trace anchors the manuscript in Rudolfine Prague by material evidence, the one link in the early chain that does not depend on anybody's recollection."
+  },
+  {
+   "id": "own-rudolf",
+   "ring": "the-owners",
+   "title": "The Emperor's six hundred ducats — REPORTED",
+   "date": "1612-01-01",
+   "text": "REPORTED — SECONDHAND, UNVERIFIED. The most repeated sentence in the book's history says that Emperor Rudolf II of Prague bought the manuscript for 600 gold ducats, believing it the work of Roger Bacon. Its only source is Marci's letter of 1665 or 1666, which reports what Dr Raphael Mnishovsky had told him — a recollection of a transaction supposedly decades old by then, which Marci pointedly did not endorse from his own knowledge. No Rudolfine inventory, account, or letter naming such a book has ever been found. Researchers have noted a documented 1599 sale of books for 600 gulden in Rudolf's Prague and proposed the letter's figure is that transaction, garbled — an argument, not a document, and filed as one. The story may be true; emperors did buy stranger books. But in this brain it stands exactly where its evidence puts it: a claim inside a letter, two removes from the event, that six retellings have hardened into a fact it never was."
+  },
+  {
+   "id": "own-dee",
+   "ring": "the-owners",
+   "title": "Dee and Kelley — SPECULATION",
+   "date": "1586-01-01",
+   "text": "SPECULATION — NO DOCUMENT. The English mathematician and occultist John Dee and his associate Edward Kelley spent the 1580s at Rudolf II's court in Prague, and the coincidence of their presence with the book's reported purchase has generated the theory that Kelley sold the manuscript to the Emperor — or, in the theory's stronger form, fabricated it, Kelley being a convicted forger with a genius for invented languages and angelic scripts. The theory's basis is real: the men were there, Kelley was capable, and Rudolf bought marvels. Its weakness is equally real: Dee kept obsessive diaries recording his possessions, sales, and angelic sessions in minute detail, and no such book, sale, or transaction appears in them. No document connects either man to the manuscript. This brain files the Dee–Kelley link as what it is — an attractive speculation built on proximity, which the carbon date also constrains: the parchment was already a century and a half old when Kelley reached Prague, so at most he could have sold an old book, not made a new one look old."
+  },
+  {
+   "id": "own-bacon",
+   "ring": "the-owners",
+   "title": "The Bacon attribution — REFUTED by the vellum",
+   "date": "1665-01-01",
+   "text": "REFUTED. Marci's letter reports that Rudolf believed the book's author to be Roger Bacon, the thirteenth-century English friar and pioneer of experimental science. Wilfrid Voynich championed the attribution after 1912, and the philosopher William Newbold built his famous decipherment claim on it. It is the one major claim about the book that evidence has settled completely. Bacon died around 1292. The manuscript's parchment was manufactured between 1404 and 1438 — more than a century later. A man cannot write on skins from animals not yet born, and no redating of Bacon's life or the laboratory's physics has ever been proposed that could close the gap. The attribution survives only as a specimen: of how a great name, attached early and repeated often, can organise a century of research around an impossibility. It is filed here, refuted, as the standard every other claim in this brain is measured against."
+  },
+  {
+   "id": "own-baresch",
+   "ring": "the-owners",
+   "title": "Baresch — the first owner who speaks",
+   "date": "1639-04-01",
+   "text": "The first owner known from his own words is Georg Baresch, a Prague alchemist and burgher, educated at the Jesuit Clementinum, who owned the book by the 1630s and could not read it. Around 1637 he made his first approach — indirectly, through the Jesuit mathematician Theodor Moretus — to Athanasius Kircher in Rome, the age's most famous would-be decipherer, sending copied samples of the script. Kircher's reply of 12 March 1639 survives; Baresch's own letter followed in April 1639, describing a book he had studied for years without success and begging help. His letters were lost to scholarship until researchers found them among Kircher's correspondence in the early 2000s — a reminder that this book's record is still being assembled. Baresch is the documented floor of the provenance: an ordinary, frustrated reader with a technical problem, which is a more useful beginning than an emperor."
+  },
+  {
+   "id": "own-marci",
+   "ring": "the-owners",
+   "title": "Marci's letter — the book goes to Rome",
+   "date": "1665-08-19",
+   "text": "When Baresch died, the book passed to his friend Johannes Marcus Marci — physician, and rector of Charles University in Prague. On 19 August 1665, or 1666 (the year is ambiguously written), Marci sent the manuscript itself to Kircher in Rome, with a covering letter that still travels with it. 'This book, bequeathed to me by an intimate friend,' he wrote, 'I destined for you… for I was convinced that it could be read by no one except yourself.' The letter is the single most important document in the book's history and the source of its most famous stories: the Rudolf purchase and the Bacon attribution both enter the record here, as things Marci had been told, chiefly by Raphael Mnishovsky. Marci's own handling of them is a model this brain follows — he reports the stories, names his source, and withholds his endorsement. The letter is evidence. Much of what it reports is not."
+  },
+  {
+   "id": "own-kircher",
+   "ring": "the-owners",
+   "title": "Kircher — the famous decipherer who didn't",
+   "date": "1666-01-01",
+   "text": "Athanasius Kircher, the Jesuit polymath of the Collegio Romano, was the seventeenth century's celebrity of decipherment — famous across Europe for his claimed readings of Egyptian hieroglyphs, which posterity has judged almost entirely wrong. Baresch sent him samples; Marci sent him the book. No reading by Kircher survives, and there is no evidence he made progress: the great decipherer was defeated as completely as the Prague alchemist who preceded him. The manuscript then disappears into the Jesuit collections in Rome for two centuries — not lost, exactly, but unrecorded, shelved among the order's books while its would-be readers died around it. The episode sets the pattern the claims ring repeats for three hundred years: the book attracts the most confident readers of each age, and confidence is the one qualification it has never rewarded."
+  },
+  {
+   "id": "own-hidden",
+   "ring": "the-owners",
+   "title": "Hidden from the state",
+   "date": "1870-01-01",
+   "text": "In 1870 the new Italian state seized church property, and the Jesuits moved their great library out of reach of confiscation. The manuscript went with it — the traditional account says to the Jesuit villa at Mondragone, near Frascati, where it slept in a chest of old books until 1912. Recent scholarship has questioned the address, arguing the books were hidden instead at Villa Torlonia in Castel Gandolfo; the detail is filed here as CONTESTED, inside a documented frame: the book was in Jesuit hands near Rome, deliberately kept from the state, and sold from that keeping in 1912. The episode matters because it explains the silence of the book's Roman centuries and the circumstances of its sale — a religious order, pressed for funds and discretion, parting with a library its own scholars had never managed to read."
+  },
+  {
+   "id": "own-discovery",
+   "ring": "the-owners",
+   "title": "1912 — Voynich at the villa",
+   "date": "1912-01-01",
+   "text": "In 1912 the London antiquarian bookseller Wilfrid Voynich — born Michał Habdank-Wojnicz, a Polish revolutionary turned dealer — travelled to the Jesuit villa and bought some thirty old manuscripts from the order's hidden library. Among them, in a chest, was this book, with Marci's letter still inside it. Voynich knew at once that he had something extraordinary: a book in a script he could not identify, attributed by its covering letter to Roger Bacon, priced by legend at an emperor's 600 ducats. He bought it, carried it to London, and spent the rest of his life promoting it — and it has carried his name ever since, the standard fate of books whose authors are unknown: they are named for the man who sold them. The acquisition itself is documented by Voynich's own account and the book's subsequent history; the romantic details of the chest and the villa come from his telling, and are filed as his."
+  },
+  {
+   "id": "own-public",
+   "ring": "the-owners",
+   "title": "Voynich goes public — and names Bacon",
+   "date": "1915-01-01",
+   "text": "Voynich was a gifted publicist, and the book's modern legend is largely his composition. He exhibited the manuscript — at the Art Institute of Chicago in 1915 — lectured on it, lent it to scholars, and argued tirelessly for the story his letter suggested: Rudolf's purchase, Bacon's authorship, a thirteenth-century English original of revolutionary science. The story was magnificent and, on its central point, impossible, though the impossibility waited until 2009 for laboratory proof. Voynich's framing nonetheless set the questions the twentieth century asked: it sent Newbold hunting for Bacon's shorthand, and it made the book famous enough that the Friedmans' study groups, the NSA's survey, and a century of claimants all found their way to it. He died in 1930, the book unread. This brain files his campaign as what it was — promotion built on a letter's hearsay, and the reason the world knows the book at all."
+  },
+  {
+   "id": "own-kraus",
+   "ring": "the-owners",
+   "title": "The widow, the heir, the dealer who couldn't sell it",
+   "date": "1961-01-01",
+   "text": "Voynich's widow Ethel — herself the novelist Ethel Lilian Voynich, author of The Gadfly — kept the manuscript until her death in 1960, when it passed to her companion and heir, Anne Nill. In 1961 Nill sold it to the New York dealer Hans Peter Kraus, the most formidable antiquarian of his generation. Kraus offered the book for sale at 160,000 dollars and could not sell it: the most famous unreadable book in the world had no buyer at the price, its value hostage to the one question nobody could answer — what it says. In 1969 he gave it to Yale. The episode is the provenance's quiet punchline. For three centuries the book passed between men who believed it priceless and could not read a word of it; the market, asked to price it, shrugged — and a university library became its permanent home, which is where this brain's codex ring begins."
+  },
+  {
+   "id": "clm-newbold",
+   "ring": "the-claims",
+   "title": "CLAIM (1921): Newbold's microscopic shorthand — REFUTED 1931",
+   "date": "1921-01-01",
+   "text": "CLAIM — REFUTED. The first famous solution came from William Romaine Newbold, a University of Pennsylvania philosopher, in 1921. Newbold announced that each visible glyph of the script was a shell: the real text lay inside it, in microscopic strokes visible only under magnification, which he read as an ancient Greek shorthand. Decoded by his method — which involved rearranging the shorthand's letters by anagram — the book became the notebook of Roger Bacon, containing descriptions of telescopes, microscopes, and cells centuries before their invention. The claim collapsed in 1931, when the medievalist John Matthews Manly showed that the 'microscopic strokes' were cracks in drying ink, and that Newbold's anagramming was so free the method could be made to produce almost any text — Manly produced counter-readings to prove it. Newbold's book appeared posthumously in 1928; its refutation became the field's founding caution: a decipherment the decipherer controls is not a decipherment."
+  },
+  {
+   "id": "clm-feely",
+   "ring": "the-claims",
+   "title": "CLAIM (1943): Feely's abbreviated Latin — REJECTED",
+   "date": "1943-01-01",
+   "text": "CLAIM — REJECTED. Joseph Martin Feely, an American lawyer with a passion for ciphers, published his solution in the 1940s: the manuscript, he argued, was Roger Bacon's scientific diary, written in heavily abbreviated medieval Latin behind a simple substitution cipher. Where Newbold's method was microscopic, Feely's was lexical — expand the abbreviations correctly, and Latin would flow. It did not. D'Imperio's survey records the verdict of the scholars who examined the readings: unanimous rejection. Feely's Latin required the abbreviations to expand differently wherever sense demanded, which is Newbold's disease in another form — the text says what the reader needs it to say. The claim is filed as the second verse of the ring's refrain: the Bacon attribution, already impossible on chronology though Feely could not know it, attracting methods flexible enough to confirm it."
+  },
+  {
+   "id": "clm-strong",
+   "ring": "the-claims",
+   "title": "CLAIM (1940s): Strong's Anthony Askham — NOT ACCEPTED",
+   "date": "1945-01-01",
+   "text": "CLAIM — NOT ACCEPTED. Leonell C. Strong, a Yale cancer researcher who worked on the manuscript in the 1940s, announced a different author: Anthony Askham, a sixteenth-century English astrologer-physician. Strong's method assigned sounds to glyphs by a system of his own devising and extracted crabbed English-Latin text consistent with Askham's world. The readings never persuaded the field: the assignments shifted where the sense required, the extracted text was fragmentary, and no second reader could apply the system to a fresh page and obtain the same result. Strong's claim is worth its point for what it changed — it moved the book's supposed home from Bacon's Oxford to Tudor England, a reminder that claimants find the author their method goes looking for. The carbon date, when it came, excluded Askham's century as firmly as Bacon's."
+  },
+  {
+   "id": "clm-brumbaugh",
+   "ring": "the-claims",
+   "title": "CLAIM (1970s): Brumbaugh's plant names — NOT ACCEPTED",
+   "date": "1978-01-01",
+   "text": "CLAIM — NOT ACCEPTED. Robert S. Brumbaugh, a Yale professor of philosophy who worked on the manuscript for years, proposed that the labels in the herbal section were enciphered Latin plant names, readable through a key that treated certain glyphs as Roman numerals. From the labels he argued outward to a medical reading of the whole. The plant names he extracted were suggestive in places, but the system could not be extended: applied to continuous text it produced no Latin, and other scholars could not reproduce his readings by his stated rules. Brumbaugh also entertained, late in his work, the possibility that the book was a later fabrication — a suspicion the parchment's radiocarbon date, published after his death, answered directly. His claim is filed as the herbal-label temptation in its most scholarly form: real learning, a real pattern glimpsed in the labels, and a key that opened only the locks it was cut for."
+  },
+  {
+   "id": "clm-newworld",
+   "ring": "the-claims",
+   "title": "CLAIM: New World plants — CONTESTED, then closed by the date",
+   "date": "1944-01-01",
+   "text": "CLAIM — CONTESTED, THEN CLOSED BY THE DATING. In the 1940s the botanist Hugh O'Neill identified two of the herbal drawings as American plants — a sunflower, and a capsicum pepper — which would date the book after Columbus. In 2013 Arthur Tucker and Rexford Talbert extended the argument: many of the plants, they proposed, match species of Mexico, and the underlying language might be Nahuatl. The claim mattered because it was checkable — and it has been checked. Botanists dispute the identifications, which rest on the same composite drawings the pictures ring flags as unreliable witnesses; and the radiocarbon range, 1404–1438, closes the door the claim needed open: the parchment predates 1492 by half a century. A post-Columbian book on pre-Columbian skins is not impossible in logic, but it requires the drawings to be copied from American originals onto hoarded old vellum — a scaffold of suppositions the record does not support. Filed as the claims ring's clearest case of a claim the laboratory could grade."
+  },
+  {
+   "id": "clm-levitov",
+   "ring": "the-claims",
+   "title": "CLAIM (1987): Levitov's Cathar liturgy — NOT ACCEPTED",
+   "date": "1987-01-01",
+   "text": "CLAIM — NOT ACCEPTED. In 1987 Leo Levitov announced that the manuscript was a liturgical manual of the Cathars, the dualist Christian movement of medieval southern France, written in a mixed, largely Flemish-based creole he called the book's language. The claim had a surface charm: the Cathars were suppressed, their texts destroyed, and a surviving Cathar book would explain both the manuscript's uniqueness and its secrecy. But the readings Levitov produced were inconsistent — the same glyph sequences yielded different words as the sense required — and historians found the Cathar framework asserted rather than evidenced. The claim is filed as a specimen of a recurring shape: an extinct, persecuted community is the perfect author for an unreadable book, because the absence of corroborating texts can be charged to the persecution. The record's answer is the record's usual one: produce readings another scholar can verify, or the claim remains a story about the book, not a reading of it."
+  },
+  {
+   "id": "clm-bax",
+   "ring": "the-claims",
+   "title": "CLAIM (2014): Bax's fourteen letters — PROVISIONAL, UNVERIFIED",
+   "date": "2014-01-01",
+   "text": "CLAIM — PROVISIONAL AND UNVERIFIED, BY ITS AUTHOR'S OWN ACCOUNT. In 2014 the linguist Stephen Bax published the most careful modern attempt: working picture-first, he proposed values for fourteen glyphs and readings for about ten proper nouns — plant and star names beside their drawings, among them words he read as juniper, coriander, and Taurus. Bax called his own work provisional and partial, published it for testing, and invited refutation — the correct scientific posture, and this brain grades his claim accordingly: it is the claims ring's most honest entry. It remains unverified. The readings have never been extended to a continuous passage of text; other specialists have questioned several of the identifications they rest on; and Bax's death in 2017 left the programme unfinished. Filed as the standard of how a claim should be offered — and as evidence that even offered correctly, a foothold is not a decipherment."
+  },
+  {
+   "id": "clm-hebrew",
+   "ring": "the-claims",
+   "title": "CLAIM (2016): Hebrew in alphabetical anagrams — NOT ACCEPTED",
+   "date": "2016-01-01",
+   "text": "CLAIM — NOT ACCEPTED. In 2016 the computer scientists Bradley Hauer and Greg Kondrak of the University of Alberta applied statistical language-identification to the transcription and reported that the text's most likely source was Hebrew — with each word's letters rearranged into alphabetical order. When the work reached the press in 2018, a sample sentence was rendered through machine translation to great excitement. Medievalists were not convinced, and the claim has not been taken up by the field: the anagramming step gives the method enormous freedom — alphabetised Hebrew is a net that catches many texts — the sample output did not hold together for Hebrew readers, and, as Lisa Fagin Davis pointed out, the manuscript has no known connection to any Jewish community of its century. Filed as the first of the machine-age claims: the computer genuinely found a statistical resemblance, and resemblance, as this ring keeps showing, is not a reading."
+  },
+  {
+   "id": "clm-gibbs",
+   "ring": "the-claims",
+   "title": "CLAIM (2017): Gibbs's Latin health manual — REBUTTED",
+   "date": "2017-09-01",
+   "text": "CLAIM — REBUTTED. In September 2017 the Times Literary Supplement published Nicholas Gibbs, a television writer and researcher, announcing that the manuscript was a women's health manual in abbreviated Latin: each glyph, he argued, was a Latin ligature — a scribal abbreviation — and the text largely compiled from known medical works. The rebuttal took days. Specialists, Lisa Fagin Davis prominently among them, showed that Gibbs's method did not produce grammatical Latin — in Davis's phrase, it 'doesn't result in Latin that makes sense' — and that his ligature identifications were assigned ad hoc, glyph by glyph, wherever a Latin word was wanted. The episode is filed for its venue as much as its method: a famous literary journal's imprimatur carried the claim around the world before the field's answer could catch up — the modern form of a very old pattern in this book's history."
+  },
+  {
+   "id": "clm-ardic",
+   "ring": "the-claims",
+   "title": "CLAIM (2018): Ardıç's Old Turkic — NOT ACCEPTED",
+   "date": "2018-01-01",
+   "text": "CLAIM — NOT ACCEPTED. In 2018 Ahmet Ardıç, a Turkish engineer, announced with his family that the manuscript was written in an archaic form of Turkish, and presented readings — beginning, as so many claims do, with the plant labels — at a conference and in videos that drew wide attention in Turkey. Specialists who examined the work found the familiar mechanics: sound values assigned flexibly, word boundaries placed where the proposed language needed them, and no demonstration on continuous text that an independent reader could replicate. The claim has had no uptake in the field. It is filed without mockery, as the record files all of these: the Ardıç family worked seriously and published openly, and their claim failed the same test as the professors' claims before it. National and linguistic pride has supplied the book with authors from a dozen countries; the book has confirmed none of them."
+  },
+  {
+   "id": "clm-cheshire",
+   "ring": "the-claims",
+   "title": "CLAIM (2019): Cheshire's proto-Romance — REJECTED; the university distanced itself",
+   "date": "2019-05-01",
+   "text": "CLAIM — REJECTED. In May 2019 Gerard Cheshire, a research assistant at the University of Bristol, announced that he had solved the manuscript in two weeks: the language, he said, was a lost 'proto-Romance' tongue, and the book a handbook compiled by a Dominican nun. His paper had passed peer review in the journal Romance Studies, and the university promoted the claim — then, on 16 May 2019, withdrew its press release, stating that the work was not affiliated with the university and citing concerns about its validity. Linguists' objections were fundamental: no such proto-Romance language is attested; Cheshire's readings drew on a grab-bag of modern Romance words, chosen word by word; and the method, in Davis's summary, was 'circular and aspirational' — assume a word's meaning from its picture, find a similar-sounding word, call the match a decipherment. The episode is the claims ring's most complete modern specimen: peer review, press release, rebuttal, retraction of promotion, all inside a month."
+  },
+  {
+   "id": "clm-pattern",
+   "ring": "the-claims",
+   "title": "Why every claim fails the same way",
+   "date": "2021-01-01",
+   "text": "Stand back from the ring and the claims share a skeleton. Each begins at a picture — a plant, a star, a label — and guesses what word should stand there. Each gives its method a freedom the text then exploits: anagram the letters, expand the abbreviations as needed, choose the language word by word, read the microscopic strokes as the sense requires. And each stops at the threshold of proof: a few words, a few labels, never a page of continuous text read by fixed rules that another scholar can apply, blind, to an unseen folio and get the same words. Claire Bowern and Luke Lindemann's 2021 survey of the claims literature states the field's position with care: the failure is not that claimants are foolish — several were formidably clever — but that the problem, as posed, rewards finding patterns, and patterns in 38,000 words are cheap. A real solution will look different, and the questions ring states how. Until one arrives, this ring's verdict stands: every claim filed, none verified."
+  },
+  {
+   "id": "sch-friedman",
+   "ring": "the-scholarship",
+   "title": "The Friedmans' study groups",
+   "date": "1944-01-01",
+   "text": "The most serious attack on the manuscript was mounted not by professors of literature but by the century's best professional codebreakers. William F. Friedman — whose team had broken Japan's diplomatic cipher — and his wife Elizebeth, herself a legendary cryptanalyst, organised volunteer study groups of wartime specialists: a first group in Washington in 1944–46, and a second, with computer staff at RCA, in 1962–63. The groups transcribed the text by hand and punched card, ran the era's best statistical machinery over it, and broke up without a result. Their failure is among the strongest evidence in this brain, because of who failed: these were people who had read real enemy ciphers under wartime pressure, applying mature method to a far smaller corpus. If the manuscript were an ordinary cipher of its period, the Friedmans' groups are the readers one would have bet on to break it. They left transcripts, statistics, and a verdict — the next point in this ring."
+  },
+  {
+   "id": "sch-verdict",
+   "ring": "the-scholarship",
+   "title": "Friedman's anagram — a constructed language",
+   "date": "1959-01-01",
+   "text": "Friedman's own conclusion survives in a form worthy of its subject. In 1959 he published his verdict on the manuscript concealed as an anagram in a journal footnote — a sentence that, rearranged, reads as a dismissal of anagrammatic methods and ends 'finis'. The anagram was solved only after his death, and the belief it encodes is the one his colleagues reported: the text, Friedman concluded, is not a cipher at all but an early attempt at an artificial, philosophical language — a constructed tongue in which words are built systematically from categories of meaning, of the kind seventeenth-century thinkers would later design openly. John Tiltman reached a similar view independently. The verdict is filed as what it is: the considered opinion of the best-qualified investigator the problem has had, argued from decades of statistics — an opinion, not a proof, and one this brain neither adopts nor discards. It is, however, the hypothesis every later decipherment claim has had to explain away, and none has."
+  },
+  {
+   "id": "sch-tiltman",
+   "ring": "the-scholarship",
+   "title": "Tiltman 1967 — structure without a solution",
+   "date": "1967-01-01",
+   "text": "John Tiltman, a British cryptanalyst of the first rank who later consulted for the NSA, published his assessment of the manuscript in 1967. It is a model of the scholarship ring's discipline: a careful catalogue of the script's rigid architecture — the positional rules of the gallows letters, the three-piece construction of the words, the patterns that repeat at line and paragraph level — followed by a refusal to endorse any solution, including his own leanings toward a constructed language. Tiltman's paper matters because of what it established as the field's baseline: the structure is real, it is describable, and it is not what ordinary ciphers or ordinary languages look like. Every subsequent claim has been graded, implicitly or explicitly, against Tiltman's catalogue — does the proposed reading explain the architecture, or merely decorate a few words while ignoring it? None has yet explained the architecture."
+  },
+  {
+   "id": "sch-dimperio",
+   "ring": "the-scholarship",
+   "title": "D'Imperio — An Elegant Enigma (1978)",
+   "date": "1978-01-01",
+   "text": "In 1978 the National Security Agency published Mary E. D'Imperio's The Voynich Manuscript: An Elegant Enigma — a monograph that remains, nearly fifty years later, the field's standard orientation. D'Imperio surveyed everything: the history, the script's inventory and statistics, the illustrations, the claims to that date, and the hoax hypotheses, with a cryptanalyst's grading of each. The book's title is its thesis: the problem is elegant — well-posed, evidence-rich, resistant — and an enigma, unresolved after the best professional effort of its century. The monograph is filed here as infrastructure: most of this brain's script and claims rings stand on ground D'Imperio surveyed, and her standard — claims graded by method, not by confidence — is the standard this brain applies throughout. That the survey was written inside the NSA, by a scientist of the Friedman tradition, is part of its authority: the enigma survived the house that broke codes for a living."
+  },
+  {
+   "id": "sch-stolfi",
+   "ring": "the-scholarship",
+   "title": "Stolfi's word grammar",
+   "date": "1999-01-01",
+   "text": "Jorge Stolfi, a computer scientist at the University of Campinas in Brazil, produced the most detailed statistical anatomy of Voynichese around the turn of the century: a formal grammar of the word, showing how its glyphs assemble in layers — a core, wrapped in prefixes and suffixes drawn from small closed sets — and extensive counts of the text's behaviour at every scale. Stolfi's own reading of his results is filed as his hypothesis: he proposed that the text might be a natural language written in an invented phonetic alphabet, its rigidity reflecting a real language's sound system rather than a code — at times suggesting an East Asian language as the kind of source that could fit. The field has not adopted the guess, but it uses the grammar daily: the three-piece word of the script ring is Stolfi's description. Filed as the scholarship ring's pattern — measurement that outlives the measurer's own theory."
+  },
+  {
+   "id": "sch-rugg",
+   "ring": "the-scholarship",
+   "title": "Rugg's grille — a hoax shown FEASIBLE, not shown",
+   "date": "2004-01-01",
+   "text": "HYPOTHESIS — FEASIBILITY DEMONSTRATED, FACT NOT ESTABLISHED. In 2004 the Keele computer scientist Gordon Rugg published, in Scientific American and the journal Cryptologia, a disquieting experiment: using tables of Voynich-like syllables and a Cardan grille — a card with cut windows, moved across the table to select word-parts — he generated pages of pseudo-Voynichese with many of the text's statistical habits, in weeks. Rugg proposed the book might be a hoax, and named Edward Kelley as a possible maker, while stating plainly he could not prove it. The objections are part of the record: Cardano described the grille in 1550, over a century after the parchment; Rugg answered that simpler selecting devices could predate the description, and with Gavin Taylor in 2016 showed grille methods reproduce many large-scale features of the text. The correct grading is the one this brain gives it: the experiment proves a hoax was possible with period-ish means. It does not prove the book is one — and the distinction is the whole of the law in the questions ring."
+  },
+  {
+   "id": "sch-montemurro",
+   "ring": "the-scholarship",
+   "title": "Montemurro & Zanette — the words cluster by topic",
+   "date": "2013-01-01",
+   "text": "In 2013 the physicists Marcelo Montemurro and Damián Zanette published the strongest statistical argument that the text carries meaning. Analysing the transcription's word networks, they showed that the manuscript's content words cluster by topic: words related to one another in frequency and co-occurrence gather in the sections where their subject lives — the herbal's vocabulary in the herbal, the stars' in the astronomical pages — in the way real texts about real subjects behave, and in a way randomly generated pseudo-text does not. Their argument against the hoax models is pointed: a fifteenth-century faker with a grille could not have known to build semantic clustering into his gibberish, because the property was not described until the age of computers. The hoax modellers answer that copying-and-varying processes can smuggle such structure in. Filed as the record stands: a real measurement, argued by its authors to favour meaning, contested by the other camp — the live centre of the modern debate."
+  },
+  {
+   "id": "sch-timm",
+   "ring": "the-scholarship",
+   "title": "Timm & Schinner — the scribe copied himself",
+   "date": "2019-01-01",
+   "text": "HYPOTHESIS — LIVE AND CONTESTED. In 2019 Torsten Timm and Andreas Schinner published in Cryptologia the most developed generative model of the text: the self-citation hypothesis. A scribe writing Voynichese, they propose, did not compose or copy an exemplar but generated the text as he went, taking words he had already written — on the same page, lines above — and varying them slightly: a glyph added, dropped, swapped. The model reproduces, in simulation, an uncanny share of the manuscript's fingerprints: the clouds of near-identical words, the immediate repetitions, the line-level effects, the low entropy, even the drift between Currier's dialects. It requires no meaning at all — the scribe need not have understood anything — yet it is not Rugg's hoax either: it is a writing practice, perhaps a meditative or ritual one. René Zandbergen and others have pushed back, noting features the model does not capture. Filed as the hoax family's strongest current form, and as a hypothesis — the simulations match the statistics; whether a fifteenth-century scribe worked this way is unproven."
+  },
+  {
+   "id": "sch-bowern",
+   "ring": "the-scholarship",
+   "title": "The Yale linguists — measure first",
+   "date": "2020-01-01",
+   "text": "The manuscript's current scholarly centre of gravity sits, fittingly, at Yale. The linguist Claire Bowern and her collaborators — Luke Lindemann, Daniel Gaskell — have spent years doing to Voynichese what linguistics does to any unknown tongue: measuring it against the world's languages, hundreds of them, and publishing the comparisons. Their findings cut the ground carefully. The famous statistics are real and stable — the low character entropy confirmed across hundreds of comparison texts — and the text is not like the output of the simple gibberish generators sometimes offered as its explanation. Bowern's own stated position, filed as an argued position and not a verdict, is that the burden on the hoax hypothesis is heavier than its advocates admit, and that a cipher or an unknown language remains entirely possible. It is the Friedmans' posture with better instruments: the problem measured honestly, the answer refused until the evidence carries it."
+  },
+  {
+   "id": "sch-zandbergen",
+   "ring": "the-scholarship",
+   "title": "Zandbergen & voynich.nu — the field's library",
+   "date": "1997-01-01",
+   "text": "Every field has an address, and this one's is a website. Since the late 1990s the Dutch researcher René Zandbergen has maintained voynich.nu — the community's shared library: the manuscript's history documented source by source, the bibliography of claims and scholarship, the transcriptions in standard format, the discussion list where the field's arguments happen. Zandbergen's own work is of the same character as his site: careful, sourced, and slow to conclude — including published pushback against the self-citation model's completeness. Much of this brain's factual spine was checked against the record as his site assembles it. The point is filed because the record itself is part of the phenomenon: an unreadable book has generated, in place of a reading, a library — catalogued, cross-referenced, and maintained for a quarter of a century by the readers it defeated."
+  },
+  {
+   "id": "sch-kennedy",
+   "ring": "the-scholarship",
+   "title": "Kennedy & Churchill — the history whole (2004)",
+   "date": "2004-01-01",
+   "text": "In 2004 Gerry Kennedy and Rob Churchill published The Voynich Manuscript, the first full trade history of the book for general readers: the Prague provenance and its hearsay graded honestly, the Voynich publicity machine, the Newbold affair, the Friedmans, the modern claimants. The book's virtue is its temperature — it treats the manuscript's students with sympathy and its claims with method, and it remains the standard narrative this brain's owners and claims rings were checked against. A companion scholarly edition of essays, edited by Raymond Clemens for the 2016 Yale facsimile, carries the history into the laboratory era. Filed as the point where the scholarship ring meets the public: proof that the book's story can be told whole, grippingly, and without pretending to a solution — the bargain this brain exists to keep."
+  },
+  {
+   "id": "sch-conference",
+   "ring": "the-scholarship",
+   "title": "A field, with a conference (2022)",
+   "date": "2022-01-01",
+   "text": "In 2022 the study of the manuscript acquired the furniture of a discipline: the first international Voynich conference, hosted by the University of Malta, with peer-reviewed proceedings — palaeographers on the five scribes, statisticians on the dialects, historians on the Prague documents, engineers on the imaging. The conference matters to this brain less for any single paper than for what it certifies: the problem is now worked by a community with shared data (the transcriptions), shared standards (the verification test of the questions ring), and shared memory (the claims ring's graveyard). Amateurs and professors publish in the same proceedings and are graded by the same rule. Whatever finally reads this book — if anything does — will almost certainly come out of that community and be checked by it, which is the closest thing to a prediction the record supports."
+  },
+  {
+   "id": "qst-language",
+   "ring": "the-questions",
+   "title": "The four live answers",
+   "date": "2026-01-01",
+   "text": "Everything in this brain converges on one question with four live answers. The text may be a natural language — some real tongue of the fifteenth century, perhaps a lost or marginal one — written in an invented alphabet. It may be a cipher: a known language under an encryption no one has yet identified. It may be a constructed language, built systematically as Friedman's verdict proposed. Or it may be no language at all: generated marks, produced by grille, by self-copying, or by some other rule, carrying no meaning to recover. Named scholars hold each position on the record, with arguments this brain has filed at their points. None has been proven; none has been eliminated; and the evidence genuinely cuts in more than one direction — the statistics argue strangeness, the clustering argues sense, the fluency argues practice, the silence argues nothing at all. This ring holds the question open, because the record holds it open."
+  },
+  {
+   "id": "qst-anchor",
+   "ring": "the-questions",
+   "title": "No Rosetta stone",
+   "date": "2026-01-01",
+   "text": "Why is this book harder than the hieroglyphs, or Linear B? Because those decipherments had anchors this one lacks. Egyptian had the Rosetta stone's parallel text and a descendant language, Coptic. Linear B had a guessable language behind it and a manageable signary. The Voynich problem is a triple lock: the script is unknown, the language behind it — if any — is unknown, and there is no parallel text, no bilingual, no proper-name crib that has ever held. The corpus, at some thirty-eight thousand words, is large for a cipher and small for an unknown language. Every failed claim in the claims ring can be read as an attempt to substitute an anchor — a picture for a crib, a resemblance for a parallel text — and every failure is the lock reasserting itself. The honest statement of the difficulty is the beginning of method: a solution must somehow supply, from inside the text alone, what history did not supply from outside it."
+  },
+  {
+   "id": "qst-hoax",
+   "ring": "the-questions",
+   "title": "The hoax hypothesis, weighed",
+   "date": "2026-01-01",
+   "text": "HYPOTHESIS — WEIGHED, NOT ADOPTED. The case for a hoax: the text can be generated by period-plausible means (Rugg); it can be generated by self-copying (Timm & Schinner); no one in five centuries has extracted sense; a marvellous unreadable book had market value at a court that collected marvels. The case against: the cost — at least fourteen calfskins, 240 illustrated pages, five trained scribes — is a fortune to spend on a fraud with one plausible buyer; the text's vocabulary clusters by topic as real writing does; its two dialects and five hands imply an organisation larger than a scam usually sustains; and a hoax must also explain why its makers bothered with the book's internal consistency across sections no buyer would ever check. This brain files the hypothesis open and live — the strongest single alternative to meaning — and notes the asymmetry its advocates and opponents both face: a hoax cannot be proven from statistics, and meaning cannot be proven without a reading."
+  },
+  {
+   "id": "qst-author",
+   "ring": "the-questions",
+   "title": "Who held the pen?",
+   "date": "2026-01-01",
+   "text": "Five scribes wrote the book; who designed it, and who were they? The named candidates have all been graded in this brain: Bacon is refuted by the vellum; Dee and Kelley are speculation built on proximity; Askham, the Cathars, and the rest are claims that failed. What the evidence actually supports is anonymous and collective: a designer or designing circle, five trained writers, a supply of good parchment, and a milieu — court, monastery, medical school, or workshop — that could fund the production and keep its system consistent across 240 pages. The scribes' fluency suggests the system was theirs, practised and shared, not an inventor's private game. Beyond that, the record is silent, and the silence is itself a datum: the book's makers left no colophon, no dedication, no name — in a century when makers usually signed. Whether that anonymity was secrecy, humility, or the economics of fraud is precisely what cannot yet be known."
+  },
+  {
+   "id": "qst-purpose",
+   "ring": "the-questions",
+   "title": "What was it for?",
+   "date": "2026-01-01",
+   "text": "INFERENCE FROM THE PICTURES — LABELED AS SUCH. If the images are a guide, the book is a medical manual: a herbal to identify plants, astronomical wheels for timing, a biological section on the body's waters, a pharmacy of preparations, and three hundred recipes to apply them. That reading organises all six sections into one working instrument, and it is the most economical account of the pictures we have. It remains an inference — the text that would confirm it is the text no one can read — and the alternatives stay on the table: an alchemical or astrological summa; a noble household's encyclopaedia; a prestige object, made to be owned rather than used; or a fraud's prop, dressed in a manual's clothes. The purpose question also conceals a sharper one: a working manual is written to be consulted, which implies readers who could read it. If such readers existed, the book's system was a going concern in its world — and the total disappearance of that world, leaving one book, is part of the mystery."
+  },
+  {
+   "id": "qst-where",
+   "ring": "the-questions",
+   "title": "Where was it made?",
+   "date": "2026-01-01",
+   "text": "The book's birthplace is argued from three kinds of clue, pointing in a rough triangle. The drawings' style — dress, hairstyles, figure types — has been read as Italian, and the swallowtail merlons on the rosettes' castles are a specifically northern-Italian signature. The month names written beside the zodiac point the other way across the Alps' western end, toward the French- and Occitan-speaking south. The parchment's radiocarbon range covers all of Europe indifferently, and the earliest documented home of the book is Prague — though Prague in 1600 says nothing about where a book of 1420 was written, in an age when books travelled in baggage and dowries. The scholarly centre of gravity currently leans Italian or Italo-German, the Holy Roman Empire's southern band — a leaning, not a finding. Filed open: origin is the question new material evidence — a pigment's source, a parchment's herd, a watermark's twin — is most likely to move."
+  },
+  {
+   "id": "qst-proof",
+   "ring": "the-questions",
+   "title": "What would count as solved",
+   "date": "2026-01-01",
+   "text": "The field knows what a solution looks like, and states it plainly — this brain adopts its statement as the grading law of the claims ring. A real decipherment must announce fixed rules: a definite mapping of glyphs to sounds or letters, a definite language, a definite grammar of reading. It must then read continuous text — pages, not labels — and it must survive the blind test: another scholar, given only the rules, applies them to a folio the claimant never used and obtains the same text. The reading must also explain the architecture — the word machine, the line effects, the dialects — not merely decorate a few captions. By that standard, hieroglyphs and Linear B are deciphered and the Voynich manuscript is not, and every claim in the claims ring has failed at an identifiable step of it. The standard is not pedantry; it is the only fence between decipherment and the pattern-finding that 38,000 words make fatally easy. When a claim passes it, this brain's claims ring will need a new final point. It does not yet."
+  },
+  {
+   "id": "qst-machines",
+   "ring": "the-questions",
+   "title": "Machines at the gate",
+   "date": "2026-01-01",
+   "text": "Computation has been aimed at this book for eighty years — punched cards in the Friedmans' groups, mainframes for Currier, statistical learning for the Alberta team, and now large language models, which are pointed at the transcription regularly and announced as solvers in the press about once a year. The pattern of results is itself a finding: machines have been superb at measuring the text — every statistic in the script ring is machine-checked — and uniformly unsuccessful at reading it, for a reason the anchor point states: computation cannot supply the missing parallel text, and a fluent engine asked to translate will always produce something, which is precisely the failure mode Manly diagnosed in Newbold in 1931. Filed as the current state of play, 2026: the machines sharpen the questions; the questions remain. Any future machine claim will be graded by the same blind test as the human ones, and this brain predicts nothing about its result."
+  },
+  {
+   "id": "qst-open",
+   "ring": "the-questions",
+   "title": "The book waits",
+   "date": "2026-01-01",
+   "text": "The record ends where it began: with a book on a shelf in New Haven, written six centuries ago by five people whose system worked, whose language — if it was a language — died with them, and whose work has outlasted every reader it ever met. It has been owned by an emperor's chemist, begged over by alchemists, carried to the age's greatest decipherer, hidden from a state, sold by a revolutionary, priced and found unsellable, and given at last to a library that shows it to anyone who asks. It is, as far as the evidence can tell, exactly what it appears to be: a real book, honestly made, that no one alive can read. This brain has filed what is known, labeled what is merely claimed, and left open what is open. The rest is the book's, and it is keeping it."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "cod-object",
+   "why": "Ground: the whole sphere stands on a physical object that anyone can examine — the mystery is in the reading, not the existence."
+  },
+  {
+   "from": "cod-object",
+   "to": "cod-dating",
+   "why": "Discipline: the radiocarbon range is the fact every other point in this ring — and every theory in the brain — must fit inside."
+  },
+  {
+   "from": "cod-object",
+   "to": "cod-vellum",
+   "why": "Material: the object point's 'calfskin' is this point's examined detail — skins, quality, and the blank start."
+  },
+  {
+   "from": "cod-dating",
+   "to": "cod-vellum",
+   "why": "Same campaign era: the 2009 dating and the 2014 material analyses together fixed the book's physical frame."
+  },
+  {
+   "from": "cod-vellum",
+   "to": "cod-ink",
+   "why": "Surface and medium: the skins were blank; what was laid on them is this point's period ink and paint."
+  },
+  {
+   "from": "cod-ink",
+   "to": "cod-dating",
+   "why": "Cross-check: the inks' period consistency is the dating's ally — two independent laboratory lines pointing at the same century."
+  },
+  {
+   "from": "cod-object",
+   "to": "cod-quires",
+   "why": "Structure: the object's page count is this point's arithmetic — quires, foliation, and losses."
+  },
+  {
+   "from": "cod-quires",
+   "to": "cod-foldouts",
+   "why": "Complication: the foldouts are why the quire arithmetic can only ever give 'about' 240 pages."
+  },
+  {
+   "from": "cod-object",
+   "to": "cod-binding",
+   "why": "Cover: the object as met today wears this later wrapper — and carries Marci's letter inside it."
+  },
+  {
+   "from": "cod-binding",
+   "to": "cod-yale",
+   "why": "Custody: the wrapped book and its letter passed together into the Beinecke's keeping in 1969."
+  },
+  {
+   "from": "cod-yale",
+   "to": "cod-multispectral",
+   "why": "Stewardship: the library that holds the book also runs the imaging that keeps extracting new facts from it."
+  },
+  {
+   "from": "cod-yale",
+   "to": "cod-facsimile",
+   "why": "Access: the same stewardship produced the facsimiles — the Beinecke's answer to a book everyone wants to see."
+  },
+  {
+   "from": "cod-facsimile",
+   "to": "cod-object",
+   "why": "Return: every facsimile is a portrait of this object; the claims ring's claimants all worked from its image."
+  },
+  {
+   "from": "core",
+   "to": "pic-sections",
+   "why": "Guide: the pictures are the only table of contents the book offers — this doorway point is how the sphere reads them."
+  },
+  {
+   "from": "pic-sections",
+   "to": "pic-herbal",
+   "why": "Largest first: the herbal is the book's biggest section and the natural start of the visual tour."
+  },
+  {
+   "from": "pic-herbal",
+   "to": "pic-phantom",
+   "why": "Complication: the plants' failure to match real species is partly explained — or deepened — by their composite construction."
+  },
+  {
+   "from": "pic-sections",
+   "to": "pic-astro",
+   "why": "Second block: the astronomical wheels follow the herbal in the conventional division."
+  },
+  {
+   "from": "pic-astro",
+   "to": "pic-zodiac",
+   "why": "Kinship: the zodiac diagrams are the astronomical section's most structured form — circles given signs, figures, and stars."
+  },
+  {
+   "from": "pic-zodiac",
+   "to": "pic-months",
+   "why": "Annotation: the month names stand physically beside these figures — a readable hand writing on an unreadable book."
+  },
+  {
+   "from": "pic-sections",
+   "to": "pic-biological",
+   "why": "Third world: the biological pages are the division's strangest member, unlike any known medieval genre."
+  },
+  {
+   "from": "pic-sections",
+   "to": "pic-rosettes",
+   "why": "Centrepiece: the rosettes foldout is the cosmological section's whole argument in one sheet."
+  },
+  {
+   "from": "pic-rosettes",
+   "to": "cod-foldouts",
+   "why": "Same object: the rosettes sheet is the largest of the codex ring's foldouts — the picture and the parchment are one fact."
+  },
+  {
+   "from": "pic-sections",
+   "to": "pic-pharma",
+   "why": "Fourth block: the pharmaceutical pages pair plant parts with vessels — the book's most practical-looking layout."
+  },
+  {
+   "from": "pic-pharma",
+   "to": "pic-herbal",
+   "why": "Supply chain: the pharmacy's plant parts presuppose the herbal's whole plants — the two sections are designed to work together."
+  },
+  {
+   "from": "pic-sections",
+   "to": "pic-recipes",
+   "why": "Final block: the recipes close the book — text without pictures, segmented by stars."
+  },
+  {
+   "from": "pic-recipes",
+   "to": "pic-labels",
+   "why": "Short texts: the recipes' paragraphs and the drawings' captions are the book's two scales of writing — long and label-short."
+  },
+  {
+   "from": "pic-herbal",
+   "to": "pic-labels",
+   "why": "Temptation: the captions beside these plants are exactly where decipherment claims go hunting for a crib."
+  },
+  {
+   "from": "pic-sections",
+   "to": "pic-style",
+   "why": "Judgement: the division by eye invites the further judgement of style — where and when the hand was trained."
+  },
+  {
+   "from": "core",
+   "to": "scr-voynichese",
+   "why": "Centre of the mystery: the script is the one thing about the book that has never yielded to any instrument."
+  },
+  {
+   "from": "scr-voynichese",
+   "to": "scr-glyphs",
+   "why": "Inventory: the script described as a whole resolves into this point's counted signs — common and rare."
+  },
+  {
+   "from": "scr-glyphs",
+   "to": "scr-gallows",
+   "why": "Prominence: of the counted signs, the gallows letters are the ones whose behaviour first showed the script's rigidity."
+  },
+  {
+   "from": "scr-gallows",
+   "to": "scr-wordshape",
+   "why": "From letters to words: the gallows' positional rules are one face of the three-piece word machine this point describes."
+  },
+  {
+   "from": "scr-wordshape",
+   "to": "scr-words",
+   "why": "Vocabulary: the word machine generates the corpus this point counts — thirty-eight thousand tokens, Zipf-ranked."
+  },
+  {
+   "from": "scr-words",
+   "to": "scr-repetition",
+   "why": "Texture: within the counted corpus, repetition and near-repetition are the habits no simple cipher explains."
+  },
+  {
+   "from": "scr-repetition",
+   "to": "scr-entropy",
+   "why": "Quantified: the repetition habit is one root of the low conditional entropy Bennett measured."
+  },
+  {
+   "from": "scr-glyphs",
+   "to": "scr-entropy",
+   "why": "Measurement: Bennett's number is computed over this point's inventory — glyph decisions in, entropy out."
+  },
+  {
+   "from": "scr-lines",
+   "to": "scr-repetition",
+   "why": "Same observer: Currier documented the line effects and the repetition clouds in the same body of work."
+  },
+  {
+   "from": "scr-voynichese",
+   "to": "scr-corrections",
+   "why": "Fluency: the script written without hesitation — the absence of corrections is the hand's own testimony."
+  },
+  {
+   "from": "scr-corrections",
+   "to": "scr-hands",
+   "why": "Hands: the uncorrected fluency belongs not to one writer but, as Davis showed, to five."
+  },
+  {
+   "from": "scr-hands",
+   "to": "scr-dialects",
+   "why": "Correlation: the five hands and Currier's two dialects map onto each other and onto the sections — the workshop wrote in two registers."
+  },
+  {
+   "from": "scr-dialects",
+   "to": "scr-lines",
+   "why": "Same programme: Currier's dialect split and his line-as-unit finding came from one statistical campaign."
+  },
+  {
+   "from": "scr-glyphs",
+   "to": "scr-eva",
+   "why": "Tooling: EVA is the decision, made explicit, about what counts as one of these glyphs."
+  },
+  {
+   "from": "scr-eva",
+   "to": "scr-words",
+   "why": "Foundation: the word counts stand on Takahashi's EVA transcription — the lens this point declares."
+  },
+  {
+   "from": "scr-voynichese",
+   "to": "scr-keypage",
+   "why": "Exception: the last page's Latin-letter lines are the one place the script gives way to something almost familiar."
+  },
+  {
+   "from": "pic-recipes",
+   "to": "scr-keypage",
+   "why": "Same page: the key lines stand on the recipes section's final leaf — the pictures ring's last page is the script ring's false door."
+  },
+  {
+   "from": "core",
+   "to": "own-silence",
+   "why": "Frame: the owners ring is the discipline of the whole brain in miniature — documents first, legends labeled."
+  },
+  {
+   "from": "own-silence",
+   "to": "own-tepenec",
+   "why": "First trace: the silence ends not with a story but with a signature in the book itself."
+  },
+  {
+   "from": "own-tepenec",
+   "to": "own-rudolf",
+   "why": "Proximity: Tepenec's signature puts the book at Rudolf's court — which is all that ever made the Emperor's story plausible."
+  },
+  {
+   "from": "own-rudolf",
+   "to": "own-dee",
+   "why": "Entanglement: the Dee–Kelley speculation grows out of the reported Rudolf purchase — hearsay's child, filed beneath it."
+  },
+  {
+   "from": "own-rudolf",
+   "to": "own-bacon",
+   "why": "Same letter, two stories: the Bacon attribution travelled with the 600 ducats in Mnishovsky's recollection."
+  },
+  {
+   "from": "own-bacon",
+   "to": "cod-dating",
+   "why": "Refutation: the vellum's radiocarbon range is the laboratory fact that kills the Bacon attribution outright."
+  },
+  {
+   "from": "own-bacon",
+   "to": "core",
+   "why": "Standard: the refuted attribution is the centre's measuring stick — the one claim evidence settled completely."
+  },
+  {
+   "from": "own-silence",
+   "to": "own-baresch",
+   "why": "Documentation: Baresch is where the silence ends in words — the first owner who describes the book himself."
+  },
+  {
+   "from": "own-baresch",
+   "to": "own-marci",
+   "why": "Succession: Baresch's bequest carried the book to Marci, and Marci's letter carried it to Rome."
+  },
+  {
+   "from": "own-marci",
+   "to": "own-kircher",
+   "why": "Delivery: the letter's addressee received the book — and joined the list of its defeated readers."
+  },
+  {
+   "from": "own-marci",
+   "to": "cod-binding",
+   "why": "Survival: the letter still travels with the book, bound in, exactly as the codex ring records."
+  },
+  {
+   "from": "own-kircher",
+   "to": "own-hidden",
+   "why": "Custody: the Jesuits who received the book in Rome were the order that hid it from the Italian state in 1870."
+  },
+  {
+   "from": "own-hidden",
+   "to": "own-discovery",
+   "why": "Sale: the hidden library is where Voynich found the book in 1912 — the hiding explains the discovery."
+  },
+  {
+   "from": "own-discovery",
+   "to": "own-public",
+   "why": "Promotion: the buyer became the book's publicist within three years — the modern legend starts here."
+  },
+  {
+   "from": "own-public",
+   "to": "own-kraus",
+   "why": "Aftermath: the legend Voynich built outlived him; his widow's heir sold the book into the trade he came from."
+  },
+  {
+   "from": "own-kraus",
+   "to": "cod-yale",
+   "why": "Arrival: Kraus's unsellable book became Yale's MS 408 — the owners ring ends where the codex ring begins."
+  },
+  {
+   "from": "core",
+   "to": "clm-newbold",
+   "why": "Opening: the first famous claim is the ring's founding specimen — its refutation taught the field how to grade all the others."
+  },
+  {
+   "from": "clm-newbold",
+   "to": "own-bacon",
+   "why": "Foundation: Newbold's claim stood on the Bacon attribution — the refuted point in the owners ring is the claim's premise."
+  },
+  {
+   "from": "clm-newbold",
+   "to": "cod-ink",
+   "why": "Refutation's instrument: the 'microscopic strokes' Manly dissolved were features of this ink, examined here as period material."
+  },
+  {
+   "from": "clm-feely",
+   "to": "clm-newbold",
+   "why": "Same disease: Feely's flexible abbreviations are Newbold's flexible anagrams in lexical dress — the ring's refrain."
+  },
+  {
+   "from": "clm-strong",
+   "to": "clm-feely",
+   "why": "Succession: Strong worked in the same decade and the same way — values assigned where the sense required them."
+  },
+  {
+   "from": "clm-brumbaugh",
+   "to": "pic-labels",
+   "why": "Hunting ground: Brumbaugh's claim is built on the herbal labels — the captions point warned where claims begin."
+  },
+  {
+   "from": "clm-newworld",
+   "to": "pic-herbal",
+   "why": "Evidence: the New World claim rests entirely on identifications of these drawings — the herbal point graded them unreliable."
+  },
+  {
+   "from": "clm-newworld",
+   "to": "cod-dating",
+   "why": "Closure: the radiocarbon range is what finally grades this claim — parchment older than Columbus."
+  },
+  {
+   "from": "clm-levitov",
+   "to": "clm-strong",
+   "why": "Shape: Levitov's extinct-community author repeats Strong's move — find the author the method went looking for."
+  },
+  {
+   "from": "clm-bax",
+   "to": "pic-labels",
+   "why": "Method: Bax's claim is the labels strategy executed with the most care — and its ceiling is this point's subject."
+  },
+  {
+   "from": "clm-bax",
+   "to": "clm-gibbs",
+   "why": "Contrast: Bax offered his claim for testing; Gibbs's was rebutted for refusing the discipline Bax accepted."
+  },
+  {
+   "from": "clm-hebrew",
+   "to": "scr-eva",
+   "why": "Input: the Alberta result was computed on the EVA transcription — the lens the script ring declares stands behind the claim."
+  },
+  {
+   "from": "clm-gibbs",
+   "to": "pic-biological",
+   "why": "Target: the 'women's health manual' reading leans on these bathing pages — inference from pictures, graded as such."
+  },
+  {
+   "from": "clm-ardic",
+   "to": "clm-hebrew",
+   "why": "Kinship: the Turkish claim and the Hebrew claim share a mechanism — flexible sound values fitted word by word."
+  },
+  {
+   "from": "clm-cheshire",
+   "to": "clm-gibbs",
+   "why": "Repeat: Cheshire's month repeated Gibbs's year — venue, announcement, rebuttal, retreat."
+  },
+  {
+   "from": "clm-pattern",
+   "to": "clm-newbold",
+   "why": "Verdict's first exhibit: the pattern point generalises what Manly proved against Newbold in 1931."
+  },
+  {
+   "from": "clm-pattern",
+   "to": "clm-cheshire",
+   "why": "Verdict's latest exhibit: the 2019 episode ran the full cycle — review, promotion, rebuttal, withdrawal — inside a month."
+  },
+  {
+   "from": "core",
+   "to": "sch-friedman",
+   "why": "Weight: the strongest evidence that the book is genuinely hard is that the Friedmans' people failed on it — the scholarship ring starts there."
+  },
+  {
+   "from": "sch-friedman",
+   "to": "sch-verdict",
+   "why": "Conclusion: the study groups' leader left his own answer hidden in an anagram — effort first, verdict second."
+  },
+  {
+   "from": "sch-verdict",
+   "to": "sch-tiltman",
+   "why": "Agreement: Tiltman's independent lean toward a constructed language is the verdict's corroboration — two masters, one suspicion."
+  },
+  {
+   "from": "sch-tiltman",
+   "to": "scr-gallows",
+   "why": "Catalogue: the architecture Tiltman catalogued is the script ring's gallows and word-shape points — his baseline underlies both."
+  },
+  {
+   "from": "sch-friedman",
+   "to": "sch-dimperio",
+   "why": "Succession: D'Imperio wrote from inside the Friedmans' own institution — the NSA survey is the study groups' heir."
+  },
+  {
+   "from": "sch-dimperio",
+   "to": "scr-glyphs",
+   "why": "Survey: the glyph inventory as the field uses it descends from D'Imperio's catalogue — her lens is declared in both points."
+  },
+  {
+   "from": "sch-stolfi",
+   "to": "scr-wordshape",
+   "why": "Authorship of a description: the three-piece word in the script ring is Stolfi's grammar, named here as his."
+  },
+  {
+   "from": "sch-rugg",
+   "to": "scr-wordshape",
+   "why": "Challenge: Rugg's generator aims squarely at the word machine — if a grille can build it, the machine proves less than it seemed."
+  },
+  {
+   "from": "sch-rugg",
+   "to": "own-dee",
+   "why": "Nomination: Rugg's candidate maker is Kelley — the speculation point in the owners ring is where that candidacy is graded."
+  },
+  {
+   "from": "sch-montemurro",
+   "to": "scr-words",
+   "why": "Evidence: the semantic clustering was measured on this corpus — Zipf's citizens behaving like a real text's vocabulary."
+  },
+  {
+   "from": "sch-montemurro",
+   "to": "sch-rugg",
+   "why": "Opposition: the clustering argument is the hoax model's hardest counter — the two points state the debate's poles."
+  },
+  {
+   "from": "sch-timm",
+   "to": "scr-repetition",
+   "why": "Explanation offered: self-citation is built to produce exactly these repetition clouds — the script point is the model's target phenomenon."
+  },
+  {
+   "from": "sch-timm",
+   "to": "sch-rugg",
+   "why": "Kinship and difference: both models generate the text without meaning — by copying oneself, not by grille; the ring keeps them distinct."
+  },
+  {
+   "from": "sch-bowern",
+   "to": "scr-entropy",
+   "why": "Confirmation: the Yale group's hundreds-language comparison is the modern warrant for Bennett's number."
+  },
+  {
+   "from": "sch-bowern",
+   "to": "clm-pattern",
+   "why": "Grading: Bowern's survey work with Lindemann supplies the claims ring's verdict with its scholarly statement."
+  },
+  {
+   "from": "sch-zandbergen",
+   "to": "scr-eva",
+   "why": "Infrastructure: the transcriptions and the EVA standard live on Zandbergen's site — the field's library holds the field's data."
+  },
+  {
+   "from": "sch-kennedy",
+   "to": "own-public",
+   "why": "Narrative: the Kennedy & Churchill history is the published form of much of the owners ring — Voynich's campaign included."
+  },
+  {
+   "from": "sch-conference",
+   "to": "sch-zandbergen",
+   "why": "Institution: the conference community and the website's community are one — the library acquired a meeting."
+  },
+  {
+   "from": "sch-conference",
+   "to": "cod-multispectral",
+   "why": "Programme: the imaging results in the codex ring are the kind of work the conference now circulates."
+  },
+  {
+   "from": "core",
+   "to": "qst-language",
+   "why": "Convergence: every ring of the sphere empties into this point — the four live answers are the centre stated as a question."
+  },
+  {
+   "from": "qst-language",
+   "to": "qst-anchor",
+   "why": "Difficulty: the reason four answers survive is the triple lock — no anchor has ever been supplied from outside the text."
+  },
+  {
+   "from": "qst-hoax",
+   "to": "sch-rugg",
+   "why": "Basis: the hoax case rests on the feasibility demonstrations — Rugg's grille first among them."
+  },
+  {
+   "from": "qst-hoax",
+   "to": "sch-timm",
+   "why": "Basis: self-citation is the hoax family's strongest mechanism — the questions ring weighs it here."
+  },
+  {
+   "from": "qst-hoax",
+   "to": "sch-montemurro",
+   "why": "Counterweight: the clustering result is the heaviest single stone on the other side of this scale."
+  },
+  {
+   "from": "qst-hoax",
+   "to": "cod-vellum",
+   "why": "Cost: the calfskin bill — fourteen or fifteen skins — is the material fact a hoax must somehow justify."
+  },
+  {
+   "from": "qst-author",
+   "to": "scr-hands",
+   "why": "Evidence: the five hands are the whole of what is known about the authors — a workshop, not a name."
+  },
+  {
+   "from": "qst-author",
+   "to": "own-bacon",
+   "why": "Eliminated: the most famous candidate is the one the vellum removed from the field entirely."
+  },
+  {
+   "from": "qst-purpose",
+   "to": "pic-pharma",
+   "why": "Inference's anchor: the pharmacy layout is the strongest single visual argument for the medical-manual reading."
+  },
+  {
+   "from": "qst-purpose",
+   "to": "pic-sections",
+   "why": "Frame: the purpose inference is only the sections division read as a workflow — this point owns that it is inference."
+  },
+  {
+   "from": "qst-where",
+   "to": "pic-style",
+   "why": "Evidence: the style arguments and the merlons are weighed here as the origin question's main exhibits."
+  },
+  {
+   "from": "qst-where",
+   "to": "pic-months",
+   "why": "Evidence: the month names are the other exhibit — the triangle's second corner."
+  },
+  {
+   "from": "qst-proof",
+   "to": "clm-pattern",
+   "why": "Law: the claims ring's verdict and this point's standard are the same rule stated twice — failure described, then defined."
+  },
+  {
+   "from": "qst-machines",
+   "to": "sch-friedman",
+   "why": "Lineage: the machine attack began with the Friedmans' punched cards — eighty years of computation, one result."
+  },
+  {
+   "from": "qst-machines",
+   "to": "clm-hebrew",
+   "why": "Specimen: the Alberta claim is the machine age's clearest failure — resemblance delivered, reading not."
+  },
+  {
+   "from": "qst-open",
+   "to": "cod-yale",
+   "why": "Custody: the waiting book sits where the codex ring left it — digitised, exhibited once, open to anyone."
+  },
+  {
+   "from": "qst-open",
+   "to": "core",
+   "why": "Return: the sphere closes where it opened — a real book, an unread text, and a record that says no more than it knows."
+  },
+  {
+   "from": "cod-quires",
+   "to": "pic-sections",
+   "why": "Evidence: the section blocks follow the quire structure — the book's physical gatherings and its visual chapters are the same skeleton."
+  },
+  {
+   "from": "cod-foldouts",
+   "to": "pic-astro",
+   "why": "Room: the astronomical wheels are among the diagrams that needed foldout sheets to spread."
+  },
+  {
+   "from": "cod-multispectral",
+   "to": "own-tepenec",
+   "why": "Instrument: the erased signature this family of techniques recovered is Tepenec's — imaging in the service of provenance."
+  },
+  {
+   "from": "cod-facsimile",
+   "to": "sch-kennedy",
+   "why": "Companion: the Clemens essay volume published with the facsimile is the scholarship ring's history in its newest form."
+  },
+  {
+   "from": "pic-phantom",
+   "to": "clm-newworld",
+   "why": "Witness graded: the composite construction of the plants is why the New World identifications cannot carry the weight put on them."
+  },
+  {
+   "from": "pic-phantom",
+   "to": "pic-labels",
+   "why": "Neighbour: the composite plants and their captions are the herbal page's two uncertainties — one drawn, one written."
+  },
+  {
+   "from": "pic-astro",
+   "to": "cod-dating",
+   "why": "No anchor: the diagrams have never yielded a datable sky — the radiocarbon range remains the book's only clock."
+  },
+  {
+   "from": "pic-zodiac",
+   "to": "pic-biological",
+   "why": "Same population: the zodiac's thirty women and the biological pages' bathers are the book's two crowds of figures, drawn by the same hands."
+  },
+  {
+   "from": "pic-months",
+   "to": "own-silence",
+   "why": "Exception: the month names are a readable trace from inside the silent centuries — an annotator's hand the documents never mention."
+  },
+  {
+   "from": "pic-biological",
+   "to": "qst-purpose",
+   "why": "Exhibit: the biological pages are the purpose question's most argued-over evidence — medicine, alchemy, or bathhouse."
+  },
+  {
+   "from": "pic-rosettes",
+   "to": "pic-astro",
+   "why": "Kinship of form: the rosettes' medallions are the astronomical wheels' cousins — circles organising a cosmos."
+  },
+  {
+   "from": "pic-style",
+   "to": "cod-dating",
+   "why": "Two clocks: style argues in decades and opinions; radiocarbon argues in years and atoms — the points keep their kinds separate."
+  },
+  {
+   "from": "scr-lines",
+   "to": "scr-hands",
+   "why": "Authorship of the effect: line-level composition is something writers do — Davis's five writers, not a copying machine."
+  },
+  {
+   "from": "scr-corrections",
+   "to": "sch-timm",
+   "why": "Premise: the absence of corrections is a premise of the self-citation model — nothing to correct if nothing can be wrong."
+  },
+  {
+   "from": "scr-dialects",
+   "to": "pic-sections",
+   "why": "Map: Currier's dialects fall along the pictures' section boundaries — the script and the images divide the book the same way."
+  },
+  {
+   "from": "scr-keypage",
+   "to": "own-kircher",
+   "why": "Company: the last page's early reader belongs to Kircher's century — owners annotating a book they could not read."
+  },
+  {
+   "from": "scr-gallows",
+   "to": "pic-recipes",
+   "why": "Furniture: the enlarged paragraph-initial gallows and the recipes' stars are the book's two systems of paragraph marks."
+  },
+  {
+   "from": "scr-entropy",
+   "to": "qst-language",
+   "why": "Constraint: the entropy figure is the hardest single datum each of the four live answers must explain."
+  },
+  {
+   "from": "own-dee",
+   "to": "qst-author",
+   "why": "Candidate graded: Dee and Kelley are the author question's most famous names — and its clearest case of proximity mistaken for evidence."
+  },
+  {
+   "from": "own-baresch",
+   "to": "scr-keypage",
+   "why": "Fellow failure: Baresch's copied samples and the last page's notes are the same gesture, a generation apart — owners transcribing what they cannot read."
+  },
+  {
+   "from": "own-hidden",
+   "to": "cod-binding",
+   "why": "Context: the concealed centuries are when the book acquired its later wrapper — the cover belongs to the book's hidden life."
+  },
+  {
+   "from": "own-discovery",
+   "to": "cod-object",
+   "why": "Naming: the chest's contents became MS 408 — the object point's name for the book is this purchase's legacy."
+  },
+  {
+   "from": "own-kraus",
+   "to": "qst-open",
+   "why": "Irony: the unsellable book is the waiting book — the market's shrug delivered it to the library where it now sits open to anyone."
+  },
+  {
+   "from": "clm-feely",
+   "to": "own-bacon",
+   "why": "Premise: Feely's Bacon diary, like Newbold's Bacon notebook, required the friar's authorship — the refuted attribution underwrites both."
+  },
+  {
+   "from": "clm-strong",
+   "to": "cod-dating",
+   "why": "Excluded: Askham's sixteenth century falls outside the parchment range as firmly as Bacon's thirteenth."
+  },
+  {
+   "from": "clm-brumbaugh",
+   "to": "pic-herbal",
+   "why": "Source material: Brumbaugh's key was cut for these pages — the herbal is where his evidence lives."
+  },
+  {
+   "from": "clm-brumbaugh",
+   "to": "sch-dimperio",
+   "why": "Graded: D'Imperio's survey examined the numeral key and recorded its failure to extend beyond the labels."
+  },
+  {
+   "from": "clm-levitov",
+   "to": "qst-purpose",
+   "why": "Temptation: the Cathar claim feeds on the purpose question — a persecuted sect explains a secret manual; the question point keeps the explanation labeled."
+  },
+  {
+   "from": "clm-levitov",
+   "to": "own-silence",
+   "why": "Fuel: claims of suppressed communities draw their strength from the provenance's two silent centuries."
+  },
+  {
+   "from": "clm-ardic",
+   "to": "clm-pattern",
+   "why": "Filed under the pattern: flexible sound values, picture-first readings, no blind test — the verdict point's checklist, item by item."
+  },
+  {
+   "from": "clm-ardic",
+   "to": "scr-repetition",
+   "why": "Obstacle: the near-duplicate word clouds are what flexible reading methods dissolve — and what a real decipherment must survive."
+  },
+  {
+   "from": "clm-bax",
+   "to": "sch-bowern",
+   "why": "Reception: the Yale linguists' survey treats Bax as the modern claims' careful limit — provisional, sourced, and still short of proof."
+  },
+  {
+   "from": "clm-cheshire",
+   "to": "scr-glyphs",
+   "why": "Method's flaw: word-by-word matching treats the glyphs as freely reassignable — the inventory point is where that freedom should have stopped."
+  },
+  {
+   "from": "sch-verdict",
+   "to": "qst-language",
+   "why": "One answer's pedigree: Friedman's constructed language is the third of the four live answers — proposed by the problem's best investigator."
+  },
+  {
+   "from": "sch-tiltman",
+   "to": "sch-dimperio",
+   "why": "Transmission: D'Imperio's survey carries Tiltman's catalogue into the field's permanent record."
+  },
+  {
+   "from": "sch-stolfi",
+   "to": "scr-words",
+   "why": "Counts: Stolfi's grammar was built on the full token corpus — the word statistics are his raw material."
+  },
+  {
+   "from": "sch-stolfi",
+   "to": "qst-language",
+   "why": "His answer: a natural language in an invented phonetic script — the first of the four live answers, held by the script's best anatomist."
+  },
+  {
+   "from": "sch-zandbergen",
+   "to": "sch-kennedy",
+   "why": "Two libraries: the website's sourced record and the trade history are the field's memory in its two forms — database and narrative."
+  },
+  {
+   "from": "sch-conference",
+   "to": "scr-hands",
+   "why": "Programme: Davis's five-scribes finding is the conference era's palaeography — the hands point is its exhibit."
+  },
+  {
+   "from": "qst-anchor",
+   "to": "clm-pattern",
+   "why": "Why claims bloom: where no anchor exists, pattern-finding rushes in — the claims ring's graveyard is this point's evidence."
+  },
+  {
+   "from": "qst-anchor",
+   "to": "scr-eva",
+   "why": "The one substitute: transcription gives the field a shared text to argue about — not a parallel text, but a common one."
+  },
+  {
+   "from": "qst-proof",
+   "to": "clm-bax",
+   "why": "Nearest approach: Bax's claim came closest to the standard's spirit — stated rules, offered for testing — and still fell short of it."
+  },
+  {
+   "from": "qst-proof",
+   "to": "sch-dimperio",
+   "why": "Pedigree: the blind-test standard descends from the professional tradition D'Imperio's survey codified."
+  },
+  {
+   "from": "qst-where",
+   "to": "cod-object",
+   "why": "Stakes: where the book was made is the one question new evidence about this object could still settle outright."
+  },
+  {
+   "from": "qst-machines",
+   "to": "qst-proof",
+   "why": "Same gate: machine claims face the blind test like human ones — the standard does not ask who is reading."
+  }
+ ]
+}

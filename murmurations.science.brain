@@ -1,0 +1,1320 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "science",
+ "title": "THE MURMURATION BRAIN — how thousands of starlings move as one body with no leader, as one map",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of the starling murmuration — the dusk display itself, the measurements that finally caught it, the local rules those measurements found, the falcon it answers, the competing explanations for why it happens, the roosts and the records, and the questions still open. Established measurements are stated plainly, with their numbers. Explanations are labelled as what they are — leading account, standing hypothesis, speculation, or a story checked and found false. The how is measured far better than the why, and this sphere keeps that difference visible rather than smoothing it over.",
+ "core": {
+  "id": "core",
+  "title": "Seven neighbours, no leader",
+  "date": "2008-01-29",
+  "text": "On autumn and winter evenings, thousands of European starlings gather over the roost they will sleep in and, for up to about forty-five minutes, pour, thicken, thin to a veil and fold back on themselves — one shape-shifting body with no choreographer. In 1931 the ornithologist Edmund Selous, watching it, concluded the birds must think collectively, all at the same time. The measured answer, when it came from a Rome rooftop seventy-five years later, was smaller and stranger: each starling tracks a fixed number of neighbours — six or seven, however far away they are — and steers by three local rules. No leader, no global plan, no signal from the centre. From that one restraint everything follows: correlations that never decay, turns that race through the flock faster than any bird in it flies, and a collective answer to the falcon that no single bird could give. This sphere maps the display, the measurement, the rules, the falcon, the unsettled why, the roosts, and the open questions — the whole record, at its honest size."
+ },
+ "rings": [
+  {
+   "id": "display",
+   "name": "The Display",
+   "title": "The Display"
+  },
+  {
+   "id": "measure",
+   "name": "The Measurement",
+   "title": "The Measurement"
+  },
+  {
+   "id": "rules",
+   "name": "The Rules",
+   "title": "The Rules"
+  },
+  {
+   "id": "falcon",
+   "name": "The Falcon",
+   "title": "The Falcon"
+  },
+  {
+   "id": "why",
+   "name": "The Why",
+   "title": "The Why"
+  },
+  {
+   "id": "roosts",
+   "name": "The Roosts & the Record",
+   "title": "The Roosts & the Record"
+  },
+  {
+   "id": "open",
+   "name": "The Open Questions",
+   "title": "The Open Questions"
+  }
+ ],
+ "memories": [
+  {
+   "id": "dsp-what",
+   "ring": "display",
+   "title": "What a murmuration is",
+   "date": "2024-11-01",
+   "text": "A murmuration is the pre-roost aerial display of the European starling, Sturnus vulgaris: on autumn and winter evenings, birds returning from their feeding grounds gather above the place they will sleep — a reedbed, a pier, a stand of city trees — and before dropping in, fly together for up to about forty-five minutes as one dense, shape-shifting body. The flock pours like liquid, thickens into dark knots, thins to a veil you can see the sky through, folds back on itself and pours again, holding sharp borders the whole time, as if the cloud had a skin. Nothing in it is scripted and no bird leads it. The word is also the old collective noun for starlings, and it names the sound as much as the sight: Latin murmuratio, the murmur of thousands of wings. This ring maps the phenomenon itself — when it happens, how big it gets, and how it ends. Everything after it is the attempt to explain what this ring simply shows."
+  },
+  {
+   "id": "dsp-name",
+   "ring": "display",
+   "title": "The name — a murmur, and a misnomer that stuck",
+   "date": "2024-01-01",
+   "text": "The word carries a warning label, and this brain prints it. A historical review of the term (Dekker, 'The murmurations of European starlings') notes that 'murmuration' originally described something else: the chorus song of breeding starlings, not the winter roost flights at all. Its use for the dusk display is, strictly, a misnomer — one that stuck so completely that no other name is now available, and this brain uses it as the world does, with the correction on the record. The older root is honest, though: murmuratio is the sound of the thing, the low roar of thousands of wings arriving at a listener on the ground before the flock is even seen. Names in this file are checked the way counts are checked, because the file contains a second famous naming story — the Shakespeare starlings, on the Roosts ring — that turned out to be a story copied faithfully for seventy years and never true. The name point and the myth point are the same lesson at two sizes: a word, like a claim, can flock."
+  },
+  {
+   "id": "dsp-season",
+   "ring": "display",
+   "title": "The season — autumn into winter",
+   "date": "2024-10-01",
+   "text": "Murmurations are a cold-season phenomenon. In Britain the season runs roughly from October to March, peaking in January and February, when the resident population is swollen by migrants arriving from colder breeding grounds to the east and north — ringing recoveries trace winter visitors from as far away as Russia. The birds spend the day scattered over farmland and grassland, feeding; toward evening they stream back toward the roost, and it is that daily convergence — thousands of birds, one destination, one hour — that sets the stage. The display belongs to the non-breeding season: it is not courtship, and it builds nothing. When spring comes the flocks dissolve into pairs and territories and the sky empties of the pattern until the next autumn rebuilds it. The seasonality matters to every explanation on the Why ring: whatever the display is for, it is for something about winter — cold nights, scarce food, and the predators that hunt the dusk."
+  },
+  {
+   "id": "dsp-dusk",
+   "ring": "display",
+   "title": "The hour — the last of the light",
+   "date": "2024-12-01",
+   "text": "The display is timed to the light. Birds begin gathering roughly half an hour before sunset — earlier on dull, overcast days, when the light fails sooner — and the flock performs in the last of the day, against the afterglow, dropping into the roost as darkness completes. The timing is regular enough that watchers, scientists and falcons can all set their evenings by it: the STARFLAG team mounted their cameras on the same Rome roof at the same hour for three winters, and the peregrines that hunt the Termini roost work the same shift. Dusk is a compromise written in light. Arrive at the roost in full daylight and the approach is exposed; arrive in full dark and thousands of birds must find one another and the roost without the visual information the whole system runs on. The display happens in the narrow band between those two failures — which is why this brain's author, whose own hour is the night's edge, chose it. The pattern exists only while it is being performed, in the last light, and then the birds land and it is gone until tomorrow."
+  },
+  {
+   "id": "dsp-arrival",
+   "ring": "display",
+   "title": "The gathering — streams that merge",
+   "date": "2024-12-01",
+   "text": "A murmuration is not launched; it accumulates. Through the late afternoon, parties of starlings arrive over the roost from their feeding grounds — small flocks first, then larger streams — and merge into the growing body over the site. The STARFLAG structural analyses describe exactly this: flocks swirling over the roost in a wide but confined area, occasionally merging to form larger groups, splitting and rejoining. The merging is part of why the display looks alive rather than mechanical: the body you are watching at minute twenty is not the body of minute five, grown; it is many arrivals folded into one another, and its size on a given evening is set by how many birds the roost holds that night. This point is the phenomenon's quiet hinge. Every functional explanation must account for the fact that the display is, before anything else, what a mass arrival looks like — thousands of independent journeys ending at the same address in the same half-hour of failing light."
+  },
+  {
+   "id": "dsp-shapes",
+   "ring": "display",
+   "title": "The shapes — pours, veils and folds",
+   "date": "2024-12-01",
+   "text": "Watchers reach for liquid words, and the measurements back them: the flock behaves less like a formation than like a fluid with a surface. It pours downward in funnels, spreads into sheets and veils, bunches into dense globes, folds double so that one layer slides across another, and opens sudden clear spaces inside itself. Two measured facts give the shapes their character. First, the border is sharp: density falls off at the edge like a droplet's surface, not like a dispersing gas. Second, density inside is uneven and changing — the flock is not a uniform cloud but a body with thick and thin regions, and its internal structure is closer, in the Rome team's statistical analysis, to a liquid than to either a crystal or a gas. The shapes have no official names in the literature; the vocabulary of funnels and veils belongs to the watchers. What the science adds is that the shapes are not decorations on the flock — they are what the neighbour rules look like from outside, at scale, in motion."
+  },
+  {
+   "id": "dsp-sizes",
+   "ring": "display",
+   "title": "The sizes — from hundreds to reported millions",
+   "date": "2006-02-01",
+   "text": "The display scales over four orders of magnitude. The flocks STARFLAG reconstructed bird by bird numbered from about a hundred to some fifty thousand, and a single roost's evening can involve far more birds than any one flock holds. At the great reedbed roosts, reported counts climb into the hundreds of thousands; the biggest British display on record, over the Somerset Levels in 1999, is reported at around six million birds, and a BBC film of the Rome roosts carried an estimate of ten million. Those largest figures are reported estimates, not censuses — no one counts six million starlings — and this brain files them as such. What is measured is the small end, and it carries the surprise: the same coordinated behaviour, the same rules, appear in a flock of two hundred and in one of forty thousand. Size is the variable the system is built to ignore — a fact the Rules ring turns into a mechanism, and the Open ring turns into a caveat, because the very largest flocks remain beyond reconstruction."
+  },
+  {
+   "id": "dsp-bird",
+   "ring": "display",
+   "title": "The bird — Sturnus vulgaris",
+   "date": "2024-01-01",
+   "text": "The performer is an unglamorous bird, and the record should say so. The European starling is a stocky songbird about twenty centimetres long, black at a distance, iridescent green and purple up close, speckled white in its fresh winter plumage. It is a famous mimic, copying other birds and mechanical sounds into its song, and an opportunist feeder — soil invertebrates on farmland, fruit, scraps, whatever the season offers — which is why its days are spent spread over countryside and its evenings converge on a roost. It is also one of the world's most successful introduced species, and one of Britain's fastest-declining natives, at the same time: both facts are on the Roosts ring, with their numbers. The murmuration is not performed by a rare or specialised bird. It is what an ordinary, abundant, adaptable songbird does by the thousand — which is precisely why physicists could treat it as a general system and why its decline, where it is declining, is measured in the shrinking of a common sky, not a rare one."
+  },
+  {
+   "id": "dsp-sound",
+   "ring": "display",
+   "title": "The sound — thousands of wings",
+   "date": "2024-12-01",
+   "text": "A murmuration is heard before it is fully seen. When a flock of ten thousand birds turns together, the wingbeats arrive at a listener below as a single rushing murmur — a sound with no individual source, rising and falling as the flock wheels toward and away. It is this sound, not the shapes, that the word itself records: murmuratio. The sound matters to the file for one disciplined reason. It is the part of the phenomenon available to a witness with no instruments at all, and it set the terms of the first explanations: a noise like one animal, from thousands. Edmund Selous heard that unity in 1931 and reached for telepathy. The physicists on the Rome roof heard the same unity and reached for cameras. The Display ring keeps the sound on the map because the phenomenon is not only visual — and because a brain about collective behaviour should record what the collective actually feels like from underneath: not silence organised, but a murmur, organised."
+  },
+  {
+   "id": "dsp-drop",
+   "ring": "display",
+   "title": "The drop — how it ends",
+   "date": "2024-12-01",
+   "text": "The display ends the way weather ends: all at once, and by a signal nobody has identified. After minutes of flight the flock begins to pour downward — into a reedbed in a rushing funnel, under a pier, into the crowns of city trees — and within a few minutes the sky is empty and the pattern that filled it has ceased to exist. The birds do not land one by one across the evening; the descent is a collective event, fast and near-total, and it is one of the least explained moments in the whole file: what tells forty thousand birds that this pass, and not the last one, is the one to drop on is not in the record, and the Open ring carries it as a named question. For this ring the drop is the phenomenon's signature. A murmuration is a pattern with no artifact: nothing is built, nothing is stored, nothing remains at dawn but the roost itself. It exists only while performed — which made it, for seventy-five years, a thing that could be wondered at but not measured, until someone thought to photograph it in stereo, ten times a second."
+  },
+  {
+   "id": "dsp-dawn",
+   "ring": "display",
+   "title": "The dawn — a brisker leaving",
+   "date": "2024-12-02",
+   "text": "The roost empties at dawn as deliberately as it filled at dusk, but without the theatre. In the early light the birds leave in groups and streams, heading out to the day's feeding grounds, and the morning exodus is brisk compared with the evening's long performance. The asymmetry is itself a datum. If the gathering flight were only traffic — birds arriving — the leaving should be its mirror; instead the two ends of the night are shaped differently, the evening stretched into a display and the morning compressed into a departure. Explanations on the Why ring divide partly along this seam: accounts tied to information exchange predict interest in the morning's departures (following successful foragers out), while accounts tied to predation predict the evening's exposure is the problem to be solved. The record of the dawn is thinner than the record of the dusk — the watchers, like the scientists, mostly come for the evening — and this brain files the dawn as the display's quiet control condition: the same birds, the same roost, the same sky, and almost no display at all."
+  },
+  {
+   "id": "msr-selous",
+   "ring": "measure",
+   "title": "Selous, 1931 — the telepathy conclusion",
+   "date": "1931-01-01",
+   "text": "The first serious explanation of the murmuration was telepathy, and it was offered by a serious man. Edmund Selous was a pioneering field ornithologist — a founder of patient bird-watching as a method — and he watched starling flocks with the best instruments of his era: his eyes, over years. What he saw was simultaneity he could not decompose: thousands of birds turning as one, with no visible signal and no leader he could find. In 1931 he concluded that the birds must think collectively, all at the same time — thought transference between flock members. The conclusion was wrong, and this brain files it with respect rather than ridicule, because Selous had correctly identified the hard part: the coordination is real, fast, and leaderless, and unaided observation cannot resolve how it is done. His error was one of instrumentation, not attention. The question he posed — how does the flock answer as one body? — is the question the rest of this ring spent seventy-five years learning how to ask with cameras."
+  },
+  {
+   "id": "msr-gap",
+   "ring": "measure",
+   "title": "The measurement problem — why it took until 2005",
+   "date": "2005-01-01",
+   "text": "Between Selous and the answer lies a seventy-five-year gap, and the gap was technical. A murmuration is among the hardest objects in biology to measure: thousands of near-identical black birds, moving in three dimensions, against a fading sky, for a few minutes. From the ground, a flock is a flat projection — depth, and with it every bird's true neighbours, is lost. Photograph it with two cameras and a worse problem appears: correspondence. To rebuild one bird's position you must identify the same bird in both images, among thousands of identical dots, frame after frame — and a single mismatch poisons the reconstruction. The Rome team states plainly that cracking this matching problem took two years, using methods borrowed from statistical physics and optimisation. That is why the fundamental facts of flocking — how many neighbours, how far correlations reach — are younger than the iPod. The phenomenon was never unstudied for lack of wonder. It was unmeasured for lack of a way to say, in two photographs at once, who is who."
+  },
+  {
+   "id": "msr-starflag",
+   "ring": "measure",
+   "title": "STARFLAG — physicists go to the roof",
+   "date": "2005-06-01",
+   "text": "The measurement was made by an unlikely crew. STARFLAG — Starlings in Flight — was a European-Commission-funded collaboration of seven European research institutes, coordinated from Rome, where a group of statistical physicists at the national institute for condensed-matter physics (INFM-CNR) — Andrea Cavagna, Irene Giardina and colleagues — took charge of collecting three-dimensional data on real flocks, alongside biologists studying starling flight and theorists building models. Their stated aim was the fundamental laws of collective behaviour and self-organisation in three dimensions: the starling flock as the paradigmatic case of a general phenomenon that also runs through cells, crowds, robots and markets. The physicists brought a specific suspicion with them — that a flock might behave like a physical system near a critical point — and, crucially, they built the instrument before trusting the suspicion. What STARFLAG changed was not the questions but the evidence: for the first time, claims about flocking could be tested against the reconstructed positions and velocities of every bird in a real flock."
+  },
+  {
+   "id": "msr-rooftop",
+   "ring": "measure",
+   "title": "The rooftop — Palazzo Massimo, ten frames a second",
+   "date": "2005-12-01",
+   "text": "The instrument stood on a museum roof. For three winters, on almost every evening of the season, the STARFLAG crew mounted their cameras on top of the Palazzo Massimo museum in central Rome, beside the Termini railway station and its great starling roost. Three-dimensional imaging needs stereoscopy: paired cameras twenty-five metres apart, synchronised, photographing the flocks at ten frames a second. Setting up took about an hour and a half each evening — mounting, aligning, synchronising — for a display that lasts minutes and camera memory that filled in eight seconds of shooting. And once set up, the cameras could not be moved to follow the action: in Cavagna's phrase, the team stayed there fishing in one place, recording whatever the flock did inside their fixed window of sky. The discipline of that constraint is the measurement's character: no chasing, no selecting the pretty passes — the same volume of dusk, sampled the same way, hundreds of times, until the statistics could speak."
+  },
+  {
+   "id": "msr-reconstruction",
+   "ring": "measure",
+   "title": "The reconstruction — every bird, in three dimensions",
+   "date": "2008-01-29",
+   "text": "What came off the roof was a new kind of fact. From the stereo photographs, the team's algorithms rebuilt the three-dimensional position of every individual bird in the flock, frame by frame at ten frames a second — flocks of up to 2,600 birds in the first published analyses, later more than 4,000, across hundreds of recorded flocking events. A typical analysed flock: 1,246 starlings, flying about seventy metres from the cameras at some eleven metres a second, every one of them a point with a position and a velocity. This is the dataset the Rules ring is built from, and its scale is the point: earlier field studies of animal groups worked with tens of individuals; STARFLAG worked with thousands, an advance of almost two orders of magnitude, in the wild, at dusk, on wild birds that had not been marked, handled or asked. Everything solid in this brain — the seven neighbours, the scale-free correlations, the turning waves — is a pattern found inside that reconstruction, and everything uncertain is, in part, a place where the reconstruction runs out."
+  },
+  {
+   "id": "msr-structure",
+   "ring": "measure",
+   "title": "The structure — a liquid, not a crystal",
+   "date": "2008-06-01",
+   "text": "The first findings were about shape at rest — or as near rest as a flock gets. The collaboration's statistical analyses found that a starling flock is not a uniform cloud: density varies systematically from border to centre, and the pair-correlation structure — the statistical fingerprint of how birds are arranged around one another — is incompatible with a crystalline arrangement. The flock sits, in their phrase, somewhere intermediate between the liquid and the gas phase of physical systems: ordered enough to hold together and answer as one, disordered enough to flow, fold and pour. The borders are sharp; the interior is heterogeneous; flocks merge and split over the roost like droplets. This structural picture matters because it kills the oldest visual intuition — the flock as a rigid formation, a squadron — and replaces it with the correct one: a self-organised fluid whose coherence is maintained dynamically, bird by bird, neighbour by neighbour, and would dissolve within seconds if the rules stopped being followed. The Display ring's liquid language, it turns out, was measurement all along."
+  },
+  {
+   "id": "msr-boids",
+   "ring": "measure",
+   "title": "Boids, 1987 — the model that framed the question",
+   "date": "1987-07-01",
+   "text": "Twenty years before the rooftop, a computer animator asked the question in the only laboratory then available. In 1987 Craig Reynolds presented 'boids' at the SIGGRAPH graphics conference: simulated birds, each steering by three rules computed only from nearby flockmates — separation (don't crowd), alignment (match your neighbours' heading), cohesion (stay with the group) — and from those three rules, with no leader and no script, flocking emerged on screen: groups formed, flowed around obstacles, split and re-merged. Boids proved a logical point that observation could not: leaderless local rules are sufficient for flock-like behaviour. But Reynolds' boids sensed neighbours within a fixed distance — a metric neighbourhood, the natural choice for a programmer. Whether real birds used a metric rule, a topological one, or something else entirely was an empirical question graphics could not answer. The model's role in this file is precise: it framed the hypothesis space — local rules, three of them — that the Rome data would later confirm in outline and correct in the crucial detail."
+  },
+  {
+   "id": "msr-vicsek",
+   "ring": "measure",
+   "title": "Vicsek, 1995 — order appears at a threshold",
+   "date": "1995-01-01",
+   "text": "The physicists' second gift to the file was a stripped-down model with a startling behaviour. In 1995 Tamás Vicsek and colleagues reduced flocking to its minimum: particles that move at constant speed and align, imperfectly, with their neighbours, plus noise. Run the model and turn the noise down, or the density up, and the system does not gradually tidy itself — at a threshold it snaps: below a critical noise level the disordered swarm becomes an ordered flock, the way a magnet's spins align below a critical temperature. A phase transition, in a model of birds. The Vicsek result gave the Rome team the lens they would later turn on their data: if real flocks sit near such a threshold — at criticality — they would show specific signatures, correlations with no fixed range among them. The Rules ring records that those signatures were found. This point's standing is as a model: it is not evidence about starlings. It is the reason the evidence, when it arrived, was recognised as quickly as it was — the theory had already drawn the shape of the answer."
+  },
+  {
+   "id": "msr-models",
+   "ring": "measure",
+   "title": "The Groningen models — StarDisplay",
+   "date": "2010-01-01",
+   "text": "The second instrument in the file is a simulation built to be wrong in useful ways. At Groningen, Charlotte Hemelrijk's group built detailed computational models of starling flocks — self-organised models in which virtual birds align, attract and avoid, bank when they turn, and are drawn to a roost — and tuned them until the virtual flocks matched the real ones: their shapes, their density patterns, their behaviour under attack. The model's value is diagnostic. Where the simulation reproduces a phenomenon, the rules inside it are sufficient to explain that phenomenon; where it fails, something is missing from the rules. It is the Groningen models that showed the dark bands racing through an attacked flock could be made by birds rolling — a result the Falcon ring carries — because in the model you can switch the rolling off, or draw the birds as balls, and watch the bands vanish. Models in this brain are filed as instruments, not oracles: each claim they support is labelled with the model it came from, and the strongest claims in the file are the ones where model and measurement agree."
+  },
+  {
+   "id": "msr-robot",
+   "ring": "measure",
+   "title": "The robot falcon — measurement by provocation",
+   "date": "2019-01-01",
+   "text": "Observation has a limit: a falcon attacks when it chooses, not when the cameras are ready. So researchers added provocation to the method — flying a robotic peregrine falcon at real starling flocks to trigger escape manoeuvres on demand, under controlled conditions, as reported in the Groningen group's work and covered by National Geographic. The robot turns the flock's rarest and most informative behaviour — its answer to attack — into something closer to an experiment: repeatable, timed, filmed from known positions. It also disciplines interpretation. A display performed at an empty sky might be many things; a manoeuvre performed at a falcon, real or robotic, is an answer, and its shape can be compared across attacks. The robot falcon belongs on this ring because it is a measuring instrument wearing a predator's shape — and because it marks the moment the study of murmurations stopped only watching the phenomenon and began, carefully, to poke it."
+  },
+  {
+   "id": "msr-parisi",
+   "ring": "measure",
+   "title": "A Nobel physicist on the author list",
+   "date": "2008-01-29",
+   "text": "Read the author list of the 2008 paper that found the seven-neighbour rule and you find, among the physicists, Giorgio Parisi — who would receive the Nobel Prize in Physics in 2021 for his work on complex systems. The point is not celebrity; it is diagnosis. Murmurations became measurable when the tools of statistical physics — the mathematics of magnets, fluids and disordered systems — were carried up a museum staircase and pointed at birds. The flock's deepest findings are phrased in that language because that is the language they were found in: correlation lengths, phase transitions, criticality. Biology supplied the phenomenon and the natural history; physics supplied the instruments of analysis; neither alone had both. This brain files the collaboration itself as part of the record — a case where the boundary between fields was the bottleneck, and the phenomenon waited, performing nightly over a railway station, for the right two disciplines to share a roof."
+  },
+  {
+   "id": "rul-seven",
+   "ring": "rules",
+   "title": "Six or seven — the topological rule",
+   "date": "2008-01-29",
+   "text": "The file's central measurement, published by Ballerini and colleagues in PNAS in January 2008: each starling in a flock interacts with a fixed number of nearest neighbours — six or seven, six and a half on average — and not with all the birds within some fixed distance. The distinction sounds small and is not. A metric rule says: mind everyone within a metre. A topological rule says: mind your seven nearest, whether they are half a metre away or three metres away. The Rome data decide between them cleanly — as flocks stretched and compressed, the metric neighbourhood changed size while the count stayed constant. Interaction in a starling flock is therefore counted, not measured: how many, not how far. This is the fact Selous lacked and the fact everything else in the file hangs on — the correlations, the turning waves, the cohesion under attack are all downstream of a bird that keeps track of seven others and lets distance do what it wants. Seven neighbours, held regardless of spacing, is the murmuration's atom of order."
+  },
+  {
+   "id": "rul-spacing",
+   "ring": "rules",
+   "title": "The spacing test — 0.7 to 1.5 metres",
+   "date": "2008-01-29",
+   "text": "The evidence for the topological rule is a single clean comparison, and this brain gives it its own point because it is the kind of measurement the whole file aspires to. Across the flocks STARFLAG reconstructed, the birds' spacing varied widely — average nearest-neighbour distances from about 0.7 metres in dense flocks to about 1.5 metres in loose ones. If interaction were metric — everyone within a fixed radius — then a bird in a loose flock should have had fewer effective neighbours than a bird in a dense one, roughly half as many across that range. It did not. The number of neighbours each bird's motion was actually coupled to stayed at six or seven across the full range of densities. The count is the invariant; the distance is the variable. One comparison, two candidate rules, and the data keep only one of them. Much of this brain is commentary; this point is the experiment, and it is why the commentary can be brief about the rule itself: on this, the record is not ambiguous."
+  },
+  {
+   "id": "rul-topological",
+   "ring": "rules",
+   "title": "Why topological wins — cohesion under attack",
+   "date": "2008-01-29",
+   "text": "A rule is only as good as the failure it prevents, and the 2008 paper names the failure: predation. When a falcon strikes, a flock stretches, thins and tears — densities collapse locally as birds scatter. Under a metric rule, a bird in a stretched region suddenly has few or no neighbours inside its radius: it is cut off from the flock's information at exactly the moment it most needs it, and simulations show metric flocks fragmenting under such perturbations. Under a topological rule, the same bird still has its seven — they are simply farther away — and stays coupled to the collective answer. Ballerini and colleagues ran the comparison numerically: topological interaction grants significantly higher cohesion against the density changes predation causes. The rule, in other words, is not an arbitrary wiring choice; it is the wiring that survives the flock's worst moment. This is also why the rule is evidence about function, carefully filed: it shows what the topological rule is good for. Whether that good is why it evolved is a Why-ring question, and stays there."
+  },
+  {
+   "id": "rul-three",
+   "ring": "rules",
+   "title": "The three steering rules",
+   "date": "1987-07-01",
+   "text": "On top of the count sit the behaviours the count connects. In the models that reproduce real flocks — Reynolds' boids first, then the Groningen models tuned against STARFLAG data — each bird steers by three local tendencies: separation, steer away from neighbours that come too close; alignment, steer toward the average heading of the neighbours; cohesion, steer toward the neighbours' average position, staying with the group. The empirical flock is consistent with this family: the virtual birds, given the three rules over a topological neighbourhood, flock the way the real ones do — similar shapes, similar density patterns, similar escapes. The standing of the three rules is therefore different from the standing of the seven: the count is a measurement, the rules are the best-fitting mechanism, confirmed by sufficiency in simulation rather than read directly off a bird's nervous system. This brain keeps that distinction printed. What a starling's brain actually computes is not known; what it behaves as if it computes is these three tendencies, applied to seven neighbours, thousands of times a minute."
+  },
+  {
+   "id": "rul-banking",
+   "ring": "rules",
+   "title": "Banking — the tilt inside the turn",
+   "date": "2011-01-01",
+   "text": "Birds do not turn like cars; they turn like aircraft, by banking — rolling toward the inside of the turn so that the lift of the wings, tilted, pulls them around the curve. The Groningen models found that this detail is load-bearing: virtual flocks whose birds bank when they turn reproduce the real flocks' behaviour — the way a turning flock changes shape, holding together through the manoeuvre — while models that yaw flatly do not. Banking also couples the Rules ring to the Falcon ring's strangest finding, because a banking bird presents a different face to a watcher: rolled sideways, it shows the broad surface of its wings; upright, it shows a sliver. A wave of turning moving through a flock is therefore also a wave of changing visible area — the raw material of the dark bands that race away from an attacking falcon. The tilt inside the turn is a small mechanical fact with a long shadow: it shapes the flock's cohesion, and it paints the flock's alarm across the sky in a script watchers had read as something else for a century."
+  },
+  {
+   "id": "rul-anisotropy",
+   "ring": "rules",
+   "title": "Not all directions equal — the blind angle behind",
+   "date": "2008-01-29",
+   "text": "The seven neighbours are not gathered evenly from all around. STARFLAG's analyses found the interaction anisotropic: a bird's coupling is strongest to neighbours at its sides, and weakest — in the first analyses, nearly absent — directly behind it, in a blind angle where a starling's eyes serve it worst. The flock's wiring, in other words, is shaped by the bird's own sensory body: the neighbours that matter are the ones that can be seen. This detail does quiet work in the file. It explains part of how turns begin — a bird responds to what crosses its field of view — and it marks the limit of the 'seven' abstraction: the rule is not seven abstract nodes but seven visible birds, held in a visual field with edges and a blind spot. The murmuration's order is built out of perception, with perception's gaps built in. Later work has refined the anisotropy's exact shape; the standing finding is the asymmetry itself — the flock is wired like a visual animal, not like a sensor net."
+  },
+  {
+   "id": "rul-scalefree",
+   "ring": "rules",
+   "title": "Scale-free correlations — no fixed range",
+   "date": "2010-07-06",
+   "text": "The second great measurement, Cavagna and colleagues, PNAS 2010. Take each bird's velocity and subtract the flock's average motion: what remains is the fluctuation — one bird speeding, slowing, veering relative to the whole. The team measured how far those fluctuations stay correlated: over what distance does knowing one bird's deviation tell you another's? In most systems the answer is a fixed length — a correlation range beyond which birds are independent. In starling flocks there is no such length. The correlation length grows with the size of the flock itself: in a flock twice as wide, the correlations reach twice as far. They are scale-free — every bird is effectively correlated with every other, in a flock of hundreds or of thousands, because the range of the conversation is set by the size of the room. This is the measured content behind the file's boldest sentence: a change in one bird affects, and is affected by, the whole flock, however large the flock is. It is not a metaphor. It is a scaling law, fitted to data."
+  },
+  {
+   "id": "rul-telephone",
+   "ring": "rules",
+   "title": "The telephone that never garbles",
+   "date": "2010-07-06",
+   "text": "Irene Giardina has described the scale-free result with an image this brain adopts because it is exact: the flock is 'a game of telephone where information always arrives at the end, uncorrupted.' In the children's game, a whispered message degrades hop by hop until the last player hears nonsense; the degradation is what distance does to local transmission. The starling flock defeats it. Because correlations have no fixed range, a perturbation at one edge — a falcon seen, a turn begun — is not a whisper passed neighbour to neighbour and fading; the whole system is poised so that the signal's reach is the flock itself. The telephone image also marks the difference between the murmuration and merely large groups: a crowd of ten thousand people has no such property, nor does a traffic jam. The flock's trick is not size but correlation structure — each bird's seven-neighbour attention, summed over the whole, produces a body in which the far side is, informationally, near. What Selous called collective thought is, in the measured version, collective correlation — and it does not garble."
+  },
+  {
+   "id": "rul-criticality",
+   "ring": "rules",
+   "title": "Criticality — poised at the edge of change",
+   "date": "2010-07-06",
+   "text": "The Rome team's reading of their own data — labelled here as a reading, the standing interpretation rather than a raw measurement — is that the flock behaves as a system at criticality: poised at a phase transition, like the Vicsek model's threshold or a magnet at the exact temperature between order and disorder. At such a point, a system's responsiveness is maximal: correlations span the whole, and the smallest perturbation can reorganise everything. For a flock, that is precisely the property worth having. Too ordered, and the flock is rigid — a falcon's arrival changes nothing until it is too late. Too disordered, and there is no collective answer at all. At the edge between them, the flock holds its shape in calm air and yet can turn as one body in half a second when the falcon comes. The scaling laws of the 2010 paper are what critical systems show; whether 'criticality' is the flock's evolved set-point or a physicist's description of a biological compromise is a question the Open ring keeps. The measurements underneath the word are not in dispute."
+  },
+  {
+   "id": "rul-turnstart",
+   "ring": "rules",
+   "title": "Where turns begin — at the edge",
+   "date": "2014-07-01",
+   "text": "A flock turning looks instantaneous; the reconstruction slows it down. Attanasi and colleagues (Nature Physics, 2014) tracked the origin of turns through STARFLAG's data and found they do not begin everywhere at once, nor at the centre, nor by command. A turn begins with a small number of birds — typically toward the edge or top of the flock — changing direction first, and the change then propagates through the whole body as a wave, bird taking it from bird in strict sequence. The initiators are not a fixed caste: different turns have different origins, and no individual has been identified as the flock's habitual leader — consistent with the Core's claim, and with everything the topological rule implies. What picks the initiators remains unknown: a glimpse of a falcon, a gust, an internal decision by a bird whose reasons died with the moment. The record shows where turns begin and how they travel. Why that bird, that second — that is filed under Open, and the distinction between the two is this brain's discipline in miniature."
+  },
+  {
+   "id": "rul-wave",
+   "ring": "rules",
+   "title": "The wave — 20 to 40 metres per second",
+   "date": "2014-07-01",
+   "text": "The turn's propagation is the file's most startling number. A starling flock cruises at seven to twelve metres a second; the turning wave crosses it at twenty to forty metres a second — several times faster than any bird in the flock is flying — sweeping through some four hundred birds in little more than half a second, and losing almost none of its strength as it goes. The wave is not carried by birds travelling; it is carried by birds turning, each one taking the new direction from its neighbours in a relay so tight that the signal outruns the medium. Equally important is what does not happen: the wave does not fade the way a ripple fades. In physical language its damping is very low — the turn arrives at the far side of the flock at nearly the strength it had at the near side, which is the dynamic form of the scale-free correlations measured in 2010. A flock that turns like this is not a crowd copying its neighbours belatedly. It is a transmission medium tuned, by its wiring, to pass one message — we turn — at maximum speed and minimum loss."
+  },
+  {
+   "id": "rul-spin",
+   "ring": "rules",
+   "title": "The spin model — why the wave doesn't fade",
+   "date": "2015-01-01",
+   "text": "Why doesn't the turning wave dissipate? The Rome group's answer (Cavagna and colleagues, 2015) is a model — labelled as such — that borrows the mathematics of magnets a second time. In their 'spin' model, what propagates is not position but orientation: each bird carries a turning state, coupled to its neighbours' turning states, and — the crucial ingredient — the system has behavioural inertia, a resistance to changing that state once held, analogous to a spinning top's refusal to fall. With inertia in the equations, turning information travels as a spin wave: fast, coherent, and nearly undamped, exactly as measured. Without it, simulated waves die within a few bird-lengths, unlike any real flock. The model's standing is the usual one in this file: it is the mechanism that currently fits — it predicted the wave's speed and its low damping from the flock's other parameters, rather than merely describing them. The bird's nervous system presumably implements something functionally equivalent; what it literally computes, no one has measured, and the Open ring keeps the difference."
+  },
+  {
+   "id": "fal-peregrine",
+   "ring": "falcon",
+   "title": "The peregrine — the display's other regular",
+   "date": "2006-01-01",
+   "text": "Every account of the murmuration has a second performer. Peregrine falcons hunt the great roosts — at Rome's Termini roost, attacks during the display are frequent — and they hunt it on schedule, because the display's predictability cuts both ways: the same fixed place and hour that let scientists mount cameras let a falcon mount an ambush. The peregrine is the fastest animal on earth in its hunting dive, and it takes birds on the wing; a starling alone at dusk is a target, which is the evolutionary pressure this whole ring documents the answer to. The STARFLAG team recorded attacks as part of the phenomenon, not as interruptions of it: the flock under attack splits, merges and performs the rapid contractions and expansions that the cameras were there to catch. This brain treats the falcon as a co-author of the display's most dramatic shapes — while keeping, on the Why ring, the honest complication that the flock also displays, beautifully and at length, on evenings when no falcon comes at all."
+  },
+  {
+   "id": "fal-catalogue",
+   "ring": "falcon",
+   "title": "182 hunts — the repertoire, catalogued",
+   "date": "2010-01-01",
+   "text": "The escape behaviour is not improvised chaos; it is a repertoire, and it has been catalogued frame by frame. Researchers filming peregrine attacks at two Rome roosts recorded 182 hunts and sorted the flock's responses into a named set of manoeuvres: the flock flashes outward in a sudden expansion, darkens as if a shadow passed through it, sends waves rippling away from the falcon, opens a hole — a vacuum — around the attacker, strings out into a cordon, splits in two and rejoins behind it. The catalogue matters because a repertoire implies a system: these are not random scatterings but a small set of collective moves, executed by thousands of birds within a second, each one a different geometric answer to the same problem — a predator that must pick one bird and is confronted, instead, with a shape that keeps changing the question. The points that follow take the manoeuvres one at a time, with the strangest of them — the dark waves — reserved for the measurement that overturned what everyone thought they were seeing."
+  },
+  {
+   "id": "fal-flash",
+   "ring": "falcon",
+   "title": "Flash expansion — the outward burst",
+   "date": "2010-01-01",
+   "text": "The simplest answer in the repertoire is a burst. As the falcon commits to its dive, the flock in its path flashes outward — every bird accelerating away from the point of attack at once, so the dense body the falcon aimed at suddenly dilates into a sparse shell with a hole where the target density was. The manoeuvre costs the flock its compactness for a moment and buys the only thing that matters in that moment: the falcon's chosen bird, if it had one, is no longer where the dive was aimed, and the dive's geometry — speed, angle, a closing window of fractions of a second — cannot be replanned mid-stoop. Flash expansion is the repertoire's reflex, the move closest to pure startle, and it is collective only because the wiring makes it so: each bird answers its neighbours' alarm as fast as its own eyes could have delivered it, which is the turning-wave machinery of the Rules ring running in its emergency mode."
+  },
+  {
+   "id": "fal-blackening",
+   "ring": "falcon",
+   "title": "Blackening — the flock darkens",
+   "date": "2010-01-01",
+   "text": "Watch an attacked flock from the ground and, again and again, a darkness passes through it — the flock blackens, as if a cloud's shadow crossed it at speed. The catalogue records blackening as one of the standard responses: regions of the flock suddenly present much darker to the watcher as the falcon works. For as long as the phenomenon was only watched, the natural reading was density — the birds must be bunching together, packing tighter, showing more bird per unit of sky. That reading is wrong, and its correction is one of the file's cleanest results, filed two points from here: the darkening is orientation, not crowding. The birds roll. This point exists to hold the observation separate from its explanation — blackening is real, reliably filmed, and was misread by excellent observers for decades because the truth (a wave of tilting wings) and the error (a wave of bunching) look identical from underneath. The murmuration file contains few better lessons in why measurement had to replace watching."
+  },
+  {
+   "id": "fal-waves",
+   "ring": "falcon",
+   "title": "Agitation waves — bands that outrun the falcon",
+   "date": "2011-01-01",
+   "text": "The blackening does not happen everywhere at once: it travels. Under attack, dark bands form near the falcon and ripple outward through the flock, away from the predator, in successive waves — agitation waves, in the literature's term. Each band is a cohort of birds reacting in sequence, and the wave's direction is information: it moves away from the threat, which means the flock's far side is being told, in the only language it uses, where the danger is and which way to lean. The waves are the Rules ring's turning wave wearing its working clothes — the same propagation, triggered by attack rather than by an ordinary change of course — and they sweep the flock repeatedly for as long as the falcon keeps pressing. From the ground they are the most readable part of the whole display: dark script writing itself across the flock, away from the falcon, faster than the falcon flies. What the script is physically made of — bunching birds or rolling birds — is the next point, and the answer changed what the watchers thought they had been seeing all their lives."
+  },
+  {
+   "id": "fal-rolling",
+   "ring": "falcon",
+   "title": "The bands are rolling, not bunching",
+   "date": "2011-01-01",
+   "text": "Procaccini and colleagues (2011), and the Groningen group's later work (Hemelrijk et al. 2015), settled what the dark bands are. In their models, birds under attack do what real banking birds do: they roll — tilting sideways as they dodge and turn. A rolled bird shows a watcher the broad top of its wings; an upright bird shows a sliver. A wave of rolling is therefore a wave of changing visible area: darker, then lighter, with no change in density at all. The proof is the control experiment only a model can run: draw the same simulated flock with the birds rendered as balls — identical from every angle, rolling or not — and the bands vanish entirely, though every bird still flies the same path. The darkness is orientation. The flock is not squeezing; it is tilting. This result is filed as the Falcon ring's centre because it reverses a century of testimony — every watcher who ever reported the flock 'bunching' under attack was describing a tilt — and because it could only have been found where it was found: in a model, checked against a measurement, of a phenomenon too fast and too three-dimensional for the eye that named it."
+  },
+  {
+   "id": "fal-vacuum",
+   "ring": "falcon",
+   "title": "The vacuum and the cordon — a hole around the hunter",
+   "date": "2010-01-01",
+   "text": "Two of the catalogue's manoeuvres are about the space immediately around the falcon. In the first, the flock opens a vacuum: a clear hole forms around the attacker, birds peeling away on every side so that the predator finds itself flying through emptiness, its targets suddenly all at a distance and all moving outward from it. In the second, the cordon, the flock strings out into a long band or rope of birds — a geometry that presents the falcon with no dense centre to dive into and no edge bird isolated enough to take safely. Both manoeuvres are the topological rule made visible: only a flock whose members stay coupled while spacing stretches can open a shaped hole or draw itself into a cordon without simply dissolving. A metric flock, cut off from its neighbours by the stretching, would fragment into targets. The vacuum and the cordon are what 'cohesion under attack' looks like from a camera — the abstract argument of the 2008 paper, performed nightly over a railway station."
+  },
+  {
+   "id": "fal-split",
+   "ring": "falcon",
+   "title": "Split and rejoin — two flocks, then one",
+   "date": "2010-01-01",
+   "text": "The repertoire's largest move is fission. Under a committed attack the flock may split cleanly into two bodies, parting around the falcon's line, and then — once the dive has passed through the gap — flow back together into a single flock again, sometimes within seconds. The split is the flash expansion's logic at the scale of the whole flock, and the rejoin is its proof of system: two separated bodies, each still wired internally by the seven-neighbour rule, merge without confusion when they meet, because the rule needs no membership list — any seven nearest birds will do. Watchers read the split as panic and the rejoin as relief; the catalogue reads both as manoeuvres, repeatable and repeatable again across 182 hunts. There is a quieter point underneath: a flock that can split and rejoin is not a thing but a process — a pattern that persists through being torn, which is why the physicists' liquid language keeps proving apt. You cannot split a formation. You can only split something that is continuously re-forming itself."
+  },
+  {
+   "id": "fal-success",
+   "ring": "falcon",
+   "title": "The numbers — 23 percent of 328 hunts",
+   "date": "2010-01-01",
+   "text": "Does the repertoire work? The record's answer is a rate. In a Rome study of peregrine attacks on starling flocks, the falcons caught a bird in only about twenty-three percent of 328 hunts — this against a predator exquisitely built for exactly this prey, hunting a target-rich sky at the flock's most predictable hour. Three hunts in four ended with the falcon leaving empty. The figure is filed as what it is: an observed success rate in one study system, not a controlled experiment — success varies with the falcon, the light, the flock's size and the hunt's geometry, and no one can rerun the same attack twice. But the direction of the evidence is consistent with the repertoire's existence, and with the comparative fact that lone birds and small parties at dusk are taken at far higher rates. The flock's answer, whatever else it is for, is measurably hard to eat. Why the answer works — confusion, dilution, the geometry of the manoeuvres — is separated into the next point and the Why ring, where it is labelled as inference, not arithmetic."
+  },
+  {
+   "id": "fal-confusion",
+   "ring": "falcon",
+   "title": "The confusion effect — one falcon, ten thousand targets",
+   "date": "2010-01-01",
+   "text": "The standard mechanism offered for the falcon's failure is confusion — labelled here as the leading inference, not a measurement. A peregrine kills by locking onto one bird and flying a closing trajectory to it; its targeting is a commitment. A murmuration attacks the commitment itself: thousands of near-identical targets, crossing, merging, darkening in waves, splitting and rejoining, so that the bird locked at one instant is a different visual problem a half-second later, and the flock's manoeuvres — the waves, the vacuum, the split — keep regenerating that problem faster than the falcon can solve it. Laboratory and field studies of predators attacking grouped prey support the effect generally: capture success falls as group size and target similarity rise. In the starling file specifically, confusion is the explanation that best fits the repertoire's shape — every manoeuvre in the catalogue is, geometrically, a way of making one bird hard to keep selected. It is filed as an inference with strong circumstantial support, which in this brain is a respectable standing — several rungs above a guess, one rung below a rate."
+  },
+  {
+   "id": "fal-other",
+   "ring": "falcon",
+   "title": "Other hunters — sparrowhawks at the piers",
+   "date": "2024-01-01",
+   "text": "The peregrine owns the Rome data, but it is not the flock's only examiner. At British roosts the regular predators are peregrines and sparrowhawks — the Sussex record names both over Brighton's piers — and the sparrowhawk hunts differently: not the high stoop but the low, fast ambush along hedges, walls and the pier's own ironwork, snatching at the flock's edge as birds stream in to roost. The repertoire answers both styles, which is part of the catalogue's interest: flash expansion and the vacuum defeat a dive through the middle; the cordon and the flock's edge discipline complicate the snatch at the margin. Other hunters take starlings at roosts opportunistically, and owls work the roost itself after dark — a different problem, met by roost choice rather than by flight. This point keeps the ring honest about its geography: the deep numbers are Roman and peregrine-shaped. The behaviour they document is performed, with local casts, at every great roost in Europe, and the British watchers' records of attacks at the piers match the repertoire the Rome cameras catalogued."
+  },
+  {
+   "id": "why-question",
+   "ring": "why",
+   "title": "The honest state — the how is solved, the why is not",
+   "date": "2024-01-01",
+   "text": "This ring exists because the file's most important sentence is an admission. Ornithologist Frank Heppner studied flocking for some fifty years, and asked why starlings murmurate, still says honestly that he does not know for certain. The record supports his caution. The how of the murmuration is now measured to a standard most of biology would envy: the neighbour count, the correlation structure, the turning waves, the escape repertoire. The why — what the display is for, what it buys the birds that pay for it in energy and exposure — remains a set of competing accounts, each with some evidence, none with a verdict. This brain's discipline is to keep those two states visibly different: the Rules ring speaks in measurements, this ring speaks in standings. Defence leads. Warmth, information and social accounts stand behind it, each labelled. And beneath them all sits the null hypothesis nobody has excluded — that a mass arrival at one roost at one hour might produce much of the spectacle as a by-product. The why is open, and the file is better for saying so at full size."
+  },
+  {
+   "id": "why-defence",
+   "ring": "why",
+   "title": "The leading account — defence",
+   "date": "2024-01-01",
+   "text": "The leading explanation for the murmuration is defence against predators, and its evidence is the Falcon ring entire: the display happens at the day's most dangerous transition, over the roost where the flock is most predictable; it has a catalogued anti-predator repertoire; the predator hunting it succeeds only about a quarter of the time; and the flock's very wiring — topological coupling that survives stretching — reads as engineering for exactly the perturbation a falcon delivers. Against the account stands one stubborn observation, and this brain prints it in the same point: starlings display on many evenings when no falcon attacks, sometimes when none is seen at all, for the full length of the performance. Defenders answer that a shield is not only for the days of battle — the flock cannot know the falcon is absent, and the display may be the price of being ready. That answer is reasonable and unproven. Standing: the leading account, supported by the strongest evidence in the file, and not closed."
+  },
+  {
+   "id": "why-dilution",
+   "ring": "why",
+   "title": "Dilution — the arithmetic of not being chosen",
+   "date": "1971-01-01",
+   "text": "Beneath the manoeuvres sits an older, simpler logic that needs no behaviour at all: dilution. A falcon that attacks a flock can take, at most, a bird or two per hunt. The more birds in the flock, the smaller each one's chance of being the one taken — risk divided by ten thousand is a different risk from risk divided by ten. Dilution is not a hypothesis about what the display does; it is arithmetic about what grouping does, and it applies to the roost gathering itself whether or not the aerial performance adds anything. Its place in this file is as the floor of the defence account: even if every manoeuvre were decorative, the convergence itself would pay. But dilution cannot explain the display's specific features — the waves, the turns, the forty-five minutes of choreographed exposure before the drop, when a purely dilution-seeking flock should simply arrive and land. The arithmetic explains the gathering. The performance still needs its own account, and this point's job is to keep those two explananda from being confused for one."
+  },
+  {
+   "id": "why-warmth",
+   "ring": "why",
+   "title": "Warmth — the roost as shelter",
+   "date": "1973-01-01",
+   "text": "A second standing account concerns the night rather than the flight. Communal roosts are measurably kinder places to spend a winter night: sheltered reedbeds, dense tree crowns and the structures under piers break the wind, and a roost full of bodies holds a microclimate a lone bird in an open hedge does not get — on the coldest nights, the difference is a survival margin for a twenty-centimetre bird with a fast metabolism. Warmth is a well-supported account of communal roosting in general, and it surely helps pay for the starling's gathering. As an account of the display itself — the forty-five minutes of flight before the drop — it is indirect at best: flying is the most expensive thing a bird does, and no one warms up for the night by spending the dusk's last energy in the air. This brain files warmth as a real benefit of the roost and a weak explanation of the performance, and keeps the two apart, because much loose writing about murmurations lets the roost's reasons smuggle themselves in as the flight's."
+  },
+  {
+   "id": "why-information",
+   "ring": "why",
+   "title": "The information centre — Ward & Zahavi, 1973",
+   "date": "1973-10-01",
+   "text": "The most influential idea in the file's history was published before anyone could measure a flock. In 1973 Peter Ward and Amotz Zahavi proposed, in Ibis, that communal roosts and colonies evolved primarily as information centres: food is patchy and unpredictable, some birds find it and some do not, and the roost is where the unsuccessful learn — by watching who returns well-fed and following them out in the morning. The hypothesis is elegant, it made testable predictions, and it shaped fifty years of roost research; the dawn departures on the Display ring are exactly where its signature would show. Its standing, after those fifty years, is: influential, and unproven for starlings. Strict criteria for a true information centre were set out by Mock and colleagues in 1988 — the successful must return, the naive must recognise and follow them — and evidence meeting that bar in starlings specifically remains thin; support across birds generally is mixed. Filed as a standing hypothesis with a distinguished history — neither the answer nor a discard."
+  },
+  {
+   "id": "why-social",
+   "ring": "why",
+   "title": "The social account — gathering as sorting",
+   "date": "2024-01-01",
+   "text": "A quieter family of accounts treats the display as social behaviour in its own right: the gathering as the flock's daily act of self-assembly, in which birds assess the group, find their places in it, and renew the cohesion the night and the next day will use. On this reading the performance is closer to a muster than to a manoeuvre — the flock checking itself, counting itself, becoming a flock again after a day spent scattered. Versions of the idea shade into recruitment (a large, visible, noisy gathering advertises the roost to newcomers — Ward and Zahavi themselves treated advertisement as part of the roost's economy) and into simple social facilitation: birds fly because the flock is flying. This brain labels the whole family speculation — plausible, consistent with the display's occurrence on falcon-free evenings, and supported by no measurement that separates it from the null. It is kept on the map because the falcon-free displays are real data, and any final theory of the murmuration will have to explain why the flock performs at full length for an empty sky."
+  },
+  {
+   "id": "why-energy",
+   "ring": "why",
+   "title": "The cost side — the display is not free",
+   "date": "2024-01-01",
+   "text": "Every why must survive an audit, and the audit starts with cost. Flight is the most expensive locomotion a bird owns, and the display spends up to forty-five minutes of it at the end of a day of foraging, in the season when food is scarcest and nights are longest and coldest. Nor is there a demonstrated aerodynamic refund: starlings in a murmuration do not fly in the energy-saving formation of geese — their positions shift constantly, neighbours on every side — and no measurement in the record shows the display paying for itself in saved effort. Whatever the performance buys must therefore be worth real energy, nightly, all winter. This constraint is more useful than it looks. It rules out accounts in which the display is a trivial by-product of arriving — forty-five minutes is not trivial — while leaving room for the subtler null on the next point, and it sets the bar for the defence account, which clears it easily (a caught bird pays everything), and for the gentler accounts, which must argue their benefits in the same currency. The ledger is the question's spine: the why is hard because the cost is plain and the benefit is not."
+  },
+  {
+   "id": "why-null",
+   "ring": "why",
+   "title": "The null — a by-product of arrival",
+   "date": "2024-01-01",
+   "text": "The hypothesis every other account must beat is the one that proposes nothing: the display as a by-product. Thousands of birds must arrive at one roost inside the same narrowing window of light; each must avoid collisions, keep station with its neighbours, and find its place in the descent. Given the neighbour rules — which no one doubts, because they are measured — a mass arrival would inevitably swirl, fold and pour in something like the patterns watchers admire. On this account the murmuration is not for anything; it is what safe arrival looks like at scale, and its beauty is incidental. The null is filed with its difficulties attached: it struggles with the display's duration (birds linger in the air far longer than arrival requires), with the repertoire's specificity under attack, and with the dawn asymmetry — departures, equally massed, show no such performance. But it has not been excluded, and it disciplines the whole ring: each functional account must name the observations the null cannot explain, or stand as decoration on traffic. Science's least welcome sentence is sometimes its most useful: perhaps it is not for anything."
+  },
+  {
+   "id": "why-timing",
+   "ring": "why",
+   "title": "Why dusk — the compromise in the light",
+   "date": "2024-01-01",
+   "text": "One part of the why does have a tight answer, and it is the timing. The display happens at dusk because dusk is the only hour that satisfies the constraints: the birds must leave the feeding grounds with enough light to navigate home; they must not arrive at the roost so early that the approach is flown in full daylight, exposed; they must not arrive so late that thousands of visual animals must assemble in darkness. The performance sits in the narrowing band where all three are just possible — and the band's edges move with the weather, which is why dull days start the display early. Even the falcon's schedule agrees: dusk is when a visual predator's advantage is failing but not gone, the last hunting light. Timing is the why's solved corner, and it is worth a point because it shows the shape a solution takes in this file: not a single purpose but a compromise among constraints, each measurable. If the rest of the why is ever solved, it will probably look like this — several pressures, one behaviour at their intersection — rather than like a single word."
+  },
+  {
+   "id": "rst-rome",
+   "ring": "roosts",
+   "title": "Rome — the measured roost",
+   "date": "2005-12-01",
+   "text": "Rome is the file's capital because Rome is where the measuring happened, and it happened there because the birds made it easy to find them. Every winter, starlings in their millions fly in from the surrounding countryside at dusk to roost in the city's trees, and the greatest of the roosts stands by the Termini railway station — a fixed address, a fixed hour, and a sky full of the phenomenon, nightly, all winter. It is why the STARFLAG roof was where it was, and why the falcon data are Roman. The city's relationship with its starlings is double, and the record holds both halves: the displays are beloved, filmed, written about — and the roosts themselves are a standing civic problem, droppings slicking pavements and piazzas under the roost trees, a cost counted in municipal budgets. Rome files the murmuration the way this brain tries to: as a measured wonder with a mess underneath it, neither half cancelling the other."
+  },
+  {
+   "id": "rst-somerset",
+   "ring": "roosts",
+   "title": "The Somerset Levels — reedbeds and millions",
+   "date": "1999-01-01",
+   "text": "Britain's greatest murmurations belong to the Somerset Levels, where the reedbeds of the Ham Wall and Shapwick Heath reserves hold roosts that draw watchers from across the country. The reedbed is the classic starling roost: dense, sheltered, standing in water that discourages ground predators, and warm in the way the Why ring describes. The numbers reported here are the largest in the British file — the biggest recorded display, in 1999, is put at around six million birds, a figure this brain files as reported rather than counted, there being no method by which six million starlings get counted. What is certain is the order of magnitude and the direction of travel: the Levels remain the place where the British display still reaches its old scale, and on a still January evening the reedbeds fill with a sound before they fill with birds — the murmur arriving first, then the sky darkening in streams, then the pour into the reeds. The Levels are the record's proof that the phenomenon, where habitat and numbers hold, has lost none of its size."
+  },
+  {
+   "id": "rst-brighton",
+   "ring": "roosts",
+   "title": "Brighton — the piers",
+   "date": "1998-01-01",
+   "text": "The seaside piers are the starling's other architecture: iron lattice over cold water, full of cavities and shelter, in the middle of a town's food scraps. Brighton's Palace Pier holds a famous roost — the flock pours under the pier at dusk after performing over the sea between the piers — and the Sussex record gives the modern scale honestly: a recent winter's largest count on the Palace Pier was about 7,800 birds. Set beside it the older figure, also from the Sussex record: an estimated one million starlings on Eastbourne's pier in January 1998, and reports of up to forty thousand around Brighton's ruined West Pier. The pier roosts compress the whole British story into one sightline — a spectacle still running nightly, at a fraction of its remembered size, over a town that turns out to watch it. The gap between the 1998 estimate and the recent count is not a murmuration fact; it is a population fact, and it belongs to the decline point two doors down this ring."
+  },
+  {
+   "id": "rst-gretna",
+   "ring": "roosts",
+   "title": "Gretna — the mobile roost",
+   "date": "2024-01-01",
+   "text": "On the Solway plain by Gretna, near the Scottish border, one of Britain's largest gatherings behaves differently from the fixed urban roosts: the roost is mobile, shifting between woods and reedbeds across the area from night to night and season to season, reported at around a million birds at its height. A mobile roost is a watcher's problem and a scientist's footnote: the display's location cannot be published like a pier's, and local knowledge — which wood, this week — becomes part of the record-keeping. Gretna earns its point for two reasons. It is dilution's landscape made visible: a million birds is a number at which the arithmetic of the Why ring stops being abstract. And its mobility is a reminder that the roost map is alive — roosts form, move and dissolve with food, weather and disturbance, so that the citizen record on the next point is not an ornament on the science but one of its necessary instruments: the only census of a moving phenomenon is a network of watchers."
+  },
+  {
+   "id": "rst-map",
+   "ring": "roosts",
+   "title": "The citizen record — the murmuration map",
+   "date": "2024-01-01",
+   "text": "Most of what is known about where murmurations happen, night by night, is recorded by amateurs. The Starlings in the UK project maintains a public murmuration map of roost sites, fed by watchers' reports; the RSPB and the Natural History Museum publish guidance on where and when to watch; local bird reports — like the Sussex roost study that produced this ring's pier counts — are written by volunteers who count what professionals cannot be everywhere to count. This is not a decorative fact. The phenomenon is dispersed over thousands of sites, each active a few dozen evenings a year, in failing light: no institution could census it, and none does. The file's geography — which roosts persist, which shrink, which vanish — exists because people stand in cold fields with notebooks and phones. This brain, which is itself an act of record-keeping by a non-specialist instrument, files the watchers as part of the phenomenon's documentation: the murmuration's second flock is the crowd beneath it, keeping count."
+  },
+  {
+   "id": "rst-decline",
+   "ring": "roosts",
+   "title": "The decline — a red-listed sky",
+   "date": "2002-01-01",
+   "text": "The hardest numbers in the file are these. Britain's breeding starling population has fallen by about two-thirds — some sixty-seven percent — since the early 1970s, and the species has sat on the UK's Red List of birds of highest conservation concern since 2002. The causes are the usual machinery of farmland change: more intensive agriculture, fewer invertebrate-rich pastures for a bird that feeds its young on soil larvae, fewer nest cavities in tidied buildings and felled trees. The consequence for this brain's subject is direct and must not be sentimentalised: the murmurations of today are performed by a much smaller population than the ones in living memory. The Eastbourne pier's million is a 1998 figure; the Palace Pier counts in the thousands now. Nothing in the Rules ring changes — seven neighbours work at any population — but the phenomenon's scale is set by the bird's fortunes, and the bird, in its native stronghold, is in retreat. The display is not endangered as a behaviour. It is endangered as a common sight."
+  },
+  {
+   "id": "rst-migrants",
+   "ring": "roosts",
+   "title": "The winter visitors — an international flock",
+   "date": "2024-01-01",
+   "text": "A British murmuration is not a local club. The winter flocks are built from two populations: Britain's resident breeders, and a great seasonal immigration of continental birds fleeing colder winters to the east and north — ringing recoveries, birds caught and identified by their leg rings, trace arrivals from as far away as Russia. The January peak in display size is the immigration made visible: the sky is fullest when the visitors are in. This matters beyond demography. It means the phenomenon over a Somerset reedbed is a European event, staged nightly by birds whose summers were spent in other countries' fields — and that the British decline, measured in breeding pairs, is partly masked in winter by birds bred elsewhere, whose own fortunes are counted in other nations' ledgers. The murmuration does not respect the census categories. It assembles whoever winter brings, residents and travellers together, under one set of rules — which is, the physicists would note, exactly what a topological flock is for."
+  },
+  {
+   "id": "rst-america",
+   "ring": "roosts",
+   "title": "Central Park, 1890 — Schieffelin's release",
+   "date": "1890-03-06",
+   "text": "The starling's second continent begins with a documented act. On 6 March 1890, through snow and sleet, Eugene Schieffelin — a New York pharmaceutical manufacturer and chairman of the American Acclimatization Society — released sixty European starlings in Central Park; forty more followed in 1891. The Society's business was introducing useful and interesting foreign species to America, and it released many birds across those decades; the starlings were one line in a programme. The released birds sheltered, that first night, under the eaves of the American Museum of Natural History — the institution's own account preserves the detail — and the species took. What followed is on the next points: a continental population in the hundreds of millions, and a famous explanation of why Schieffelin did it that turns out, on inspection of the primary record, to have been invented half a century later. The release is a fact with documents. The motive, as usually told, is not — and the difference between those two standings is the most instructive thing in this ring."
+  },
+  {
+   "id": "rst-shakespeare",
+   "ring": "roosts",
+   "title": "The Shakespeare story — checked, and found false",
+   "date": "2021-01-01",
+   "text": "The famous version says Schieffelin released the starlings as part of a plan to introduce every bird mentioned in Shakespeare. It is repeated by the Smithsonian, by the American Museum of Natural History, and by half the internet. It is also, on the evidence, a fiction. Literary historians (Guriati and colleagues, 'Shakespeare's Starlings', Environmental Humanities, 2021) searched the record: Schieffelin's release is documented, the Acclimatization Society's programme is documented, and no contemporary source — no letter, minute, newspaper or memoir — connects any of it to Shakespeare. The Bard enters the story in 1948, fifty-eight years after the release, in Edwin Way Teale's 'Days Without Time', offered without evidence. The starling's actual Shakespearean footprint is one line: Hotspur, in Henry IV Part 1, fantasising about teaching a starling to say nothing but 'Mortimer' to goad the king. This brain files the myth at full size because it is the journal-thread the subject arrived with: a claim copied neighbour to neighbour, uncorrupted, by trustworthy institutions, for seventy years — a murmuration of a story — until someone checked the primary record. Check the primary record."
+  },
+  {
+   "id": "rst-continent",
+   "ring": "roosts",
+   "title": "A continent of starlings — the introduction's ledger",
+   "date": "2021-01-01",
+   "text": "From Schieffelin's hundred birds, North America's starlings now number in the hundreds of millions, spread across the continent — among the most successful bird introductions ever recorded, and a genuinely double-edged one. The costs are documented and this brain states them plainly: starlings compete with native cavity-nesting birds for nest holes, gather at feedlots and crops in damaging numbers, and are treated across much of the continent as an agricultural pest. The same species that Britain red-lists as a declining native is culled in America as an invader; both standings are true, in their places, at once. The ledger belongs in the file because the murmuration's story is usually told as pure wonder, and the record is richer than wonder: it contains a measurement triumph, an open question, a declining homeland population, and an introduced population so successful it became a problem — all from one twenty-centimetre bird doing, everywhere, exactly what its rules tell it to do. The bird is not the moral of the story. The rules are."
+  },
+  {
+   "id": "opn-initiation",
+   "ring": "open",
+   "title": "Who starts a turn?",
+   "date": "2014-07-01",
+   "text": "The record shows where turns begin — with a few birds, usually toward the flock's edge — and how they travel. It does not show why those birds turned. A turn's initiator might have glimpsed a falcon the cameras missed, or reacted to a gust, a neighbour's shift, a private impulse; the reconstruction preserves positions and velocities, not perceptions or intentions, and the initiating bird cannot be interviewed. This is the file's sharpest open question because it sits exactly at the joint between the two great findings: the flock has no leader, yet every turn has a beginning, and beginnings have causes. Candidates stand in a row — random fluctuation amplified by criticality; a few better-informed or bolder individuals; external triggers invisible in the data — and the record does not currently choose among them. What would choose: data that knows which bird saw what, or that follows the same individuals across many turns to see whether initiation is a habit or an accident. Until then, 'who starts a turn' remains the murmuration's smallest unanswered question and its most consequential one."
+  },
+  {
+   "id": "opn-leadership",
+   "ring": "open",
+   "title": "Leadership, or its absence",
+   "date": "2008-01-29",
+   "text": "No study has found a leader in a murmuration: no individual whose turns the flock reliably follows, no hierarchy visible in the reconstruction, no position — front, centre — that confers command. The front of a moving flock is not even a fixed place; birds circulate through it. This absence is itself a strong result, the negative space around the Core's claim. But it is bounded by the data's blindness: the reconstructions are anonymous. They cannot test whether some birds — older, more experienced, in better condition — initiate more often than chance, because they cannot tell one bird from another across evenings, or even across minutes. The honest standing is therefore two-layered: leadership as command is excluded by everything measured; leadership as a statistical bias — some individuals mattering more, oftener — is untested, because the instrument that found the rules cannot see the individuals. The Open ring keeps both layers printed, since popular accounts routinely collapse them into 'scientists prove there is no leader', which is one layer more than the record says."
+  },
+  {
+   "id": "opn-identity",
+   "ring": "open",
+   "title": "The anonymous dataset — positions without biographies",
+   "date": "2008-01-01",
+   "text": "Every fact in the Rules ring was extracted from data that does not know who anyone is. STARFLAG's reconstructions give each bird a trajectory, not an identity: no age, no sex, no history, no way to know whether the bird at the flock's edge tonight is the bird that was there last night, or whether it has survived three winters or three weeks. This anonymity is the method's strength — wild birds, unhandled, behaving naturally — and its ceiling. Whole classes of question are invisible to it: learning (do young birds flock worse?), senescence, personality, kinship, the transmission of roost knowledge from veterans to first-winter birds. The information-centre hypothesis, among others, may be untestable at the level where it lives — individual birds knowing individual things — with data that has no individuals in it. The file's open frontier is therefore partly an instrumentation problem wearing a biological costume: the next dataset needs names. Lightweight tags and modern computer vision are beginning to promise them; the murmuration's second measurement revolution, when it comes, will be biographical."
+  },
+  {
+   "id": "opn-why",
+   "ring": "open",
+   "title": "The why, restated as open",
+   "date": "2024-01-01",
+   "text": "The Why ring's accounts — defence, dilution, warmth, information, the social, the null — are gathered here under their collective standing: unresolved. This is not a temporary embarrassment in an otherwise finished file; it is the file's actual frontier, and it has resisted fifty years of attention from people who understood the phenomenon deeply. The difficulty is structural. The hypotheses are not mutually exclusive — a display can defend, inform and assemble at once — and their predictions overlap so heavily that most observations fit several of them. What would separate them is the kind of evidence the file is short of: individual-level data (who benefits, who pays), controlled comparison (flocks with and without the putative benefit), and the energy ledger measured rather than inferred. Until such evidence arrives, this brain's Why ring is a map of standings, not a podium. Heppner's fifty-year admission is filed here as the ring's epitaph and its standard of honesty: in this file, 'we do not know yet' is a finding, printed at full size."
+  },
+  {
+   "id": "opn-drop",
+   "ring": "open",
+   "title": "The signal to drop",
+   "date": "2024-12-01",
+   "text": "The display's end is as coordinated as its turns and far less examined. After the last pass, the flock pours into the roost — not bird by bird but as a collective decision, executed in minutes. What carries that decision? A light threshold is the obvious candidate: the display is timed to dusk, and some critical dimness might release the descent the way it releases the gathering. But the drop's timing varies with weather and evening in ways a simple threshold may not capture, and no study in the record has isolated the trigger — whether it is light, or the flock's own state (a quorum of readiness, propagated like a turn), or the arrival of the last streams from the feeding grounds. The question is the initiation problem wearing its other coat: the flock's biggest collective act, performed nightly, on a signal nobody has identified. It is kept here, named and unanswered, as a standing invitation — the drop is the easiest of the open questions to watch and the least watched, because by the time it happens, the watchers are looking at an emptying sky."
+  },
+  {
+   "id": "opn-scale",
+   "ring": "open",
+   "title": "Beyond the reconstruction — the largest flocks",
+   "date": "2010-07-06",
+   "text": "The rules in this file were measured on flocks of up to a few thousand birds, reconstructed whole. The displays that made the phenomenon famous run to tens and hundreds of thousands. Whether the seven-neighbour rule, the scale-free correlations and the turning waves hold unchanged at that scale is an extrapolation, not a measurement — the scale-free result is suggestive precisely because it predicts they should (a correlation length set by flock size has no built-in ceiling), but prediction is not observation, and the interior of a hundred-thousand-bird flock is a place no instrument has yet read. There may be structure at scale that small flocks cannot show: sub-flocks with their own dynamics, boundaries between semi-independent bodies, limits where the telephone finally garbles. The Somerset millions, if they return, would be the test bed. Until a method exists to reconstruct them, the honest statement of the file's reach is: the rules are proven for flocks you can photograph whole, and believed — on stated grounds — for the ones you cannot."
+  },
+  {
+   "id": "opn-energy",
+   "ring": "open",
+   "title": "The energy ledger, unmeasured",
+   "date": "2024-01-01",
+   "text": "The Why ring's audit rests on an inference: that the display is expensive. It must be — flight is costly, the display is long, the season is lean — but the actual ledger has never been measured in a displaying starling. No heart-rate trace, no metabolic telemetry, no doubly-labelled-water budget for a bird in a murmuration exists in the record this brain is built from; nor is there a measurement of any aerodynamic benefit or cost of flying in the flock's shifting geometry, of the kind that has been made for birds in formation. The gap matters because the cost-benefit shape of the display is the why-question's skeleton: if the display turned out to be cheap — riding evening air, say, in ways the geometry secretly subsidises — the null hypothesis would strengthen overnight; if it is as expensive as inferred, the functional accounts must pay a high and specific price. A question whose central quantity is unmeasured is not a failure of the field; it is a map coordinate. It is filed here so the next instrument knows where to go."
+  },
+  {
+   "id": "opn-individual",
+   "ring": "open",
+   "title": "Individual differences — the birds are not interchangeable",
+   "date": "2024-01-01",
+   "text": "The models treat starlings as identical particles with wings; the birds are not. In other group-living animals — fish schools most thoroughly — individuals differ consistently: some habitually ride at the front, some at the centre; boldness and speed are repeatable traits, and a group's behaviour depends on its mixture. For starlings in murmurations, almost none of this is in the record, for the reason the identity point gives: the data cannot tell the birds apart. The open questions queue up behind that single limitation. Do the same birds initiate turns repeatedly? Do first-winter birds occupy worse positions — the edge, where the falcon shops? Do flocks sort themselves, veterans and novices, in ways the anonymous reconstruction averages away? Each question is small, empirical and currently unanswerable, and together they mark the difference between the murmuration as physics — where the particles are interchangeable and the laws are clean — and the murmuration as biology, where they are not and it is not. The file's next edition, whoever writes it, will be about the birds."
+  },
+  {
+   "id": "opn-wave",
+   "ring": "open",
+   "title": "The agitation wave's trigger",
+   "date": "2011-01-01",
+   "text": "The dark bands under attack are described, modelled and explained as rolling — but their ignition is not understood. A turn wave begins with a few birds and propagates by the spin mechanism; an agitation wave begins when a falcon presses, somewhere in the flock's body, and organises into successive bands moving away from the threat. Are the two waves the same machinery under two triggers — one system for turning, fired by course changes and by alarm alike — or does the attacked flock run a second, distinct propagation, with its own threshold and speed? The record distinguishes the phenomena by context more than by mechanism, and the threshold question is open in both directions: how much alarm, perceived by how many birds, starts a band, and why does the banding repeat in pulses rather than settling into one continuous response? The question is filed here rather than in the Falcon ring because the Falcon ring's contents are findings, and this is not one yet. It is a seam in the record, visible where two well-measured behaviours meet and their join has not been measured at all."
+  },
+  {
+   "id": "opn-door",
+   "ring": "open",
+   "title": "What would close the file",
+   "date": "2026-11-30",
+   "text": "The open questions in this ring share a shape: nearly all of them wait on the same instrument — a way to follow known individuals through a whole display, at scale, without changing their behaviour. That instrument is becoming imaginable: tags light enough for a twenty-gram bird, loggers that record position and acceleration, computer vision that can hold an identity through a turn. When it arrives, the initiation question, the leadership question, the individual-differences question and the information-centre hypothesis all become testable in a single dataset — the murmuration's second measurement revolution, biographical where the first was geometrical. Until then the file stands as this brain leaves it: the phenomenon described, the how measured to an enviable standard, the why honestly open, and the whole thing still performing, free of charge, over a roost near anyone who cares to stand in a cold field at dusk and watch. The starlings are not waiting for the answer. They hold their seven neighbours, and the large shape takes care of itself. This sphere is the record of what we know about how — and an honest map of what we don't."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "dsp-what",
+   "why": "The Core states the answer; this point states the phenomenon the answer has to explain."
+  },
+  {
+   "from": "dsp-what",
+   "to": "dsp-season",
+   "why": "The phenomenon is seasonal: the display exists only in the cold months when the roosts fill."
+  },
+  {
+   "from": "dsp-what",
+   "to": "dsp-shapes",
+   "why": "The shapes are the phenomenon's visible form — the first thing any witness, or any theory, meets."
+  },
+  {
+   "from": "dsp-name",
+   "to": "dsp-what",
+   "why": "The word names the thing: collective noun and sound-word for the display itself."
+  },
+  {
+   "from": "dsp-name",
+   "to": "dsp-sound",
+   "why": "The name records the sound: murmuratio is the murmur of the wings this point describes."
+  },
+  {
+   "from": "dsp-season",
+   "to": "dsp-dusk",
+   "why": "The season sets the stage; the hour sets the moment — the display is timed to failing light."
+  },
+  {
+   "from": "dsp-dusk",
+   "to": "dsp-drop",
+   "why": "The hour ends in the drop: the display performs in the last light and then pours into the roost."
+  },
+  {
+   "from": "dsp-arrival",
+   "to": "dsp-what",
+   "why": "The gathering is how the phenomenon assembles — arrivals merging into the single body."
+  },
+  {
+   "from": "dsp-arrival",
+   "to": "dsp-shapes",
+   "why": "Merging arrivals are part of the shapes: the body grows and folds as new flocks fold in."
+  },
+  {
+   "from": "dsp-shapes",
+   "to": "dsp-sizes",
+   "why": "Shapes at every size: the same fluid forms appear in flocks of hundreds and of tens of thousands."
+  },
+  {
+   "from": "dsp-sizes",
+   "to": "dsp-bird",
+   "why": "Scale is carried by an ordinary bird: the performer's identity disciplines every big number."
+  },
+  {
+   "from": "dsp-bird",
+   "to": "dsp-what",
+   "why": "The bird defines the phenomenon's owner: Sturnus vulgaris, and no other species performs it this way."
+  },
+  {
+   "from": "dsp-sound",
+   "to": "dsp-dusk",
+   "why": "The murmur belongs to the hour: it is heard at dusk, from underneath, as the flock wheels in the last light."
+  },
+  {
+   "from": "dsp-drop",
+   "to": "dsp-dawn",
+   "why": "The drop and the dawn are the night's two brackets: a collective descent, a brisk collective leaving."
+  },
+  {
+   "from": "dsp-dawn",
+   "to": "dsp-season",
+   "why": "Dawn and dusk repeat daily inside the season: the roost's rhythm is the display's frame."
+  },
+  {
+   "from": "msr-selous",
+   "to": "msr-gap",
+   "why": "Selous's telepathy marks the limit of the unaided eye; the gap explains what the eye was missing."
+  },
+  {
+   "from": "msr-gap",
+   "to": "msr-starflag",
+   "why": "The measurement problem is what STARFLAG was built to solve — correspondence, in three dimensions, at dusk."
+  },
+  {
+   "from": "msr-starflag",
+   "to": "msr-rooftop",
+   "why": "The collaboration's instrument was a rooftop: fixed cameras beside the Termini roost, three winters running."
+  },
+  {
+   "from": "msr-rooftop",
+   "to": "msr-reconstruction",
+   "why": "The rooftop's photographs became the reconstruction — every bird a point with a position and a velocity."
+  },
+  {
+   "from": "msr-reconstruction",
+   "to": "msr-structure",
+   "why": "The reconstruction's first yield was structure: a flock arranged like a liquid, not a crystal."
+  },
+  {
+   "from": "core",
+   "to": "msr-starflag",
+   "why": "The Core's answer was measured, not guessed — by this collaboration, on this roof."
+  },
+  {
+   "from": "msr-boids",
+   "to": "msr-vicsek",
+   "why": "Boids showed local rules suffice; Vicsek showed the order they make can appear at a sharp threshold."
+  },
+  {
+   "from": "msr-models",
+   "to": "msr-boids",
+   "why": "The Groningen models descend from Reynolds: the same three-rule family, tuned against real flocks."
+  },
+  {
+   "from": "msr-robot",
+   "to": "msr-gap",
+   "why": "The robot falcon answers the observation problem from the other side: if attacks won't come to the cameras, send a controlled one."
+  },
+  {
+   "from": "msr-parisi",
+   "to": "msr-starflag",
+   "why": "The author list diagnoses the method: condensed-matter physics, carried up the museum stairs."
+  },
+  {
+   "from": "msr-selous",
+   "to": "msr-starflag",
+   "why": "Telepathy to topology in seventy-five years: STARFLAG is the instrument Selous did not have."
+  },
+  {
+   "from": "core",
+   "to": "rul-seven",
+   "why": "The Core's claim is this point's measurement: six or seven neighbours, counted, not distanced."
+  },
+  {
+   "from": "rul-seven",
+   "to": "rul-spacing",
+   "why": "The rule rests on this test: spacing stretched from 0.7 to 1.5 metres and the count did not move."
+  },
+  {
+   "from": "rul-seven",
+   "to": "rul-topological",
+   "why": "The rule's name and its payoff: topological interaction is what survives a falcon's stretching of the flock."
+  },
+  {
+   "from": "rul-spacing",
+   "to": "rul-anisotropy",
+   "why": "The same dataset, turned sideways: the count is constant, but the directions it is gathered from are not equal."
+  },
+  {
+   "from": "rul-topological",
+   "to": "rul-three",
+   "why": "The count says how many; the three steering rules say what each bird does with them."
+  },
+  {
+   "from": "rul-three",
+   "to": "rul-banking",
+   "why": "The rules in a real body need banking: flat-turning model birds fail to hold the flock's shape."
+  },
+  {
+   "from": "rul-banking",
+   "to": "rul-wave",
+   "why": "Banking is the wave's handwriting: a turning bird tilts, and the tilt is what a watcher sees propagate."
+  },
+  {
+   "from": "rul-anisotropy",
+   "to": "rul-turnstart",
+   "why": "A visual animal turns first where it sees first: initiation at the edge fits a flock wired by eyesight."
+  },
+  {
+   "from": "rul-scalefree",
+   "to": "rul-telephone",
+   "why": "The scaling law in plain words: correlation without a range limit is a telephone that never garbles."
+  },
+  {
+   "from": "rul-scalefree",
+   "to": "rul-criticality",
+   "why": "Scale-free correlations are the signature the criticality reading is built on."
+  },
+  {
+   "from": "rul-telephone",
+   "to": "rul-wave",
+   "why": "The uncorrupted telephone, timed: the wave is the information arriving, at twenty to forty metres a second."
+  },
+  {
+   "from": "rul-criticality",
+   "to": "rul-spin",
+   "why": "The spin model is criticality made mechanical: inertia in the turning state is what keeps the wave alive."
+  },
+  {
+   "from": "rul-turnstart",
+   "to": "rul-wave",
+   "why": "Where turns begin, and then how they travel: initiation is local, propagation is the wave."
+  },
+  {
+   "from": "rul-wave",
+   "to": "rul-spin",
+   "why": "The wave's refusal to fade is the fact; the spin model is the current explanation of the fact."
+  },
+  {
+   "from": "core",
+   "to": "fal-peregrine",
+   "why": "The falcon is the perturbation the whole system is tuned to answer — the Core's third clause made flesh."
+  },
+  {
+   "from": "fal-peregrine",
+   "to": "fal-catalogue",
+   "why": "Frequent attacks at a predictable roost gave researchers the sample: 182 hunts, filmed and sorted."
+  },
+  {
+   "from": "fal-catalogue",
+   "to": "fal-flash",
+   "why": "The catalogue's first manoeuvre: the outward burst that empties the falcon's aim point."
+  },
+  {
+   "from": "fal-catalogue",
+   "to": "fal-vacuum",
+   "why": "The catalogue's geometry lesson: a shaped hole and a drawn-out cordon around the attacker."
+  },
+  {
+   "from": "fal-flash",
+   "to": "fal-blackening",
+   "why": "Burst and darkening are siblings: the two fastest visible answers in the repertoire."
+  },
+  {
+   "from": "fal-blackening",
+   "to": "fal-waves",
+   "why": "The darkening travels: blackening organised into bands is the agitation wave."
+  },
+  {
+   "from": "fal-waves",
+   "to": "fal-rolling",
+   "why": "The waves' composition is the surprise: rolling birds, not bunching ones — this point overturns the reading of the last."
+  },
+  {
+   "from": "fal-rolling",
+   "to": "fal-blackening",
+   "why": "The correction points back: every historical report of 'bunching' was this tilt, misread."
+  },
+  {
+   "from": "fal-vacuum",
+   "to": "fal-split",
+   "why": "Hole and fission are one logic at two scales: make space around the hunter, then divide around its line."
+  },
+  {
+   "from": "fal-split",
+   "to": "fal-catalogue",
+   "why": "Split and rejoin complete the repertoire the catalogue names."
+  },
+  {
+   "from": "fal-success",
+   "to": "fal-catalogue",
+   "why": "The rate judges the repertoire: the manoeuvres exist, and three hunts in four fail."
+  },
+  {
+   "from": "fal-confusion",
+   "to": "fal-success",
+   "why": "Confusion is the inference; the 23 percent is the arithmetic it is inferred from."
+  },
+  {
+   "from": "fal-other",
+   "to": "fal-peregrine",
+   "why": "The ring's deep data are Roman; this point keeps the cast complete — other hunters, other roosts, same repertoire."
+  },
+  {
+   "from": "core",
+   "to": "why-question",
+   "why": "The Core answers the how; this point guards the why, which the record leaves open on purpose."
+  },
+  {
+   "from": "why-question",
+   "to": "why-defence",
+   "why": "The leading account stands first in the ring it has not closed."
+  },
+  {
+   "from": "why-defence",
+   "to": "why-dilution",
+   "why": "Defence has a floor of pure arithmetic beneath its manoeuvres: risk divided by the flock."
+  },
+  {
+   "from": "why-defence",
+   "to": "why-timing",
+   "why": "Defence explains the exposure; timing explains why the exposure is scheduled at dusk."
+  },
+  {
+   "from": "why-dilution",
+   "to": "why-question",
+   "why": "Dilution explains the gathering but not the performance — the gap that keeps the question open."
+  },
+  {
+   "from": "why-warmth",
+   "to": "why-information",
+   "why": "The two classic roost hypotheses, side by side: one about the night's cold, one about the morning's knowledge."
+  },
+  {
+   "from": "why-information",
+   "to": "why-social",
+   "why": "Information shades into the social: a roost that exchanges news is also a flock assembling itself."
+  },
+  {
+   "from": "why-social",
+   "to": "why-question",
+   "why": "Speculation is kept on the map because the falcon-free displays are data the leading account must absorb."
+  },
+  {
+   "from": "why-energy",
+   "to": "why-question",
+   "why": "The cost audit is the question's spine: the benefit is unmeasured precisely because the cost is not."
+  },
+  {
+   "from": "why-energy",
+   "to": "why-null",
+   "why": "The audit both wounds and spares the null: forty-five minutes is not trivial, but arrival must be paid for somehow."
+  },
+  {
+   "from": "why-null",
+   "to": "why-question",
+   "why": "The null is the open question's strictest form: perhaps the display is not for anything."
+  },
+  {
+   "from": "why-timing",
+   "to": "why-defence",
+   "why": "The solved corner leans on the leading account: the dusk band is defined partly by the predator's failing light."
+  },
+  {
+   "from": "rst-rome",
+   "to": "rst-map",
+   "why": "Rome is the mapped roost par excellence: fixed, famous, and counted by professionals and watchers alike."
+  },
+  {
+   "from": "rst-somerset",
+   "to": "rst-map",
+   "why": "The Levels' roosts are held in the citizen record: reserves log them, watchers report them nightly."
+  },
+  {
+   "from": "rst-brighton",
+   "to": "rst-gretna",
+   "why": "Pier and plain: the two British scales — thousands over Brighton now, a reported million on the move at Gretna."
+  },
+  {
+   "from": "rst-gretna",
+   "to": "rst-map",
+   "why": "A mobile roost can only be tracked by a network: Gretna is why the citizen map exists."
+  },
+  {
+   "from": "rst-map",
+   "to": "rst-decline",
+   "why": "The watchers' counts are the decline's evidence: the shrinking sky is measured by the people standing under it."
+  },
+  {
+   "from": "rst-decline",
+   "to": "rst-migrants",
+   "why": "The decline is a breeding-population figure, masked in winter by the visitors — the two points keep each other honest."
+  },
+  {
+   "from": "rst-migrants",
+   "to": "rst-rome",
+   "why": "Rome's millions are the same phenomenon at the other end of the flyway: winter gatherings of far-flung birds."
+  },
+  {
+   "from": "rst-america",
+   "to": "rst-shakespeare",
+   "why": "The documented release and its undocumented motive: the next point is this one's audit."
+  },
+  {
+   "from": "rst-shakespeare",
+   "to": "rst-america",
+   "why": "The audit points back: what survives checking is the release itself — sixty birds, 6 March 1890."
+  },
+  {
+   "from": "rst-shakespeare",
+   "to": "rst-continent",
+   "why": "The myth explains the introduction poetically; the ledger explains it factually — the continent of birds is real either way."
+  },
+  {
+   "from": "rst-continent",
+   "to": "rst-decline",
+   "why": "One species, two standings: culled as a pest there, red-listed as a native here — the contrast closes the ring."
+  },
+  {
+   "from": "core",
+   "to": "opn-initiation",
+   "why": "The Core says no leader; this point asks the question that fact leaves behind — then who starts?"
+  },
+  {
+   "from": "opn-initiation",
+   "to": "opn-leadership",
+   "why": "Initiation without command: the two questions are one question at two resolutions."
+  },
+  {
+   "from": "opn-leadership",
+   "to": "opn-identity",
+   "why": "Leadership-as-bias is untestable for a stated reason: the dataset has no names in it."
+  },
+  {
+   "from": "opn-identity",
+   "to": "opn-individual",
+   "why": "Anonymity is why individual differences are an open frontier rather than a chapter."
+  },
+  {
+   "from": "opn-identity",
+   "to": "opn-energy",
+   "why": "The energy ledger needs instrumented individuals; the anonymous dataset cannot supply them."
+  },
+  {
+   "from": "opn-why",
+   "to": "opn-initiation",
+   "why": "The open why and the open who: the file's two frontiers, filed adjacently on purpose."
+  },
+  {
+   "from": "opn-drop",
+   "to": "opn-initiation",
+   "why": "The drop is the initiation problem's other coat: a collective act on an unidentified signal."
+  },
+  {
+   "from": "opn-scale",
+   "to": "opn-door",
+   "why": "The scale limit is an instrument limit; the door point names the instrument that would lift it."
+  },
+  {
+   "from": "opn-individual",
+   "to": "opn-door",
+   "why": "Individual differences become testable exactly when the biographical dataset arrives."
+  },
+  {
+   "from": "opn-wave",
+   "to": "opn-initiation",
+   "why": "Two propagations, one unmeasured join: the wave question and the initiation question share a seam."
+  },
+  {
+   "from": "opn-door",
+   "to": "opn-why",
+   "why": "What would close the file would also, at last, grade the Why ring's standings into findings."
+  },
+  {
+   "from": "dsp-what",
+   "to": "rst-rome",
+   "why": "The phenomenon's most documented stage: Rome's roost is where the display was watched, filmed and finally measured."
+  },
+  {
+   "from": "dsp-name",
+   "to": "rst-shakespeare",
+   "why": "The name's warning, cashed: a word can be a misnomer that stuck, and a story can be a fiction that flocked."
+  },
+  {
+   "from": "dsp-bird",
+   "to": "rst-decline",
+   "why": "The ordinary bird has an extraordinary ledger: this point's species is the decline point's subject."
+  },
+  {
+   "from": "dsp-sound",
+   "to": "rst-map",
+   "why": "The murmur is what the watchers come for: the sound is half the spectacle the citizen record exists to witness."
+  },
+  {
+   "from": "dsp-arrival",
+   "to": "msr-structure",
+   "why": "The gathering as measured: merging and splitting over the roost is in the structural record, not just in watchers' prose."
+  },
+  {
+   "from": "dsp-arrival",
+   "to": "why-null",
+   "why": "The arrival is the null hypothesis's home ground: this point states the fact the null is built from."
+  },
+  {
+   "from": "dsp-shapes",
+   "to": "msr-models",
+   "why": "The shapes are the models' exam: a simulation passes when its virtual flock pours and folds like this."
+  },
+  {
+   "from": "dsp-sizes",
+   "to": "msr-reconstruction",
+   "why": "The measured end of the size range is the reconstruction's: hundreds to a few thousand, bird by bird."
+  },
+  {
+   "from": "dsp-sizes",
+   "to": "opn-scale",
+   "why": "The reported end of the size range is the open question: millions claimed, thousands reconstructed."
+  },
+  {
+   "from": "dsp-dusk",
+   "to": "why-timing",
+   "why": "The hour is the why's solved corner: the dusk point states the timing, the timing point explains it."
+  },
+  {
+   "from": "dsp-drop",
+   "to": "opn-drop",
+   "why": "The drop as phenomenon, and as question: what the Display ring describes, the Open ring asks."
+  },
+  {
+   "from": "dsp-dawn",
+   "to": "why-information",
+   "why": "The dawn is where the information centre would sign its name: departures are the following behaviour's stage."
+  },
+  {
+   "from": "msr-selous",
+   "to": "rul-seven",
+   "why": "Telepathy's replacement: the answer to Selous is a count of seven, measured seventy-five years later."
+  },
+  {
+   "from": "msr-gap",
+   "to": "opn-identity",
+   "why": "The measurement problem's residue: correspondence was solved for positions, not for identities."
+  },
+  {
+   "from": "msr-rooftop",
+   "to": "rst-rome",
+   "why": "The instrument stood where the roost is: Palazzo Massimo, beside Termini, for the birds this point counts."
+  },
+  {
+   "from": "msr-reconstruction",
+   "to": "rul-seven",
+   "why": "The reconstruction is the rule's evidence: no 3D positions, no topological finding."
+  },
+  {
+   "from": "msr-structure",
+   "to": "rul-scalefree",
+   "why": "Structure first, then dynamics: the liquid arrangement is the medium the correlations run in."
+  },
+  {
+   "from": "msr-boids",
+   "to": "rul-three",
+   "why": "Reynolds authored the three rules as animation; the flock data later adopted them as mechanism."
+  },
+  {
+   "from": "msr-boids",
+   "to": "rul-topological",
+   "why": "The model's one wrong default: boids sensed by distance, and the real birds corrected them to a count."
+  },
+  {
+   "from": "msr-vicsek",
+   "to": "rul-criticality",
+   "why": "The threshold model is the criticality reading's template: Vicsek drew the shape the data later fitted."
+  },
+  {
+   "from": "msr-vicsek",
+   "to": "msr-parisi",
+   "why": "The physics lineage in one edge: Vicsek's transition, Parisi's science, one author list apart."
+  },
+  {
+   "from": "msr-models",
+   "to": "fal-rolling",
+   "why": "The models' finest hour: rolling birds, ball birds, and the bands that vanish — the Falcon ring's centre is a model result."
+  },
+  {
+   "from": "msr-robot",
+   "to": "fal-catalogue",
+   "why": "Provocation extends the catalogue: the robot falcon lets the repertoire be triggered, timed and compared."
+  },
+  {
+   "from": "msr-parisi",
+   "to": "rul-criticality",
+   "why": "The Nobel name marks the toolkit: criticality is condensed-matter language, and this point says whose it was."
+  },
+  {
+   "from": "rul-topological",
+   "to": "fal-peregrine",
+   "why": "Ballerini's own argument: the topological rule is indispensable against the perturbation named here — predation."
+  },
+  {
+   "from": "rul-banking",
+   "to": "fal-rolling",
+   "why": "The tilt inside the turn is the bands' substance: banking here, rolling there, one mechanics."
+  },
+  {
+   "from": "rul-anisotropy",
+   "to": "msr-reconstruction",
+   "why": "The blind angle was found in the reconstruction's geometry: neighbours weighted by where a bird can see."
+  },
+  {
+   "from": "rul-criticality",
+   "to": "fal-catalogue",
+   "why": "Maximal responsiveness, cashed: the repertoire's speed is criticality with a falcon in it."
+  },
+  {
+   "from": "rul-turnstart",
+   "to": "opn-initiation",
+   "why": "Where turns begin is measured; why those birds is not — the edge leads straight to the open question."
+  },
+  {
+   "from": "rul-wave",
+   "to": "fal-waves",
+   "why": "One propagation, two triggers: the turning wave and the agitation wave are kin, and the Falcon ring shows the working dress."
+  },
+  {
+   "from": "rul-spin",
+   "to": "opn-wave",
+   "why": "The spin model explains the turn wave's stamina; whether it also runs the agitation wave is the open seam."
+  },
+  {
+   "from": "fal-peregrine",
+   "to": "rst-rome",
+   "why": "The falcon's office is the measured roost: Termini's attacks are frequent because Termini's flock is reliable."
+  },
+  {
+   "from": "fal-success",
+   "to": "why-defence",
+   "why": "The rate is the leading account's best evidence: 23 percent is the defence hypothesis's Exhibit A."
+  },
+  {
+   "from": "fal-confusion",
+   "to": "why-dilution",
+   "why": "Two mechanisms of safety in numbers: confusion attacks the falcon's aim, dilution divides its success."
+  },
+  {
+   "from": "fal-other",
+   "to": "rst-brighton",
+   "why": "The British cast is named in the Sussex record: peregrines and sparrowhawks over the piers."
+  },
+  {
+   "from": "fal-other",
+   "to": "fal-catalogue",
+   "why": "The catalogue is Roman; the repertoire is general — other hunters at other roosts draw the same moves."
+  },
+  {
+   "from": "why-defence",
+   "to": "fal-peregrine",
+   "why": "The leading account's home ground: the falcon is why defence leads."
+  },
+  {
+   "from": "why-warmth",
+   "to": "rst-somerset",
+   "why": "Warmth's best exhibit is the reedbed: sheltered, still, over water — the Levels' roosts are the hypothesis's architecture."
+  },
+  {
+   "from": "why-warmth",
+   "to": "why-question",
+   "why": "Warmth pays for the roost, not the flight: the distinction is one of the question's load-bearing walls."
+  },
+  {
+   "from": "why-information",
+   "to": "opn-why",
+   "why": "The information centre's standing is the open why in historical dress: fifty years, influential, unproven here."
+  },
+  {
+   "from": "why-social",
+   "to": "dsp-arrival",
+   "why": "The social account reads the gathering itself as the behaviour: assembly as the flock's daily self-renewal."
+  },
+  {
+   "from": "why-energy",
+   "to": "opn-energy",
+   "why": "The audit asserts a cost; the open point confesses it has never been metered."
+  },
+  {
+   "from": "rst-rome",
+   "to": "fal-peregrine",
+   "why": "City, roost, hunter: Rome's millions draw Rome's falcons, and the record holds both."
+  },
+  {
+   "from": "rst-somerset",
+   "to": "why-dilution",
+   "why": "Six million reported birds is dilution's landscape: at that scale the arithmetic stops being abstract."
+  },
+  {
+   "from": "msr-robot",
+   "to": "opn-wave",
+   "why": "Provocation is the tool that could probe the agitation wave's trigger: a falcon that attacks on cue."
+  },
+  {
+   "from": "rul-spacing",
+   "to": "msr-reconstruction",
+   "why": "The spacing range is a reconstruction statistic: 0.7 to 1.5 metres, read off thousands of rebuilt birds."
+  },
+  {
+   "from": "rul-telephone",
+   "to": "fal-waves",
+   "why": "The uncorrupted telephone at work: under attack, the far side of the flock still hears — the bands prove it."
+  },
+  {
+   "from": "fal-flash",
+   "to": "rul-wave",
+   "why": "The flash is the turning machinery in emergency mode: the same relay, fired by alarm instead of course."
+  },
+  {
+   "from": "fal-vacuum",
+   "to": "rul-topological",
+   "why": "Only a topological flock can open a shaped hole: stretch the spacing and the coupling must survive it."
+  },
+  {
+   "from": "fal-split",
+   "to": "dsp-arrival",
+   "why": "Fission and arrival are the same motion in two moods: bodies of birds merging and parting by the neighbour rule."
+  },
+  {
+   "from": "fal-confusion",
+   "to": "fal-vacuum",
+   "why": "The vacuum is confusion built from space: a falcon with nothing near it has nothing to lock onto."
+  },
+  {
+   "from": "rst-brighton",
+   "to": "dsp-dusk",
+   "why": "The pier performance is the dusk point with an address: the last light over the sea, nightly, in town."
+  },
+  {
+   "from": "rst-gretna",
+   "to": "rst-rome",
+   "why": "The two great gatherings: one fixed by a station, one moving across a plain — the record's two poles."
+  },
+  {
+   "from": "rst-migrants",
+   "to": "rst-somerset",
+   "why": "The Levels' January peak is the immigration made visible: residents plus travellers from as far as Russia."
+  },
+  {
+   "from": "rst-america",
+   "to": "dsp-bird",
+   "why": "The released birds were this point's species: Sturnus vulgaris, the ordinary bird, on a new continent."
+  },
+  {
+   "from": "rst-continent",
+   "to": "dsp-sizes",
+   "why": "The size story's outer bound: from sixty released birds to a continental population in the hundreds of millions."
+  },
+  {
+   "from": "opn-leadership",
+   "to": "rul-seven",
+   "why": "No leader is the rule's corollary: a flock wired by counts has no socket for a commander."
+  },
+  {
+   "from": "opn-drop",
+   "to": "why-timing",
+   "why": "The drop's trigger may hide in the timing's constraints: light is the suspect both points share."
+  },
+  {
+   "from": "opn-scale",
+   "to": "rul-scalefree",
+   "why": "The extrapolation is the scale-free claim itself: a correlation length set by flock size predicts no ceiling — unproven at the top."
+  },
+  {
+   "from": "opn-energy",
+   "to": "dsp-drop",
+   "why": "The ledger runs to the drop: every minute of display is spent before the descent, and none of it is metered."
+  },
+  {
+   "from": "opn-individual",
+   "to": "rul-anisotropy",
+   "why": "Individuals would occupy the anisotropic field differently: who rides in the blind angle is a biography question."
+  },
+  {
+   "from": "opn-wave",
+   "to": "rul-wave",
+   "why": "The seam, stated as an edge: one propagation machinery or two — turn wave here, agitation wave there."
+  }
+ ]
+}

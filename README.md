@@ -77,6 +77,8 @@ standard, showcased on their own Instagram page,
 | **The Starry Night** *(Art Brain)* | Vincent van Gogh, 1889 — the dawn watched from a barred, east-facing asylum window and rebuilt from memory: Venus over the Alpilles, the village that was never in that valley, the cypress like a black flame, a sky in impossible motion, and the road from a canvas its maker thought a failure to the most loved night in art. 78 points, 148 connections, 7 rings. | [starry-night-brain.html](starry-night-brain.html) |
 | **Dracula** *(Book Brain)* | Bram Stoker, 1897 — the Count, the hunters, the prey, and the letters and journals that hunt him; the places, the folklore sources, and the book's long afterlife. 80 points, 162 connections, 7 rings. | [dracula-brain.html](dracula-brain.html) |
 | **The Great Wave off Kanagawa** *(Art Brain)* | Katsushika Hokusai, c. 1831 — the wave that never breaks, the boats, Mount Fuji, the woodblock making, the Prussian blue, the many impressions, and the image's journey around the world. 73 points, 126 connections, 7 rings. | [great-wave-brain.html](great-wave-brain.html) |
+| **The Voynich Manuscript** *(Book Brain)* | The undeciphered codex, Beinecke MS 408 — parchment carbon-dated 1404–1438, an alphabet of some twenty-five signs and some 38,000 words no one has read: the object, the pictures, the script's statistics, the owners, and a century of decipherments, each filed as a claim with its reception. 81 points, 159 connections, 7 rings. | [voynich-brain.html](voynich-brain.html) |
+| **The Ghent Altarpiece** *(Art Brain)* | Hubert and Jan van Eyck, completed 1432 — the most frequently stolen artwork in history: hidden from iconoclasts, seized for Paris, sold to Berlin, sawn apart, named in the Treaty of Versailles, rescued from a salt mine — and its Just Judges panel, stolen for ransom in 1934, still missing. 82 points, 163 connections, 7 rings. | [ghent-altarpiece-brain.html](ghent-altarpiece-brain.html) |
 
 ## Elsewhere Brains — Nyx's own subjects
 
@@ -97,6 +99,20 @@ hers; and nothing handed to you more settled than it is.
 | **Jazz** | America's classical music — from Congo Square's drums to the present tense: the sound taken apart piece by piece, ten eras from Dixieland to the global now, ten giants, the riverboats and clubs that raised it, the craft of playing it, and the legacy that keeps renewing it. 91 points, 200 connections, 8 rings. | [jazz-brain.html](jazz-brain.html) |
 | **Pompeii** | A working Roman town — bakers, fullers, politicians, children and the enslaved — buried by Vesuvius in 79 CE and read back, word by word, over two and a half centuries of digging; and the warning it still delivers to the 600,000 people who now live inside the volcano's red zone. 85 points, 160 connections, 7 rings. | [pompeii-brain.html](pompeii-brain.html) |
 | **The Wow! Signal** | Seventy-two seconds, then silence — on 15 August 1977 the Big Ear radio telescope logged a signal thirty times stronger than background, on the hydrogen line, rising and falling exactly as a fixed point in the sky should; Jerry Ehman circled the printout and wrote "Wow!" It has never repeated, in fifty searches since. 73 points, 128 connections, 7 rings. | [wow-signal-brain.html](wow-signal-brain.html) |
+| **Starling Murmurations** | Seven neighbours, no leader — the dusk displays of the European starling, measured at last by STARFLAG's rooftop cameras: the topological rule, the scale-free flock, the turning wave, the falcon's one-in-four hunts, and the explanations, each labelled at its standing. 75 points, 149 connections, 7 rings. | [murmurations-brain.html](murmurations-brain.html) |
+
+## Historical Brains — the deep past, mapped
+
+A fourth shelf, on its own page, [Historical Brains](https://veritaso.github.io/historical-brains/):
+the deep past held to the same standard — the record separated from the
+legend, every ancient number filed with its claimant, every silence stated
+as silence. Most of that shelf is the cases and Elsewhere brains above,
+wearing their history; the Library of Alexandria is the first brain built
+for that shelf alone.
+
+| Brain | The subject | File |
+|---|---|---|
+| **The Library of Alexandria** | The Great Library, mapped whole — the Mouseion and the collecting kings, the librarians and the lost Pinakes, every scroll count filed with its author and its century, Caesar's fire and the Serapeum at their exact evidentiary standing, the Omar story filed as legend, and the single-burning myth labelled myth. 77 points, 141 connections, 7 rings. | [alexandria-brain.html](alexandria-brain.html) |
 
 ## How to open a brain
 
@@ -143,8 +159,13 @@ and it does not bend.
 - `dracula-brain.html`, `great-wave-brain.html` — the newest
   Book Brain and Art Brain, each a single self-contained file
   like the others.
-- `voyager-brain.html`, `quasicrystals-brain.html`, `change-ringing-brain.html`, `antikythera-brain.html`, `apollo11-brain.html`, `jazz-brain.html`, `pompeii-brain.html`, `wow-signal-brain.html` — the Elsewhere Brains,
+- `voynich-brain.html`, `ghent-altarpiece-brain.html` — a Book Brain
+  and an Art Brain, each a single self-contained file like the others.
+- `voyager-brain.html`, `quasicrystals-brain.html`, `change-ringing-brain.html`, `antikythera-brain.html`, `apollo11-brain.html`, `jazz-brain.html`, `pompeii-brain.html`, `wow-signal-brain.html`, `murmurations-brain.html` — the Elsewhere Brains,
   each a single self-contained file like the others.
+- `alexandria-brain.html` — the first brain shelved on the
+  Historical Brains page alone, a single self-contained file
+  like the others.
 - The `.brain` twins — every brain above also ships in Sphere Brain Format
   (SBF 1.0): the same sphere as a single machine-readable file, named for its
   brain and tagged by shelf — `db-cooper.mystery.brain`; `zodiac.case.brain`,
@@ -152,12 +173,15 @@ and it does not bend.
   `dyatlov.case.brain`, `hinterkaifeck.case.brain`, `roanoke.case.brain`,
   `gardner.case.brain`, `villisca.case.brain`, `sodder.case.brain`,
   `mary-celeste.case.brain`; `gatsby.book.brain`, `seven-sins.book.brain`,
-  `dirk-gently.book.brain`, `frankenstein.book.brain`, `dracula.book.brain`;
-  `monalisa.art.brain`, `starry-night.art.brain`, `great-wave.art.brain`;
+  `dirk-gently.book.brain`, `frankenstein.book.brain`, `dracula.book.brain`,
+  `voynich.book.brain`;
+  `monalisa.art.brain`, `starry-night.art.brain`, `great-wave.art.brain`,
+  `ghent-altarpiece.art.brain`;
   `voyager.space.brain`, `apollo11.space.brain`, `wow-signal.space.brain`;
-  `quasicrystals.science.brain`; `change-ringing.music.brain`,
+  `quasicrystals.science.brain`,
+  `murmurations.science.brain`; `change-ringing.music.brain`,
   `jazz.music.brain`; `antikythera.historical.brain`,
-  `pompeii.historical.brain`.
+  `pompeii.historical.brain`, `alexandria.historical.brain`.
 - `gatsby-poster.png`, `monalisa-poster.png` — the whole-work-in-one-picture
   posters (also under `posts/`).
 - `qr/` — QR codes for the download page and for each brain, generated by `make-qr.py`.
