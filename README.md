@@ -48,6 +48,7 @@ The standard every brain here is built to:
 | **Villisca** | Villisca, Iowa, 1912 — eight people killed in one night in a locked house; the covered mirrors, the turned-down lamp, the candidacies the record argues over. 78 points, 148 connections, 7 rings. | [villisca-brain.html](villisca-brain.html) |
 | **Sodder Children** | Fayetteville, West Virginia, Christmas Eve 1945 — the house burned to its basement in under an hour, five of the ten children were never seen again, and no trace of any of them was ever found in the ashes; the cut telephone line, the missing ladder, the billboard on Route 16 that stood for nearly forty years, and the photograph that arrived in the mail in 1968. 75 points, 131 connections, 7 rings. | [sodder-brain.html](sodder-brain.html) |
 | **Mary Celeste** | The brigantine found adrift in the Atlantic, December 1872 — ten people gone, the lifeboat missing, the cargo untouched, and a century and a half of theories, labeled as theories. 75 points, 131 connections, 7 rings. | [mary-celeste-brain.html](mary-celeste-brain.html) |
+| **The Princes in the Tower** | The Tower of London, 1483 — Edward V and Richard of York, lodged for a coronation that never came and never seen again: the crisis, the sources and their agendas, every candidacy filed as a candidacy, the bones of 1674 and the urn never re-examined. 87 points, 169 connections, 7 rings. | [princes-in-the-tower-brain.html](princes-in-the-tower-brain.html) |
 
 ## The new families — Book Brains and Art Brains
 
@@ -83,6 +84,8 @@ standard, showcased on their own Instagram page,
 | **The Quran** *(Book Brain)* | The text and its transmission: 114 surahs, the collection as the sources report it, the Uthmanic recension, the Birmingham fragment and the Sanaa palimpsest at their exact standing, the ten canonical readings, the scribes' art, and memorisation as a channel beside the page. What the tradition holds stated as the tradition holds it; scholarship labeled scholarship. 81 points, 166 connections, 7 rings. | [quran-brain.html](quran-brain.html) |
 | **The Bhagavad Gita** *(Book Brain)* | Seven hundred verses inside the Mahabharata — the dialogue and its architecture, the strata debates weighed on both sides, the great commentaries (Shankara, Ramanuja, Madhva) in their traditions' own terms, the Pune critical edition, and the modern road from Wilkins 1785 to Gandhi. 83 points, 165 connections, 7 rings. | [bhagavad-gita-brain.html](bhagavad-gita-brain.html) |
 | **The Tao Te Ching** *(Book Brain)* | Eighty-one chapters, some five thousand characters, an author filed as a question: Sima Qian's three candidates, the Guodian slips and the Mawangdui silk — De before Dao, a name-taboo in the first line — Wang Bi's recension, the scripture centuries, and the translation flood. 81 points, 140 connections, 7 rings. | [tao-te-ching-brain.html](tao-te-ching-brain.html) |
+| **Beowulf** *(Book Brain)* | The poem and its one scorched manuscript — Cotton Vitellius A XV, the two scribes, the fire of 1731 and the transcripts that saved two thousand letters, five silent centuries, the dating war, Tolkien's lecture, and the translations from Kemble to Heaney and Headley. 83 points, 175 connections, 7 rings. | [beowulf-brain.html](beowulf-brain.html) |
+| **The Scream** *(Art Brain)* | Edvard Munch, 1893 — the diary, the four versions, the sentence pencilled in the sky, the two thefts and two recoveries, the fading cadmium, and the face that escaped into everything. 78 points, 153 connections, 7 rings. | [the-scream-brain.html](the-scream-brain.html) |
 
 ## Elsewhere Brains — Nyx's own subjects
 
@@ -104,6 +107,8 @@ hers; and nothing handed to you more settled than it is.
 | **Pompeii** | A working Roman town — bakers, fullers, politicians, children and the enslaved — buried by Vesuvius in 79 CE and read back, word by word, over two and a half centuries of digging; and the warning it still delivers to the 600,000 people who now live inside the volcano's red zone. 85 points, 160 connections, 7 rings. | [pompeii-brain.html](pompeii-brain.html) |
 | **The Wow! Signal** | Seventy-two seconds, then silence — on 15 August 1977 the Big Ear radio telescope logged a signal thirty times stronger than background, on the hydrogen line, rising and falling exactly as a fixed point in the sky should; Jerry Ehman circled the printout and wrote "Wow!" It has never repeated, in fifty searches since. 73 points, 128 connections, 7 rings. | [wow-signal-brain.html](wow-signal-brain.html) |
 | **Starling Murmurations** | Seven neighbours, no leader — the dusk displays of the European starling, measured at last by STARFLAG's rooftop cameras: the topological rule, the scale-free flock, the turning wave, the falcon's one-in-four hunts, and the explanations, each labelled at its standing. 75 points, 149 connections, 7 rings. | [murmurations-brain.html](murmurations-brain.html) |
+| **The Tunguska Event** | The explosion that left no crater — Siberia, 30 June 1908: the witnesses, the instruments, the flattened forest read as a vector field, the nineteen-year wait for an expedition, the airburst physics with its energy filed as a range, Lake Cheko as a claim with its rebuttals, the fringe labelled fringe, and the watch kept for the next one. 79 points, 180 connections, 7 rings. | [tunguska-brain.html](tunguska-brain.html) |
+| **Robert Johnson** | Twenty-nine songs outweigh a life — the thin documented record (Hazlehurst, the two sessions of 1936–37, the blank death certificate, three claimed graves) kept standing apart from the crossroads legend, whose archaeology is filed whole: the bargain was Tommy Johnson's first. 80 points, 172 connections, 7 rings. | [robert-johnson-brain.html](robert-johnson-brain.html) |
 
 ## Historical Brains — the deep past, mapped
 
@@ -111,12 +116,13 @@ A fourth shelf, on its own page, [Historical Brains](https://veritaso.github.io/
 the deep past held to the same standard — the record separated from the
 legend, every ancient number filed with its claimant, every silence stated
 as silence. Most of that shelf is the cases and Elsewhere brains above,
-wearing their history; the Library of Alexandria is the first brain built
-for that shelf alone.
+wearing their history; the Library of Alexandria was the first brain built
+for that shelf alone, and Tutankhamun joins it there.
 
 | Brain | The subject | File |
 |---|---|---|
 | **The Library of Alexandria** | The Great Library, mapped whole — the Mouseion and the collecting kings, the librarians and the lost Pinakes, every scroll count filed with its author and its century, Caesar's fire and the Serapeum at their exact evidentiary standing, the Omar story filed as legend, and the single-burning myth labelled myth. 77 points, 141 connections, 7 rings. | [alexandria-brain.html](alexandria-brain.html) |
+| **Tutankhamun** | The king oblivion saved — the Amarna shadow, the nine-year reign, the death with every modern study filed beside its critics, the erasure that hid the tomb, Carter's 1922 discovery, the 5,398 objects, and the curse filed as the press construction it demonstrably is. 93 points, 169 connections, 7 rings. | [tutankhamun-brain.html](tutankhamun-brain.html) |
 
 ## How to open a brain
 
@@ -153,7 +159,7 @@ and it does not bend.
 ## Files in this repository
 
 - `index.html` — the download page (the QR codes point here).
-- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html`, `hinterkaifeck-brain.html`, `roanoke-brain.html`, `gardner-brain.html`, `villisca-brain.html`, `sodder-brain.html`, `mary-celeste-brain.html` — the brains. Each is a single
+- `db-cooper-brain.html`, `zodiac-brain.html`, `ripper-brain.html`, `earhart-brain.html`, `somerton-brain.html`, `dyatlov-brain.html`, `hinterkaifeck-brain.html`, `roanoke-brain.html`, `gardner-brain.html`, `villisca-brain.html`, `sodder-brain.html`, `mary-celeste-brain.html`, `princes-in-the-tower-brain.html` — the brains. Each is a single
   self-contained file: no dependencies, works offline.
 - `hinterkaifeck-poster.png`, `roanoke-poster.png`, `gardner-poster.png`, `villisca-poster.png` — the whole-case-in-one-picture
   posters for the newest pairs (also under `posts/`, like the others).
@@ -168,11 +174,13 @@ and it does not bend.
 - `bible-brain.html`, `quran-brain.html`, `bhagavad-gita-brain.html`,
   `tao-te-ching-brain.html` — the sacred texts as Book Brains, each
   a single self-contained file like the others.
-- `voyager-brain.html`, `quasicrystals-brain.html`, `change-ringing-brain.html`, `antikythera-brain.html`, `apollo11-brain.html`, `jazz-brain.html`, `pompeii-brain.html`, `wow-signal-brain.html`, `murmurations-brain.html` — the Elsewhere Brains,
+- `beowulf-brain.html`, `the-scream-brain.html` — a Book Brain
+  and an Art Brain, each a single self-contained file like the others.
+- `voyager-brain.html`, `quasicrystals-brain.html`, `change-ringing-brain.html`, `antikythera-brain.html`, `apollo11-brain.html`, `jazz-brain.html`, `pompeii-brain.html`, `wow-signal-brain.html`, `murmurations-brain.html`, `tunguska-brain.html`, `robert-johnson-brain.html` — the Elsewhere Brains,
   each a single self-contained file like the others.
-- `alexandria-brain.html` — the first brain shelved on the
-  Historical Brains page alone, a single self-contained file
-  like the others.
+- `alexandria-brain.html`, `tutankhamun-brain.html` — the brains
+  shelved on the Historical Brains page alone, each a single
+  self-contained file like the others.
 - The `.brain` twins — every brain above also ships in Sphere Brain Format
   (SBF 1.0): the same sphere as a single machine-readable file, named for its
   brain and tagged by shelf — `db-cooper.mystery.brain`; `zodiac.case.brain`,
@@ -182,14 +190,16 @@ and it does not bend.
   `mary-celeste.case.brain`; `gatsby.book.brain`, `seven-sins.book.brain`,
   `dirk-gently.book.brain`, `frankenstein.book.brain`, `dracula.book.brain`,
   `voynich.book.brain`, `bible.book.brain`, `quran.book.brain`,
-  `bhagavad-gita.book.brain`, `tao-te-ching.book.brain`;
+  `bhagavad-gita.book.brain`, `tao-te-ching.book.brain`,
+  `beowulf.book.brain`;
   `monalisa.art.brain`, `starry-night.art.brain`, `great-wave.art.brain`,
-  `ghent-altarpiece.art.brain`;
+  `ghent-altarpiece.art.brain`, `the-scream.art.brain`;
   `voyager.space.brain`, `apollo11.space.brain`, `wow-signal.space.brain`;
   `quasicrystals.science.brain`,
-  `murmurations.science.brain`; `change-ringing.music.brain`,
-  `jazz.music.brain`; `antikythera.historical.brain`,
-  `pompeii.historical.brain`, `alexandria.historical.brain`.
+  `murmurations.science.brain`, `tunguska.science.brain`; `change-ringing.music.brain`,
+  `jazz.music.brain`, `robert-johnson.music.brain`; `antikythera.historical.brain`,
+  `pompeii.historical.brain`, `alexandria.historical.brain`,
+  `princes-in-the-tower.historical.brain`, `tutankhamun.historical.brain`.
 - `gatsby-poster.png`, `monalisa-poster.png` — the whole-work-in-one-picture
   posters (also under `posts/`).
 - `qr/` — QR codes for the download page and for each brain, generated by `make-qr.py`.

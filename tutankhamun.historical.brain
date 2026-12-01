@@ -1,0 +1,1546 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "historical",
+ "title": "THE TUTANKHAMUN BRAIN — the boy king, his erasure, and the tomb that made him immortal, with the record kept apart from the legend",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises what is documented about Tutankhamun: a minor king of Egypt's 18th Dynasty who reigned about nine years, restored the old gods after Akhenaten's revolution, died at about nineteen, and was then deliberately erased by his successors — an erasure so complete that his small tomb slept unnoticed for over three thousand years, until Howard Carter found its steps in November 1922. The discovery made him the most famous pharaoh on earth and generated a legend industry — a curse that never existed, a murder never evidenced, hidden chambers that radar did not find. This sphere keeps the wall where the scholarship puts it: every claim is filed with its claimant and its standing, every legend labeled legend, every open question labeled open. Open it, spin it, search it — and check the labels; they are the argument.",
+ "core": {
+  "id": "core",
+  "title": "The king oblivion saved",
+  "date": "c. 1341–1323 BC · AD 1922",
+  "text": "Tutankhamun was, by the measure of his own civilisation, a footnote: a child king fronting a counter-revolution, dead at about nineteen, his monuments usurped, his name struck from the official king lists within a generation. That erasure is precisely why he is famous. The successors who deleted him also hid him — his tomb, small and soon forgotten, lay under flood debris and workmen's huts while grander royal tombs were robbed to the walls. When Carter cleared the last hut in November 1922 he found the only substantially intact royal burial of ancient Egypt, and the footnote became the face of pharaonic civilisation itself. This sphere holds the whole arc at once: the Amarna shadow he was born into, the restoration he fronted, the death no study has yet explained, the erasure that saved his grave, the decade of documentation that emptied it, the treasure that filled the museums, and the legends — curse, murder, hidden queens — filed where they belong: as legends, tested against the record and labeled with the result."
+ },
+ "rings": [
+  {
+   "id": "amarna",
+   "name": "The Amarna Shadow",
+   "title": "The Amarna Shadow"
+  },
+  {
+   "id": "reign",
+   "name": "The Reign",
+   "title": "The Reign"
+  },
+  {
+   "id": "death",
+   "name": "The Death",
+   "title": "The Death"
+  },
+  {
+   "id": "erasure",
+   "name": "The Erasure",
+   "title": "The Erasure"
+  },
+  {
+   "id": "discovery",
+   "name": "The Discovery",
+   "title": "The Discovery"
+  },
+  {
+   "id": "treasure",
+   "name": "The Treasure",
+   "title": "The Treasure"
+  },
+  {
+   "id": "legend",
+   "name": "The Legend & The Open",
+   "title": "The Legend & The Open"
+  }
+ ],
+ "memories": [
+  {
+   "id": "ama-akhenaten",
+   "ring": "amarna",
+   "title": "Akhenaten — the heretic king",
+   "date": "c. 1353–1336 BC",
+   "text": "A generation before Tutankhamun, Amenhotep IV renamed himself Akhenaten and overturned Egypt's religion: the old pantheon suppressed, the Amun priesthood's wealth seized, the court moved to a new capital, and one god — the Aten, the sun's disc — raised above all others. Modern writers call it the first monotheism; the Egyptians who lived through its end called it, in Tutankhamun's own Restoration Stela, a time when 'the gods turned their backs' and temples fell to ruin. The boy king's whole reign is unintelligible except as this revolution's aftermath: he was born inside it, and his government existed to undo it."
+  },
+  {
+   "id": "ama-aten",
+   "ring": "amarna",
+   "title": "Amarna — the city of the sun disc",
+   "date": "c. 1346 BC",
+   "text": "Akhetaten, modern Amarna, was built from empty desert in a few years: temples open to the sky, palaces, and the boundary stelae on which Akhenaten swore never to leave. Its art broke three thousand years of convention — the king's elongated body, intimate family scenes under the Aten's rayed hands. The city was abandoned within years of Akhenaten's death and never reoccupied, which is why its ruins, and the state archive found there in 1887 — the Amarna Letters — preserve the age so sharply. Tutankhamun spent his first years in this city, under a name that honoured its god."
+  },
+  {
+   "id": "ama-nefertiti",
+   "ring": "amarna",
+   "title": "Nefertiti — the great royal wife",
+   "date": "c. 1370–1330s BC",
+   "text": "Nefertiti, Akhenaten's great royal wife, was depicted with a prominence no Egyptian queen had held: smiting enemies, offering to the Aten, driving her own chariot. Her painted bust, found at Amarna in 1912, is now Berlin's most famous antiquity. Then she vanishes from the record — whether she died, fell from favour, or re-emerged under a throne name is one of the period's genuine open questions, and it matters here twice over: she may have ruled as pharaoh in the murk after Akhenaten, and Nicholas Reeves' hidden-chambers theory, three thousand years later, would claim her tomb lay behind Tutankhamun's wall. Her own burial has never been found."
+  },
+  {
+   "id": "ama-succession",
+   "ring": "amarna",
+   "title": "The murk — Smenkhkare and Neferneferuaten",
+   "date": "c. 1338–1332 BC",
+   "text": "Between Akhenaten and Tutankhamun the record dissolves into shadow reigns: a king Smenkhkare, attested barely; a ruler Neferneferuaten, whose name is a form of Nefertiti's and whom many scholars now identify as Nefertiti herself, ruling as pharaoh; a child, Tutankhaten, waiting in the line. The sequence, the identities, even the genders behind the throne names are argued from scraps — a wine label here, a reworked coffin there. This brain files the murk as murk: the succession is reconstructed, not recorded, and every point that depends on it inherits the uncertainty."
+  },
+  {
+   "id": "ama-birth",
+   "ring": "amarna",
+   "title": "Tutankhaten — born into the disc",
+   "date": "c. 1341 BC",
+   "text": "The future king was born about 1341 BC and named Tutankhaten — 'living image of the Aten' — a confession of the old regime in a single name. His parentage was long debated from silence; the 2010 DNA study (the Death ring weighs it and its critics) identifies his father as the mummy in tomb KV55 — most likely Akhenaten — and his mother as that king's own sister, the 'Young Lady' of KV35. He was thus the revolution's child in the most literal sense: born of its royal line, at its court, under its god — and raised to be the instrument of its reversal."
+  },
+  {
+   "id": "ama-boy",
+   "ring": "amarna",
+   "title": "A child on the throne — and the men behind it",
+   "date": "c. 1332 BC",
+   "text": "Tutankhaten came to the throne at about eight or nine years old. No one supposes the child governed. Power lay with the court that had survived the revolution: Ay, the elderly 'God's Father' who had served at Amarna; Horemheb, commander of the army; Maya, overseer of the treasury. The restoration that followed was their program executed in the boy's name — which is why this brain reads the reign's decrees as a government's acts wearing a child's signature, and why the same two strongmen, Ay and Horemheb, stand waiting at the reign's end to inherit and then to erase him."
+  },
+  {
+   "id": "ama-name",
+   "ring": "amarna",
+   "title": "The name change — Tutankhamun",
+   "date": "c. 1330 BC",
+   "text": "Within a few years of his accession the king's name was rewritten: Tutankhaten, living image of the Aten, became Tutankhamun, living image of Amun; his queen Ankhesenpaaten became Ankhesenamun. The court left Amarna for Memphis and Thebes, and the Aten's temples were closed, then quarried. A royal name in Egypt was theology in miniature, and the change is the restoration's cleanest single document: the regime announced, in the king's own person, that the revolution was over and the old god was back on his throne."
+  },
+  {
+   "id": "ama-restoration",
+   "ring": "amarna",
+   "title": "The Restoration Stela — the regime's manifesto",
+   "date": "c. 1330 BC",
+   "text": "The Restoration Stela, set up at Karnak, is the new government's founding text, and it is written as an indictment of the Amarna years: temples 'fallen into decay', shrines overgrown, 'the gods turned their backs on this land' — if troops were sent abroad, 'they had no success'. Against that ruin the stela sets the boy king's works: images refashioned, priesthoods re-endowed, offerings multiplied 'ten times'. It is propaganda, and this brain files it as such — a regime's account of the chaos it claims to have ended. Its sequel is in the Erasure ring: Horemheb later carved his own name over the boy's on this very stone."
+  },
+  {
+   "id": "ama-memphis",
+   "ring": "amarna",
+   "title": "Memphis — the working capital",
+   "date": "c. 1330 BC",
+   "text": "The restored court governed from Memphis, the ancient administrative capital at the Nile's apex, while Thebes resumed its place as the religious heart. The choice was practical statecraft: Memphis commanded the Delta, the army, and the roads to Asia, and it carried none of Amarna's taint and less of Thebes' priestly weight. Tutankhamun's known administration — his treasurer Maya's tomb at Saqqara, the viceroy Huy's in Thebes — maps a government run by professionals from the old capital, presenting the restoration not as innovation but as Egypt returning to its own normal."
+  },
+  {
+   "id": "ama-amun",
+   "ring": "amarna",
+   "title": "Amun restored — the priesthood repaid",
+   "date": "c. 1330 BC",
+   "text": "The restoration's material core was restitution: Amun's temples rebuilt, his estates and revenues returned, his festivals — above all the Opet festival at Thebes — celebrated again with the king in attendance, as the reliefs Tutankhamun carved on the Luxor colonnade proclaim. The Amun priesthood, dispossessed under Akhenaten, emerged from the settlement as the crown's essential partner, a balance of power that would shape the rest of the New Kingdom. The boy's government bought legitimacy from the god his father had suppressed, and paid in full, publicly, in stone."
+  },
+  {
+   "id": "ama-horemheb",
+   "ring": "amarna",
+   "title": "Horemheb — the general waiting",
+   "date": "c. 1330 BC",
+   "text": "Horemheb, commander-in-chief of the army, held under Tutankhamun the titles of royal deputy and 'hereditary prince' — in effect, designated successor should the king die childless, as in the event he did. He campaigned in Asia, administered the state, and built himself a great tomb at Saqqara in his official years. His presence frames the reign's politics: the restoration government was a regency of strongmen around a child, and the strongest of them was formally first in line. What he did with the inheritance — the succession, then the erasure — fills the Erasure ring."
+  },
+  {
+   "id": "ama-ay",
+   "ring": "amarna",
+   "title": "Ay — the God's Father",
+   "date": "c. 1330 BC",
+   "text": "Ay was the regime's other pillar: an Amarna courtier of long standing, holder of the title 'God's Father' — possibly marking a family tie to the royal house — builder of a fine tomb at Amarna in the old regime and of another in the Valley of the Kings in the new. Under Tutankhamun he stood at the summit of the civil administration. He was an old man when the king died, and he took the throne himself, performing the dead boy's funeral rites as his heir. His four-year reign and his own tomb's fate are in the Erasure ring."
+  },
+  {
+   "id": "ama-climate",
+   "ring": "amarna",
+   "title": "A child fronting a counter-revolution",
+   "date": "c. 1332–1323 BC",
+   "text": "Step back and the reign's shape is clear: Egypt's establishment — priesthood, army, treasury — used a legitimate child of the old royal line to reverse a revolution none of them could have reversed in their own names. The restoration's speed and completeness show how shallowly Akhenaten's faith had rooted outside his court. Tutankhamun's historical function was to be the acceptable face of reaction: the Aten's own namesake, enthroned to unmake the Aten. It is the first of this brain's ironies that the instrument of a restoration should be remembered, three thousand years on, as the most famous Egyptian of all — and the second is that he owes it to the men who tried to delete him."
+  },
+  {
+   "id": "rgn-coronation",
+   "ring": "reign",
+   "title": "Nine years — the reign in outline",
+   "date": "c. 1332–1323 BC",
+   "text": "Tutankhamun reigned about nine or ten years, dying in his late teens; the highest dated documents reach his year 9 or 10. The absolute dates are conventional — Egyptian chronology of this period is anchored by king lists and lunar data and can float by a decade or more between scholarly schemes — so this brain prints his reign as circa 1332–1323 BC and treats every 'c.' in the ring as load-bearing. In outline: accession as a child at Amarna's fall, the name change and restoration in the first years, a settled court at Memphis, campaigns and building through the middle years, then a sudden, unrecorded end."
+  },
+  {
+   "id": "rgn-luxor",
+   "ring": "reign",
+   "title": "The Luxor colonnade — the Opet in stone",
+   "date": "c. 1325 BC",
+   "text": "Tutankhamun's grandest surviving monument is the relief cycle he carved on the walls of Amenhotep III's colonnade hall at Luxor Temple: the Opet festival in procession — Amun's barque carried between Karnak and Luxor, the king offering, the river fleet, the dancers and soldiers of the feast. The reliefs preach the restoration: the great Theban festival, impossible under the Aten, performed again by Amun's restored king. Horemheb later usurped parts of the decoration, as he did the Restoration Stela — the boy's stonework was worth stealing even while his name was being cut away."
+  },
+  {
+   "id": "rgn-buildings",
+   "ring": "reign",
+   "title": "Building works — a real, modest program",
+   "date": "c. 1330–1323 BC",
+   "text": "Beyond Luxor, the reign left a genuine if modest building record: additions and restorations at Karnak, where two great statues of the king in Amun's temple were later usurped by Horemheb; work at Thebes' temples; a mortuary temple of his own on the west bank, later taken over wholesale by Ay and then Horemheb, which is one reason so little of it reads as his. In Nubia, temples at Faras and Kawa are associated with his administration. The pattern is the reign in miniature: substance everywhere, attribution fragile — his successors built their own records partly out of his stones."
+  },
+  {
+   "id": "rgn-nubia",
+   "ring": "reign",
+   "title": "Nubia — the viceroy's tribute",
+   "date": "c. 1325 BC",
+   "text": "Egypt's southern empire was administered for the boy king by the Viceroy of Kush, Huy, whose Theban tomb preserves the reign's most vivid official art: Nubian princes bringing tribute — gold, ebony, ivory, cattle, a princess in an ox-cart — and Syrian envoys with their own gifts, all presented to Tutankhamun enthroned. The scenes are formulaic, as such scenes always are, but the office was real and the gold was realer: Nubia's mines underwrote the court. Huy's tomb is also a document of the restoration's personnel — a career official of the old school, flourishing under the new-old regime."
+  },
+  {
+   "id": "rgn-asia",
+   "ring": "reign",
+   "title": "Asia — campaigns at the edge of empire",
+   "date": "c. 1325 BC",
+   "text": "Egypt's Asiatic empire, shaken in the Amarna years — the Amarna Letters are full of vassals begging a distracted court for help — was being actively reasserted in Tutankhamun's reign, with Horemheb as its sword arm. The king's own objects show him in battle against Asiatic and Nubian foes, and a painted chest from his tomb stages the full royal war pageant. Whether the teenage king personally campaigned is debated and unprovable; some scholars have linked a campaign late in the reign to his death, a thread the Death ring picks up and files, as it must, under speculation."
+  },
+  {
+   "id": "rgn-diplomacy",
+   "ring": "reign",
+   "title": "The great powers — a world of brother kings",
+   "date": "c. 1330 BC",
+   "text": "Tutankhamun inherited the late Bronze Age's diplomatic system: a club of 'great kings' — Egypt, Babylon, Assyria, Mitanni in decline, and Hatti rising in Anatolia — exchanging gifts, marriages, and elaborately courteous letters. The Amarna archive shows the system's heyday a generation earlier; by Tutankhamun's reign the pressure point was Syria, where Hittite expansion under Suppiluliuma I was swallowing Egypt's northern vassals. That Hittite king stands one move away from this reign's strangest document: the letter a widowed Egyptian queen would send him after Tutankhamun's death, in the Erasure ring."
+  },
+  {
+   "id": "rgn-wife",
+   "ring": "reign",
+   "title": "Ankhesenamun — the great royal wife",
+   "date": "c. 1330 BC",
+   "text": "Ankhesenamun, born Ankhesenpaaten at Amarna, was Tutankhamun's great royal wife — and, on the 2010 genetic reading, his half-sister, a daughter of Akhenaten. She appears beside him throughout his imagery, most tenderly on the golden throne's back panel, anointing him under the Aten's rays — Amarna art surviving at the restoration's heart. No children of the marriage survived; the tomb held two stillborn daughters. On the king's death she becomes, in the Hittite record, the 'Dahamunzu' — the widowed queen who wrote the most astonishing letter of the Bronze Age. Her own fate after it is unknown, and this brain leaves it unknown."
+  },
+  {
+   "id": "rgn-daughters",
+   "ring": "reign",
+   "title": "The two daughters — stillborn, mummified, kept",
+   "date": "c. 1323 BC",
+   "text": "In the tomb's Treasury, Carter found two small coffins holding mummified foetuses: a stillborn girl of about five months' gestation, and a second, near seven months, with congenital anomalies reported. They are read, on the evidence of their burial with him, as Tutankhamun's daughters by Ankhesenamun — the direct line ending before it began. Their presence in the tomb is at once a dynastic document (the succession crisis that followed has its cause here: no heir) and the collection's most quietly devastating exhibit. The 2010 DNA program attempted samples; the results for the foetuses were partial and are filed in the Death ring at that standing."
+  },
+  {
+   "id": "rgn-court",
+   "ring": "reign",
+   "title": "The court — Maya, Nakhtmin, the professionals",
+   "date": "c. 1330 BC",
+   "text": "The reign's government was staffed by career men whose tombs and statues carry its administrative history: Maya, overseer of the treasury and of works in the necropolis — who would oversee Tutankhamun's own burial arrangements and later record restoring another king's tomb; Nakhtmin, a senior army officer under Ay's patronage; Usermontu and other Theban officials. Their prominence is itself evidence: with a child king and no royal heir, the state ran on its bureaucracy, and the bureaucracy — Maya above all — is the connective tissue between the reign, the burial, and the tomb's later resealing after robbery."
+  },
+  {
+   "id": "rgn-throne-obj",
+   "ring": "reign",
+   "title": "Objects of the reign — the painted chest and its world",
+   "date": "c. 1323 BC",
+   "text": "Some of the tomb's most famous pieces were the reign's own furniture, not funerary manufacture: the painted chest, its lid showing the king hunting in the desert and its sides showing his battles, is a masterpiece of miniature painting made for a living court. The golden throne, too, began as a reign object — its back panel's Aten imagery and the cartouches' history show it was made early, under the old god's sign, and adjusted as names changed. The Treasure ring takes the full inventory; this point marks the distinction the catalogue keeps: the tomb held a life's furnishings as well as a death's equipment."
+  },
+  {
+   "id": "rgn-hunting",
+   "ring": "reign",
+   "title": "The sportsman image — the king as hunter",
+   "date": "c. 1325 BC",
+   "text": "The reign's art presents Tutankhamun in the full traditional repertoire of kingship: smiting enemies, charging in his chariot, hunting lions and desert game with hound and bow. It is the standard iconography every pharaoh required, executed superbly. Set against it, in the Death ring, is the body the CT scanners describe: a teenager with a necrotic foot bone, a possible club foot, and a shelf of walking sticks in his tomb. The tension between the image and the body is one of this brain's recurring chords — royal art is a claim, never a report, and Tutankhamun's is the case where we can measure the gap."
+  },
+  {
+   "id": "rgn-art",
+   "ring": "reign",
+   "title": "Post-Amarna art — the blend",
+   "date": "c. 1330 BC",
+   "text": "The reign's art is a deliberate synthesis: Amarna's fluid naturalism and intimate royal imagery, retained and refined, set back inside the traditional canon Amarna had broken. The throne's back panel — the royal couple in Amarna style, under the Aten, on a restoration king's chair — is the blend's emblem. Sculptors and painters trained in Akhenaten's workshops plainly carried their craft into the new regime; the counter-revolution, in art as in politics, was staffed by the revolution's own people. Egypt's styles, like its officials, survived the theology."
+  },
+  {
+   "id": "rgn-record",
+   "ring": "reign",
+   "title": "The thin record — why so little bears his name",
+   "date": "today",
+   "text": "Ask why a nine-year reign left so faint a monumental trace and the answer is mostly not the reign's fault: his mortuary temple was usurped twice, his stelae re-carved, his statues re-inscribed, and within a generation the official king lists omitted him entirely. What survives under his name survived by accident — buried, built over, or too deeply carved to rework. The thinness of the record is therefore evidence about his successors, not about his reign's substance, and the Erasure ring, which documents the deletion, is the necessary commentary on every gap in this one."
+  },
+  {
+   "id": "dth-death",
+   "ring": "death",
+   "title": "Dead at nineteen — and no word of how",
+   "date": "c. 1323 BC",
+   "text": "Tutankhamun died in about his ninth regnal year, aged roughly eighteen or nineteen, and no Egyptian source records the cause — no stela, no chronicle, no letter. A king's death in the Bronze Age was a state event; the silence is partly the erasure (his successors had no interest in memorialising him) and partly the ordinary reticence of the record. Into that silence modern science has poured a century of theories, each announced with more confidence than the last. This ring files them in order, with their evidence and their critics side by side, and ends where the evidence ends: with the cause unsettled."
+  },
+  {
+   "id": "dth-fracture",
+   "ring": "death",
+   "title": "The broken leg — the 2005 CT finding",
+   "date": "AD 2005",
+   "text": "The 2005 CT scan of the mummy — over 1,700 images, led by Zahi Hawass's team — found a fracture of the left femur just above the knee, with embalming resin inside the break, suggesting a severe injury shortly before death: a compound fracture in the ancient world could kill by infection within days. It became the cornerstone of the 'accident' reading of the death. But the standing is contested: other specialists note the body was roughly handled — by embalmers, by robbers, and in 1925 by its excavators — and that a fracture's timing in a mummy this battered is hard to fix. Filed as a real finding with a disputed interpretation."
+  },
+  {
+   "id": "dth-malaria",
+   "ring": "death",
+   "title": "Malaria and the foot — the 2010 JAMA study",
+   "date": "AD 2010",
+   "text": "In 2010, Hawass and colleagues published in JAMA a combined CT and DNA study of eleven royal mummies. For Tutankhamun it reported DNA of Plasmodium falciparum — the deadliest malaria parasite, in multiple samples — and CT evidence of avascular necrosis in the left foot (Köhler disease II), tissue dying for want of blood. The study's proposed death is a compound one: a young king weakened by malaria and a crumbling foot bone, finished by the leg fracture. It remains the most substantial scientific account on the table — and the next points file the criticisms it attracted, which were immediate and pointed."
+  },
+  {
+   "id": "dth-dna",
+   "ring": "death",
+   "title": "The family tree in DNA — parents, grandparents",
+   "date": "AD 2010",
+   "text": "The same 2010 study rebuilt the Amarna family from genetics: Tutankhamun's father is the mummy from KV55; his mother is the 'Young Lady' from KV35, a full sister of the KV55 king; both were children of Amenhotep III and Queen Tiye, whose own mummies anchored the pedigree. If KV55 is Akhenaten — the majority reading — then Tutankhamun was Akhenaten's son by his own sister, and the inbreeding is written in the boy's body: the study and its successors discuss the family's congenital burden in that light. The identification of KV55 is the load-bearing assumption, and the Erasure of certainty begins there: KV55's age at death is itself disputed, which the Legend ring's open questions take up."
+  },
+  {
+   "id": "dth-critics",
+   "ring": "death",
+   "title": "The critics — ancient DNA's discontents",
+   "date": "AD 2010–2013",
+   "text": "The 2010 paper drew formal criticism in JAMA's correspondence columns and beyond: specialists in ancient DNA questioned contamination controls and whether authentic ancient DNA could be recovered as reported from Egyptian mummies; others disputed specific diagnoses read from the scans. Hawass's team replied and held their ground. The honest standing, which this brain adopts: the family reconstruction is widely used and broadly consistent with the archaeological evidence, but the genetic work has not been independently replicated, and several of its medical sub-claims are regarded by outside specialists as over-read. Contested science, labeled contested — neither dismissed nor crowned."
+  },
+  {
+   "id": "dth-body",
+   "ring": "death",
+   "title": "The body as claimed — feet, spine, palate, sticks",
+   "date": "AD 2010",
+   "text": "The 2010 study and its publicity assembled a portrait of a frail king: a left club foot, a painful necrotic midfoot, a mild scoliosis, a cleft palate — and, as corroboration, the tomb's 130-odd walking sticks, some showing wear. Each element has since been argued over: the 'club foot' has been re-read by other specialists as within normal variation or post-mortem distortion; walking sticks were standard royal and funerary equipment, and most of the tomb's sticks are ceremonial in form. This brain files the portrait as a composite of claims of varying strength — the necrosis is CT-visible, the frailty narrative built on it is an interpretation, and the two should never be quoted as one fact."
+  },
+  {
+   "id": "dth-chariot",
+   "ring": "death",
+   "title": "The chariot crash — the 2014 'virtual autopsy'",
+   "date": "AD 2013–2014",
+   "text": "A 2014 television-led examination — researchers working with the CT data for a documentary — proposed the death's most cinematic version: the king's chest injuries pattern-matched a chariot crash at speed, his heart was missing, and signs of burning on the body suggested a burial accident with oils and fire. The chariot hypothesis was widely reported as solved. Egyptological and medical specialists pushed back: the chest damage and missing heart are explicable by embalming practice and the body's rough modern handling, the 'burning' by resin chemistry (the next point), and pattern-matching a crash from a damaged mummy is not a diagnosis. Filed as a claim that outran its evidence — the ring's clearest case study."
+  },
+  {
+   "id": "dth-murder",
+   "ring": "death",
+   "title": "Murder — the theory that would not die",
+   "date": "AD 1968",
+   "text": "Murder entered the file in 1968, when X-rays of the skull showed a loose bone fragment inside it, and a blow to the head was proposed — with Ay, who profited by the succession, cast as suspect in a hundred retellings. Later scans re-read the fragment as embalming debris dislodged after death, and no study since has found evidence of a fatal head wound. The murder theory survives on narrative fuel alone: a young king, an old successor, a throne. This brain files it as speculation without evidence — and notes, for the Legend ring, that the same narrative machinery would build the curse: Tutankhamun's afterlife attracts stories the way his tomb attracted robbers."
+  },
+  {
+   "id": "dth-embalming",
+   "ring": "death",
+   "title": "The embalming — resin, and what it did to the evidence",
+   "date": "c. 1323 BC",
+   "text": "The embalmers were not gentle with this king: the body was flooded with resin and oils that later oxidised and blackened it, glued it to its coffin, and — on a contested reading — underwent a slow chemical heating after burial. The heart, normally left in place as the seat of thought, was absent at examination, a ritual anomaly much discussed; a scarab stood in its place. The practical consequence governs this whole ring: the primary evidence for the death is a body soaked in reactive chemicals, robbed around, and dismantled once already by its excavators. Every confident modern diagnosis should be discounted by that sentence."
+  },
+  {
+   "id": "dth-haste",
+   "ring": "death",
+   "title": "A hurried burial — paint sealed wet",
+   "date": "c. 1323 BC",
+   "text": "The burial chamber's paintings carry brown spots long attributed to the paint being sealed in before it dried — the tomb finished in haste — and the tomb itself, small and apparently adapted from a non-royal cutting, argues a funeral arranged faster than a king's should be. The standard seventy days of mummification may still have been observed; what was improvised was the venue. A sudden death explains the improvisation neatly, which is evidence of a weak and general kind: expected deaths of ailing kings also produce scrambles when the designated tomb stands unfinished. Filed as circumstance, not proof — a point about the funeral, recruited too often as a point about the death."
+  },
+  {
+   "id": "dth-autopsy",
+   "ring": "death",
+   "title": "The 1925 autopsy — knowledge at a price",
+   "date": "AD 1925",
+   "text": "When Carter's team unwrapped the mummy in November 1925, anatomists Douglas Derry and Saleh Bey Hamdi conducted the official examination — and the resin-glued body had to be taken apart to be studied: the head was severed, limbs detached, the trunk cut, hot knives used to free the corpse from its coffin. The autopsy fixed the king's age (late teens) and found no obvious cause of death, but it destroyed evidence no CT scanner can recover, and the disarticulated body was re-bedded on sand in the outer coffin, where it lies in KV62 still. Every modern study in this ring works downstream of that morning's decisions — a fact the Discovery ring's documentation pride must be weighed against."
+  },
+  {
+   "id": "dth-verdict",
+   "ring": "death",
+   "title": "The standing — multiple pathologies, no proven killer",
+   "date": "today",
+   "text": "Sum the ring honestly. Documented: a young man with a necrotic foot bone, a fractured thigh (timing disputed), malaria parasite DNA in his tissues (study contested), a family history of close inbreeding, and a body too damaged by its own afterlife to testify cleanly. Not documented: any single cause of death. The responsible sentence in the current scholarship is that Tutankhamun died suddenly, probably from some combination of injury and illness, and that the evidence as it survives cannot convict one agent. This brain prints that sentence as the ring's verdict and treats every more specific headline — crash, murder, cobra — as a claim awaiting its evidence."
+  },
+  {
+   "id": "dth-science",
+   "ring": "death",
+   "title": "Science by headline — the Tut industry",
+   "date": "today",
+   "text": "Tutankhamun is the most scanned, sampled, and press-released corpse of the ancient world, and the rhythm of his modern study is set by media as much as by method: a scan in 1968 (murder), in 2005 (accident), a DNA study in 2010 (malaria), a documentary in 2014 (chariot). Each arrived as a solution; each settled into the file as a claim among claims. The pattern is not corruption — the studies are real work — but amplification: a famous body guarantees an audience no caveat can hold. This brain's labels exist precisely for this ring. Read the standing, not the headline; the sphere has done the discounting for you."
+  },
+  {
+   "id": "ers-ay",
+   "ring": "erasure",
+   "title": "Ay performs the funeral — the heir in the painting",
+   "date": "c. 1323 BC",
+   "text": "On the north wall of Tutankhamun's burial chamber, the dead king's funeral is painted: Ay, already wearing the pharaoh's crown, performs the Opening of the Mouth ceremony on his predecessor's mummy. It is the succession drawn in the tomb itself — the old God's Father presenting himself as the legitimate heir, conducting the rites only a successor should conduct. The painting is unique in the Valley for showing a named reigning king burying another, and it is the erasure's opening move: Ay's legitimacy was painted onto the boy's wall before the boy's name began to be cut off everyone else's."
+  },
+  {
+   "id": "ers-letter",
+   "ring": "erasure",
+   "title": "The Dahamunzu letter — a queen writes to the enemy",
+   "date": "c. 1323 BC",
+   "text": "The Hittite royal annals preserve the Bronze Age's most startling diplomatic episode. After Tutankhamun's death, a widowed Egyptian queen — 'Dahamunzu', the Hittite rendering of an Egyptian title — wrote to Suppiluliuma I, king of Egypt's Hittite rivals: 'My husband has died. I have no son. They say your sons are many. Give me one son; he shall be my husband and king of Egypt.' The astonished king verified the offer, sent his son Zannanza — who was murdered on the road — and war followed. The queen is usually identified as Ankhesenamun, though Anke's predecessor Meritaten has had advocates; the identification is filed here as probable, not proven."
+  },
+  {
+   "id": "ers-ankh",
+   "ring": "erasure",
+   "title": "Ankhesenamun vanishes",
+   "date": "c. 1323 BC",
+   "text": "After the letter, Ankhesenamun disappears from the record entirely: no tomb of hers has been identified, no monument names her fate, and the only material trace sometimes cited — a ring bezel bearing her name beside Ay's — is a slender thread from which whole marriages have been hung in the retellings. Whether she married Ay, resisted and was removed, or died soon after, no source says. This brain files her ending as what it is: the documentary silence of a woman who, for one season, held Egypt's succession in her own hand — and whose erasure, unlike the king's, no tomb has yet undone."
+  },
+  {
+   "id": "ers-ayreign",
+   "ring": "erasure",
+   "title": "Ay's four years — and his own desecration",
+   "date": "c. 1323–1319 BC",
+   "text": "Ay reigned about four years, an old man completing a long career, and prepared his own tomb, WV23, in the Valley's western branch. His succession settled nothing: he was childless in the line that mattered, his designated heir Nakhtmin's statues were later smashed, and on Ay's death Horemheb took the throne at last. The erasure then consumed its first author: Ay's tomb was desecrated, his sarcophagus smashed, his names cut out — the same treatment his regime had begun applying to the Amarna kings. In this ring's accounting, damnatio was not a policy aimed at one boy; it was the era's solvent, and it dissolved everyone it touched."
+  },
+  {
+   "id": "ers-horemheb",
+   "ring": "erasure",
+   "title": "Horemheb takes the throne",
+   "date": "c. 1319 BC",
+   "text": "Horemheb — the general who had been Tutankhamun's deputy and designated successor — became king on Ay's death and reigned some fourteen years (by some counts longer), the last pharaoh of the 18th Dynasty. A commoner by birth, he legitimised himself by marriage and by presenting his rule as the gods' restoration of order after the Amarna heresy. His great edict attacked corruption; his builders were everywhere. And he completed the program Ay had begun: the systematic deletion of the Amarna succession — Akhenaten, Smenkhkare, Neferneferuaten, Tutankhamun, Ay — from Egypt's official memory of its kings."
+  },
+  {
+   "id": "ers-damnatio",
+   "ring": "erasure",
+   "title": "Damnatio — the names cut out",
+   "date": "c. 1319–1300 BC",
+   "text": "Horemheb's erasure was thorough and practical: he usurped Tutankhamun's Restoration Stela and Karnak statues, re-inscribing them as his own; he took over the boy's mortuary temple; his workmen dismantled Akhenaten's temples block by block, burying tens of thousands of the heretic's stones — the talatat — as fill inside his own pylons at Karnak, where modern archaeologists recovered them. Tutankhamun's images were reworked, his cartouches replaced. The aim was not spite but doctrine: the Amarna episode was to be unwritten, the succession presented as passing cleanly from Amenhotep III to Horemheb. For three thousand years, officially, it worked."
+  },
+  {
+   "id": "ers-kinglists",
+   "ring": "erasure",
+   "title": "The king lists — Amenhotep III, then Horemheb",
+   "date": "c. 1290 BC",
+   "text": "The proof of the erasure's success stands in the great king list of Seti I at Abydos, carved a generation later: the procession of royal ancestors steps directly from Amenhotep III to Horemheb, as if Akhenaten, Tutankhamun, and Ay had never reigned. Egyptian official history simply has a hole where the Amarna age should be. When 19th-century scholars reconstructed the dynasty, Tutankhamun was a shadow assembled from scraps — which is why Carter's generation could know the Valley intimately and still barely know this king. The list at Abydos is the erasure's monument: an absence, carved in stone, in a temple."
+  },
+  {
+   "id": "ers-ramses",
+   "ring": "erasure",
+   "title": "Buried by accident — huts and flood debris",
+   "date": "c. 1150 BC",
+   "text": "Two centuries after the burial, workmen cutting the tomb of Ramesses VI in the Valley's cliff built their huts directly over the forgotten entrance of KV62, and flood-borne debris sealed the approach beneath them. Later tomb robbers who stripped nearly every royal burial in the Valley — including, repeatedly, the great tombs yards away — never found the small doorway under the huts. The preservation of Tutankhamun's tomb is thus a pure accident of stratigraphy: had Ramesses VI's workmen camped fifty feet away, KV62 would have been emptied in antiquity like all the rest, and this brain would not exist."
+  },
+  {
+   "id": "ers-robberies",
+   "ring": "erasure",
+   "title": "Robbed twice — in antiquity, and resealed",
+   "date": "c. 1320 BC",
+   "text": "KV62 was not untouched when Carter found it: it had been broken into at least twice within years of the burial, the robbers taking oils, perfumes, jewellery, and portable valuables before necropolis officials restored order — hastily repacking boxes, refilling the robbers' tunnel through the corridor, and re-sealing the doorways, whose official necropolis seals Carter found still legible. The thieves took perhaps a fifth of the small valuables and none of the great furniture. The resealing is part of the preservation story: the tomb's own guardians, tidying up after the robberies, buried the evidence of the entrance under their restoration work — and then the record of it was forgotten with everything else."
+  },
+  {
+   "id": "ers-name",
+   "ring": "erasure",
+   "title": "A footnote king — the name before 1922",
+   "date": "AD 1820–1922",
+   "text": "When Carter began work, Tutankhamun was among the least-known kings of the New Kingdom: a name in Manetho's garbled epitome, a few scarabs, a statue or two of disputed reading, and the traces Theodore Davis had lately found without grasping them — a faience cup bearing the king's name, an embalming cache in a pit tomb. Egyptologists filed him as a minor restoration-era ruler of no particular account. The inversion of 1922 is total: the king the lists deleted became, within a decade of his tomb's opening, the one pharaoh every schoolchild on earth could name. Fame, in this case, is the erasure's revenge."
+  },
+  {
+   "id": "ers-why",
+   "ring": "erasure",
+   "title": "Why the tomb survived — small, late, forgotten",
+   "date": "today",
+   "text": "The tomb survived because everything about it was beneath notice: it was small — probably not cut for a king at all, a question the Legend ring leaves open; it was filled late in a valley already crowded with greater burials; its king was officially unpersonned within a generation; flood debris armoured its corridor; and Ramesside workmen built on top of it. Every other substantially royal tomb in the Valley was found and emptied in antiquity. KV62 is the exception that required five accidents at once. This brain's Core takes its title from the sum of them: oblivion, not vigilance, is what a pharaoh's treasure needed to survive."
+  },
+  {
+   "id": "ers-valley",
+   "ring": "erasure",
+   "title": "The Valley above him — three thousand years of traffic",
+   "date": "c. 1300 BC – AD 1922",
+   "text": "While KV62 slept, the Valley of the Kings lived on above it: Ramesside tombs cut into the same slopes, Coptic hermits sheltering in the royal corridors, Greek and Roman tourists scratching their names in tombs already ancient, medieval silence, then the modern procession — Belzoni's discoveries, the great clearances, Davis's industrial decade. Floods periodically scoured the valley floor and laid fresh debris over the low ground where the entrance lay. The tomb's biography for three millennia is a list of near-misses by people standing, at times, directly on top of it — several of them looking for exactly it."
+  },
+  {
+   "id": "dsc-valley1900",
+   "ring": "discovery",
+   "title": "The exhausted Valley — 'completely explored'",
+   "date": "AD 1900–1912",
+   "text": "By 1900 the Valley of the Kings had been dug for a century, and its modern concession-holder, the American lawyer Theodore Davis, ran the last great clearance campaign: tomb after tomb — Thutmose IV, Horemheb, the cache of Amarna-era remains — until in 1912 Davis published that the Valley was, in his judgement, completely explored and exhausted. He was standing, in a sense, on the one tomb that mattered most. The declaration is this ring's founding irony: the discovery of Tutankhamun began in the moment the Valley's own excavator announced there was nothing left to find."
+  },
+  {
+   "id": "dsc-davis",
+   "ring": "discovery",
+   "title": "Davis's near-misses — the cup, the cache, the sealings",
+   "date": "AD 1905–1909",
+   "text": "Davis's teams found Tutankhamun three times without knowing it. In 1905 a faience cup bearing the king's name turned up under a rock. In 1907 the pit now called KV54 yielded jars of embalming refuse and funerary meal remains — material from Tutankhamun's burial, cleared out of his tomb in antiquity and reburied nearby; Davis read it as the tomb itself and moved on. In 1909 a small cache produced gold foil with the names of Tutankhamun and Ay. Each find was a signpost; each was filed and forgotten. Carter, who had worked in the Valley through these years, remembered every one of them."
+  },
+  {
+   "id": "dsc-carter",
+   "ring": "discovery",
+   "title": "Howard Carter — the artist who became an excavator",
+   "date": "AD 1891–1922",
+   "text": "Howard Carter came to Egypt at seventeen as an artist copying tomb paintings, rose to Chief Inspector of Antiquities in Upper Egypt, and lost the post in 1905 after backing his Egyptian guards in a confrontation with drunken tourists — a stand that cost him years of poverty painting watercolours for visitors. The biography matters to the discovery: Carter's eye was a copyist's, trained to see faint traces others missed, and his decade in the wilderness left him with a reputation for obstinacy that the Tutankhamun years would fully justify. When the concession passed to Carnarvon, Carter was the obvious, and nearly the only, man to run it."
+  },
+  {
+   "id": "dsc-carnarvon",
+   "ring": "discovery",
+   "title": "Lord Carnarvon — the patron and the concession",
+   "date": "AD 1907–1922",
+   "text": "George Herbert, 5th Earl of Carnarvon — racehorse owner, early motorist, convalescent from a near-fatal car crash — wintered in Egypt for his health and dug for diversion, hiring Carter in 1907 to make the digging serious. When Davis relinquished the Valley concession in 1914, Carnarvon took it; the First World War suspended work, and from 1917 the pair cleared the Valley floor season by season, finding almost nothing. The arrangement was the era's standard model — aristocratic money, professional direction, a government share of finds — and by 1922 it had consumed five fruitless seasons and the patron's patience."
+  },
+  {
+   "id": "dsc-last",
+   "ring": "discovery",
+   "title": "One last season — Carter's offer",
+   "date": "AD 1922",
+   "text": "In the summer of 1922 Carnarvon told Carter he would fund no more: the concession had produced nothing in five seasons. Carter, by his own account, offered to pay for one final season himself — a bluff from a man with little money, but a measure of his conviction that a patch of ground below the Ramesses VI workmen's huts remained untested. Carnarvon, shamed or persuaded, agreed to fund the last campaign. The detail is worth its point because the discovery's margin was exactly this thin: one declined offer, and KV62 sleeps through the twentieth century."
+  },
+  {
+   "id": "dsc-steps",
+   "ring": "discovery",
+   "title": "4 November 1922 — the steps",
+   "date": "AD 1922",
+   "text": "Work began on 1 November 1922, clearing the ancient workmen's huts below the tomb of Ramesses VI — the last unexcavated triangle of the Valley floor. On the morning of 4 November, beneath the first hut, a step cut in the rock appeared; by the next day a flight of twelve steps led down to a doorway bearing necropolis seals. A much-retold detail makes the finder a water boy who dug a hole for his jar; it is a later tradition, charming and unverifiable, and this brain files it as such. Carter reburied the stair, sent for Carnarvon, and waited — three weeks of discipline with a sealed royal tomb under his feet."
+  },
+  {
+   "id": "dsc-door",
+   "ring": "discovery",
+   "title": "26 November 1922 — 'wonderful things'",
+   "date": "AD 1922",
+   "text": "With Carnarvon and his daughter Evelyn arrived, the stair was re-cleared, revealing a second sealed door stamped with Tutankhamun's name. Carter made a small hole, thrust in a candle against foul air, and peered through: 'It was all I could do to get the words out: Yes, wonderful things' — gold, 'everywhere the glint of gold', strange animals, statues, the shapes of a royal burial's antechamber emerging from the dark. His account in The Tomb of Tut·ankh·Amen is the discovery literature's set piece, and unlike many set pieces it is contemporary testimony: he wrote it, and the Burton photographs of what the candle showed still exist."
+  },
+  {
+   "id": "dsc-antechamber",
+   "ring": "discovery",
+   "title": "The Antechamber — beautiful chaos",
+   "date": "AD 1922",
+   "text": "The first room held a glorious disorder: three great gilded couches with animal heads, chariots in pieces, alabaster vessels, stools, boxes, a golden throne glinting under a couch, bouquets, and the two life-size black guardian statues of the king flanking a sealed inner doorway. It was also visibly a robbed and tidied room — the ancient officials' hasty repacking after the robberies was written all over it. Burton's photographs of the Antechamber as found are among archaeology's most famous images: the treasure before the archaeologists touched it, in the exact confusion three thousand years had left."
+  },
+  {
+   "id": "dsc-team",
+   "ring": "discovery",
+   "title": "The team — the Met, the chemist, the photographer",
+   "date": "AD 1922–1923",
+   "text": "Carter's genius in the crisis was recruitment. The Metropolitan Museum's Egyptian Expedition lent its photographer Harry Burton — whose glass negatives remain the excavation's visual spine — and the conservator-archaeologist Arthur Mace; the chemist Alfred Lucas set up a laboratory in a nearby tomb and made conservation a science on site; Alan Gardiner took the inscriptions; James Henry Breasted advised. A 'tomb of Seti II' became the lab, a tomb the darkroom. The discovery is remembered as one man's, and his obstinacy indeed drove it, but the clearance was a team's work and the documentation standard it set was collective."
+  },
+  {
+   "id": "dsc-burialchamber",
+   "ring": "discovery",
+   "title": "February 1923 — the burial chamber",
+   "date": "AD 1923",
+   "text": "On 16 February 1923, before an invited audience, Carter demolished the sealed doorway between the Antechamber and the inner room and found the burial chamber: a gilded wooden shrine filling it nearly wall to wall, its doors still bolted, flanked by the canopic shrine and the jackal Anubis in the Treasury beyond. Only one of KV62's four rooms is painted, and this is it — Ay performing the funeral rites on the north wall. The shrine promised what no living archaeologist had ever seen: an undisturbed royal mummy in its nest of coffins. It would take three more years of dismantling to reach it."
+  },
+  {
+   "id": "dsc-carnarvondeath",
+   "ring": "discovery",
+   "title": "Carnarvon's death — April 1923",
+   "date": "AD 1923",
+   "text": "On 5 April 1923, weeks after the burial chamber's opening, Lord Carnarvon died in Cairo: a mosquito bite on his cheek, cut while shaving, became infected; pneumonia and blood poisoning followed, in an age without antibiotics. He was fifty-six, and his health had been fragile since his motoring accident twenty years before. As a medical event it was unremarkable for 1923. As a media event it was detonation — the Legend ring follows what the newspapers built on it. Here, in the Discovery ring, it stands as what it was: the expedition lost its patron and its protector in the middle of the work, and Carter finished the clearance without him."
+  },
+  {
+   "id": "dsc-friction",
+   "ring": "discovery",
+   "title": "The lockout — Carter against the authorities",
+   "date": "AD 1924–1925",
+   "text": "Success made enemies. Carnarvon's exclusive newspaper deal with The Times infuriated rival press and Egyptian opinion alike; the Egyptian Antiquities Service, under Pierre Lacau, tightened supervision; and in February 1924, after a dispute over access for the team's wives, Carter closed the tomb and struck, the government padlocked it, and lawyers took over. For a year KV62 sat sealed while the case moved through courts and ministries; Carter toured America lecturing to packed halls. He returned in 1925 under a stricter agreement, renouncing any claim to the finds. The episode marks the end of an era: archaeology's colonial model broke, publicly, on this tomb."
+  },
+  {
+   "id": "dsc-clearance",
+   "ring": "discovery",
+   "title": "The decade of clearance — 1922 to 1932",
+   "date": "AD 1922–1932",
+   "text": "Emptying KV62 took ten seasons, and the pace was the point: every object was photographed in situ by Burton, drawn, numbered, described on Carter's record cards, conserved in Lucas's laboratory, and only then carried up the corridor — some pieces, like the nested shrines, requiring the walls themselves to be dismantled around them. Over five thousand objects passed through the system. Carter published three popular volumes; the full scholarly catalogue he intended was never finished, and its absence is the record's standing reproach. But the method — nothing moves until it is recorded — became excavation's conscience, and it was invented here, under pressure, at scale."
+  },
+  {
+   "id": "dsc-griffith",
+   "ring": "discovery",
+   "title": "The archive — the Griffith Institute",
+   "date": "today",
+   "text": "The excavation's paper shadow survives complete: Carter's diaries and object cards, Mace's notes, and Burton's glass negatives — over fourteen hundred photographs — are held by the Griffith Institute at Oxford, whose project Tutankhamun: Anatomy of an Excavation has published the archive online, object by object, photograph by photograph. The archive is the reason this brain can file the discovery at the resolution it does: few excavations anywhere can be re-walked a century later, room by room and box by box. The tomb's second treasure, after the gold, is its documentation — and unlike the gold, it is free to everyone."
+  },
+  {
+   "id": "dsc-sarcophagus",
+   "ring": "discovery",
+   "title": "The coffins — and the mummy, 1925",
+   "date": "AD 1924–1925",
+   "text": "Inside the four nested shrines stood a quartzite sarcophagus; inside it, three mummiform coffins nested like dolls — the outer two of gilded wood, the innermost of solid gold — and inside those, the king, his face under the gold mask, his body glued fast by the embalmers' resin. The unwrapping in November 1925 (the Death ring records its cost) found the body adorned with over a hundred pieces of jewellery layered in the wrappings. The sarcophagus and the outermost coffin remain in KV62 today, holding the mummy — the tomb's only major contents never to leave it."
+  },
+  {
+   "id": "trs-count",
+   "ring": "treasure",
+   "title": "5,398 — the catalogue",
+   "date": "AD 1922–1932",
+   "text": "Carter's numbering reached 5,398 entries — a count that understates the objects, since many numbers cover groups: a box of jewellery, a nest of coffins, a chariot in fifty pieces. The inventory spans the sublime and the domestic without a seam: gold shrines and linen underwear, a meteoric-iron dagger and thirty-four kinds of meat in boxes, thrones and board games and a lock of his grandmother's hair in a miniature coffin. No other royal burial of the ancient world survives to be counted at all, which makes the number itself the headline: this is not the richest tomb Egypt ever made, only the one that reached us."
+  },
+  {
+   "id": "trs-mask",
+   "ring": "treasure",
+   "title": "The mask — the face of the age",
+   "date": "c. 1323 BC",
+   "text": "The funerary mask — some 54 centimetres high, about eleven kilograms of gold inlaid with lapis lazuli, carnelian, quartz, obsidian, turquoise, and glass — is the single most recognisable artefact of the ancient world. Its back carries a protective spell adapted from the Book of the Dead; its face is the idealised, serene image the reign's art made of the boy, and it has become, by sheer reproduction, the face of ancient Egypt itself. In 2015 conservators revealed that its beard had been broken off during handling in 2014 and hastily re-glued — a small modern scandal that ends the artefact's own file on a properly human note: even icons get dropped."
+  },
+  {
+   "id": "trs-shrines",
+   "ring": "treasure",
+   "title": "The nested shrines and the solid gold coffin",
+   "date": "c. 1323 BC",
+   "text": "The burial's architecture was a set of Russian dolls in gold: four gilded wooden shrines, the outermost nearly filling the burial chamber; a quartzite sarcophagus; three coffins, the first two gilded wood with inlay, the innermost 110 kilograms of solid gold, its face and hands in a darker alloy, its body worked with feathers and spells. Dismantling the shrines inside the cramped chamber — panels weighing half a ton, manoeuvred in centimetres — was among the clearance's hardest engineering. The ensemble's meaning is plainer than its logistics: Egypt buried this minor king in a fortress of gold, and only accident let us see it."
+  },
+  {
+   "id": "trs-anubis",
+   "ring": "treasure",
+   "title": "Anubis on the shrine — the Treasury's guardian",
+   "date": "c. 1323 BC",
+   "text": "At the Treasury's doorway lay the black jackal: Anubis, god of embalming, recumbent on a gilded shrine chest, ears pricked, exactly where the burial party left him to guard the canopic equipment and the king's viscera. The figure — wood, black resin, gilded and silvered detail, eyes of obsidian and gold — is among the tomb's most perfectly preserved and most photographed objects, and Burton's picture of it in situ, facing the burial chamber across the dark, is the discovery's quiet masterpiece. The canopic shrine behind it, guarded by four goddesses with outstretched arms, Carter judged the most beautiful thing in the tomb."
+  },
+  {
+   "id": "trs-chariots",
+   "ring": "treasure",
+   "title": "Six chariots — dismantled for eternity",
+   "date": "c. 1323 BC",
+   "text": "Six chariots were found, taken apart and stacked in the Antechamber and Treasury: two grand state vehicles heavy with gold and inlay, and four lighter cars, their leather, wood, and bronze perished and sound by turns. Reassembling them was a conservator's war. They are the reign's hunting-and-war pageant in hardware — the vehicles of the painted chest's scenes — and their condition is the Death ring's cold footnote: whatever the king's body could or could not do, his garage was equipped for speed. Modern attempts to read his death from his transport start here, and the ring has already filed where they end."
+  },
+  {
+   "id": "trs-throne",
+   "ring": "treasure",
+   "title": "The golden throne — Amarna at the restoration's heart",
+   "date": "c. 1330 BC",
+   "text": "The golden throne's back panel shows the royal couple in pure Amarna style: Ankhesenamun anointing Tutankhamun, both beneath the Aten's rayed disc, in a domestic tenderness Akhenaten's art invented. The cartouches tell the object's biography — the king's name appears in both its Aten and Amun forms, altered as the regime changed around the chair. It is the single most eloquent object in the tomb about the reign itself: made under one god, amended under another, buried with the boy who had been named for both. Carter found it tucked beneath one of the great couches, gold side to the dark."
+  },
+  {
+   "id": "trs-dagger",
+   "ring": "treasure",
+   "title": "The iron dagger — metal from the sky",
+   "date": "AD 2016",
+   "text": "Among the wrappings lay a dagger with a blade of iron — a metal rarer than gold in the Bronze Age, worked before Egypt had smelting for it. In 2016, X-ray fluorescence analysis (Comelli and colleagues) measured the blade's nickel and cobalt proportions and matched them to meteoric iron: the dagger was forged from a meteorite. The Egyptians' own word for iron associated it with the sky, and the Amarna Letters record iron as a royal gift between great kings. The dagger is the treasure's neatest parable: an object that waited in the dark three thousand years for an instrument capable of asking it the right question."
+  },
+  {
+   "id": "trs-scarab",
+   "ring": "treasure",
+   "title": "The desert-glass scarab",
+   "date": "c. 1323 BC",
+   "text": "A great pectoral of the king's holds, as its centrepiece, a scarab carved from pale yellow-green Libyan desert glass — a natural silica glass formed some 29 million years ago when a meteorite's heat fused the sand of the Great Sand Sea. The glass was identified in the pectoral only in the 1990s; Egyptian craftsmen had found, cut, and set a piece of impact glass three thousand years before geology explained it. Filed beside the dagger, it makes a pair: the tomb contains two pieces of the sky, one fallen as iron, one fallen as fire on sand, both recognised by their makers as precious and by us, at last, as extraterrestrial."
+  },
+  {
+   "id": "trs-everyday",
+   "ring": "treasure",
+   "title": "The everyday hoard — underwear, wine, and board games",
+   "date": "c. 1323 BC",
+   "text": "For every golden object the tomb held a human one: linen undergarments and a dressing gown; sandals of leather, reed, and gold; gloves; a portable game of senet and throwsticks for the journey; boxes of preserved meats, joints and ducks, packed like a hamper; wine jars labeled with vineyard, year, and vintner, in the modern manner; dried fruits, spices, bouquets of flowers still holding their shape. It is this stratum that makes KV62 irreplaceable to historians: not a treasury of symbols but a life's luggage, packed by people who expected the king to need lunch. The gold made the headlines; the underwear made the scholarship."
+  },
+  {
+   "id": "trs-foetuses",
+   "ring": "treasure",
+   "title": "The two small coffins — the daughters in the Treasury",
+   "date": "c. 1323 BC",
+   "text": "In the Treasury stood a plain box containing two miniature coffin sets, and in them the mummified bodies of the king's two stillborn daughters, each wrapped and masked like royalty in miniature. Carter's team recorded them with the same care as the gold; the anatomists measured them; the elder showed congenital deformities of spine and shoulder. They are the succession crisis made material — had either lived, the history in the Erasure ring reads differently — and they remain among the tomb's most affecting objects: the end of a dynasty, at a few centimetres long, buried with their father in the dark."
+  },
+  {
+   "id": "trs-catalogue-obj",
+   "ring": "treasure",
+   "title": "The object cards — the archive as treasure",
+   "date": "AD 1922–1932",
+   "text": "Carter's record system gave every object a number, a card, a drawing, a Burton photograph, and a place in a grid of the room where it lay. A century later the cards — now digitised by the Griffith Institute — let a researcher summon any artefact's excavation biography in seconds: where it sat, what touched it, what was done to it. The catalogue is the treasure's second form, and in the long run the more durable one: objects can be dropped, re-glued, and argued over, but the record of the tomb as found is complete, ordered, and public. Archaeology's debt to KV62 is as much this filing system as any gold."
+  },
+  {
+   "id": "trs-exhibitions",
+   "ring": "treasure",
+   "title": "Tutmania on tour — 1972 to the last roadshow",
+   "date": "AD 1972–2022",
+   "text": "The treasure's modern career is a history of crowds: the British Museum's 1972 exhibition, for the discovery's fiftieth anniversary, drew queues around the block; the American tour of 1976–79 played to some eight million visitors and fixed 'King Tut' in pop culture — Steve Martin's novelty song included — permanently. Later tours circled the globe for decades, earning Egypt exhibition fees on a new model. The final great tour, Treasures of the Golden Pharaoh (2018–2022), was billed as the last: the objects were coming home to a museum built to hold them all, together, at last."
+  },
+  {
+   "id": "trs-gem",
+   "ring": "treasure",
+   "title": "The Grand Egyptian Museum — the collection reunited",
+   "date": "AD 2025",
+   "text": "The Grand Egyptian Museum at Giza — a vast complex within sight of the pyramids, decades in building — opened fully in November 2025, and its centrepiece is the first complete display of Tutankhamun's collection: all five thousand-plus objects, the mask among them, transferred from the old Egyptian Museum in Tahrir Square and shown together as one assemblage for the first time since Carter catalogued them. The tomb's contents thus end their century of dispersal — Cairo storerooms, world tours, a beard re-glued — reassembled a few miles from the pyramids of an older age. The boy king, erased by his own civilisation, is now the anchor tenant of its largest museum."
+  },
+  {
+   "id": "leg-curse",
+   "ring": "legend",
+   "title": "The curse of the pharaohs — a press construction",
+   "date": "AD 1923",
+   "text": "The 'curse' was assembled in the spring of 1923 from Carnarvon's death and a newsroom's needs: Carnarvon had sold exclusive rights to The Times, shutting out rival papers, which avenged themselves with sensation. Novelists supplied the atmosphere — Marie Corelli published a warning of 'dire punishment' for tomb-disturbers days before Carnarvon died; Arthur Conan Doyle mused about guardian 'elementals'. Egyptian 'curses' as a genre were a Victorian invention before they were a Tutankhamun story. This brain files the curse where its evidence puts it: a media artefact with a documented birthday, named authors, and a commercial motive — the exact opposite of an ancient inscription."
+  },
+  {
+   "id": "leg-inscription",
+   "ring": "legend",
+   "title": "The warning that was never inscribed",
+   "date": "AD 1923",
+   "text": "Retellings of the curse almost always quote its proof text — 'Death shall come on swift wings to him who disturbs the peace of the king', said to be inscribed over the tomb's entrance. No such inscription exists in KV62, or anywhere in its records; Carter's complete epigraphic documentation contains nothing of the kind, and the sentence's appearances in print postdate Carnarvon's death. It is a fabrication that behaves exactly like the Alexandria legend's best lines: too perfect to check, and checked by almost no one. Filed as the curse's founding document — forged, in the open, by the newspapers that profited from it."
+  },
+  {
+   "id": "leg-statistics",
+   "ring": "legend",
+   "title": "The curse tested — Nelson's 2002 cohort study",
+   "date": "AD 2002",
+   "text": "In 2002 the BMJ published the curse's only proper scientific examination: Mark Nelson's retrospective cohort study of the Westerners documented at the tomb's openings — those 'exposed' to the curse by presence at the breaking of seals — against those in Egypt but absent. Average survival after exposure was over twenty years; the exposed and unexposed died at statistically indistinguishable rates and ages. The curse thus fails its own test on its own home ground, with the excavation's documents as the dataset. It survives the refutation effortlessly, as legends do — but in this brain it is filed under refuted, with the citation attached."
+  },
+  {
+   "id": "leg-deaths",
+   "ring": "legend",
+   "title": "The death list — how it was padded",
+   "date": "AD 1923–1939",
+   "text": "The curse's casualty lists, endlessly reprinted, were built by stretching: men who died years later, of documented causes, in their sixties and seventies; men who had never entered the tomb; a death by a fall, a death in a war. Against the list stands the record's plainest figure: Howard Carter, who broke every seal and handled every object, died in 1939 aged sixty-four, of Hodgkin's lymphoma, having outlived his patron by sixteen years; Harry Burton, Arthur Mace's colleagues, and most of the team lived unremarkable spans. A curse that spares the chief offender for a decade and a half is a story, not a mechanism — and the story's editors quietly stopped counting."
+  },
+  {
+   "id": "leg-tutmania",
+   "ring": "legend",
+   "title": "Tutmania — the first archaeology blockbuster",
+   "date": "AD 1922–1930s",
+   "text": "The discovery detonated in a mass-media world for the first time in archaeology's history: wire photographs, newsreels, an exclusive newspaper contract, and a public that responded with Tutankhamun jewellery, dresses, furniture, songs, and slang. The tomb's contents set the decade's decorative style — lotus, scarab, and sun-disc motifs on everything from cinemas to cigarette cards. The phenomenon matters to the record because it set the terms of all that followed: Tutankhamun would be studied, funded, exhibited, and mythologised inside a celebrity no other ancient figure has matched, and every ring of this brain, the Death ring most of all, works in Tutmania's long shadow."
+  },
+  {
+   "id": "leg-chambers",
+   "ring": "legend",
+   "title": "Hidden chambers — Reeves and the wall of KV62",
+   "date": "AD 2015",
+   "text": "In 2015 Nicholas Reeves, from high-resolution scans of the burial chamber's walls, proposed that faint lines beneath the paint marked blocked doorways — and that KV62 was the outer section of a larger tomb whose inner rooms held the burial of Nefertiti, the tomb's original royal occupant. Ground-penetrating radar by Hirokatsu Watanabe in 2015–16 reported anomalies consistent with voids and metal behind the north wall. The claim was serious, testable, and perfectly formed for its media moment: the lost queen, behind the wall, in the famous tomb. The next point files what the tests, run to their end, actually found."
+  },
+  {
+   "id": "leg-radar",
+   "ring": "legend",
+   "title": "The radar's answer — no chambers",
+   "date": "AD 2016–2018",
+   "text": "The hidden-chambers claim was tested three times. Watanabe's scans suggested voids; a second survey in 2016 (National Geographic) found nothing conclusive; a third, definitive survey in 2018 — the Polytechnic University of Turin's team, using three radar systems — concluded there are no hidden chambers, corridors, or doorways behind KV62's walls, the anomalies resolving into the tomb's geology and construction. Egypt's antiquities ministry accepted the result and closed the question. Reeves has maintained his theory in modified form, as is his right; the standing in the scholarship is that the claim was made, was tested properly, and was not confirmed. Filed at exactly that standing — the system working as it should."
+  },
+  {
+   "id": "leg-nefertiti",
+   "ring": "legend",
+   "title": "Where is Nefertiti? — the open grave",
+   "date": "today",
+   "text": "Nefertiti's burial remains unfound, and the candidates map the discipline's hopes: an unfinished Amarna royal tomb she never occupied; the KV21 mummies, two queens of the right era, one once proposed and genetically unconfirmed as Ankhesenamun; the 'Young Lady' of KV35 — whom the 2010 DNA work identified as Tutankhamun's mother, Akhenaten's sister, and therefore not Nefertiti, though the identification inherits the DNA study's contested standing. A queen of her fame does not simply vanish from a civilisation of tomb-builders; her grave is the Amarna period's largest single missing object, and every generation's technology — radar now, something else next — gets aimed at the walls in hope of it."
+  },
+  {
+   "id": "leg-tombfor",
+   "ring": "legend",
+   "title": "Whose tomb was KV62? — the smallness problem",
+   "date": "today",
+   "text": "KV62 is too small and too plain for a king: four rooms, one painted, cut on a modest scale in the Valley's floor. The standing explanations divide: it was a private or noble's tomb — perhaps Ay's, in an exchange that left Ay the grander WV23 — pressed into royal service by a sudden death; or a queen's or prince's cutting adapted in haste; or, in Reeves' version, the annexe of something greater, which the radar has not supported. The question matters because the tomb's oddity is the discovery's premise: the greatest find in archaeology was made in a tomb that should not, by its architecture, have held a king at all. Filed open, with the haste of the Death ring as its strongest circumstantial witness."
+  },
+  {
+   "id": "leg-parentage",
+   "ring": "legend",
+   "title": "KV55 — the father in the coffin",
+   "date": "today",
+   "text": "The identity of the KV55 mummy — Tutankhamun's father on the DNA reading — remains genuinely contested, and the argument is anatomical: age estimates for the skeleton have swung between the early twenties and the mid-thirties and beyond, depending on the method and the examiner. If he died young, he is likelier Smenkhkare; if older, Akhenaten, whose reign length requires it. The coffin he was found in was made for a woman and reworked; the tomb was a cache of Amarna royals reburied in haste. Everything in the Death ring's family tree hangs on this one battered body, and this brain files the branch as it stands: the majority reading is Akhenaten, and it is a reading, not a measurement."
+  },
+  {
+   "id": "leg-ankh",
+   "ring": "legend",
+   "title": "Ankhesenamun — the fate unknown",
+   "date": "today",
+   "text": "The widow who wrote to the Hittite king remains the period's most consequential missing person. No tomb, no mummy, no later inscription has been securely identified as hers; proposals attach her to mummies in KV21 on anatomical grounds that genetics has not confirmed. She was a king's daughter, a king's wife, and — for the weeks of the Dahamunzu affair — the effective sovereign of Egypt, offering its throne to a foreign prince rather than accept the succession Ay represented. Then the record closes. Of all this brain's open questions, hers is the one a single inscription could answer outright — and the one the erasure had the strongest motive to leave blank."
+  },
+  {
+   "id": "leg-ethics",
+   "ring": "legend",
+   "title": "Everything stayed in Egypt — the ownership settlement",
+   "date": "AD 1925–today",
+   "text": "Unlike the partage-era finds that filled Western museums, Tutankhamun's treasure never left Egypt's ownership: the renewed antiquities law and the politics of the lockout settlement confirmed the entire collection as Egyptian state property, displayed in Cairo and, from 2025, at the GEM. The Times exclusive, the strike, and the settlement are early chapters of the argument the whole discipline now has about who owns the excavated past — and KV62 is routinely its Exhibit A for the modern answer. The objects' century of world tours were loans of Egyptian property, on Egyptian terms, earning Egyptian fees: the colonial model that found the tomb did not get to keep it."
+  },
+  {
+   "id": "leg-open",
+   "ring": "legend",
+   "title": "The open questions",
+   "date": "today",
+   "text": "What killed him — injury, malaria, both, or something no scan has thought to test? Is KV55 Akhenaten or Smenkhkare, and can the age of one skeleton be settled by better instruments? Where is Nefertiti buried, and where is Ankhesenamun? For whom was KV62 first cut, and what did its original plan look like before a king's funeral filled it? Each question here is live, each is answerable in principle — by a re-examination permitted, a sample re-tested, a tomb not yet found in a valley that has surprised everyone before. The brain ends where the record does: with the questions open, and labeled open."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "ama-akhenaten",
+   "why": "The Core stands in the revolution first: the heretic king is the ground the boy's whole life grew from."
+  },
+  {
+   "from": "core",
+   "to": "rgn-luxor",
+   "why": "The Core's second face is the restoration performed: the Opet reliefs are the reign's argument in stone."
+  },
+  {
+   "from": "core",
+   "to": "dth-verdict",
+   "why": "The Core's third face is the unanswered death: the verdict point sums what a century of science can and cannot say."
+  },
+  {
+   "from": "core",
+   "to": "ers-damnatio",
+   "why": "The Core's fourth face is the deletion: the cut names are why the tomb, and this brain, exist at all."
+  },
+  {
+   "from": "core",
+   "to": "dsc-door",
+   "why": "The Core's fifth face is the candle at the hole in the door: 'wonderful things' is the discovery in two words."
+  },
+  {
+   "from": "core",
+   "to": "trs-mask",
+   "why": "The Core's sixth face is the mask: the footnote king's face became the ancient world's most famous image."
+  },
+  {
+   "from": "core",
+   "to": "leg-curse",
+   "why": "The Core's seventh face is the legend industry: the curse, a press invention with a birthday, is the afterlife's founding document."
+  },
+  {
+   "from": "ama-akhenaten",
+   "to": "ama-aten",
+   "why": "The revolution built its city: Amarna is Akhenaten's theology made urban."
+  },
+  {
+   "from": "ama-aten",
+   "to": "ama-nefertiti",
+   "why": "The city's art enthroned its queen: Nefertiti's prominence is Amarna's style in person."
+  },
+  {
+   "from": "ama-nefertiti",
+   "to": "ama-succession",
+   "why": "The queen's vanishing opens the murk: her possible throne name is the succession problem's centre."
+  },
+  {
+   "from": "ama-succession",
+   "to": "ama-birth",
+   "why": "Through the murk runs the bloodline: the child Tutankhaten waited inside the shadow reigns."
+  },
+  {
+   "from": "ama-birth",
+   "to": "ama-boy",
+   "why": "The child of the revolution inherits its fall: accession at eight made him the counter-revolution's instrument."
+  },
+  {
+   "from": "ama-boy",
+   "to": "ama-name",
+   "why": "The regency's first signature is the name: Tutankhaten rewritten as Tutankhamun announces the program."
+  },
+  {
+   "from": "ama-name",
+   "to": "ama-restoration",
+   "why": "The name change gets its manifesto: the Restoration Stela is the renamed king's government explaining itself."
+  },
+  {
+   "from": "ama-restoration",
+   "to": "ama-memphis",
+   "why": "The manifesto's court sits at Memphis: the working capital is the restoration's administrative fact."
+  },
+  {
+   "from": "ama-memphis",
+   "to": "ama-amun",
+   "why": "From Memphis the god is repaid: Amun's restitution was administered by the court that moved north."
+  },
+  {
+   "from": "ama-amun",
+   "to": "ama-horemheb",
+   "why": "The restored order had a sword: Horemheb's deputy titles are the priesthood settlement's military guarantee."
+  },
+  {
+   "from": "ama-horemheb",
+   "to": "ama-ay",
+   "why": "Two strongmen flank the child: the general and the God's Father are the regency's twin pillars."
+  },
+  {
+   "from": "ama-ay",
+   "to": "ama-climate",
+   "why": "The pillars explain the reign's shape: Ay's presence completes the picture of a child fronting a counter-revolution."
+  },
+  {
+   "from": "rgn-coronation",
+   "to": "rgn-luxor",
+   "why": "The reign's outline fills with its monument: the Luxor colonnade is the nine years' grandest survival."
+  },
+  {
+   "from": "rgn-luxor",
+   "to": "rgn-buildings",
+   "why": "One monument implies a program: the building works ring out from Karnak to Nubia."
+  },
+  {
+   "from": "rgn-buildings",
+   "to": "rgn-nubia",
+   "why": "The program's southern face is the viceroy's: Nubia's temples and tribute are the administration's reach."
+  },
+  {
+   "from": "rgn-nubia",
+   "to": "rgn-asia",
+   "why": "South administered, north contested: Huy's tribute scenes and Asia's campaigns are one empire's two fronts."
+  },
+  {
+   "from": "rgn-asia",
+   "to": "rgn-diplomacy",
+   "why": "Campaigns sit inside a system: the great kings' club is the board on which Horemheb's wars were played."
+  },
+  {
+   "from": "rgn-diplomacy",
+   "to": "rgn-wife",
+   "why": "The system's other instrument was marriage: Ankhesenamun's queenship belongs to the diplomatic order her letter would shatter."
+  },
+  {
+   "from": "rgn-wife",
+   "to": "rgn-daughters",
+   "why": "The marriage's tragedy is the succession's: the two stillborn daughters are why the letter was ever written."
+  },
+  {
+   "from": "rgn-daughters",
+   "to": "rgn-court",
+   "why": "No heir meant the professionals ruled: the court's bureaucrats are the reign's real continuity."
+  },
+  {
+   "from": "rgn-court",
+   "to": "rgn-throne-obj",
+   "why": "The professionals furnished a court: the painted chest and throne are the reign's own objects, made under Maya's treasury."
+  },
+  {
+   "from": "rgn-throne-obj",
+   "to": "rgn-hunting",
+   "why": "The furniture preaches the image: the chest's hunting scenes are the sportsman-king claim in miniature."
+  },
+  {
+   "from": "rgn-hunting",
+   "to": "rgn-art",
+   "why": "The image was a style before it was a claim: post-Amarna art is the medium the hunting king is drawn in."
+  },
+  {
+   "from": "rgn-art",
+   "to": "rgn-record",
+   "why": "The style outlived the attribution: the blend survives while the names were cut, which is the thin record's explanation."
+  },
+  {
+   "from": "dth-death",
+   "to": "dth-fracture",
+   "why": "The silence invites the first instrument: the CT scan's broken femur is the modern file's opening exhibit."
+  },
+  {
+   "from": "dth-fracture",
+   "to": "dth-malaria",
+   "why": "The fracture needed a context and the DNA study supplied one: malaria and the necrotic foot complete the accident theory."
+  },
+  {
+   "from": "dth-malaria",
+   "to": "dth-dna",
+   "why": "The same study rebuilt the family: parasite and pedigree arrived in one paper, and stand or fall partly together."
+  },
+  {
+   "from": "dth-dna",
+   "to": "dth-critics",
+   "why": "The pedigree met its examiners: the critics' point is the DNA study's necessary shadow."
+  },
+  {
+   "from": "dth-critics",
+   "to": "dth-body",
+   "why": "Contested method, contested portrait: the frail-king composite inherits every doubt the critics filed."
+  },
+  {
+   "from": "dth-body",
+   "to": "dth-chariot",
+   "why": "The frail portrait invited a violent plot: the chariot crash is the body-as-claimed, dramatised."
+  },
+  {
+   "from": "dth-chariot",
+   "to": "dth-murder",
+   "why": "The crash is the murder theory in modern dress: both give the damaged body a story with a villain or a wheel."
+  },
+  {
+   "from": "dth-murder",
+   "to": "dth-embalming",
+   "why": "Against both stories stands the corpse's condition: the embalming point explains the evidence the theories fed on."
+  },
+  {
+   "from": "dth-embalming",
+   "to": "dth-haste",
+   "why": "The embalmers' haste rhymes with the funeral's: resin and wet paint are one improvised burial read twice."
+  },
+  {
+   "from": "dth-haste",
+   "to": "dth-autopsy",
+   "why": "The improvised burial met an improvised science: the 1925 autopsy continued the tomb's rough handling into the modern age."
+  },
+  {
+   "from": "dth-autopsy",
+   "to": "dth-verdict",
+   "why": "Every study works downstream of 1925: the verdict's caution is priced by the autopsy's destruction."
+  },
+  {
+   "from": "dth-verdict",
+   "to": "dth-science",
+   "why": "The verdict competes with the headline: science-by-headline is the industry that keeps outbidding the standing."
+  },
+  {
+   "from": "ers-ay",
+   "to": "ers-letter",
+   "why": "The painted heir faced a rival claim: the widow's letter is the answer to Ay's wall."
+  },
+  {
+   "from": "ers-letter",
+   "to": "ers-ankh",
+   "why": "The letter's author pays its price in the record: Ankhesenamun vanishes in the same season she wrote."
+  },
+  {
+   "from": "ers-ankh",
+   "to": "ers-ayreign",
+   "why": "Her silence is his reign's condition: Ay's four years begin where her documentation ends."
+  },
+  {
+   "from": "ers-ayreign",
+   "to": "ers-horemheb",
+   "why": "The old man's death opens the general's road: Horemheb's accession completes the succession the letter tried to prevent."
+  },
+  {
+   "from": "ers-horemheb",
+   "to": "ers-damnatio",
+   "why": "The general becomes the eraser: Horemheb's damnatio is the reign's defining act toward his predecessors."
+  },
+  {
+   "from": "ers-damnatio",
+   "to": "ers-kinglists",
+   "why": "The erasure is certified in the temple: the Abydos list is damnatio with a chisel and a liturgy."
+  },
+  {
+   "from": "ers-kinglists",
+   "to": "ers-ramses",
+   "why": "Official forgetting enabled physical burial: the lists' hole is why Ramesside workmen could build over a king unknowing."
+  },
+  {
+   "from": "ers-ramses",
+   "to": "ers-robberies",
+   "why": "Buried, but first robbed and resealed: the huts sealed a tomb already twice entered and officially tidied."
+  },
+  {
+   "from": "ers-robberies",
+   "to": "ers-name",
+   "why": "Resealed and forgotten, the name faded to a footnote: the pre-1922 record is the robberies' long echo."
+  },
+  {
+   "from": "ers-name",
+   "to": "ers-why",
+   "why": "The footnote status is the preservation: why the tomb survived is the name's obscurity, itemised."
+  },
+  {
+   "from": "ers-why",
+   "to": "ers-valley",
+   "why": "The accidents had three thousand years to accumulate: the Valley's traffic above the entrance is oblivion's mechanism."
+  },
+  {
+   "from": "dsc-valley1900",
+   "to": "dsc-davis",
+   "why": "The exhausted Valley had an exhaust-er: Davis's declaration frames his own near-misses."
+  },
+  {
+   "from": "dsc-davis",
+   "to": "dsc-carter",
+   "why": "The near-misses had a witness: Carter filed Davis's cup, cache, and foil away for fifteen years."
+  },
+  {
+   "from": "dsc-carter",
+   "to": "dsc-carnarvon",
+   "why": "The witness found his patron: Carter's eye and Carnarvon's money are the discovery's two halves."
+  },
+  {
+   "from": "dsc-carnarvon",
+   "to": "dsc-last",
+   "why": "The patron's patience ran out on schedule: five empty seasons set up the last-season offer."
+  },
+  {
+   "from": "dsc-last",
+   "to": "dsc-steps",
+   "why": "The last season found its ground in four days: the steps lay exactly where Carter's conviction said to dig."
+  },
+  {
+   "from": "dsc-steps",
+   "to": "dsc-door",
+   "why": "The steps led to the candle: the second doorway is the stair's destination and the century's most famous peephole."
+  },
+  {
+   "from": "dsc-door",
+   "to": "dsc-antechamber",
+   "why": "Through the hole, a room: the Antechamber's chaos is what 'wonderful things' actually denoted."
+  },
+  {
+   "from": "dsc-antechamber",
+   "to": "dsc-team",
+   "why": "The chaos required a system: the team was assembled to meet the room the candle revealed."
+  },
+  {
+   "from": "dsc-team",
+   "to": "dsc-burialchamber",
+   "why": "The system earned its set piece: the burial chamber's opening was the team's first great staged examination."
+  },
+  {
+   "from": "dsc-burialchamber",
+   "to": "dsc-carnarvondeath",
+   "why": "The triumph and the loss are six weeks apart: the patron died with the shrine barely opened."
+  },
+  {
+   "from": "dsc-carnarvondeath",
+   "to": "dsc-friction",
+   "why": "Death removed the buffer: the lockout's quarrels are what the expedition faced without Carnarvon's standing."
+  },
+  {
+   "from": "dsc-friction",
+   "to": "dsc-clearance",
+   "why": "The settlement bought the method its decade: clearance on Carter's terms resumed under stricter law."
+  },
+  {
+   "from": "dsc-clearance",
+   "to": "dsc-griffith",
+   "why": "The decade's residue is the archive: the Griffith's boxes are the clearance, preserved entire."
+  },
+  {
+   "from": "dsc-griffith",
+   "to": "dsc-sarcophagus",
+   "why": "The archive's climax is the coffins: Burton's negatives of the nested shrines are documentation's own treasure."
+  },
+  {
+   "from": "trs-count",
+   "to": "trs-mask",
+   "why": "The catalogue's first citizen is the mask: 5,398 numbers, and one of them is the face of Egypt."
+  },
+  {
+   "from": "trs-mask",
+   "to": "trs-shrines",
+   "why": "The face crowned a fortress: mask, coffins, sarcophagus, and shrines are one nested argument in gold."
+  },
+  {
+   "from": "trs-shrines",
+   "to": "trs-anubis",
+   "why": "The fortress had a guard dog: Anubis watched the Treasury from the burial chamber's side door."
+  },
+  {
+   "from": "trs-anubis",
+   "to": "trs-chariots",
+   "why": "Guarded rooms held the garage: the chariots waited in pieces behind the jackal's post."
+  },
+  {
+   "from": "trs-chariots",
+   "to": "trs-throne",
+   "why": "Wheels and seat are one court's furniture: the throne and chariots furnish the reign the chest depicts."
+  },
+  {
+   "from": "trs-throne",
+   "to": "trs-dagger",
+   "why": "The chair of the old god, the blade from the sky: throne and dagger are the tomb's two most eloquent single objects."
+  },
+  {
+   "from": "trs-dagger",
+   "to": "trs-scarab",
+   "why": "Two pieces of the sky: meteoric iron and impact glass were set by the same civilisation's goldsmiths."
+  },
+  {
+   "from": "trs-scarab",
+   "to": "trs-everyday",
+   "why": "From the sky to the laundry: the everyday hoard is the scarab's necessary ballast in the catalogue."
+  },
+  {
+   "from": "trs-everyday",
+   "to": "trs-foetuses",
+   "why": "The luggage included its grief: the daughters' coffins lay among the provisions for the journey."
+  },
+  {
+   "from": "trs-foetuses",
+   "to": "trs-catalogue-obj",
+   "why": "Grief, catalogued like gold: the object cards give the foetuses and the mask the same documentary dignity."
+  },
+  {
+   "from": "trs-catalogue-obj",
+   "to": "trs-exhibitions",
+   "why": "The catalogue enabled the roadshows: objects could tour the world because their record stayed home and complete."
+  },
+  {
+   "from": "trs-exhibitions",
+   "to": "trs-gem",
+   "why": "The roadshows ended at Giza: the GEM is the tours' final venue, built to retire them."
+  },
+  {
+   "from": "leg-curse",
+   "to": "leg-inscription",
+   "why": "The construction needed a proof text: the invented inscription is the curse's forged charter."
+  },
+  {
+   "from": "leg-inscription",
+   "to": "leg-statistics",
+   "why": "The forged charter met an auditor: Nelson's cohort study is the inscription's opposite — a text that exists and says no."
+  },
+  {
+   "from": "leg-statistics",
+   "to": "leg-deaths",
+   "why": "The statistics have faces: Carter's sixteen un-cursed years are the cohort study in one biography."
+  },
+  {
+   "from": "leg-deaths",
+   "to": "leg-tutmania",
+   "why": "The lists padded because the craze demanded copy: Tutmania is the market the death lists served."
+  },
+  {
+   "from": "leg-tutmania",
+   "to": "leg-chambers",
+   "why": "The craze's grandchild is the wall story: hidden chambers are Tutmania with radar, ninety years on."
+  },
+  {
+   "from": "leg-chambers",
+   "to": "leg-radar",
+   "why": "The claim met its instruments: three surveys are the wall's biography, and the third is the answer."
+  },
+  {
+   "from": "leg-radar",
+   "to": "leg-nefertiti",
+   "why": "The closed wall reopens the older question: Nefertiti's grave is still missing, and the radar was aimed by that absence."
+  },
+  {
+   "from": "leg-nefertiti",
+   "to": "leg-tombfor",
+   "why": "The missing queen haunts the small tomb: KV62's oddity is the space her theory tried to fill."
+  },
+  {
+   "from": "leg-tombfor",
+   "to": "leg-parentage",
+   "why": "The tomb's owner question mirrors the coffin's: whose KV62 was is asked in the same breath as whose KV55 was."
+  },
+  {
+   "from": "leg-parentage",
+   "to": "leg-ankh",
+   "why": "The father's identity and the widow's fate are the succession's two blanks: KV55 and Ankhesenamun close the ring's person-list."
+  },
+  {
+   "from": "leg-ankh",
+   "to": "leg-ethics",
+   "why": "The erased queen's objects stayed home: the ownership settlement governs her husband's treasure, and would govern hers."
+  },
+  {
+   "from": "leg-ethics",
+   "to": "leg-open",
+   "why": "What Egypt kept, scholarship still questions: the open list is the settlement's research agenda."
+  },
+  {
+   "from": "ama-akhenaten",
+   "to": "dth-dna",
+   "why": "The heretic is the father: the DNA study makes Akhenaten's point and the Death ring's pedigree one claim."
+  },
+  {
+   "from": "ama-akhenaten",
+   "to": "ers-damnatio",
+   "why": "The erasure began with his stones: Horemheb's pylons are full of Akhenaten's dismantled temples."
+  },
+  {
+   "from": "ama-climate",
+   "to": "rgn-record",
+   "why": "The instrument's reign reads thin because the instrument was used: the counter-revolution's child is the record's gap."
+  },
+  {
+   "from": "ama-climate",
+   "to": "ers-why",
+   "why": "The counter-revolution's success was the tomb's luck: a reign meant to be transitional became, by deletion, eternal."
+  },
+  {
+   "from": "rgn-coronation",
+   "to": "dth-death",
+   "why": "The outline ends where the Death ring begins: nine years, then the unrecorded end."
+  },
+  {
+   "from": "rgn-coronation",
+   "to": "ers-kinglists",
+   "why": "The reign the lists omit is this ring's subject: coronation and deletion bracket the nine years."
+  },
+  {
+   "from": "rgn-record",
+   "to": "ers-damnatio",
+   "why": "The thin record's cause is named in the Erasure ring: usurpation, itemised."
+  },
+  {
+   "from": "rgn-hunting",
+   "to": "dth-body",
+   "why": "The hunter image meets the scanned body: iconography and anatomy are the reign's two incompatible portraits."
+  },
+  {
+   "from": "rgn-wife",
+   "to": "ers-letter",
+   "why": "The queen of the throne panel is the letter's author: Ankhesenamun's two points are one life, before and after."
+  },
+  {
+   "from": "rgn-daughters",
+   "to": "ers-letter",
+   "why": "The dead daughters wrote the letter by absence: no heir is the Dahamunzu affair's first premise."
+  },
+  {
+   "from": "rgn-throne-obj",
+   "to": "trs-throne",
+   "why": "The reign's chair is the treasure's throne: one object, filed in its life and in its burial."
+  },
+  {
+   "from": "dth-death",
+   "to": "ers-ay",
+   "why": "The unrecorded death is the painted succession's occasion: Ay's wall exists because the king died heirless and young."
+  },
+  {
+   "from": "dth-death",
+   "to": "ers-letter",
+   "why": "Death's first document is the widow's letter: the Hittite annals record the succession crisis the Egyptian record hides."
+  },
+  {
+   "from": "dth-science",
+   "to": "leg-curse",
+   "why": "Two story industries, one body: the headline sciences and the curse are Tutmania's rival children."
+  },
+  {
+   "from": "dth-science",
+   "to": "trs-dagger",
+   "why": "The instruments keep arriving: the dagger's meteoric answer is what a century of better questions looks like."
+  },
+  {
+   "from": "dth-verdict",
+   "to": "leg-open",
+   "why": "The verdict is the open list's first entry: cause of death heads the questions the Legend ring leaves standing."
+  },
+  {
+   "from": "dth-chariot",
+   "to": "trs-chariots",
+   "why": "The crash theory's vehicles are in the Treasury ring: six dismantled chariots, none of them evidence of a crash."
+  },
+  {
+   "from": "dth-embalming",
+   "to": "dsc-sarcophagus",
+   "why": "The resin that confuses the diagnoses glued the king to his coffin: the excavators met the embalmers' work first-hand."
+  },
+  {
+   "from": "ers-ay",
+   "to": "dsc-burialchamber",
+   "why": "Ay's painting is the burial chamber's north wall: the Discovery ring found the Erasure ring's opening move in situ."
+  },
+  {
+   "from": "ers-ay",
+   "to": "leg-tombfor",
+   "why": "Ay is the small tomb's standing explanation: the swap theory makes KV62 his, exchanged for WV23."
+  },
+  {
+   "from": "ers-valley",
+   "to": "dsc-steps",
+   "why": "The huts above the entrance are the steps' roof: the Valley's traffic point and the discovery's first morning describe one layer of debris."
+  },
+  {
+   "from": "dsc-valley1900",
+   "to": "ers-name",
+   "why": "The exhausted Valley belonged to a footnote king: Davis's declaration and Tutankhamun's obscurity are the same fact in 1912."
+  },
+  {
+   "from": "dsc-valley1900",
+   "to": "ers-valley",
+   "why": "The modern diggers joined the ancient traffic: the exhausted-Valley point is the Valley-above-him point, continued by other means."
+  },
+  {
+   "from": "dsc-sarcophagus",
+   "to": "dth-autopsy",
+   "why": "The nested coffins' opening is the autopsy's occasion: to reach the king of the Death ring, the shrines had to come apart."
+  },
+  {
+   "from": "dsc-sarcophagus",
+   "to": "trs-shrines",
+   "why": "The discovery's climax is the treasure's architecture: shrines and coffins filed once as event, once as objects."
+  },
+  {
+   "from": "dsc-carnarvondeath",
+   "to": "leg-curse",
+   "why": "The patron's infection is the legend's seed: Cairo, April 1923, is where the curse was born — in the newspapers."
+  },
+  {
+   "from": "dsc-friction",
+   "to": "leg-ethics",
+   "why": "The lockout was the ownership argument's first draft: 1924's quarrel is the settlement the Legend ring records."
+  },
+  {
+   "from": "dsc-clearance",
+   "to": "trs-count",
+   "why": "The decade's method produced the number: 5,398 is the clearance system's own statistic."
+  },
+  {
+   "from": "trs-count",
+   "to": "trs-catalogue-obj",
+   "why": "The count exists because the cards do: catalogue and count are the same system seen from two ends."
+  },
+  {
+   "from": "trs-gem",
+   "to": "leg-ethics",
+   "why": "The GEM is the settlement built: Egypt's ownership of the collection, expressed as a museum."
+  },
+  {
+   "from": "leg-curse",
+   "to": "dth-murder",
+   "why": "The curse and the murder are one machinery: both convert an unremarkable death into a story with an agent."
+  },
+  {
+   "from": "leg-open",
+   "to": "ama-succession",
+   "why": "The open list begins where the brain began: the Amarna murk is the first unanswered question and the last."
+  },
+  {
+   "from": "leg-open",
+   "to": "leg-nefertiti",
+   "why": "The queen's grave is the open list's largest item: the questions point and the Nefertiti point are one absence, stated twice."
+  },
+  {
+   "from": "ama-nefertiti",
+   "to": "leg-nefertiti",
+   "why": "The wife of the first ring is the absence of the last: Nefertiti frames the brain at both ends."
+  },
+  {
+   "from": "ama-restoration",
+   "to": "ers-damnatio",
+   "why": "The manifesto was usurped by its own program's heir: Horemheb carved his name over the Restoration Stela."
+  },
+  {
+   "from": "ama-horemheb",
+   "to": "ers-horemheb",
+   "why": "The deputy of the first ring is the king of the fourth: Horemheb's two points are one career, waiting and taking."
+  },
+  {
+   "from": "ama-aten",
+   "to": "ama-restoration",
+   "why": "The Aten's city and the restoration are thesis and antithesis: Amarna's founding is what the stela was written against."
+  },
+  {
+   "from": "ama-birth",
+   "to": "dth-dna",
+   "why": "The birth point's parentage is the DNA study's claim: born Tutankhaten, identified by genetics three millennia later."
+  },
+  {
+   "from": "ama-boy",
+   "to": "ers-ay",
+   "why": "The child behind whom Ay stood is the king Ay buried: the regency's pillar becomes the funeral's celebrant."
+  },
+  {
+   "from": "ama-name",
+   "to": "trs-throne",
+   "why": "The name change is legible on the throne: both cartouche forms on one chair are the renaming, in gold."
+  },
+  {
+   "from": "ama-memphis",
+   "to": "rgn-court",
+   "why": "The working capital housed the working court: Memphis and Maya's administration are one government, place and personnel."
+  },
+  {
+   "from": "ama-amun",
+   "to": "rgn-luxor",
+   "why": "The repaid god receives his festival: Amun's restitution is what the Luxor colonnade performs."
+  },
+  {
+   "from": "ama-ay",
+   "to": "ers-letter",
+   "why": "Ay's shadow falls across the widow's desk: the letter was written to keep the throne from the God's Father."
+  },
+  {
+   "from": "rgn-buildings",
+   "to": "ers-damnatio",
+   "why": "The building program's fragility is the erasure's opportunity: usurped statues begin as Tutankhamun's commissions."
+  },
+  {
+   "from": "rgn-nubia",
+   "to": "trs-everyday",
+   "why": "Nubia's gold and grain filled the luggage: the viceroy's tribute system is the everyday hoard's supply line."
+  },
+  {
+   "from": "rgn-asia",
+   "to": "dth-chariot",
+   "why": "The Asiatic campaigns are the chariot theory's scenery: a king who campaigned in Asia is a king who could crash — the speculation's only fuel."
+  },
+  {
+   "from": "rgn-diplomacy",
+   "to": "ers-letter",
+   "why": "The great kings' club produced the letter: Suppiluliuma was a 'brother' of the system before he was the widow's hope."
+  },
+  {
+   "from": "rgn-court",
+   "to": "ers-robberies",
+   "why": "Maya's office resealed the tomb he provisioned: the court's chief administrator is the robberies' tidy ending."
+  },
+  {
+   "from": "rgn-art",
+   "to": "trs-throne",
+   "why": "The blend's emblem is the throne's back panel: post-Amarna art is best read on the chair it decorated."
+  },
+  {
+   "from": "dth-fracture",
+   "to": "dth-haste",
+   "why": "A broken leg and a hurried funeral fit one narrative: the fracture's supporters cite the haste, and the haste's cite the fracture — a circle the brain declines to close."
+  },
+  {
+   "from": "dth-malaria",
+   "to": "trs-foetuses",
+   "why": "The malaria study sampled the daughters too: the foetuses' partial results belong to the same contested program."
+  },
+  {
+   "from": "dth-critics",
+   "to": "leg-parentage",
+   "why": "The critics' doubts land hardest on KV55: the father's identity is where contested method meets contested anatomy."
+  },
+  {
+   "from": "dth-haste",
+   "to": "leg-tombfor",
+   "why": "The wet paint is the small tomb's character witness: haste argues the venue was borrowed, whoever it was borrowed from."
+  },
+  {
+   "from": "ers-ankh",
+   "to": "leg-ankh",
+   "why": "The vanishing and the open question are one silence: Ankhesenamun's Erasure point is her Legend point, three thousand years apart."
+  },
+  {
+   "from": "ers-ayreign",
+   "to": "ers-damnatio",
+   "why": "Ay suffered his own medicine: the desecrated WV23 is damnatio's proof that it dissolved its authors too."
+  },
+  {
+   "from": "ers-ramses",
+   "to": "dsc-valley1900",
+   "why": "The huts that hid the tomb stood into the modern age: Davis's men cleared Ramesside debris in the exhausted Valley."
+  },
+  {
+   "from": "ers-robberies",
+   "to": "dsc-antechamber",
+   "why": "The robbers' disorder is the excavators' first photograph: the Antechamber's chaos is the robberies, framed by Burton."
+  },
+  {
+   "from": "dsc-davis",
+   "to": "dsc-steps",
+   "why": "Davis's cache lay yards from Carter's steps: KV54's signposts pointed at the ground the last season finally opened."
+  },
+  {
+   "from": "dsc-carter",
+   "to": "dsc-friction",
+   "why": "The obstinacy that found the tomb fought its authorities: Carter's character is the lockout's cause and the clearance's engine."
+  },
+  {
+   "from": "dsc-carnarvon",
+   "to": "leg-tutmania",
+   "why": "The patron's exclusivity deal lit the craze: The Times contract is Tutmania's founding media fact."
+  },
+  {
+   "from": "dsc-last",
+   "to": "dsc-griffith",
+   "why": "The last season's wager is documented to the hour: Carter's diary in the Griffith archive records the offer and the wait."
+  },
+  {
+   "from": "dsc-antechamber",
+   "to": "trs-count",
+   "why": "The first room's chaos became the catalogue's first numbers: the Antechamber's contents open the 5,398."
+  },
+  {
+   "from": "dsc-team",
+   "to": "dth-autopsy",
+   "why": "The team's system met its limit at the body: Derry and Hamdi worked inside Carter's machine, and the machine could not protect the evidence."
+  },
+  {
+   "from": "dsc-griffith",
+   "to": "trs-catalogue-obj",
+   "why": "The archive and the object cards are one system in two homes: Oxford's boxes are the catalogue's other half."
+  },
+  {
+   "from": "trs-anubis",
+   "to": "dsc-burialchamber",
+   "why": "Burton found the jackal where the burial party posted it: the Treasury's guardian belongs to the burial chamber's first view."
+  },
+  {
+   "from": "trs-scarab",
+   "to": "ama-aten",
+   "why": "The desert glass was old when Amarna was new: the scarab's sand fused millions of years before the Aten's city rose from the same desert."
+  },
+  {
+   "from": "trs-everyday",
+   "to": "dsc-clearance",
+   "why": "The everyday objects were the clearance's true workload: five thousand numbers are mostly lunch, linen, and furniture, conserved one by one."
+  },
+  {
+   "from": "trs-foetuses",
+   "to": "dth-dna",
+   "why": "The daughters were the DNA program's smallest subjects: their samples tie the Treasury's coffins to the family tree's uncertainties."
+  },
+  {
+   "from": "trs-exhibitions",
+   "to": "leg-tutmania",
+   "why": "The tours are the craze institutionalised: 1972's queues are 1923's Tutmania with a museum budget."
+  },
+  {
+   "from": "trs-gem",
+   "to": "dsc-friction",
+   "why": "The museum at Giza settles the lockout's argument in architecture: what Egypt padlocked the tomb to claim, it now houses entire."
+  },
+  {
+   "from": "leg-inscription",
+   "to": "dsc-door",
+   "why": "The forged warning hangs over a real doorway: the actual seals on KV62's door named the necropolis and the king, and threatened no one."
+  },
+  {
+   "from": "leg-statistics",
+   "to": "dsc-carnarvondeath",
+   "why": "The cohort study's dataset begins with the death it explains: Carnarvon is subject number one in the refutation of his own curse."
+  },
+  {
+   "from": "leg-deaths",
+   "to": "dsc-team",
+   "why": "The team's ordinary lifespans are the death list's rebuttal: Burton and his colleagues are the control group."
+  },
+  {
+   "from": "leg-chambers",
+   "to": "ama-nefertiti",
+   "why": "Reeves' wall was an argument about the first ring's queen: the hidden chambers are Nefertiti's afterlife in radar form."
+  },
+  {
+   "from": "leg-radar",
+   "to": "dsc-griffith",
+   "why": "The radar debate was fought over the archive's children: high-resolution scans of the walls — the documentation tradition, extended by geophysics."
+  },
+  {
+   "from": "leg-parentage",
+   "to": "ama-succession",
+   "why": "KV55's identity is the succession murk in a coffin: Akhenaten or Smenkhkare is the Amarna shadow's question, asked of a skeleton."
+  },
+  {
+   "from": "leg-ankh",
+   "to": "rgn-wife",
+   "why": "The unknown fate closes the queen's file where her queenship opened it: Ankhesenamun's two rings are a life with its ending torn out."
+  }
+ ]
+}

@@ -36,6 +36,8 @@ Picked next by 80's word; this list is the menu, not a schedule.
   7 rings. `sodder-brain.html`
 - **Mary Celeste — the Atlantic, 1872.** Published 2026-11-30. 75 points,
   131 connections, 7 rings. `mary-celeste-brain.html`
+- **The Princes in the Tower — London, 1483.** Published 2026-11-30. 87 points,
+  169 connections, 7 rings. `princes-in-the-tower-brain.html`
 
 ## Candidates
 

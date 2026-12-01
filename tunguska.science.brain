@@ -1,0 +1,1503 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "science",
+ "title": "THE TUNGUSKA BRAIN — the 1908 explosion that flattened a Siberian forest and left no crater, as one map",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of the Tunguska event of 30 June 1908 — the morning itself and the testimony it left, the instruments that registered it around the world, the forest it flattened, the expeditions that reached the site and what they did and did not find, the physics that now explains it, the fringe explanations it attracted, and its living legacy in planetary defense. Measurements are stated plainly, with their numbers. Models are labelled models, with their authors and years. Claims are labelled claims, with their rebuttals attached. The event is not in doubt — the instrumental record fixes it to that morning. What came in, and where its mass went, remain open, and this sphere keeps them open rather than smoothing them over.",
+ "core": {
+  "id": "core",
+  "title": "The explosion that left no crater",
+  "date": "1908-06-30",
+  "text": "Shortly after seven on the morning of 30 June 1908, something from space disintegrated in the atmosphere above the Podkamennaya Tunguska river in central Siberia, releasing — by the estimates that still span an order of magnitude — somewhere between a few and a few tens of megatons of energy. It flattened some 2,000 square kilometres of taiga forest in a butterfly pattern, was heard hundreds of kilometres away, shook seismographs across Eurasia, and sent a pressure wave around the world that barographs in England recorded. It left no crater, no recovered impactor, and almost no human casualties — because it chose one of the emptiest places on Earth. Nineteen years passed before the first expedition reached the epicentre. The airburst mechanism is established; the mainstream now leans to a stony asteroid some fifty to eighty metres across, with a comet fragment the standing minority alternative. What exactly came in, and where its mass went, are still open questions. This sphere maps the whole record at its honest size: the morning, the instruments, the forest, the expeditions, the physics, the fringe the vacuum attracted, and the watch the world now keeps because of it."
+ },
+ "rings": [
+  {
+   "id": "morning",
+   "name": "The Morning",
+   "title": "The Morning"
+  },
+  {
+   "id": "instruments",
+   "name": "The Instruments",
+   "title": "The Instruments"
+  },
+  {
+   "id": "forest",
+   "name": "The Forest",
+   "title": "The Forest"
+  },
+  {
+   "id": "expeditions",
+   "name": "The Expeditions",
+   "title": "The Expeditions"
+  },
+  {
+   "id": "physics",
+   "name": "The Physics",
+   "title": "The Physics"
+  },
+  {
+   "id": "fringe",
+   "name": "The Fringe",
+   "title": "The Fringe"
+  },
+  {
+   "id": "legacy",
+   "name": "The Legacy & the Open Questions",
+   "title": "The Legacy & the Open Questions"
+  }
+ ],
+ "memories": [
+  {
+   "id": "mor-date",
+   "ring": "morning",
+   "title": "30 June 1908, about 7:14 in the morning",
+   "date": "1908-06-30",
+   "text": "The event has a date, a time and an address, and the instruments fix all three. On the morning of 30 June 1908 — 17 June by the Julian calendar then used in Russia — at about 7:14 to 7:17 local time, an explosion occurred in the atmosphere above the basin of the Podkamennaya Tunguska river in what was then Yeniseysk Governorate, now Krasnoyarsk Krai, at approximately 60.9° north, 101.9° east. It is the largest impact event in recorded history. Almost everything about it is argued over — the energy by an order of magnitude, the impactor's nature after a century — but the morning itself is not in doubt: seismographs timed it, barographs traced its wave around the planet, and hundreds of witnesses saw its light. This ring maps the event as it was experienced. Everything after it is the attempt to explain what this ring simply records."
+  },
+  {
+   "id": "mor-fireball",
+   "ring": "morning",
+   "title": "The pillar of fire — a second sun in a morning sky",
+   "date": "1908-06-30",
+   "text": "The first fact is light. Across a vast area of central Siberia, witnesses described a bluish-white body, a column or pillar of fire, moving across a clear morning sky — by many accounts as bright as the sun, by some brighter. It was seen from hundreds of kilometres away; the luminous phenomenon was visible at distances on the order of 800 kilometres. The body travelled roughly from the south-east toward the north-west (reconstructions differ on the exact azimuth, and the Physics ring files the spread), descending at a shallow angle. Then, near the Tunguska basin, came the flash, the fire, and the sound. The daylight visibility matters to the record: this was no night meteor glimpsed by a few. It crossed a populated-in-places morning — traders, herders, railway passengers, villagers at breakfast — and the breadth of the seeing is why the testimony, for all its distance and delay, describes one consistent object on one consistent path."
+  },
+  {
+   "id": "mor-semenov",
+   "ring": "morning",
+   "title": "Semenov at Vanavara — 'the sky split in two'",
+   "date": "1908-06-30",
+   "text": "The file's most quoted witness sat sixty-five kilometres from the centre and still had the sky break over him. Semyon Semyonov, a settler and trader, was on the porch of the trading post at Vanavara when, in the account he later gave Kulik's researchers, the sky in the north split in two and fire appeared over the forest; the heat was so fierce he felt his shirt was about to catch fire; then a mighty crash threw him several metres from the porch and he briefly lost consciousness. Windows broke; the ground trembled; a second and third blow followed. His testimony is the human scale of the event's reach: at sixty-five kilometres — an hour's walk times ten — the blast still knocked a man down and the thermal pulse still felt like burning cloth. Everything the models say about megatons must be consistent with what happened to Semyonov on that porch, and the best of them are checked against exactly such points: distance by distance, effect by effect."
+  },
+  {
+   "id": "mor-evenki",
+   "ring": "morning",
+   "title": "The Evenki — the witnesses who lived inside it",
+   "date": "1908-06-30",
+   "text": "The people closest to the explosion were not settlers but Evenki — Tungusic reindeer herders whose camps, herds and hunting grounds lay inside what became the blast zone. Their accounts, collected from the 1920s onward, describe the ground moving underfoot, a whirlwind that threw tents down and carried them away, reindeer killed, scattered or driven off, stores and sledges destroyed, men knocked unconscious. The brothers Chuchancha and Chekaren, camped on the Khushmo river some thirty kilometres from the centre, gave one of the fullest accounts: thunder, fire, a wind that flattened their tent, and the forest burning around them. These testimonies are the record's core and its caution at once: they were written down years to decades after the morning, through interpreters, by researchers with theories. This brain files them as what they are — testimony, recorded at a distance in time — and notes that without them there would be no human account of the epicentre at all, because no one else was there."
+  },
+  {
+   "id": "mor-agdy",
+   "ring": "morning",
+   "title": "Agdy — the event in Evenki terms",
+   "date": "1927-01-01",
+   "text": "The Evenki who lived through the explosion explained it in the terms their world supplied, and this brain records those terms as testimony, not as error. In the accounts gathered by Suslov and others, the blast was the work of Agdy — a being associated with thunder, imagined as iron birds whose beating wings made the storm — or a punishment sent by a shaman's curse or a god's anger at a feud between clans. Afterward, the devastated area was treated as forbidden, a place under prohibition, and Evenki avoided it for years — one reason, alongside the sheer remoteness, that the epicentre kept its silence so long. The standing of this point matters to the file's discipline. A people's own account of what happened to them is evidence about the event's human history, and it sits on this ring beside Semenov's porch, not on the Fringe ring: the fringe begins only where claims detach from the record entirely, and Agdy never did — it is what the morning looked like from inside the forest."
+  },
+  {
+   "id": "mor-sounds",
+   "ring": "morning",
+   "title": "The sounds — artillery over hundreds of kilometres",
+   "date": "1908-06-30",
+   "text": "The explosion was heard across a territory larger than most countries. Witnesses reported a sequence of mighty blows — like artillery fire, like thunder that would not stop — arriving in trains of sound over minutes, at distances of many hundreds of kilometres; some reports place audible sounds beyond a thousand. Nearer in, the accounts distinguish the sounds from the shaking: blows in the sky, then the ground trembling, then the hot wind. The multiplicity of the booms has been mined ever since — single burst, multiple bursts, a body breaking up in stages — and the Physics ring files what the models make of it. For this ring the sounds are the event's second sensory signature, after the light: a detonation so large that its acoustic shadow covered central Siberia, heard by people who never saw the fireball and had no framework for what they were hearing — many took it for cannon fire, manoeuvres, or the end of the world arriving in instalments."
+  },
+  {
+   "id": "mor-heat",
+   "ring": "morning",
+   "title": "The heat — a fireball felt at sixty-five kilometres",
+   "date": "1908-06-30",
+   "text": "The blast wave was not the only thing that travelled. Witnesses at Vanavara and closer reported a pulse of heat on exposed skin — Semenov's shirt-on-fire sensation at sixty-five kilometres — and inside the zone the forest did not merely fall, it burned: trees near the centre were scorched, and Evenki accounts describe fires in the taiga that morning. The thermal evidence is a load-bearing constraint on the physics. A burst too high would spread its heat too thin to scorch the centre; a burst too low would dig the crater that is not there. The scorch pattern the expeditions later mapped — burned crowns near the epicentre, the burn's geometry consistent with a fireball above the forest — is one of the three ground truths (with the tree-fall and the standing stripped trunks) that every serious model must reproduce. Heat, fall, and the bare poles at the centre: the forest kept the minutes of the explosion in its own body."
+  },
+  {
+   "id": "mor-casualties",
+   "ring": "morning",
+   "title": "The dead — none firmly documented",
+   "date": "1908-06-30",
+   "text": "For an explosion of megaton scale, the human cost is astonishingly small — and this brain states it exactly: no deaths are firmly documented. Reports exist of a small number of Evenki deaths — figures of two or three circulate, including accounts of a herder thrown against a tree or dying later of injuries — but none is confirmed to the standard the file applies elsewhere, and NASA's reviews conclude there is no direct evidence that anyone died. Hundreds of reindeer were killed, by the testimony; herds, tents, and winter stores were destroyed, a real economic catastrophe for the families inside the zone. The near-emptiness of the casualty list is not luck in the moment but geography over centuries: the Podkamennaya Tunguska basin was, and remains, one of the least populated places on Earth. The same explosion over a city is the counterfactual that powers the Legacy ring — planetary defense exists because the address, not the event, was merciful."
+  },
+  {
+   "id": "mor-brightnights",
+   "ring": "morning",
+   "title": "The bright nights — Europe reads at midnight",
+   "date": "1908-07-01",
+   "text": "For several nights after the explosion, the sky over Europe and western Asia refused to go dark. From the night of 30 June onward, observers from Britain to Central Asia reported extraordinary twilight glows, luminous night skies, and spectacular sunsets — bright enough, by multiple contemporary reports, to read a newspaper outdoors at midnight. Named observers wrote to Nature within days, offering aurora or high cloud; none mentioned Siberia, because nobody in western Europe yet knew anything had happened there. The link was drawn later: fine dust and water vapour from the disintegrating body, spread through the upper atmosphere, scattering sunlight long after sunset. The bright nights are the event's most beautiful instrument — a hemisphere-scale detector made of human eyes and observatory logbooks — and they carry an evidentiary moral this brain underlines: the phenomenon was documented before it was understood, by people who did not know what they were looking at. The record came first. The explanation had to catch up."
+  },
+  {
+   "id": "mor-press",
+   "ring": "morning",
+   "title": "The news that wasn't — a meteorite in the local papers",
+   "date": "1908-07-01",
+   "text": "An explosion heard in Irkutsk province might have been world news; instead it became a rumour that waited nineteen years. Local Siberian newspapers carried brief items in the days after — a fiery body, a supposed meteorite fall, frightened villagers — and then the story died. No scientific body investigated; the reports sat in provincial archives while the fallen forest stood untouched. Part of the failure was the era: 1908 Russia had other news, and meteoritics was a young science with no machinery for chasing Siberian rumours. Part was the place: the epicentre lay hundreds of kilometres from the nearest town, in trackless taiga. And part was the testimony itself — Evenki accounts of gods and iron birds did not read, to distant officials, as data. The file's founding irony lives in this point: the largest impact in recorded history was, for two decades, essentially unreported to the science that would have recognised it. What survived was not journalism but paperwork — calendar leaves, observatory registers, and the memories of the people who had been underneath it."
+  },
+  {
+   "id": "mor-place",
+   "ring": "morning",
+   "title": "The place — swamp, permafrost, and almost nobody",
+   "date": "1908-06-30",
+   "text": "The stage deserves its own point, because the stage explains the story. The epicentre lies in swampy taiga — conifer forest over permafrost, boggy in the hollows, frozen hard for eight or nine months of the year, cut by the Podkamennaya Tunguska and its tributaries. In 1908 the basin held a scatter of Evenki camps and a few Russian trading posts; Vanavara, the nearest settlement of any size, stood sixty-five kilometres away. There were no roads, no telegraph at the site, no photographs. Everything the event did there, it did to trees, bogs, reindeer and a few dozen people — and then the taiga closed over it, regrowing, rotting the fallen trunks, keeping the pattern in living wood for the century of investigators to come. The remoteness is the event's second cause: it is why there were no photographs, no samples, no early expedition — and why, when the expeditions finally came, the evidence was still there to read, preserved by the same emptiness that had hidden it."
+  },
+  {
+   "id": "ins-seismic",
+   "ring": "instruments",
+   "title": "The seismographs — an earthquake with no fault",
+   "date": "1908-06-30",
+   "text": "The ground itself filed the first report. Seismographs at Irkutsk — some 900 kilometres from the epicentre — and at Tashkent, Tbilisi and Jena in Germany registered the event as a seismic disturbance equivalent, in later analysis, to an earthquake of about magnitude 5.0. But there was no fault and no tectonic earthquake: the shaking was the blast wave coupling into the ground and the air wave itself rolling across the stations. The seismic record does the file two services no testimony could. It times the explosion to the minute, independently of every clock in Siberia. And it measures the event's scale on instruments calibrated by earthquakes, giving later analysts — notably Ari Ben-Menahem, who re-analysed the records in 1975 — a way to estimate the yield from the ground's own response. The seismograms are the event's birth certificate: dated, timed, and written by machines that had no idea what they were recording."
+  },
+  {
+   "id": "ins-baro",
+   "ring": "instruments",
+   "title": "The barographs — a wave that circled the world",
+   "date": "1930-01-01",
+   "text": "The air kept the second record. Microbarographs — instruments built to trace tiny pressure changes — at stations in Britain and across Europe registered the explosion's pressure wave as it swept outward through the atmosphere, and the traces show the wave passing, and passing again: the disturbance was followed around the globe, recorded after full circuits of the Earth. The man who assembled these records was F. J. W. Whipple of the Meteorological Office, whose 1930 analysis of the seismic and barometric evidence remains the standard account of the instrumental record. From barographs alone — wiggles on smoked paper in England — Whipple inferred a great explosion in Siberia and pointed at a cosmic cause years before any expedition's report could match the instruments for reach. The barograph traces also became a measuring stick: compared against the pressure signatures of later nuclear tests, they are one of the routes by which the event's megaton estimates were derived."
+  },
+  {
+   "id": "ins-magnetic",
+   "ring": "instruments",
+   "title": "The magnetic trace — Irkutsk's disturbed needles",
+   "date": "1908-06-30",
+   "text": "A third instrument noticed something stranger. The magnetic observatory at Irkutsk recorded a local disturbance of the Earth's magnetic field beginning with the event and lasting for hours afterward — a geomagnetic effect with no earthquake to explain it. The record sat in the observatory's registers and was drawn into the Tunguska literature decades later, when researchers recognised its resemblance to the geomagnetic disturbances produced by high-altitude nuclear explosions: a blast large enough, high enough, ionises and stirs the upper atmosphere, and the magnetic field feels it. This brain files the Irkutsk magnetic trace at its exact standing — a documented registration, interpreted later, its mechanism argued by analogy. It is the file's quietest instrument and in some ways its most modern: a reminder that the explosion reached not only the forest and the air but the edge of the space environment, and left a signature in a dataset nobody in 1908 thought to connect to a Siberian fireball."
+  },
+  {
+   "id": "ins-nuclear",
+   "ring": "instruments",
+   "title": "The Cold War calibration — reading 1908 by nuclear light",
+   "date": "1975-01-01",
+   "text": "The megaton numbers attached to Tunguska were not measured in 1908; they were back-calculated in the age of the bomb. Once nuclear tests had taught instruments what a megaton looks like — seismically, barometrically, in tree-fall and in scorch — analysts could hold the 1908 records up against that calibration and read off a yield. This is the origin of the famous 10-to-15-megaton figure: the event's records matched against weapons-test data, treating the burst as a point explosion in the air. The Physics ring files what happened to that figure when the calibration improved — modern hydrodynamic models, which let the fireball keep its downward momentum, do the same forest damage with less energy, and the estimates spread rather than converged. The instruments point and the physics point are the same lesson at two dates: a record is only ever as good as the comparison set available to read it with, and 1908's comparison set arrived forty years late, wearing a mushroom cloud."
+  },
+  {
+   "id": "ins-optical",
+   "ring": "instruments",
+   "title": "The sky as instrument — logbooks before explanations",
+   "date": "1908-07-03",
+   "text": "Not every instrument in 1908 was made of brass. The bright nights were recorded by a distributed sensor network of observatories, meteorologists and letter-writers across Europe and Asia, whose logs — dated, timed, and made in ignorance of the cause — constitute data of a quality any modern campaign would envy. Within days, correspondence in Nature described the anomalous glows; observers logged the twilight's failure to darken, the colours of the sunsets, the luminous clouds. Because the recorders did not know about Tunguska, their records are free of the theory they would later be used to test: nobody adjusted a sunset to fit an explosion they had never heard of. The atmospheric-optics record later became evidence in the comet-asteroid debate — dust and vapour loads are composition clues — and in estimates of how much material the body shed into the stratosphere. The file's discipline point stands here: testimony and logbooks are instruments too, and their calibration is the recorder's ignorance of what the record would be for."
+  },
+  {
+   "id": "ins-timing",
+   "ring": "instruments",
+   "title": "The one hard number — the minute itself",
+   "date": "1908-06-30",
+   "text": "Amid a century of ranges — energy within a factor of ten, size within a factor of three, composition unresolved — the instruments supply the file's hardest number: when. The seismic origin time, cross-checked against the barograph arrivals and the witnesses' morning routines, fixes the explosion to about 7:14–7:17 local time on 30 June 1908, with an uncertainty of minutes. Everything else in the case is inference layered on that peg. The trajectory reconstructions start from it (the Earth's rotation and the body's path are computed against it); the Beta Taurid calendrical coincidence that supports the comet hypothesis is a statement about it; International Asteroid Day is celebrated on its anniversary. This brain gives the minute its own point because certainty deserves marking wherever it actually exists in a file like this — and because the contrast instructs: the record is exact about the moment and approximate about everything the moment contained."
+  },
+  {
+   "id": "ins-absent",
+   "ring": "instruments",
+   "title": "The missing instruments — no photograph, no spectrum, no sample",
+   "date": "1908-06-30",
+   "text": "The instrumental record's shape is defined by its holes. No camera photographed the fireball. No spectroscope read its light. No fragment was collected in the event's aftermath by anyone who knew what they were holding. The nearest observatories were hundreds of kilometres away, and their traces — seismic, barometric, magnetic — record the explosion's effects, never the object. Every later debate inherits this poverty: composition must be argued from tree-fall patterns and peat chemistry because there is no spectrum and no stone to put in a laboratory. The contrast with 2013 is the Legacy ring's point — Chelyabinsk was filmed by a thousand dashcams and its stones were in laboratories within weeks. Tunguska is the opposite case: the largest impact in recorded history, documented entirely by its wake. This brain's whole architecture follows from that fact. The sphere is wide because the evidence is circumstantial, and the circumstantial evidence — forest, peat, paper traces — is all the case will ever have, unless the lake on the Physics ring surprises everyone."
+  },
+  {
+   "id": "for-epicentre",
+   "ring": "forest",
+   "title": "The epicentre — 60.9 north, 101.9 east",
+   "date": "1967-01-01",
+   "text": "The centre of the pattern was computed, not found. No marker in the forest announces ground zero; the epicentre — approximately 60.9° north, 101.95° east, in the swampy hollow later called the Southern Bog — was derived by the KSE surveyors of the 1960s, above all by Wilhelm Fast's analysis, from the geometry of the fallen forest itself: fit the centre that the tens of thousands of fall directions point away from, and the forest tells you where the explosion's heart hung above it. The figure carries the file's characteristic honesty — the epicentre is a statistical point with an uncertainty, not a stake in the ground. Kulik had walked to a centre by eye in 1927 and been close; the surveyors' centre is the one the models use. Everything in this ring is arranged around that computed point: the poles inside it, the radial fall around it, the bog at its heart, and the crater that is not there."
+  },
+  {
+   "id": "for-butterfly",
+   "ring": "forest",
+   "title": "The butterfly — 2,150 square kilometres of fallen forest",
+   "date": "1983-01-01",
+   "text": "Seen from above, the devastation has wings. The fallen forest covers some 2,150 square kilometres in a pattern the literature calls the butterfly: two broad lobes of flattened trees spread along the axis of the incoming trajectory, with the epicentre at the body of the figure. The shape is the event's fingerprint and its most information-dense relic. A point explosion on the ground makes a circle; a moving fireball bursting in the air, its blast reinforced along its line of flight, makes a butterfly — which is why the pattern, once mapped whole, became the primary evidence for reconstructing the trajectory, the burst altitude and the energy. The map was decades in the making: Kulik saw the fall's edge in 1927, aerial photographs in 1938 showed its scale, and the KSE expeditions' catalogue of tree-fall directions — published in parts in 1967 and 1983 and unified in modern coordinates in 2005 — turned the butterfly from an impression into a dataset that computer models must still match, tree by tree if necessary."
+  },
+  {
+   "id": "for-trees",
+   "ring": "forest",
+   "title": "Eighty million trees — an estimate wearing a fact's clothes",
+   "date": "1933-01-01",
+   "text": "The famous count is not a count. The figure of eighty million flattened trees, quoted in nearly every account of the event including the careful ones, descends from a 1930s estimate — associated with the astronomer Astapovich — that assumed a devastated area of some 8,000 square kilometres, nearly four times the 2,150 the surveys eventually mapped. Nobody has counted the trees of the Tunguska fall, then or now; the number is an extrapolation, repeated until it hardened into a fact. This brain files it as an estimate, with its pedigree, because the file's discipline is that a number's history is part of the number. The true statement is large enough without the embroidery: over two thousand square kilometres of taiga — an area exceeding Greater London — laid flat in minutes, the largest single blow to a forest in recorded history. Precision about which figures are measured, which computed, and which merely inherited is not pedantry in this case; it is the difference between the record and the legend the record keeps growing."
+  },
+  {
+   "id": "for-poles",
+   "ring": "forest",
+   "title": "The telegraph poles — standing trees at the centre",
+   "date": "1927-01-01",
+   "text": "At the very centre of the devastation, the forest is standing. Kulik's party found, around the epicentre, a grove of dead trunks still upright — stripped of branches and crowns, scorched, like a forest of telegraph poles. The detail is small and it is decisive. A blast arriving from the side fells trees; a blast arriving from directly above breaks off their branches and leaves the trunks standing, because the force on a vertical trunk from a vertical shock is compression, not overturning. The telegraph poles are therefore the ground signature of an explosion in the air above them — the single most eloquent fact in the case for the airburst, readable by a horseman with no instruments in 1927. They also refuted, in advance, every theory that put the explosion on the ground: whatever happened at Tunguska happened over the forest's head. The poles stood for decades afterward, grey exclamation points at the centre of the butterfly, until rot and new growth took them; the early photographs preserve them, and this brain preserves what they proved."
+  },
+  {
+   "id": "for-radial",
+   "ring": "forest",
+   "title": "The radial fall — a vector field in wood",
+   "date": "1967-01-01",
+   "text": "Away from the centre, the trees fell outward — trunk after trunk pointing away from the epicentre like iron filings around a magnet's pole, across the whole 2,150 square kilometres. The fall is not perfectly radial: the butterfly's wings, local topography, and the fireball's motion all bend it, and the bends are information. The KSE catalogues recorded fall directions across the zone, tree stand by tree stand, producing one of the great field datasets of impact science: a vector field written in wood, from which the explosion's centre, axis and character can be computed. Later researchers re-walked those transects and re-unified the catalogue against modern coordinates (the unified dataset dates to 2005), because a model of the event is now judged by a hard standard: simulate the burst, lay down your virtual forest, and compare your fall map with the real one. Few historical events offer so exacting a test. The forest did not just suffer the explosion; it instrumented it, at a resolution no 1908 technology could have matched."
+  },
+  {
+   "id": "for-nocrater",
+   "ring": "forest",
+   "title": "The absent crater — the hole at the centre of the case",
+   "date": "1927-01-01",
+   "text": "There is no crater. Kulik came expecting one — a giant meteorite, a pit, a mass of cosmic iron — and found a swampy hollow with standing stripped trees and no depression, no rim, no ejecta blanket, no meteorite. A century of searching since has found no crater anywhere in the zone and no macroscopic fragment of the impactor. The absence is the case's engine. It killed the simple meteorite story in 1927, forced the airburst model (an explosion that never touches the ground leaves no hole), and left a vacuum of the exact shape that fringe theories grow in — the Fringe ring is this point's cultural shadow. It also set the terms of the one candidate exception: when Italian researchers proposed in 2007 that Lake Cheko, eight kilometres away, might be a fragment's crater, the claim mattered precisely because it would be the only crater — and the Physics ring files it as a claim, with the rebuttals that have since dated the lake older than the event. Absence of evidence is not evidence of absence, the saying goes; at Tunguska the absence is so total, and so searched, that it has become the strongest single fact in the file."
+  },
+  {
+   "id": "for-bog",
+   "ring": "forest",
+   "title": "The Southern Bog — Kulik digs in the wrong expectation",
+   "date": "1928-01-01",
+   "text": "The epicentre's heart is a bog, and the bog swallowed years of Kulik's life. Around the Southern Bog lay shallow pits and hollows that Kulik read as the impact's scars — possible craterlets where fragments of his giant meteorite might lie buried. His expeditions drained bogs, dug trenches, and drilled, hunting cosmic iron in the peat. They found none: the pits were natural features of a permafrost swamp — thermokarst hollows of the kind the taiga makes by itself. The episode is filed without mockery, because it shows the correct method wearing the wrong expectation: Kulik tested his hypothesis against the ground, at enormous personal cost, and the ground answered no. The meteorite he imagined — a single great mass, like the crater-forming irons then known — was the wrong picture, and the bog was where the picture died. What the peat did hold, later investigators found, was evidence of a different order entirely: microscopic spherules in the layer of 1908, the subject of the Physics ring. The mass Kulik dug for by the tonne was present, if at all, by the gram."
+  },
+  {
+   "id": "for-burn",
+   "ring": "forest",
+   "title": "The burn — scorch marks facing the sky",
+   "date": "1927-01-01",
+   "text": "The forest burned as well as fell. Expeditions mapped a zone of scorched trees around the epicentre — crowns and branches charred in a pattern consistent with a brief, intense thermal pulse from a fireball above the forest, matching the heat witnesses felt at sixty-five kilometres. The burn's geometry matters: it is centred where the telegraph poles stand, and its character — a flash scorch rather than a ground fire's creep — supports a source in the air, radiating downward for seconds. Forest fires did follow, in the tinder of the fallen taiga, and Evenki accounts describe the taiga burning that day; separating the fireball's own scorch from the subsequent fires is part of the field record's care. Together the three central signatures — standing stripped trunks, radial fall, sky-facing scorch — form the ground truth triad of the case. Any model of 30 June 1908, from whatever decade, must produce all three at once, in the right places, at the right strengths. The Physics ring is the story of models trying."
+  },
+  {
+   "id": "for-regrowth",
+   "ring": "forest",
+   "title": "The regrowth — rings that grew faster after the fire",
+   "date": "1958-01-01",
+   "text": "The survivors kept a diary. Trees at the edge of the fall that lived through 1908 show, in their rings, a trauma year — and then, strikingly, accelerated growth in the years after: released from competition, lit by a suddenly opened canopy, fed by ash, the remaining trees grew faster than their own earlier rings. Dendrochronology thus gives the event a biological timestamp independent of every instrument, and the surviving trees became archives in a second sense too: the Physics ring's resin studies drew their samples from trees that stood through the explosion, their 1908 resin trapping whatever fell from the sky that morning. The taiga has since regrown over the whole zone; the butterfly today is a pattern for satellites and surveyors more than for the eye at ground level, though fallen trunks from 1908 still lie in the bogs where the permafrost preserved them. The forest's recovery is the record's mercy and its deadline: the evidence was written in living tissue, and living tissue, given a century, revises."
+  },
+  {
+   "id": "for-matchsticks",
+   "ring": "forest",
+   "title": "The matchstick forests — Zotkin and Tsikulin's experiment",
+   "date": "1966-01-01",
+   "text": "In the 1960s, two Soviet researchers rebuilt Tunguska on a tabletop. Zotkin and Tsikulin constructed model forests of matchsticks and detonated small charges above them at an angle, varying the geometry until the miniature fall reproduced the butterfly — which it did when the explosion was inclined along a line of flight, the blast of a moving body rather than a static point. The experiment's modesty is its power: it demonstrated, physically, that the tree-fall pattern encodes a trajectory — that the butterfly is what a travelling airburst writes on a forest — and it gave the field a method (explosion modelling against fall geometry) that today's supercomputer simulations inherit. The matchstick forests also mark the moment the event's study turned from collecting to testing: hypotheses about 1908 could now be made to fall over in miniature and be compared, tree by tree, with the real map. In a file full of arguments from absence, an experiment you can repeat is a treasure, and this brain files it as one."
+  },
+  {
+   "id": "for-reserve",
+   "ring": "forest",
+   "title": "The reserve — the site today",
+   "date": "1995-01-01",
+   "text": "The epicentre is now protected land. The Tunguska Nature Reserve — a strict zapovednik of some 296,000 hectares — was established in 1995 over the blast zone, keeping the site as a scientific preserve where the regrown forest, the bogs, the surviving 1908 trunks and the lake of the Physics ring's argument all sit under protection. Research expeditions still work there, walking the KSE transects, coring the peat, re-surveying the fall. The site's preservation is the remoteness, continued by law: the same emptiness that hid the event for nineteen years now guards its evidence from everything except time. What time is doing is the open edge of this ring — the fallen forest rots, the witnesses' trees die, the peat accumulates over the 1908 layer. The archive is organic and it is closing, slowly, which lends the modern expeditions their urgency: every generation's instruments get one reading of a forest that is steadily becoming a different forest."
+  },
+  {
+   "id": "exp-delay",
+   "ring": "expeditions",
+   "title": "The nineteen years — why nobody came",
+   "date": "1927-01-01",
+   "text": "Between the explosion and the first expedition lie nineteen years, and the gap needs explaining as much as the blast. The epicentre was hundreds of kilometres from the nearest town, in roadless taiga reachable by river and sledge; the few reports that reached print were provincial and brief. Then history intervened in bulk: the First World War, the Russian Revolution, and the Civil War consumed the years when a Tsarist scientific establishment might have organised a journey, and the Evenki — who knew the place best — treated the devastated area as forbidden and kept away. Science also lacked a category for the event: meteoritics in 1908 had no precedent for a forest flattened with no meteorite, and a report that fit no drawer tended to stay out of the drawers. The delay's cost is written across the whole file: testimony aged two decades before collection, the site's freshest traces weathered, and the event's first investigator arrived expecting the wrong thing. The delay's benefit is the Forest ring's point: undisturbed, the evidence waited."
+  },
+  {
+   "id": "exp-calendar",
+   "ring": "expeditions",
+   "title": "The calendar leaf — how Kulik found the event",
+   "date": "1921-01-01",
+   "text": "The search began with a page torn from a calendar. In 1921 the mineralogist Leonid Kulik — a specialist in meteorites at the Academy of Sciences — encountered a brief account of a 1908 'fall of a huge meteorite' in Siberia, preserved in an old newspaper or calendar leaf (the anecdote's exact paper varies by retelling, and this brain files the leaf as the story's received form rather than a verified artefact). Kulik grasped what the report's writers had not: a meteorite of that described scale would be a scientific treasure — potentially one of the largest ever to fall in recorded time. He persuaded the Academy to mount an expedition to find it. The founding document of Tunguska science is thus ephemera: a scrap of popular print, saved by chance, read by the one man in Russia whose profession made him unable to ignore it. Every expedition in this ring, and every model in the Physics ring, descends from that reading."
+  },
+  {
+   "id": "exp-1921",
+   "ring": "expeditions",
+   "title": "1921 — the first expedition stops short",
+   "date": "1921-09-01",
+   "text": "Kulik's first expedition, in the autumn of 1921, never reached the forest. Travelling with the Academy's meteorite expedition across Siberia, he gathered reports and interviewed witnesses in the Kansk region and along the railway, piecing together the event's outline — the fireball, the sounds, the fallen trees far to the north — but season, distance and resources stopped him well short of the epicentre. He returned convinced the fall was real and enormous, and spent the following years arguing for a dedicated expedition into the taiga. The 1921 journey's product was not evidence but direction: the accounts Kulik collected, cross-checked against the observatory records, fixed the search area around the Podkamennaya Tunguska. It also fixed Kulik. For the rest of his life the event was his — an obsession his colleagues sometimes humoured and sometimes funded, but which no one else would carry with his stamina. The file's human architecture starts here: one man's refusal to let a calendar leaf go."
+  },
+  {
+   "id": "exp-suslov",
+   "ring": "expeditions",
+   "title": "Suslov, 1926 — sixty Evenki voices",
+   "date": "1927-01-01",
+   "text": "The search was redirected by an ethnographer. In 1926 I. M. Suslov, working among the Evenki, systematically interviewed more than sixty eyewitnesses of the 1908 morning and published their accounts in 1927 — the first serious collection of testimony from the people who had lived inside the event. The Evenki accounts gave the search what Russian settler reports could not: the location and character of the devastated forest itself, described by those who had hunted there before and after — the fallen trees, the burned ground, the place the community now avoided. Suslov's work is a hinge of the file. Before it, Tunguska was a meteorite story, a rumour of a fallen stone. After it, there was a destination: a specific forest, centred where the testimony converged. This brain files the Suslov collection beside the seismograms as one of the case's founding instruments — testimony gathered with method, at the last moment when gathering it was still possible, from witnesses then in their final decades."
+  },
+  {
+   "id": "exp-1927",
+   "ring": "expeditions",
+   "title": "1927 — Kulik reaches the fallen forest",
+   "date": "1927-04-01",
+   "text": "In the spring of 1927, travelling by rail, river and sledge with Evenki guides, Kulik finally stood inside the event. From a vantage point he saw what no scientist had seen: forest flattened radially as far as the eye could reach, ridge after ridge of trunks laid outward from a centre — 'a land of dead trees' — and at the centre the standing stripped poles and the swampy hollow, with no crater and no meteorite. His report to the Academy landed like a second explosion: the fall was real, vast, and wrong — wrong shape, wrong centre, wrong everything for the meteorite he had promised to bring home. The 1927 expedition is the file's moment of contact, nineteen years late and still overwhelming. Everything Kulik did afterward — the bog draining, the drilling, the aerial survey — was an attempt to reconcile what he found with what he had come for. The reconciliation never came; the evidence simply outlasted the expectation, which is the most common ending in this file."
+  },
+  {
+   "id": "exp-expectation",
+   "ring": "expeditions",
+   "title": "The wrong expectation — a giant iron that wasn't there",
+   "date": "1930-01-01",
+   "text": "Kulik's failure is the file's great lesson in how expectations dig. He had promised the Academy a meteorite of historic size, and his model of the event was the known crater-forming falls: one great mass, one pit, recoverable iron. So he drained bogs at the epicentre, dug and drilled through permafrost, and searched the hollows for buried fragments — seasons of brutal labour aimed at a target the event had never made. The expeditions of 1928–1930 mapped, photographed and surveyed superbly; as a meteorite hunt they found nothing, because the object had disintegrated kilometres overhead and its mass had gone to vapour and dust. This brain files Kulik's expectation neither as folly nor as fraud: it was the only model his era supplied, he tested it at personal cost no critic matched, and its failure — documented by his own hand, season by season — is what forced the airburst idea into the open. The wrong expectation, honestly pursued and honestly reported, moved the case further than a right guess would have."
+  },
+  {
+   "id": "exp-aerial",
+   "ring": "expeditions",
+   "title": "1938 — the butterfly from the air",
+   "date": "1938-01-01",
+   "text": "A decade after reaching the site, Kulik's expeditions put a camera over it. The aerial photographic survey of 1938–39 — among the first uses of aerial photography in impact research — photographed the fallen forest from above and let the pattern be seen whole for the first time: the radial fall, the standing centre, the butterfly's emerging shape across the ridges. Ground parties could walk transects for years and hold the map in pieces; the aeroplane assembled it. The photographs became the event's portrait — the images through which the scientific world, and then everyone, pictured Tunguska — and a dataset in their own right, against which the later ground catalogues were checked. They were also nearly the last of Kulik's work: war was coming, and with it the end of the expedition era he had built. The aerial survey stands in this ring as the moment the case acquired its map — and, not coincidentally, the moment the event began its second life as a public mystery, because a pattern that can be pictured can be wondered at."
+  },
+  {
+   "id": "exp-kulikdeath",
+   "ring": "expeditions",
+   "title": "1942 — Kulik's death, and the record's keeper",
+   "date": "1942-04-01",
+   "text": "The search's founder did not survive the war. Kulik volunteered for the militia in 1941, was captured, and died in April 1942 — of typhus, in captivity — never knowing what had exploded over his forest. His assistant Yevgeny Krinov, who had worked the expeditions, became the record's keeper: Krinov's books (1949, and his 1966 'Giant Meteorites') carried the expedition era's findings to the world and held the case's institutional memory through the decades when Soviet science reorganised around it. The personal point carries a structural one. For thirty years the Tunguska file had effectively one custodian at a time — Kulik, then Krinov — and the case's pace was set by single men's lifespans, funding fights and stamina. The post-war transformation of the field, when the expeditions became collective and the evidence microscopic, begins with that custodianship passing. This brain notes the dates plainly: the man who found the forest died six years before the first nuclear-calibrated estimate of its explosion, in a war the explosion's physics would come to resemble."
+  },
+  {
+   "id": "exp-florensky",
+   "ring": "expeditions",
+   "title": "1958 — Florensky and the turn to the microscopic",
+   "date": "1958-01-01",
+   "text": "The post-war expeditions came back with microscopes. Kirill Florensky's 1958 expedition — the first to the site under the Academy's Committee on Meteorites after the war — found no fragments either, but reported something Kulik never looked for: microscopic magnetite and silicate spherules concentrated in the epicentre's soils, in the layer associated with 1908. The finding redirected the search's scale. If the impactor's mass survived anywhere, it survived as dust — sub-millimetre spheres of once-molten material, to be counted in peat and soil rather than dug from bogs. Florensky, a geochemist, also gave the site its modern scientific framing: the epicentre as a geochemical anomaly to be sampled systematically, not a treasure pit. The turn to the microscopic is the expedition era's second founding — after Kulik's arrival, the case's other great change of state — and the Physics ring's evidence points (spherules, resin, peat chemistry) all descend from it. The meteorite was not in the ground. Its ashes were in the soil, and ashes require different hands."
+  },
+  {
+   "id": "exp-kse",
+   "ring": "expeditions",
+   "title": "The KSE — twenty years of volunteers",
+   "date": "1960-01-01",
+   "text": "From 1960, the case belonged to an extraordinary collective. The KSE — the Complex Amateur Expedition, a self-organised union of scientists, students and volunteers working with the Academy's Committee on Meteorites — mounted expedition after expedition to the epicentre for roughly two decades, surveying the tree-fall tree by tree, sampling peat and soil, interviewing the last witnesses, and arguing every hypothesis in the field's full hearing. Their tree-fall catalogue, published in parts in 1967 and 1983, is the dataset the Physics ring's models must match; their computed epicentre is the Forest ring's centre. The KSE model of science — unpaid, interdisciplinary, returning to one site for a generation — has few parallels, and it suited the case exactly: Tunguska rewarded accumulation over brilliance. This brain files the KSE as the expedition era's maturity: after the lone founder and his keeper, the case finally had what it needed — a crowd, a method, and twenty summers."
+  },
+  {
+   "id": "exp-international",
+   "ring": "expeditions",
+   "title": "1991–1999 — the file reopens to the world",
+   "date": "1999-01-01",
+   "text": "The Cold War's end let the world back into the taiga. International expeditions — notably the Italian-led teams from Bologna in the 1990s, working with Russian colleagues — brought new instruments to the site: they surveyed Lake Cheko's bathymetry in 1999, sampled its sediments, collected resin from trees that had survived 1908, and carried Tunguska material into European laboratories. The reopening changed the case's sociology as much as its data: hypotheses now had to survive an international literature, and the Lake Cheko claim of the following decade — whatever its fate — was a product of this era's tools and openness. The expeditions also marked a closing window. The last eyewitnesses were long dead; the surviving 1908 trees were dying; the KSE generation was aging. What the international era could still gather, it gathered: cores, resin, bathymetry, samples — the physical archive on which the modern Physics ring entirely depends. After 1999, the case would be argued mostly from laboratories and models. The forest had given what it had."
+  },
+  {
+   "id": "exp-johnstone",
+   "ring": "expeditions",
+   "title": "John's Stone — the claimed fragment",
+   "date": "2013-01-01",
+   "text": "One candidate fragment has a name and a finder. In the epicentre area, the researcher John Anfinogenov found a large boulder — 'John's Stone' — unlike the local outcrops, and in 2013 he and colleagues proposed it as a surviving fragment of the Tunguska body: a metre-scale piece of the impactor, thrown from the explosion and come to rest in the forest. The claim is filed here as a claim. Other researchers read the stone as terrestrial — a quartzite of local geological origin, of the kind Siberian rivers and glaciers move — and no laboratory consensus has recognised it as meteoritic. John's Stone matters to the file less as geology than as measure: after a century, this single contested boulder is the largest object anyone has seriously proposed as a piece of the thing that flattened 2,150 square kilometres of forest. The Physics ring's mass problem, stated in one exhibit: the energy of a fleet of bombers, the debris of a pebble — disputed."
+  },
+  {
+   "id": "phy-airburst",
+   "ring": "physics",
+   "title": "The airburst — an explosion that never touched the ground",
+   "date": "1993-01-01",
+   "text": "The established mechanism is an airburst. A body tens of metres across, entering the atmosphere at tens of kilometres per second, meets air it cannot push aside fast enough; the ram pressure exceeds the body's strength, and it deforms, fragments and disintegrates in a cascading breakup — dumping its kinetic energy into the air in seconds, at an altitude the models put between about five and ten kilometres. The result is not a projectile strike but a travelling explosion: a fireball and blast wave that expand downward and outward, reinforced along the line of flight, felling the forest in the butterfly pattern, scorching the centre, and leaving the ground itself un-dug — no crater, because nothing solid arrived at speed. The airburst model earns its standing by explaining the file's three ground truths at once: the standing poles (blast from above), the radial fall (blast expanding outward), and the absent crater (no impact). It also converts the missing meteorite from an anomaly into a prediction: a body that comes apart in the sky leaves dust, not a stone. What remains genuinely debated — the next points take it up — is what the body was."
+  },
+  {
+   "id": "phy-energy",
+   "ring": "physics",
+   "title": "The energy — a range, honestly stated",
+   "date": "2018-01-01",
+   "text": "Ask the literature for the explosion's energy and it answers with a range that spans an order of magnitude — and this brain reports the range rather than a winner. The classic figure, from comparisons with nuclear tests, is 10 to 15 megatons of TNT. The full published span runs wider: as low as 3 megatons and as high as 30 or more in some studies. A 2007 Sandia National Laboratories supercomputer study argued for 3 to 5 megatons: a fireball that keeps its downward momentum delivers its energy closer to the ground, so the observed forest damage needs less yield than a static point-burst calculation suggests. A NASA workshop in 2018, re-modelling the event with tools sharpened on Chelyabinsk, converged on roughly 10 to 20 megatons, released about ten kilometres up. The spread is not sloppiness; it is what happens when one unrepeatable morning must be inverted from tree-fall, seismograms and barograph ink, with the answer depending on the body's unknown composition and entry angle. The honest figure for Tunguska's energy is a distribution, and this sphere files it as one."
+  },
+  {
+   "id": "phy-size",
+   "ring": "physics",
+   "title": "The body — tens of metres, tens of kilometres per second",
+   "date": "2018-01-01",
+   "text": "The impactor's dimensions are inferred, never measured, and they trade against each other: a bigger, slower, denser body and a smaller, faster, lighter one can carry the same energy. Across the modern literature the estimates run from about 30 metres to over 100 metres in diameter, with the current mainstream — the 2018 NASA workshop's convergence and most recent reviews — favouring a stony body of roughly 50 to 80 metres, entering at a shallow angle of perhaps 30 to 45 degrees, at a speed somewhere in the 15-to-30-plus kilometres-per-second range. Its mass on such figures runs to millions of tonnes. Every number in this point is a model output, and the brain labels it so: the only direct measurements of the body are zero — no one saw it resolved, weighed it, or held a piece of it. The size point exists to hold the file's epistemics upright: Tunguska science is the art of constraining an unobserved object by its effects, and the constraints, after a century, still leave a family of possible bodies standing in a row."
+  },
+  {
+   "id": "phy-chyba",
+   "ring": "physics",
+   "title": "Chyba, 1993 — the paper that moved the mainstream",
+   "date": "1993-01-14",
+   "text": "In January 1993, Christopher Chyba, Paul Thomas and Kevin Zahnle published in Nature the calculation that reorganised the debate: 'The 1908 Tunguska explosion: atmospheric disruption of a stony asteroid.' Modelling how bodies of different compositions disrupt under atmospheric ram pressure, they showed that a stony asteroid some tens of metres across would break up and deposit its energy at just the altitudes the tree-fall requires — while an icy comet, weaker and lighter, would disrupt too high to fell the forest as observed. The paper's force was its inversion of the era's intuition. The comet had reigned for decades precisely because it vanished so conveniently; Chyba's team showed the asteroid could vanish too, by physics rather than by composition — fragmentation and ablation consuming it in its own fireball. After 1993 the mainstream's centre of gravity moved to the stony asteroid, where it remains. This brain files the paper as the debate's hinge — and notes, with the file's discipline, that a hinge is not a lock: the comet case, next point but one, is diminished, not dead."
+  },
+  {
+   "id": "phy-comet",
+   "ring": "physics",
+   "title": "The comet case — Encke's fragment and the Beta Taurids",
+   "date": "1978-01-01",
+   "text": "The comet hypothesis is the debate's elder statesman, and its evidence is a calendar. Proposed in forms from the 1930s (Shapley; Whipple's icy-conglomerate model) and sharpened by Ľubor Kresák in 1978, it holds that the Tunguska body was a fragment of Comet Encke — because 30 June is the peak of the Beta Taurid meteor shower, the stream of debris associated with Encke's orbit, and the body's approach direction was argued consistent with that stream. A comet explains the file's embarrassments elegantly: ice and dust vaporise completely (no fragments, no crater), and a cometary tail's dust could account for the bright nights. Its difficulties are the Physics ring's other points: cometary material is fragile, and Chyba's modelling has it disrupting too high; the spherule chemistry sits awkwardly with pure ice. The comet case today is the standing minority — held by serious researchers, argued from real evidence, and behind on points. This brain files it exactly there: not fringe, not favourite — the alternative the asteroid has not yet buried."
+  },
+  {
+   "id": "phy-asteroid",
+   "ring": "physics",
+   "title": "The asteroid case — and its missing fragments",
+   "date": "1996-01-01",
+   "text": "The asteroid case leads, and its wound is the empty ground. A stony body fits the burst altitude, the energy, the tree-fall, and the spherule chemistry better than any rival — but stones that explode still, in the ordinary run of physics, rain fragments, and Tunguska's forests have yielded none that consensus accepts. The case's answer is consumption: Vladimir Svetsov's 1996 calculations showed the air around the disrupting body reaching some 15,000 °C, hot enough to melt the surfaces of its fragments, stripping droplets from them until — in his phrase's spirit — the body was eaten by its own fire, leaving only microscopic debris scattered through the wake. The resin and peat spherules are then not a consolation prize but the predicted residue: the asteroid, filed by the gram. This brain states the standing plainly: the asteroid is the majority's answer, held with a mechanism for the missing mass that is calculated, not observed. The difference between 'explained' and 'explained away' is a laboratory sample, and the case does not have one. The debate's honesty lives in that sentence."
+  },
+  {
+   "id": "phy-spherules",
+   "ring": "physics",
+   "title": "The spherules — the impactor by the gram",
+   "date": "1963-01-01",
+   "text": "What the expeditions actually recovered fits in a vial. In the peat and soil of the epicentre, in the layer tied to 1908, investigators from the 1960s onward found microscopic spheres — silicate and magnetite balls up to a few tenths of a millimetre — together with diamond-graphite aggregates reported at under a millimetre. Florensky's chemical analyses found the magnetite spherules rich in nickel (around 11 percent nickel to iron in reported samples), a signature of extraterrestrial material; the silicate spheres were enriched in volatile elements in ways argued consistent with a vaporised cosmic body. The standing of this evidence is real but bounded, and the brain files it so: the spherules are widely accepted as the event's microscopic debris field — the strongest physical trace of the impactor in hand — while their power to decide comet against asteroid is limited and contested, since both candidate bodies can shed such dust. Kulik dug for a mountain and the case produced a vial. The vial, unlike the mountain, exists — and in this file, existence outranks size."
+  },
+  {
+   "id": "phy-resin",
+   "ring": "physics",
+   "title": "The resin archive — trees that kept the sky's fallout",
+   "date": "1999-01-01",
+   "text": "The cleverest samples in the case were collected by trees. Larch and pine that stood through 1908 sealed the year's fallout in their resin, and researchers — notably the Bologna-led teams of Giuseppe Longo and colleagues — extracted particles from the resin of survivor trees at the epicentre, finding spherules and grains whose composition they reported as consistent with a chondritic (stony meteorite) body, including reported traces of elements rare on Earth's surface. The method's elegance is its dating: a tree ring fixes the year, the resin fixes the deposit, and contamination arguments must work harder than for loose soil. The standing, filed carefully: the resin results are published, peer-reviewed, and cited for the asteroid — and they are debated, with critics questioning backgrounds, contamination, and whether the grains' chemistry can carry the compositional verdict asked of it. This brain files the resin archive as the asteroid case's best physical evidence and as an open file in itself: samples exist, laboratories disagree at the margins, and the trees that could settle sampling arguments are dying one by one."
+  },
+  {
+   "id": "phy-cheko",
+   "ring": "physics",
+   "title": "Lake Cheko — the claimed crater",
+   "date": "2007-01-01",
+   "text": "CLAIM. In 2007, Luca Gasperini and colleagues proposed that Lake Cheko — a small, deep, funnel-shaped lake some eight kilometres north-northwest of the epicentre, inside the blast zone and along the inferred trajectory — fills a crater dug by a surviving fragment of the Tunguska body. Their evidence: the lake's conical bed profile on acoustic soundings, unlike the region's other lakes; sediment cores in which dating by caesium-137 and lead-210 placed a transition to chaotic, coarser material close to 1908; pollen shifts across the same boundary; and a magnetic anomaly suggesting a dense body buried beneath the lake's centre, which they proposed could be a metre-scale fragment. If true, Cheko would be the case's only crater and its only recoverable impactor mass. The claim was published in a peer-reviewed journal, Terra Nova, by a credentialed team, from data gathered on the 1999 expedition. It is filed here as a claim — because of what the next point carries."
+  },
+  {
+   "id": "phy-chekorebuttal",
+   "ring": "physics",
+   "title": "The Cheko rebuttals — a lake older than the explosion",
+   "date": "2017-01-01",
+   "text": "The claim met its rebuttals within a year, and the rebuttals have aged better. In 2008 Gareth Collins and colleagues argued the lake is the wrong shape for a young impact crater — too shallow for its width, with no rim — and that a stony fragment capable of digging it would need a strength far beyond what such bodies possess to survive the atmosphere intact; other researchers noted trees older than a century standing by the lake, inside what should have been a fresh crater's kill zone. The Bologna team replied, and the exchange closed without either side withdrawing. Then, in 2017, Russian scientists (Rogozin and colleagues) dated the lake's sediments directly — counting annual varves and reading the isotope profile, including the mid-twentieth-century nuclear-test layer as a depth gauge — and concluded the lake is at least some 280 years old, and plausibly much older: it predates 1908 and cannot be the explosion's crater. The literature since has largely treated the crater reading as closed. This brain's exact verdict: the claim leans strongly against, which is not quite the same as settled — the buried dense body has never been drilled."
+  },
+  {
+   "id": "phy-grazing",
+   "ring": "physics",
+   "title": "The grazing iron — a model that keeps the body",
+   "date": "2020-01-01",
+   "text": "MODEL — a minority one, filed as such. In 2020, Daniil Khrennikov and colleagues published a different geometry: a large iron asteroid — 100 to 200 metres across in their runs — that did not stop at Tunguska at all, but skimmed the atmosphere at a shallow angle, its shock wave felling the forest, and exited back into space on a heliocentric orbit. The model's attractions are the file's embarrassments, inverted: no fragments because nothing stayed; no crater because nothing landed; the body was iron, strong enough to survive the passage that shatters stone. Its costs are equally plain: it requires a narrow corridor of angles and speeds, it sits outside the mainstream's reading of the fall pattern and the fireball's behaviour, and it has persuaded few specialists. This brain includes it because the file includes it — a published, quantitative, minority model from a peer-reviewed journal, neither fringe nor favourite. Its presence on this ring is the ring's method in miniature: models are filed with their standing, and standing is earned in the literature, not assigned by the mapmaker."
+  },
+  {
+   "id": "phy-mass",
+   "ring": "physics",
+   "title": "Where the mass went — vapour, droplets, and a bright sky",
+   "date": "1996-01-01",
+   "text": "The file's deepest question has a leading answer, and the answer is dispersal. On the mainstream account, the body's millions of tonnes did not vanish — they changed state: vaporised in the fireball, melted into droplets stripped from fragment surfaces, ground to dust and spherules, and spread through the upper atmosphere over a hemisphere, where the finest fraction announced itself for nights as the bright skies over Europe. The peat kept its grams; the resin kept its grains; the rest is, in principle, still up there in the oldest sense — settled, diluted beyond recovery, into the general dust of the world. This brain files the dispersal as a model output, not a recovered balance sheet: no one has audited the impactor's mass in and out, and no one can. The question 'where did it go?' therefore stays on the Legacy ring's open list even under the leading theory — answered in kind, unanswered in quantity. A century's science at Tunguska is, in one sense, the attempt to weigh a ghost: the instruments agree it was enormous, and the scale pan is empty."
+  },
+  {
+   "id": "frn-kazantsev",
+   "ring": "fringe",
+   "title": "FRINGE — Kazantsev's spaceship, 1946",
+   "date": "1946-01-01",
+   "text": "FRINGE — filed as cultural record, not as a candidate. In January 1946, months after Hiroshima, the Soviet science-fiction writer Alexander Kazantsev published 'Explosion', a story proposing that Tunguska was the crash of an interplanetary spaceship running on atomic energy — the mushroom-cloud age reading its own reflection in the Siberian forest. The story escaped its genre: newspapers abroad reported it as a serious proposal, Kazantsev came to argue it as non-fiction, and a Moscow Planetarium performance staged the hypothesis for the public. No evidence ever supported it — no wreckage, no unnatural isotopes, nothing but the argument that a nuclear-like blast implied a nuclear machine. Its importance to this file is historical, not physical: Kazantsev's spaceship is the founding artefact of Tunguska's fringe, the moment the absent crater began minting alternatives faster than science could retire them. The brain files it the way a museum files a famous forgery — labelled, dated, and kept, because the history of what people needed the event to be is part of the event's record."
+  },
+  {
+   "id": "frn-tesla",
+   "ring": "fringe",
+   "title": "FRINGE — Tesla's ray and the Wardenclyffe legend",
+   "date": "1908-06-30",
+   "text": "FRINGE — filed as cultural record, not as a candidate. A durable legend holds that Tunguska was Nikola Tesla's doing: that on that morning he tested a directed-energy weapon — a 'death ray' — from his Wardenclyffe tower on Long Island, aiming at the Arctic and overshooting to Siberia. The legend's documentary basis is nil: no record places such a test on 30 June 1908, Wardenclyffe's great experiments had wound down years earlier amid his financial collapse, and the tale's details (an expedition to check whether Peary had been harmed, a confession to a librarian) circulate without primary sources. What the legend has is structure: a famous inventor, a mysterious tower, a date that fits his lifetime, and an explosion with no author. This brain files it as the fringe's purest specimen — an explanation whose entire evidence is narrative fit — and as a reminder that the event's vacuum attracts not only aliens and physics errors but celebrity: any sufficiently famous contemporary can be drafted into the crater's empty centre."
+  },
+  {
+   "id": "frn-antimatter",
+   "ring": "fringe",
+   "title": "FRINGE — the antimatter comet, tested and refuted",
+   "date": "1965-01-01",
+   "text": "FRINGE in outcome, honourable in method — filed with its refutation. In 1965, Cowan, Atluri and Libby proposed in Nature that the Tunguska body might have been a chunk of antimatter: annihilation would explain the total absence of debris with terrible economy. Unlike most fringe entries, this one made a prediction that could be checked: antimatter annihilation in the atmosphere would have raised the radiocarbon content of the world's trees for 1908. The check was run — radiocarbon in tree rings showed no such spike — and the hypothesis was withdrawn by the evidence, in the open, within years. This brain gives the antimatter comet its own point because it is the fringe's best citizen: a wild claim, stated precisely, tested against the archive, and killed by the archive. It demonstrates the difference between the Fringe ring and the Physics ring more cleanly than any policing could — not the wildness of the idea, but whether the idea consents to be measured."
+  },
+  {
+   "id": "frn-blackhole",
+   "ring": "fringe",
+   "title": "FRINGE — the black hole that failed its own prediction",
+   "date": "1973-01-01",
+   "text": "FRINGE — filed with its refutation. In 1973, Jackson and Ryan proposed in Nature that Tunguska was a small black hole — a primordial relic with the mass of a mountain — passing through the Earth: in over Siberia, and out again through the North Atlantic, where, they noted, a second event of the same signature should have occurred on the far side. It is the prediction that defines the point. No such Atlantic exit event was recorded by the seismographs and barographs that had so obligingly registered the entrance; the theory's own test came back empty, and the black hole joined the antimatter comet in the file of refuted exotica. The brain files it beside its sibling deliberately: two Nature-published speculations, both falsifiable, both falsified — evidence that the fringe is not a place but a process, and that even its most exotic citizens can be retired by the record when they are kind enough to make predictions. The ones that cannot be retired are the ones that never risk a number."
+  },
+  {
+   "id": "frn-gas",
+   "ring": "fringe",
+   "title": "FRINGE — gas, volcanoes, and the Earth itself",
+   "date": "2000-01-01",
+   "text": "FRINGE — a minority family, filed together. Not every alternative sends the cause to space: a line of proposals makes the explosion terrestrial — a sudden release and ignition of natural gas from the Earth's interior, a volcanic-style outburst, or other geophysical venting beneath the taiga. Their attraction is the same empty centre: an Earth-sourced blast needs no missing meteorite. Their difficulties are the ground itself: the epicentre shows no volcanic structure, no vent, no gas-field geology of the required kind, and the witnesses' fireball crossed the sky from outside any local source — the testimony and the trajectory both point up. The family persists at the literature's edge, occasionally re-argued, never carrying the field. This brain files it as the fringe's geological wing — a reminder that the vacuum at Tunguska's centre pulls from below as well as from above, and that 'it came from the sky' is itself a conclusion the record had to earn, from the pillar of fire downward."
+  },
+  {
+   "id": "frn-fiction",
+   "ring": "fringe",
+   "title": "The event in fiction — a century of borrowed fire",
+   "date": "1996-01-01",
+   "text": "The fringe has a respectable annex: art. Tunguska became one of fiction's favourite found mysteries — from Kazantsev's own stories through Soviet and Western novels to television, where a 1996 two-part episode of The X-Files built its mythology on the event, sending its agents after Tunguska rocks and a black-oil organism. The cultural record matters to this brain for a diagnostic reason: fiction is where the event's open questions go to be answered with feeling, and the answers fiction supplies — ships, conspiracies, weapons — then circulate as the public's prior for the science. The sphere's discipline (claims labelled, standings stated) is the counter-practice, and it is aimed at exactly this traffic between rings. Filed plainly: the stories are part of the event's history and none of them is part of its evidence. The forest does not care what we needed it to mean; the map cares that the needing is recorded where it belongs — here, labelled, on the ring reserved for it."
+  },
+  {
+   "id": "frn-why",
+   "ring": "fringe",
+   "title": "Why this event breeds fringe — the vacuum's physics",
+   "date": "2026-01-01",
+   "text": "The fringe is not an accident of gullibility; it is a product of the evidence's shape, and this point files the mechanism. Tunguska offers the fringe's perfect growth medium: an effect of world-historical size (megatons, a flattened province) with no object (no crater, no stone, no photograph), a remote stage (no instruments nearby, no press), a long silence (nineteen years for alternatives to root before the first expedition), and a date inside living memory's mythology (the century of Tesla, atom bombs and UFOs supplied the candidate authors in bulk). Where the record is a vacuum, narrative rushes in at the speed of publishing. The scientific file's answer has never been a better story; it has been the slow replacement of vacuum with dataset — fall catalogues, spherule counts, sediment varves — each one shrinking the space in which a spaceship can hide. This brain is an instrument of that replacement, and its Fringe ring is deliberately the smallest of the seven: the cultural record is real, it is filed, and it does not get equal area with the forest."
+  },
+  {
+   "id": "leg-chelyabinsk",
+   "ring": "legacy",
+   "title": "Chelyabinsk, 2013 — the rehearsal, filmed",
+   "date": "2013-02-15",
+   "text": "On 15 February 2013, the sky over Chelyabinsk, Russia, provided the control experiment Tunguska never had. A body about twenty metres across entered at some 18 kilometres per second and burst in the air at roughly 23–30 kilometres altitude, releasing about half a megaton. The shock wave reached the city minutes later and blew out windows across it; some 1,500 people were injured, overwhelmingly by flying glass; nobody died. And this time the instruments were everywhere: dashcams, security cameras and phones filmed the fireball from a hundred angles, satellites tracked it, infrasound stations heard it around the planet, and fragments — including a half-tonne stone raised from Lake Chebarkul — were in laboratories within weeks. Chelyabinsk was Tunguska at perhaps a thirtieth of the energy, over a city, in the camera age. It proved the airburst physics on a populated stage, calibrated the models the Physics ring argues from, and converted planetary defense from a specialist's brief into a public fact: the injuries were real, the footage undeniable, the next one a matter of when."
+  },
+  {
+   "id": "leg-calibration",
+   "ring": "legacy",
+   "title": "The calibration — Chelyabinsk re-tunes 1908",
+   "date": "2018-01-01",
+   "text": "Chelyabinsk's gift to Tunguska was measurement. Because the 2013 event was observed end-to-end — entry filmed, energy instrumented, fragments recovered and analysed — it anchored the models that Tunguska's record can only constrain: how a stony body fragments, how the fireball couples to the ground, how damage scales with burst altitude. NASA's 2018 Tunguska workshop re-ran 1908 explicitly with post-Chelyabinsk tools, converging on the 10-to-20-megaton, roughly-ten-kilometre-burst, 50-to-80-metre-stony-body picture the Physics ring files. The calibration runs both ways: Tunguska remains the largest observed member of the class, the upper anchor of every damage curve, the case that says what the Chelyabinsk physics does at thirty times the size over a forest — or, in the counterfactual that funds the field, over a city. Two Siberian mornings, 105 years apart, are now one dataset: the one that was filmed, and the one that was not, each lending the other its missing half."
+  },
+  {
+   "id": "leg-asteroidday",
+   "ring": "legacy",
+   "title": "Asteroid Day — the date as memorial",
+   "date": "2016-12-01",
+   "text": "The event's anniversary has become its monument. In December 2016 the United Nations proclaimed 30 June as International Asteroid Day — the date chosen for Tunguska, the largest impact in recorded history — to raise public awareness of the asteroid hazard and of the work against it. The day had been founded two years earlier by a coalition that included the astrophysicist and musician Brian May, Apollo astronaut Rusty Schweickart, and the B612 Foundation's Ed Lu; the UN's adoption made the Siberian morning a fixture of the civic calendar. There is a fitting inversion in it, and this brain notes it plainly: an explosion that went unreported for nineteen years now anchors the world's annual reminder to watch the sky. The Instruments ring's logbooks and the Morning ring's testimony have become, a century on, a date on which schoolchildren are told to look up. Few cold cases get a feast day; fewer still earn one by teaching the species a habit."
+  },
+  {
+   "id": "leg-defense",
+   "ring": "legacy",
+   "title": "Planetary defense — the standing watch",
+   "date": "2016-01-01",
+   "text": "Tunguska's living legacy is an institution. The modern planetary-defense enterprise — sky surveys cataloguing near-Earth objects (Catalina, Pan-STARRS and their successors), NASA's Planetary Defense Coordination Office established in 2016, international coordination through the UN-endorsed warning and planning bodies — exists in its present form because events like 1908 demonstrated the stakes and Chelyabinsk demonstrated the timescale: no warning at all. The enterprise's honest ledger, as this brain files it: the largest objects, the kilometre-scale civilisation threats, are now mostly catalogued; the Tunguska class — bodies of fifty metres or so, city-killers arriving perhaps every few centuries to few millennia by the varying estimates — remains mostly undiscovered, too small and dark for the surveys to have swept. The watch is real and the gap is real. The file that began with a calendar leaf now has a budget line and an unfinished catalogue, and both facts belong on this ring."
+  },
+  {
+   "id": "leg-dart",
+   "ring": "legacy",
+   "title": "DART, 2022 — the legacy becomes engineering",
+   "date": "2022-09-26",
+   "text": "On 26 September 2022, the watch acquired a tool. NASA's DART spacecraft deliberately struck Dimorphos, the small moon of the asteroid Didymos, at some 14,000 miles per hour — and measurably changed its orbit, shortening its period by about 33 minutes: the first demonstration that a threatening asteroid's path can be altered by a kinetic impactor, planned and verified. DART's target threatened nothing; the test was the point. The line from Tunguska to DART is the legacy's whole argument in one arc: an unobserved explosion over an empty forest in 1908; a filmed airburst over a city in 2013; and within a decade, a species rehearsing the deflection of the next one. This brain files DART neither as triumph nor as closure — one test, on one cooperative asteroid, with years of warning assumed — but as the moment the open file over Siberia began generating hardware. The question the Morning ring poses is no longer only 'what was it?' but 'what would we do?', and for the first time the second question has a partial, engineered answer."
+  },
+  {
+   "id": "leg-recurrence",
+   "ring": "legacy",
+   "title": "How often — centuries to millennia, honestly ranged",
+   "date": "2023-01-01",
+   "text": "The frequency of the next Tunguska is a range, and the brain files it as one. Estimates for how often a Tunguska-class event — tens of metres, megatons, a city or a forest at stake — strikes the Earth run from once every few centuries to once every few thousand years, depending on the population models for small near-Earth objects and on where in the Physics ring's energy range the true 1908 yield sits: a 3-megaton Tunguska is a commoner event than a 30-megaton one. The uncertainty is not evasion; it reflects a population of small bodies that the surveys have barely sampled, counted by extrapolation from the few events observed — of which Tunguska and Chelyabinsk are the two largest data points. Two mornings in 105 years, both over Russia, both mercifully placed, are the entire modern sample at this scale. The Legacy ring's arithmetic is therefore humble: the rate is low, the sample is two, the variance is enormous, and the watch continues because the cost of the tail event is a city."
+  },
+  {
+   "id": "opn-what",
+   "ring": "legacy",
+   "title": "OPEN — what exactly came in",
+   "date": "2026-01-01",
+   "text": "OPEN. The file's central question stands where the Physics ring left it: the body was most probably a stony asteroid of some fifty to eighty metres — the majority position, modelled, argued from spherules and resin — or, in the standing minority, a fragment of Comet Encke arriving with the Beta Taurids, argued from the calendar and the total disappearance. No sample exists that both sides accept as the impactor's substance; no observation distinguishes the candidates beyond argument. The question is not idle taxonomy: the two bodies imply different skies (asteroids are catalogued, comet fragments arrive from the dark), different warning times, and different frequencies for the Legacy ring's arithmetic. What would close it: a verified fragment with meteoritic structure and a 1908 provenance, or a compositional signature in the peat archive strong enough to survive its critics. Neither exists as of this writing. The brain leaves the point open, at the centre of the ring where open questions live, because the record leaves it open."
+  },
+  {
+   "id": "opn-mass",
+   "ring": "legacy",
+   "title": "OPEN — where the mass went, in quantity",
+   "date": "2026-01-01",
+   "text": "OPEN. The leading theory answers the mass question in kind — vapour, droplets, dust, a hemisphere's bright nights — and cannot answer it in quantity. Millions of tonnes arrived; grams have been recovered; the balance is asserted by models of vaporisation and dispersal that no measurement audits. The gap matters beyond bookkeeping: the fraction of the body that survived as fragments, and their sizes, is exactly what the Lake Cheko claim and the John's Stone claim dispute, and what a future drilling or sampling campaign could still, in principle, measure. Until then the file holds an unbalanced ledger at its heart — the energy measured three ways, the mass recovered in a vial — and this brain declines to pretend the ledger closes. Openness here is not indecision; it is the accurate statement of an account with one column filled by seismographs and the other by a handful of spherules."
+  },
+  {
+   "id": "opn-energy",
+   "ring": "legacy",
+   "title": "OPEN — the energy, within its order of magnitude",
+   "date": "2026-01-01",
+   "text": "OPEN. A century of improving models has narrowed almost everything about Tunguska except, stubbornly, its size in megatons: the active literature still spans roughly 3 to 30, with the workshop convergence at 10 to 20 and the Sandia models at 3 to 5 both standing in print. The spread is structural — the yield is inverted from damage, and the inversion depends on the body's composition, strength, speed and angle, all themselves inferred. Each new instrument re-reads the file (nuclear tests in the 1950s, supercomputers in the 2000s, Chelyabinsk in the 2010s) and the range moves without collapsing. This brain files the energy as the case's standing lesson in inverse problems: a single unrepeatable event, however rich its wake, may never yield a point estimate — only a distribution that better models reshape. The honest sentence is the range, and the range is the answer the record currently supports."
+  },
+  {
+   "id": "opn-cheko",
+   "ring": "legacy",
+   "title": "OPEN, narrowing — the lake at the bottom of the file",
+   "date": "2026-01-01",
+   "text": "OPEN — narrowing, and filed at its exact width. Lake Cheko's crater claim has been rebutted on shape, on physics, and on a 2017 sediment dating that puts the lake at least some 280 years old; most of the literature treats the crater reading as closed. What has never been done is the decisive test the claim itself proposed: drilling to the dense body the Bologna team's instruments indicated beneath the lake's centre, and bringing up whatever it is. Until a core reaches it, the file holds a dated lake, an undrilled anomaly, and a claim leaning strongly against — strongly, not finally. This brain keeps the point open by the width of one drill hole, because that is the width the evidence leaves. If the anomaly is a fragment, the case changes forever; if it is bedrock or a boulder of the region's ordinary geology, the last crater candidate closes and the absent crater becomes absolute. Either answer is purchasable with one expedition, which is more than can be said for most of this ring."
+  },
+  {
+   "id": "opn-trajectory",
+   "ring": "legacy",
+   "title": "OPEN — the exact path through the sky",
+   "date": "2026-01-01",
+   "text": "OPEN. The body came from the south-east quadrant at a shallow angle — on that the testimony, the butterfly's axis and the models agree. The precise azimuth and burst altitude remain model-dependent: published reconstructions spread across tens of degrees of azimuth and kilometres of altitude, because each is fitted jointly with the unknown body and the unknown energy, and the tree-fall field — rich as it is — constrains the combination rather than each term. The trajectory is not a pedant's detail: it is the input to the Encke question (a Beta Taurid path supports the comet), to the grazing model's narrow corridor, and to any future attempt to identify the body's parent stream or asteroid family. A sharper reading of the KSE fall catalogue with modern computation is the realistic path to narrowing it — the data exist, in the archive the Expeditions ring built. The question is open in the most hopeful way on this ring: answerable, in principle, from evidence already gathered, awaiting its analyst."
+  },
+  {
+   "id": "opn-next",
+   "ring": "legacy",
+   "title": "OPEN — the next one",
+   "date": "2026-01-01",
+   "text": "OPEN. The file's last question is not about 1908 at all. Somewhere in the inner solar system, the next Tunguska is already in orbit — a body of tens of metres, almost certainly uncatalogued, on a path no one has computed. The record of the two observed mornings teaches what its arrival will look like: no warning, or minutes of it; a flash in a morning sky; a forest, a town, or — with the odds the oceans offer — an empty sea. The Legacy ring's institutions exist to convert that appointment from fate into schedule: find the body first, and the DART rehearsal becomes a plan. This brain ends where the event began, with the sky unread and the watch unfinished. The sphere closes; the questions do not. That is the correct shape for the map of an explosion that flattened a forest, left no crater, and — a century on — is still the largest entry in a ledger the species has only just begun to keep."
+  },
+  {
+   "id": "mor-train",
+   "ring": "morning",
+   "title": "The train — passengers on the Trans-Siberian",
+   "date": "1908-06-30",
+   "text": "Some of the morning's witnesses were moving at speed. Passengers and crew on the Trans-Siberian line, hundreds of kilometres south, saw the luminous body cross the sky, and one much-retold account has a train brought to a stop as the shaking reached the rails, its driver fearing a derailment or an earthquake on the line ahead. This brain files the train story at the testimony's standing — widely repeated, consistent with the seismic timing, thinner in its documentation than Semenov's porch. Its value to the file is geometric: observers strung along a railway, at known places at a timetabled hour, give the fireball's path a surveyed baseline no camp or trading post could. Between the herders who lived under the event and the professors who later computed it stand these accidental witnesses — travellers who happened to be crossing Siberia at 7:14 on a June morning, and whose journey home carried the first descriptions out of the taiga faster than any expedition could have."
+  },
+  {
+   "id": "ins-peat",
+   "ring": "instruments",
+   "title": "The peat clock — a dated layer in the bog",
+   "date": "1960-01-01",
+   "text": "The bog at the epicentre is an instrument that reads in layers. Peat accumulates year by year, and in the epicentre's bogs investigators identified a distinct 'catastrophic layer' at the depth corresponding to 1908 — enriched in the spherules and chemical traces of the event, sandwiched between ordinary peat below and a century's growth above. The layer does three kinds of work. It dates deposits: anything in it fell in or near 1908, which is the resin studies' and spherule counts' chronological spine. It samples the fallout across the whole zone, bog by bog, letting the debris field be mapped rather than merely found. And it preserves — the permafrost peat is the reason microscopic evidence survived a century of summers to be counted at all. The peat clock is the file's humblest instrument and its most patient: a self-writing archive that began recording the morning it happened, in the swamp Kulik drained looking for something larger."
+  },
+  {
+   "id": "ins-astapovich",
+   "ring": "instruments",
+   "title": "Astapovich's catalogue — testimony, systematised",
+   "date": "1934-01-01",
+   "text": "In the 1930s the astronomer I. S. Astapovich turned the scattered testimony into an instrument: he collected and catalogued eyewitness accounts of the fireball — eventually hundreds — and from their reported directions computed the body's radiant and trajectory, the first rigorous path for the object derived from the seeing itself. The catalogue's method is the point. A single witness is an anecdote; hundreds of witnesses, each pinned to a place and asked the same questions, are a survey — their agreements trace the path and their disagreements map the errors. Astapovich's trajectory work stood for decades as the testimony-side constraint every model had to respect, the counterpart of Whipple's barographs: the instruments of paper. This brain files his catalogue on the Instruments ring deliberately. In a case with no photograph of the object, the organised memory of the people who saw it is not colour for the story — it is data, and Astapovich was the first to treat it with an instrument-maker's respect."
+  },
+  {
+   "id": "phy-altitude",
+   "ring": "physics",
+   "title": "The altitude — five to ten kilometres of argument",
+   "date": "2007-01-01",
+   "text": "Where exactly the body came apart is a parameter with its own literature. The burst altitude is constrained from several directions at once: the radius of the standing-poles zone and the scorch (a higher burst softens both), the tree-fall's total area (a lower burst concentrates it), the seismic and barometric amplitudes, and the disruption physics of the candidate bodies. Published estimates cluster between about five and ten kilometres — the 2018 NASA convergence near ten, the Sandia modelling effectively lower in its damage coupling — and the altitude trades against energy and composition in every inversion, which is why this brain gives it a separate point rather than letting it hide inside the others. Five kilometres or ten is not a detail: it is the difference between kinds of body and sizes of explosion, and it is the altitude, roughly, of a cruising airliner — the event happened in the sky's most familiar storey, which is part of why its modern rehearsal at Chelyabinsk felt so close."
+  },
+  {
+   "id": "frn-ufoera",
+   "ring": "fringe",
+   "title": "FRINGE — the saucer era's adoption",
+   "date": "1947-01-01",
+   "text": "FRINGE — filed as cultural record. Kazantsev's spaceship predated the flying-saucer era by a year; the era adopted it wholesale. After 1947, Tunguska was absorbed into UFO literature as a canonical case — a crashed craft, a covered-up wreck, an explosion too clean for nature — and the absorption proved permanent: the event still surfaces in saucer bibliographies as though the Physics ring did not exist. The mechanism is worth filing precisely. The UFO reading requires exactly one move — treating the absent crater and absent debris as evidence of removal or concealment rather than of an airburst — and that move is unfalsifiable, which is why the reading cannot be retired the way the antimatter comet was. This brain files the saucer adoption as the fringe's second founding: Kazantsev supplied the story, 1947 supplied the audience, and the two together fixed Tunguska's popular identity for the rest of the century — the identity the scientific file has been politely declining ever since."
+  },
+  {
+   "id": "frn-vitim",
+   "ring": "fringe",
+   "title": "The Vitim echo — 2002's 'second Tunguska'",
+   "date": "2002-09-25",
+   "text": "The template's grip on the imagination was measured in 2002, when a real, much smaller airburst over the Vitim river region of Siberia — on the night of 24–25 September, a body perhaps a few metres across — was instantly and universally reported as a 'second Tunguska'. Expeditions to the Vitim site found localised tree damage and reported vitreous spherules; the event was genuine, instrumented by satellites, and a few orders of magnitude below 1908. It is filed on this ring not as fringe physics but as fringe culture: proof that 'Tunguska' has become the unit in which Siberian sky-explosions are reported, the way earthquakes borrow Richter's name. The echo also served the science — a modern, small, instrumented Siberian airburst is data — and the Legacy ring's calibration story includes it in spirit. But its headline life belongs here: an event with its own name, river and physics, remembered by the world under another event's name, ninety-four years on."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "mor-date",
+   "why": "The Core states the event whole; this point fixes its date, time and address from the instrumental record."
+  },
+  {
+   "from": "mor-date",
+   "to": "mor-fireball",
+   "why": "The date is fixed by instruments; the fireball is what the date looked like from the ground."
+  },
+  {
+   "from": "mor-fireball",
+   "to": "mor-semenov",
+   "why": "The pillar of fire at its most famous distance: sixty-five kilometres, and still strong enough to throw a man down."
+  },
+  {
+   "from": "mor-semenov",
+   "to": "mor-heat",
+   "why": "Semenov's burning shirt is the heat pulse's human instrument — the thermal evidence begins as testimony."
+  },
+  {
+   "from": "mor-evenki",
+   "to": "mor-agdy",
+   "why": "The Evenki testimony and the Evenki interpretation are one record: what happened, and what it meant to those it happened to."
+  },
+  {
+   "from": "mor-evenki",
+   "to": "mor-semenov",
+   "why": "Two ends of the witness scale: herders inside the zone, a trader sixty-five kilometres out."
+  },
+  {
+   "from": "mor-sounds",
+   "to": "mor-date",
+   "why": "The sounds belong to the morning's first minutes — blows and trembling across the same hour the seismographs timed."
+  },
+  {
+   "from": "mor-heat",
+   "to": "mor-fireball",
+   "why": "Heat follows light in every account: the flash, then the burning wind."
+  },
+  {
+   "from": "mor-casualties",
+   "to": "mor-place",
+   "why": "The empty casualty list is geography: the place held almost nobody to kill."
+  },
+  {
+   "from": "mor-brightnights",
+   "to": "mor-fireball",
+   "why": "The fireball's dust, spread high and wide, is the leading account of the bright nights that followed it."
+  },
+  {
+   "from": "mor-press",
+   "to": "mor-date",
+   "why": "The date survived in paperwork, not headlines: the local press items are part of how 30 June 1908 stayed findable."
+  },
+  {
+   "from": "mor-place",
+   "to": "mor-evenki",
+   "why": "The place explains its witnesses: a herders' homeland, thinly peopled, is why the testimony is Evenki first."
+  },
+  {
+   "from": "ins-seismic",
+   "to": "ins-baro",
+   "why": "Two records of one wave: the ground shook, and the air carried the pressure around the planet."
+  },
+  {
+   "from": "ins-baro",
+   "to": "ins-nuclear",
+   "why": "Whipple's barograph traces became yield data only when nuclear tests gave them a comparison set."
+  },
+  {
+   "from": "ins-magnetic",
+   "to": "ins-seismic",
+   "why": "The magnetic disturbance was registered at the same Irkutsk observatory complex that timed the shaking."
+  },
+  {
+   "from": "ins-optical",
+   "to": "mor-brightnights",
+   "why": "The bright nights as experience, and as data: this point files the logbooks behind the wonder."
+  },
+  {
+   "from": "ins-timing",
+   "to": "mor-date",
+   "why": "The minute the instruments fix is the morning's anchor: testimony and seismogram agree on the hour."
+  },
+  {
+   "from": "ins-absent",
+   "to": "ins-seismic",
+   "why": "The seismic record's strength is its limit: it proves the explosion and says nothing about the object."
+  },
+  {
+   "from": "ins-nuclear",
+   "to": "ins-seismic",
+   "why": "The Cold War calibration re-read the 1908 seismograms: old traces, new measuring stick."
+  },
+  {
+   "from": "core",
+   "to": "ins-seismic",
+   "why": "The Core's certainty about the morning rests here: machines timed what witnesses saw."
+  },
+  {
+   "from": "for-epicentre",
+   "to": "for-radial",
+   "why": "The centre is computed from the fall: tens of thousands of outward-pointing trunks vote for one point."
+  },
+  {
+   "from": "for-butterfly",
+   "to": "for-epicentre",
+   "why": "The butterfly's body is the epicentre: the wings spread along the trajectory from the computed centre."
+  },
+  {
+   "from": "for-trees",
+   "to": "for-butterfly",
+   "why": "The famous count was extrapolated for a larger butterfly than the surveys mapped — the estimate and the map must be filed together."
+  },
+  {
+   "from": "for-poles",
+   "to": "for-epicentre",
+   "why": "The standing stripped trunks mark the centre from the ground, as the fall-directions mark it from the map."
+  },
+  {
+   "from": "for-poles",
+   "to": "for-nocrater",
+   "why": "Poles standing and crater absent are one fact read twice: the explosion was above the forest, not in it."
+  },
+  {
+   "from": "for-bog",
+   "to": "for-nocrater",
+   "why": "Kulik dug the bog for a crater's fragments; the bog's natural pits were the wrong answer to the right question."
+  },
+  {
+   "from": "for-burn",
+   "to": "for-poles",
+   "why": "Scorch and standing trunks coincide at the centre: heat and blast both arrived from above."
+  },
+  {
+   "from": "for-burn",
+   "to": "mor-heat",
+   "why": "The mapped scorch is the heat pulse's ground record — the forest felt what Semenov felt, and kept it."
+  },
+  {
+   "from": "for-regrowth",
+   "to": "for-radial",
+   "why": "The survivors stand inside the fall map: their rings date and annotate the vector field around them."
+  },
+  {
+   "from": "for-matchsticks",
+   "to": "for-butterfly",
+   "why": "The tabletop experiment reproduced the butterfly — proof the pattern encodes an inclined, travelling burst."
+  },
+  {
+   "from": "for-reserve",
+   "to": "for-butterfly",
+   "why": "The reserve protects the butterfly itself: the fall map is the monument, held under law since 1995."
+  },
+  {
+   "from": "core",
+   "to": "for-butterfly",
+   "why": "The Core's flattened forest is this pattern: two wings, 2,150 square kilometres, one computed centre."
+  },
+  {
+   "from": "exp-delay",
+   "to": "exp-calendar",
+   "why": "The gap ends with a scrap of print: nineteen years of silence, then one reader who could not ignore it."
+  },
+  {
+   "from": "exp-calendar",
+   "to": "exp-1921",
+   "why": "The calendar leaf sent Kulik to Siberia; the first expedition gathered the accounts that fixed the search."
+  },
+  {
+   "from": "exp-1921",
+   "to": "exp-suslov",
+   "why": "Settler reports pointed north; Suslov's Evenki interviews supplied the destination — the forest itself."
+  },
+  {
+   "from": "exp-suslov",
+   "to": "exp-1927",
+   "why": "The testimony converged on a centre; in 1927 Kulik walked into it."
+  },
+  {
+   "from": "exp-1927",
+   "to": "for-poles",
+   "why": "What Kulik found at the centre was this ring's evidence: standing stripped trunks, and no crater."
+  },
+  {
+   "from": "exp-expectation",
+   "to": "exp-1927",
+   "why": "The expectation met the forest in 1927 and lost: the digging years were its long concession."
+  },
+  {
+   "from": "exp-expectation",
+   "to": "for-bog",
+   "why": "The wrong expectation dug in the bog: seasons of drainage aimed at an iron mass that never existed."
+  },
+  {
+   "from": "exp-aerial",
+   "to": "for-butterfly",
+   "why": "The aerial survey assembled the butterfly: the pattern the ground parties had walked in pieces, seen whole."
+  },
+  {
+   "from": "exp-kulikdeath",
+   "to": "exp-expectation",
+   "why": "The founder died with his expectation unburied and his findings intact — the record passed to Krinov."
+  },
+  {
+   "from": "exp-florensky",
+   "to": "exp-kse",
+   "why": "Florensky's microscopic turn set the programme the KSE's twenty years executed: sample everything, count everything."
+  },
+  {
+   "from": "exp-kse",
+   "to": "for-radial",
+   "why": "The KSE's catalogue is the fall map's dataset: this ring's expeditions produced that ring's evidence."
+  },
+  {
+   "from": "exp-international",
+   "to": "exp-kse",
+   "why": "The international teams inherited the KSE's site and method, and added laboratories the volunteers never had."
+  },
+  {
+   "from": "exp-johnstone",
+   "to": "for-nocrater",
+   "why": "Against the absent crater and absent debris, one contested boulder is the largest claimed exception in a century."
+  },
+  {
+   "from": "core",
+   "to": "exp-1927",
+   "why": "The Core's nineteen-year gap ends here: the first scientist inside the pattern the explosion left."
+  },
+  {
+   "from": "phy-airburst",
+   "to": "for-poles",
+   "why": "The airburst is the model the poles demand: only a blast from above leaves trunks standing at the centre."
+  },
+  {
+   "from": "phy-airburst",
+   "to": "for-nocrater",
+   "why": "No crater is the airburst's prediction, not its problem: nothing solid reached the ground at speed."
+  },
+  {
+   "from": "phy-energy",
+   "to": "ins-nuclear",
+   "why": "The classic megaton figure came from holding 1908's records against nuclear-test calibrations."
+  },
+  {
+   "from": "phy-energy",
+   "to": "phy-airburst",
+   "why": "Every energy estimate is an airburst inversion: the forest damage, read backward through a model of the burst."
+  },
+  {
+   "from": "phy-size",
+   "to": "phy-energy",
+   "why": "Size and energy trade against each other: the ranges are one uncertainty wearing two units."
+  },
+  {
+   "from": "phy-chyba",
+   "to": "phy-airburst",
+   "why": "Chyba's disruption physics is the airburst's mechanism: ram pressure, fragmentation, energy dumped at altitude."
+  },
+  {
+   "from": "phy-chyba",
+   "to": "phy-comet",
+   "why": "The 1993 paper's target was the comet's altitude: icy bodies, it showed, burst too high to fell this forest."
+  },
+  {
+   "from": "phy-comet",
+   "to": "mor-brightnights",
+   "why": "The comet case draws on the bright nights: a dusty, icy body sheds exactly the high-altitude veil the logbooks saw."
+  },
+  {
+   "from": "phy-asteroid",
+   "to": "phy-chyba",
+   "why": "The asteroid case stands on the 1993 modelling: a stony body disrupts at the altitude the forest requires."
+  },
+  {
+   "from": "phy-asteroid",
+   "to": "phy-spherules",
+   "why": "The asteroid's predicted residue is the spherule vial: consumption leaves dust, and dust is what the peat holds."
+  },
+  {
+   "from": "phy-spherules",
+   "to": "exp-florensky",
+   "why": "The spherules entered the file on Florensky's 1958 expedition: the microscopic turn found its first exhibit."
+  },
+  {
+   "from": "phy-resin",
+   "to": "for-regrowth",
+   "why": "The resin archive exists because survivors grew on: the trees that ring-dated the event also bottled its fallout."
+  },
+  {
+   "from": "phy-resin",
+   "to": "phy-asteroid",
+   "why": "The resin grains are the asteroid case's best physical evidence — published, and debated at the margins."
+  },
+  {
+   "from": "phy-cheko",
+   "to": "exp-international",
+   "why": "The Cheko claim grew from the 1999 expedition's bathymetry: the reopened file produced its boldest claim."
+  },
+  {
+   "from": "phy-chekorebuttal",
+   "to": "phy-cheko",
+   "why": "Claim and rebuttal are filed as a pair: the lake is dated older than the event, and the pairing is the verdict's form."
+  },
+  {
+   "from": "phy-grazing",
+   "to": "phy-airburst",
+   "why": "The grazing model keeps the airburst's sky but refuses its ending: the body leaves instead of disintegrating."
+  },
+  {
+   "from": "phy-mass",
+   "to": "phy-asteroid",
+   "why": "Dispersal is the asteroid case's answer to the empty ground: vapour and droplets, audited by no one."
+  },
+  {
+   "from": "phy-mass",
+   "to": "mor-brightnights",
+   "why": "The bright nights are the dispersal made visible: the impactor's finest fraction, seen from a continent away."
+  },
+  {
+   "from": "core",
+   "to": "phy-airburst",
+   "why": "The Core's established mechanism is this point: disintegration in the air, energy to the sky, nothing to the ground."
+  },
+  {
+   "from": "frn-kazantsev",
+   "to": "for-nocrater",
+   "why": "The spaceship was minted by the absent crater: no hole in the ground, so a hole in the story, filled with a ship."
+  },
+  {
+   "from": "frn-tesla",
+   "to": "mor-date",
+   "why": "The Tesla legend hangs everything on the date: the one hard number in the file, borrowed as a costume."
+  },
+  {
+   "from": "frn-antimatter",
+   "to": "for-regrowth",
+   "why": "The antimatter claim was tested in tree rings — the survivors' archive again — and the rings acquitted the sky."
+  },
+  {
+   "from": "frn-blackhole",
+   "to": "ins-baro",
+   "why": "The black hole predicted an Atlantic exit the barographs should have caught; the instruments' silence retired it."
+  },
+  {
+   "from": "frn-gas",
+   "to": "mor-fireball",
+   "why": "The terrestrial family must explain away the fireball: a body seen crossing the sky, arriving from outside."
+  },
+  {
+   "from": "frn-fiction",
+   "to": "frn-kazantsev",
+   "why": "Fiction's Tunguska begins with Kazantsev: the story that escaped its genre and seeded a culture."
+  },
+  {
+   "from": "frn-why",
+   "to": "for-nocrater",
+   "why": "The vacuum that breeds fringe is this point's absence: the crater-shaped hole at the case's centre."
+  },
+  {
+   "from": "frn-why",
+   "to": "exp-delay",
+   "why": "Nineteen years of silence is the fringe's incubation period: alternatives rooted before the first expedition sailed."
+  },
+  {
+   "from": "core",
+   "to": "frn-why",
+   "why": "The Core's open questions are the fringe's growth medium — this point files the mechanism, labelled, at the map's edge."
+  },
+  {
+   "from": "leg-chelyabinsk",
+   "to": "phy-airburst",
+   "why": "Chelyabinsk is the airburst filmed: the mechanism Tunguska inferred, Chelyabinsk demonstrated over a city."
+  },
+  {
+   "from": "leg-calibration",
+   "to": "leg-chelyabinsk",
+   "why": "The filmed event became the ruler for the unfilmed one: calibration is Chelyabinsk's gift to 1908."
+  },
+  {
+   "from": "leg-calibration",
+   "to": "phy-energy",
+   "why": "The 2018 workshop's 10-to-20-megaton convergence was produced with Chelyabinsk-sharpened tools."
+  },
+  {
+   "from": "leg-asteroidday",
+   "to": "mor-date",
+   "why": "The memorial is the date itself: 30 June, the morning's anniversary, kept by the United Nations."
+  },
+  {
+   "from": "leg-defense",
+   "to": "leg-asteroidday",
+   "why": "Asteroid Day is the public face of the standing watch: one date a year for the enterprise's whole argument."
+  },
+  {
+   "from": "leg-dart",
+   "to": "leg-defense",
+   "why": "DART is the watch's first tool: detection's enterprise, extended to deflection, tested in 2022."
+  },
+  {
+   "from": "leg-recurrence",
+   "to": "phy-energy",
+   "why": "The recurrence range inherits the energy range: a smaller Tunguska is a commoner event."
+  },
+  {
+   "from": "opn-what",
+   "to": "phy-comet",
+   "why": "The open question is the debate itself, unresolved: comet fragment or stony asteroid, with the calendar against the chemistry."
+  },
+  {
+   "from": "opn-what",
+   "to": "phy-asteroid",
+   "why": "The majority's answer stands here as an open question's leading side — leading, and unproven by sample."
+  },
+  {
+   "from": "opn-mass",
+   "to": "phy-mass",
+   "why": "The open ledger is the dispersal model's unaudited column: kind answered, quantity open."
+  },
+  {
+   "from": "opn-energy",
+   "to": "phy-energy",
+   "why": "The range filed on the Physics ring is restated here as an open question — because a range is not an answer."
+  },
+  {
+   "from": "opn-cheko",
+   "to": "phy-chekorebuttal",
+   "why": "The rebuttals dated the lake; the undrilled anomaly beneath it is the width by which this point stays open."
+  },
+  {
+   "from": "opn-trajectory",
+   "to": "for-radial",
+   "why": "The fall catalogue holds the trajectory's evidence: the data exist, awaiting a sharper computation."
+  },
+  {
+   "from": "opn-next",
+   "to": "leg-defense",
+   "why": "The next body is the watch's reason: uncatalogued, in orbit, and the file's final open point."
+  },
+  {
+   "from": "core",
+   "to": "opn-what",
+   "why": "The Core's open centre is this question: what came in — the map's middle is an honest unknown."
+  },
+  {
+   "from": "leg-chelyabinsk",
+   "to": "mor-casualties",
+   "why": "The two mornings' mercy compared: Tunguska's empty basin against Chelyabinsk's glass-injured city."
+  },
+  {
+   "from": "ins-seismic",
+   "to": "phy-energy",
+   "why": "The seismograms are one of the three measuring sticks — ground, air, forest — from which every yield is inverted."
+  },
+  {
+   "from": "ins-baro",
+   "to": "phy-energy",
+   "why": "Whipple's pressure traces are the second measuring stick: the air's own record of the yield."
+  },
+  {
+   "from": "exp-florensky",
+   "to": "phy-spherules",
+   "why": "Florensky's expedition found the spherules this point analyses: the microscopic turn's founding exhibit."
+  },
+  {
+   "from": "exp-kse",
+   "to": "opn-trajectory",
+   "why": "The KSE catalogue is the archive from which a sharper trajectory could still be computed."
+  },
+  {
+   "from": "mor-brightnights",
+   "to": "phy-comet",
+   "why": "The bright nights are the comet case's favourite evidence — and the asteroid's dispersal, seen from Europe."
+  },
+  {
+   "from": "frn-antimatter",
+   "to": "frn-blackhole",
+   "why": "Two Nature speculations, both falsified by their own predictions: the fringe's honourable dead, filed together."
+  },
+  {
+   "from": "leg-asteroidday",
+   "to": "leg-defense",
+   "why": "The day and the enterprise are one legacy: public memory on 30 June, professional watch all year."
+  },
+  {
+   "from": "mor-agdy",
+   "to": "exp-suslov",
+   "why": "The Agdy accounts reached the file through Suslov's interviews: tradition and testimony share one collection."
+  },
+  {
+   "from": "mor-agdy",
+   "to": "mor-place",
+   "why": "The forbidden zone was a place before it was a story: the prohibition kept the epicentre empty for years."
+  },
+  {
+   "from": "mor-sounds",
+   "to": "ins-seismic",
+   "why": "The heard blows and the registered shaking are one disturbance in two media — ear and seismograph."
+  },
+  {
+   "from": "mor-sounds",
+   "to": "mor-evenki",
+   "why": "The sounds in the Evenki accounts — thunder that would not stop — are the close-range form of the artillery heard afar."
+  },
+  {
+   "from": "mor-casualties",
+   "to": "leg-chelyabinsk",
+   "why": "The two mornings' human cost is the legacy's founding comparison: almost none, against fifteen hundred injured."
+  },
+  {
+   "from": "mor-press",
+   "to": "exp-calendar",
+   "why": "The local press items are the calendar leaf's family: ephemera that outlived the silence and started the search."
+  },
+  {
+   "from": "mor-press",
+   "to": "ins-optical",
+   "why": "The logbooks and the local papers share a virtue: both recorded the event without knowing what it was."
+  },
+  {
+   "from": "mor-place",
+   "to": "exp-delay",
+   "why": "The place is the delay's first cause: roadless, frozen, and hundreds of kilometres from any institution."
+  },
+  {
+   "from": "ins-magnetic",
+   "to": "ins-nuclear",
+   "why": "The magnetic trace was reinterpreted in the nuclear age, when high-altitude bursts taught readers what it meant."
+  },
+  {
+   "from": "ins-magnetic",
+   "to": "ins-absent",
+   "why": "The magnetic record is an effect without an object — one more trace of a thing no instrument saw directly."
+  },
+  {
+   "from": "ins-optical",
+   "to": "phy-mass",
+   "why": "The optical logbooks measure the dispersal: how much dust, how high, is written in the twilights they timed."
+  },
+  {
+   "from": "ins-optical",
+   "to": "ins-baro",
+   "why": "Sky-watchers and barographs recorded the same week: the event's atmosphere, logged by eye and by ink."
+  },
+  {
+   "from": "ins-timing",
+   "to": "ins-baro",
+   "why": "The minute is a cross-check: seismic origin time against barograph arrivals on another continent."
+  },
+  {
+   "from": "ins-timing",
+   "to": "leg-asteroidday",
+   "why": "The memorial keeps the minute's date: the timing point and the feast day are the same fact at two scales."
+  },
+  {
+   "from": "ins-absent",
+   "to": "phy-size",
+   "why": "No photograph and no spectrum is why the size is a family of models: the missing instruments are the uncertainty."
+  },
+  {
+   "from": "ins-absent",
+   "to": "exp-delay",
+   "why": "Absence compounded absence: no early samples because no early expedition, no expedition because no report."
+  },
+  {
+   "from": "for-trees",
+   "to": "for-epicentre",
+   "why": "The eighty-million figure was extrapolated over an assumed centre and area; the computed epicentre shrank both."
+  },
+  {
+   "from": "for-trees",
+   "to": "exp-aerial",
+   "why": "The aerial photographs were the first check on the tree counts: the fall's true area, seen whole, corrected the estimate."
+  },
+  {
+   "from": "for-bog",
+   "to": "exp-expectation",
+   "why": "The bog is where the expectation is buried: Kulik's drainage works were aimed at these hollows."
+  },
+  {
+   "from": "for-burn",
+   "to": "phy-airburst",
+   "why": "The scorch's altitude signature constrains the burst: too high, no burn; too low, a crater — the burn brackets the model."
+  },
+  {
+   "from": "for-matchsticks",
+   "to": "phy-airburst",
+   "why": "The matchstick forests were the airburst's first laboratory: the inclined burst, reproduced at tabletop scale."
+  },
+  {
+   "from": "for-matchsticks",
+   "to": "exp-kse",
+   "why": "The experiment and the catalogue are the same era's twin methods: test in miniature, measure in full."
+  },
+  {
+   "from": "for-reserve",
+   "to": "exp-kse",
+   "why": "The reserve protects the KSE's transects: the surveyors' archive, kept as land."
+  },
+  {
+   "from": "for-reserve",
+   "to": "for-regrowth",
+   "why": "Regrowth is the reserve's clock: the living archive revises itself under protection."
+  },
+  {
+   "from": "exp-delay",
+   "to": "mor-press",
+   "why": "The delay began in the press's failure: brief local items, then silence, is what nineteen years looks like from inside."
+  },
+  {
+   "from": "exp-calendar",
+   "to": "mor-press",
+   "why": "The calendar leaf is the local press's afterlife: the only 1908 report that ever found its reader."
+  },
+  {
+   "from": "exp-1921",
+   "to": "ins-seismic",
+   "why": "Kulik's 1921 witness-gathering was checked against the observatory records — testimony against instruments, from the start."
+  },
+  {
+   "from": "exp-suslov",
+   "to": "mor-evenki",
+   "why": "Suslov's collection is the Evenki testimony's vessel: without 1926, the inside account of the morning would not exist."
+  },
+  {
+   "from": "exp-aerial",
+   "to": "exp-kulikdeath",
+   "why": "The aerial survey was Kulik's last great work: the map completed four years before the maker's death."
+  },
+  {
+   "from": "exp-aerial",
+   "to": "for-trees",
+   "why": "From the air, the fall's extent could be measured — the photographs disciplined the inherited tree counts."
+  },
+  {
+   "from": "exp-kulikdeath",
+   "to": "exp-florensky",
+   "why": "The custodianship passed through Krinov to the post-war teams: Florensky's 1958 return begins the second era."
+  },
+  {
+   "from": "exp-kulikdeath",
+   "to": "ins-nuclear",
+   "why": "Kulik died in 1942, before the nuclear calibration existed that would first price his explosion."
+  },
+  {
+   "from": "exp-international",
+   "to": "phy-resin",
+   "why": "The international era collected the resin archive: survivor trees sampled by the reopened file's laboratories."
+  },
+  {
+   "from": "exp-international",
+   "to": "for-reserve",
+   "why": "The 1990s teams worked a protected site: the reserve and the reopening are the same decade's twin facts."
+  },
+  {
+   "from": "exp-johnstone",
+   "to": "phy-asteroid",
+   "why": "John's Stone is the asteroid case's only candidate exhibit — and the case must file it as disputed, not as proof."
+  },
+  {
+   "from": "exp-johnstone",
+   "to": "phy-cheko",
+   "why": "The two surviving-fragment claims are filed together: a boulder in the forest, a body under a lake — both unproven."
+  },
+  {
+   "from": "phy-size",
+   "to": "phy-chyba",
+   "why": "The size family narrows at 1993: Chyba's stony body of tens of metres is the modern range's anchor."
+  },
+  {
+   "from": "phy-size",
+   "to": "leg-recurrence",
+   "why": "The body's size sets the population: fifty-metre objects are the recurrence estimate's subject."
+  },
+  {
+   "from": "phy-resin",
+   "to": "exp-international",
+   "why": "The resin samples were gathered by the international expeditions: the archive's collectors are this ring's heirs."
+  },
+  {
+   "from": "phy-cheko",
+   "to": "for-reserve",
+   "why": "The claimed crater sits inside the protected zone: the reserve holds the file's most argued-over water."
+  },
+  {
+   "from": "phy-chekorebuttal",
+   "to": "exp-johnstone",
+   "why": "Rebuttal discipline is the file's immune system: the lake claim and the stone claim meet the same standard."
+  },
+  {
+   "from": "phy-grazing",
+   "to": "phy-size",
+   "why": "The grazing model needs the size range's top end and iron's strength: a minority reading of the same family of bodies."
+  },
+  {
+   "from": "phy-grazing",
+   "to": "opn-what",
+   "why": "The grazing iron is the open question's third standing answer — filed as a model, behind asteroid and comet."
+  },
+  {
+   "from": "frn-kazantsev",
+   "to": "frn-fiction",
+   "why": "Kazantsev wrote fiction first: the spaceship began as a story, and the fringe's history is that escape."
+  },
+  {
+   "from": "frn-tesla",
+   "to": "frn-why",
+   "why": "Tesla is the vacuum's celebrity mechanism: a famous name drafted into an authorless explosion."
+  },
+  {
+   "from": "frn-tesla",
+   "to": "frn-kazantsev",
+   "why": "Two author-substitutes for an authorless blast: the inventor and the spaceship, minted a generation apart."
+  },
+  {
+   "from": "frn-antimatter",
+   "to": "ins-magnetic",
+   "why": "The antimatter proposal belonged to the nuclear age's toolkit, like the magnetic trace's reinterpretation — era explaining era."
+  },
+  {
+   "from": "frn-blackhole",
+   "to": "frn-antimatter",
+   "why": "Filed together by design: both were published, both predicted, both were retired by the record."
+  },
+  {
+   "from": "frn-gas",
+   "to": "for-bog",
+   "why": "The gas family points at the bog's hollows; the bog's answer — natural permafrost features — is the rebuttal's ground."
+  },
+  {
+   "from": "frn-gas",
+   "to": "frn-why",
+   "why": "The terrestrial proposals are the vacuum pulling downward: the same absence, mined from the other direction."
+  },
+  {
+   "from": "frn-fiction",
+   "to": "frn-why",
+   "why": "Fiction is the fringe's respectable annex and its distribution network: the stories set the public's priors."
+  },
+  {
+   "from": "frn-fiction",
+   "to": "leg-asteroidday",
+   "why": "Two public afterlives compete for the date: the conspiracy shelf and the memorial day — the file keeps both, labelled."
+  },
+  {
+   "from": "leg-calibration",
+   "to": "ins-nuclear",
+   "why": "Two calibrations, two centuries' tools: nuclear tests re-read 1908 once; Chelyabinsk re-read it again."
+  },
+  {
+   "from": "leg-dart",
+   "to": "opn-next",
+   "why": "DART is the open question's partial answer: if the next body is found in time, the rehearsal becomes a plan."
+  },
+  {
+   "from": "leg-dart",
+   "to": "leg-asteroidday",
+   "why": "The memorial day now has a demonstration to point at: the date's meaning grew hardware in 2022."
+  },
+  {
+   "from": "leg-recurrence",
+   "to": "leg-defense",
+   "why": "The recurrence range is the watch's budget argument: low rate, catastrophic tail, unfinished catalogue."
+  },
+  {
+   "from": "leg-recurrence",
+   "to": "opn-next",
+   "why": "How often and when-next are the same unknown at two zoom levels: a population rate, and a single appointment."
+  },
+  {
+   "from": "opn-mass",
+   "to": "phy-spherules",
+   "why": "The recovered column of the ledger is this vial: the mass question's only audited entry."
+  },
+  {
+   "from": "opn-mass",
+   "to": "opn-cheko",
+   "why": "The unclosed mass balance is what keeps fragment claims alive: Cheko is the ledger's largest disputed line."
+  },
+  {
+   "from": "opn-energy",
+   "to": "ins-baro",
+   "why": "The yield's spread is inherited from its instruments: barograph ink and seismograms, inverted through changing models."
+  },
+  {
+   "from": "opn-energy",
+   "to": "leg-calibration",
+   "why": "Each recalibration moves the range without collapsing it — Chelyabinsk's turn is the latest, not the last."
+  },
+  {
+   "from": "opn-cheko",
+   "to": "phy-cheko",
+   "why": "Open by one drill hole: the claim as filed, and the test it proposed but never received."
+  },
+  {
+   "from": "opn-cheko",
+   "to": "leg-defense",
+   "why": "The lake and the watch share a moral: the decisive instruments exist; the file waits on their deployment."
+  },
+  {
+   "from": "opn-trajectory",
+   "to": "phy-grazing",
+   "why": "The trajectory's spread is the grazing model's corridor: narrow the azimuth and the minority model tightens or dies."
+  },
+  {
+   "from": "opn-next",
+   "to": "mor-place",
+   "why": "The next event's address is the open point's whole stake: 1908's mercy was geography, and geography is not policy."
+  },
+  {
+   "from": "mor-train",
+   "to": "mor-fireball",
+   "why": "The train's passengers saw the same pillar of fire, from a surveyed line at a timetabled hour."
+  },
+  {
+   "from": "mor-train",
+   "to": "ins-seismic",
+   "why": "The stopped-train account and the seismograms agree on the shaking's reach — testimony and instrument, again."
+  },
+  {
+   "from": "mor-train",
+   "to": "ins-astapovich",
+   "why": "The travellers' reports are among the hundreds Astapovich catalogued into a trajectory."
+  },
+  {
+   "from": "ins-peat",
+   "to": "phy-spherules",
+   "why": "The peat layer is the spherules' address: the dated stratum that makes the vial evidence rather than litter."
+  },
+  {
+   "from": "ins-peat",
+   "to": "for-bog",
+   "why": "The bog Kulik drained for iron was keeping a finer record in its layers the whole time."
+  },
+  {
+   "from": "ins-peat",
+   "to": "exp-florensky",
+   "why": "Florensky's microscopic turn read the peat clock: the 1908 layer is where his spherules were counted."
+  },
+  {
+   "from": "ins-astapovich",
+   "to": "ins-optical",
+   "why": "Two paper instruments: the logbooks that timed the sky, and the catalogue that triangulated the fireball."
+  },
+  {
+   "from": "ins-astapovich",
+   "to": "opn-trajectory",
+   "why": "Astapovich's radiant is the testimony-side constraint the open trajectory question still answers to."
+  },
+  {
+   "from": "ins-astapovich",
+   "to": "for-trees",
+   "why": "The eighty-million estimate descends from Astapovich's era and assumptions — his catalogue endures; his area did not."
+  },
+  {
+   "from": "phy-altitude",
+   "to": "phy-airburst",
+   "why": "The altitude is the airburst's key coordinate: every version of the mechanism is a claim about this number."
+  },
+  {
+   "from": "phy-altitude",
+   "to": "for-poles",
+   "why": "The poles' radius is an altimeter: the standing zone's size reads the burst's height from the ground."
+  },
+  {
+   "from": "phy-altitude",
+   "to": "leg-chelyabinsk",
+   "why": "Chelyabinsk burst measurably higher — 23 to 30 kilometres — and the contrast disciplines Tunguska's lower estimates."
+  },
+  {
+   "from": "frn-ufoera",
+   "to": "frn-kazantsev",
+   "why": "The saucer era adopted Kazantsev's story a year after he published it: author first, audience second, permanence third."
+  },
+  {
+   "from": "frn-ufoera",
+   "to": "frn-why",
+   "why": "The UFO reading is the vacuum's longest tenant because it alone refuses every test the record offers."
+  },
+  {
+   "from": "frn-ufoera",
+   "to": "frn-antimatter",
+   "why": "The contrast is the file's lesson: antimatter consented to measurement and died; the saucer declines and persists."
+  },
+  {
+   "from": "frn-vitim",
+   "to": "leg-chelyabinsk",
+   "why": "Two modern Siberian airbursts, two calibrations: Vitim the echo, Chelyabinsk the instrument."
+  },
+  {
+   "from": "frn-vitim",
+   "to": "frn-why",
+   "why": "The Vitim headlines prove the template: 'Tunguska' is now the unit in which such mornings are reported."
+  },
+  {
+   "from": "frn-vitim",
+   "to": "mor-date",
+   "why": "The echo arrived on another Siberian morning ninety-four years later — and was filed under 1908's date within a day."
+  }
+ ]
+}

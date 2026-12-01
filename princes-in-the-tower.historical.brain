@@ -1,0 +1,1504 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "historical",
+ "title": "THE PRINCES IN THE TOWER BRAIN — Edward V and Richard of York, the disappearance of 1483, its sources, its candidacies, and its bones, organised without a verdict",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises what is documented about the disappearance of Edward V and his brother Richard, Duke of York — the two boys who entered the Tower of London in the spring of 1483 and were never reliably seen again. It does not solve the case, because the record does not solve it, and a sphere that pretended otherwise would be a story, not a map. What the record does hold is mapped whole: a succession crisis that can be followed week by week; two boys whose sightings taper and stop; a body of sources nearly all late, nearly all interested, and named here with their agendas showing; the candidacies — Richard III, Buckingham, Henry VII, survival — each filed as a candidacy, with the case for and the case against at their scholarly standing; the pretenders who claimed the younger boy's name; the child bones found in 1674 and the one examination of them ever permitted, in 1933; and the open file, which after five centuries is still open. Every claim in this sphere is filed at the standing its evidence owns. Open it, spin it, search it — and watch the attributions; they are the argument.",
+ "core": {
+  "id": "core",
+  "title": "The verdict the culture reached first",
+  "date": "1483 – today",
+  "text": "In the spring of 1483 two boys — Edward V, twelve years old and king of England for nine weeks, and his brother Richard, Duke of York, aged nine — were lodged in the Tower of London while a coronation was prepared. The coronation never happened. Their uncle took the throne, the boys were seen less and less often through that summer, and then they were not seen at all. No contemporary source says they were killed, or when, or by whom. No body was ever identified. Within a generation the culture had its answer anyway — a murder, a murderer, a pair of small bones eventually produced to fit — and that answer, built by the winning side's historians and perfected by Shakespeare, has stood in the public mind ever since, five centuries ahead of its evidence. This sphere holds the case the way the record actually holds it: the crisis, the boys, the sources with their agendas visible, the candidacies labeled as candidacies, the pretenders, the bones, and the questions that remain genuinely open. It organises. It does not convict. The distance between those two acts is the whole subject."
+ },
+ "rings": [
+  {
+   "id": "crisis",
+   "name": "The Crisis",
+   "title": "The Crisis"
+  },
+  {
+   "id": "boys",
+   "name": "The Boys",
+   "title": "The Boys"
+  },
+  {
+   "id": "sources",
+   "name": "The Sources",
+   "title": "The Sources"
+  },
+  {
+   "id": "candidacies",
+   "name": "The Candidacies",
+   "title": "The Candidacies"
+  },
+  {
+   "id": "pretenders",
+   "name": "The Pretenders",
+   "title": "The Pretenders"
+  },
+  {
+   "id": "bones",
+   "name": "The Bones",
+   "title": "The Bones"
+  },
+  {
+   "id": "openfile",
+   "name": "The Open File",
+   "title": "The Open File"
+  }
+ ],
+ "memories": [
+  {
+   "id": "cri-death",
+   "ring": "crisis",
+   "title": "9 April 1483 — Edward IV dies at forty",
+   "date": "9 Apr 1483",
+   "text": "Edward IV died suddenly at Westminster on 9 April 1483, aged forty, after a short illness — a vigorous king gone in days, leaving a twelve-year-old heir, a council split between the boy's Woodville kin and the old nobility, and his brother Richard, Duke of Gloucester, in the north. The dead king's will does not survive; the tradition that its codicil named Richard Lord Protector reaches us through later report, and this brain files it as report. Everything in this case flows from the next eleven weeks, and the record of those weeks — unusually for a medieval crisis — can be followed almost day by day."
+  },
+  {
+   "id": "cri-rivers",
+   "ring": "crisis",
+   "title": "The Woodville move — a king escorted south",
+   "date": "Apr 1483",
+   "text": "The young king was at Ludlow, in the household his father had built for him under his uncle Anthony Woodville, Earl Rivers. The Woodville party in London moved to crown him quickly and to govern through the council; the opposing lords, Hastings foremost, warned Richard that a Woodville regency was being arranged without him. Two processions therefore set out toward London in late April — the king's, escorted by Rivers, and the Protector's, coming down from York — and what happened when they met decided who would hold the boy, and with him the kingdom."
+  },
+  {
+   "id": "cri-stony",
+   "ring": "crisis",
+   "title": "Stony Stratford — the arrest of the escort",
+   "date": "30 Apr 1483",
+   "text": "On 30 April 1483, at Stony Stratford, Richard and the Duke of Buckingham arrested Earl Rivers, the king's half-brother Richard Grey, and Sir Thomas Vaughan, charging them with plotting against the Protector; the three were later executed at Pontefract. Edward V protested the arrests — the sources agree he did — and was overruled. From that day the king was in his uncle's custody. Whether the arrests pre-empted a real Woodville coup or manufactured one is argued still; the fact that matters to this case is simpler: custody of the king's person changed hands, and never changed back."
+  },
+  {
+   "id": "cri-tower",
+   "ring": "crisis",
+   "title": "The Tower — a palace before it was a prison",
+   "date": "May 1483",
+   "text": "In mid-May Edward V was lodged in the Tower of London. Nothing in that was yet sinister: the Tower was a royal palace and fortress, and kings customarily lodged there before their coronations, which was announced for 22 June. The coronation preparations were real — robes and liveries ordered, the machinery of a crowning set in motion. The Tower's later reputation has been written backwards over this spring; in May 1483 a king in the Tower was a king in his palace, and London read it that way. The boys' ring keeps the sequence: palace first, then the doors closing by degrees."
+  },
+  {
+   "id": "cri-hastings",
+   "ring": "crisis",
+   "title": "13 June 1483 — Hastings executed within hours",
+   "date": "13 Jun 1483",
+   "text": "At a council meeting in the Tower on 13 June, William, Lord Hastings — Edward IV's chamberlain, the man who had summoned Richard south — was accused of treason, dragged out, and beheaded the same day on Tower Green, on a log, the chronicles say, because no block was ready. Jane Shore, Edward IV's mistress, was made to do public penance, charged in the same alleged plot. Dominic Mancini, who was in London, reports that after Hastings' death the young king's attendants were withdrawn and the boys were seen no more in the Tower's gardens. The execution is the hinge of the whole case: before it, a protectorate; after it, a disappearance in progress."
+  },
+  {
+   "id": "cri-sanctuary",
+   "ring": "crisis",
+   "title": "Sanctuary — the younger boy surrendered",
+   "date": "16 Jun 1483",
+   "text": "Elizabeth Woodville had fled into sanctuary at Westminster Abbey with her daughters and her younger son when Richard took custody of the king. On 16 June 1483, persuaded by Archbishop Bourchier and a delegation of lords — with armed pressure around the sanctuary reported by the sources — she gave up Richard of York, so that the boy could attend his brother, she was told, and be present at the coronation. She never saw either son again, so far as any record shows. Her reasons are nowhere recorded in her own voice; the surrender is the last documented act of the boys' story in which their mother had a part, and every candidacy in this brain must somehow explain it."
+  },
+  {
+   "id": "cri-sermon",
+   "ring": "crisis",
+   "title": "22 June 1483 — the sermon at Paul's Cross",
+   "date": "22 Jun 1483",
+   "text": "On Sunday 22 June — the day first set for Edward V's coronation — Dr Ralph Shaa preached at St Paul's Cross that Edward IV's children were illegitimate: that the dead king had been precontracted to another woman before his marriage, making that marriage bigamous and its children bastards. Days later Buckingham carried the same claim to the Guildhall, and an assembly of lords and commons petitioned Richard to take the throne. The claim's foundation was an alleged precontract between Edward IV and Lady Eleanor Butler, née Talbot, said to be known to Robert Stillington, Bishop of Bath and Wells. No document of any precontract was produced then, and none has ever been found."
+  },
+  {
+   "id": "cri-titulus",
+   "ring": "crisis",
+   "title": "Titulus Regius — illegitimacy by statute",
+   "date": "Jan 1484",
+   "text": "Richard's only parliament, in January 1484, enacted the petition of the previous June as the statute called Titulus Regius: it rehearsed the precontract claim, declared Edward IV's marriage invalid and his children illegitimate, and settled the crown on Richard as the undoubted heir. The act is the legal architecture of the reign — and a document this case cannot do without, because it cuts in two directions at once. For Richard's defenders, it made the boys legally harmless: bastards could not inherit, so murder bought nothing. For his accusers, it was a usurper's paperwork over a crime of custody. The statute itself is fact; both readings are argument, and this brain files them as such."
+  },
+  {
+   "id": "cri-coronation",
+   "ring": "crisis",
+   "title": "6 July 1483 — Richard III crowned",
+   "date": "6 Jul 1483",
+   "text": "Richard was crowned at Westminster Abbey on 6 July 1483, with his wife Anne Neville crowned beside him, in one of the most fully attended coronations of the century — the lords and bishops of England in their places. Whatever was happening to his nephews in the Tower across the city, the political nation had, publicly, consented. The date matters to the file: by the day of the coronation, on Mancini's account, the boys had already been withdrawn from view; the taper of their sightings, in the Boys ring, runs underneath the reign's triumphant opening like a second, quieter chronicle."
+  },
+  {
+   "id": "cri-rebellion",
+   "ring": "crisis",
+   "title": "Autumn 1483 — the rebellion that changed its king",
+   "date": "Oct 1483",
+   "text": "In the autumn the south rose — first, on the Crowland chronicler's account, in the name of Edward V, to free the boys; then, as a rumour spread through the south that the sons of Edward IV were dead, the rebels transferred their allegiance to the exiled Henry Tudor, and the Duke of Buckingham, Richard's own chief ally of the summer, joined and led the rising under that new banner. Buckingham's rebellion failed in the October storms; he was executed at Salisbury on 2 November. The switch of allegiance is among the most load-bearing facts in this brain: by October 1483, men risking their lives on the Yorkist cause believed the boys were dead — believed it before Henry Tudor had won anything, or written anything."
+  },
+  {
+   "id": "cri-mother-oath",
+   "ring": "crisis",
+   "title": "March 1484 — the queen mother leaves sanctuary",
+   "date": "1 Mar 1484",
+   "text": "On 1 March 1484 Richard III swore a public oath — recorded, witnessed, and enrolled — to Elizabeth Woodville: if she and her daughters came out of sanctuary, he would protect them, treat the girls as his kinswomen, marry them to gentlemen, and settle incomes on them. She came out, and the daughters were placed at Richard's court. The act is documented; its meaning is one of the case's standing puzzles, and it is argued in the Candidacies ring from both directions: a mother does not hand her daughters to her sons' murderer — or a mother with no protectors left takes the only terms on offer for the children still living. The record gives the oath. It does not give her mind."
+  },
+  {
+   "id": "cri-henry7",
+   "ring": "crisis",
+   "title": "1485 — repeal, marriage, and the attainder's silence",
+   "date": "1485–86",
+   "text": "Henry Tudor won the crown at Bosworth on 22 August 1485; Richard III was killed on the field. Henry's first parliament repealed Titulus Regius — ordering the act itself destroyed unread and its copies surrendered, so that the charge against Edward IV's marriage would be erased from the record; one copy, kept among the Tower records, survived and was found in 1611. The repeal made Edward IV's children legitimate again — including the two missing boys, whose claims, if alive, stood ahead of Henry's own. In January 1486 Henry married their sister Elizabeth of York, uniting the claims in her. His parliament's attainder of Richard III charged the dead king with tyranny and cruelty — and nowhere named the murder of his nephews. That silence, from the man who gained most by the charge, is filed here as a fact and argued in the Open File."
+  },
+  {
+   "id": "boy-edward",
+   "ring": "boys",
+   "title": "Edward V — the king of nine weeks",
+   "date": "1470–83",
+   "text": "Edward V was born on 2 November 1470 in sanctuary at Westminster, while his father was briefly deposed and in exile — a prince born in hiding who would die, if he died, in hiding too. He was raised from childhood at Ludlow Castle, in a princely household under his uncle Earl Rivers, with ordinances for his education drawn by his father; his surviving letters show a literate, formidably polite boy. He was twelve when Edward IV died, king for nine weeks, and was never crowned, never anointed, and — after June 1483 — never reliably seen. He is one of the only English kings of whom no likeness from life, no tomb, and no certain relic exists."
+  },
+  {
+   "id": "boy-richard",
+   "ring": "boys",
+   "title": "Richard of York — the younger brother",
+   "date": "1473–83",
+   "text": "Richard of Shrewsbury, born 17 August 1473, was created Duke of York as an infant — the first to hold the title as a second son's appanage — and married at four years old, in January 1478, to the five-year-old heiress Anne Mowbray, in a ceremony of state at St Stephen's Chapel; she died in 1481, and he was a widower at eight. He spent the crisis of 1483 in sanctuary with his mother, was surrendered on 16 June, and joined his brother in the Tower, where the sources show him, briefly, playing in the gardens with Edward before the sightings thin. He was nine years old, turning ten that August. It is his name — not his brother's — that the pretenders of the next decade would claim."
+  },
+  {
+   "id": "boy-lodging",
+   "ring": "boys",
+   "title": "The royal lodgings — the Garden Tower",
+   "date": "1483",
+   "text": "The boys were lodged in the Tower's royal apartments, in the range by the garden that later tradition calls the Bloody Tower. The name itself is a filing lesson: 'Bloody Tower' is not a name of 1483 but of a later age that already believed the story — the building was renamed by the legend it is used to prove. In 1483 these were palace rooms, with a household, chaplains, physicians, and servants about the boys; the machinery of a small court. What the record shows across the summer is that machinery being dismantled: attendants dismissed, access narrowed, the court shrinking to a custody."
+  },
+  {
+   "id": "boy-argentine",
+   "ring": "boys",
+   "title": "Dr Argentine — the physician's testimony",
+   "date": "1483",
+   "text": "John Argentine, physician to Edward V, is one of the few named witnesses inside the boys' shrinking household. Mancini — who knew him — reports that Argentine found the young king sunk in melancholy, confessing and doing penance daily, 'like a victim prepared for sacrifice', in expectation of death. Argentine is a real, checkable man: he later became provost of King's College, Cambridge, and lived into the Tudor age. That Mancini's most intimate report hangs on a named, identifiable informant strengthens that report's credit — without proving the fate it fears. Filed as the file's closest approach to a witness, at exactly that standing."
+  },
+  {
+   "id": "boy-sightings",
+   "ring": "boys",
+   "title": "The sightings taper — and stop",
+   "date": "summer 1483",
+   "text": "The sightings are the case's pulse, and they fade on a curve. In May and June the boys are seen about the Tower — Mancini says they were seen playing and shooting in the garden. After Hastings' execution on 13 June, Mancini reports, their attendants were withdrawn and they were seen more rarely, behind bars and windows; then not at all: 'already there was a suspicion that he had been done away with', Mancini writes of Edward, and Mancini left England in July, his account closing there. The Crowland chronicler, writing in 1486, records that in the autumn a rumour ran that the boys had died violently, the manner unknown. No source records a sighting of either boy, by a named witness, after that summer. The taper is documented; everything past its end is inference."
+  },
+  {
+   "id": "boy-household",
+   "ring": "boys",
+   "title": "The household accounts stop",
+   "date": "1483",
+   "text": "Beneath the chronicles runs an administrative record, and it stops rather than fades: the payments, liveries, and provisions of the boys' establishment that fill the records of the spring do not continue into the autumn. Kings' sons in custody still eat, are clothed, and are served; households under arrest still generate paper. The paper ceases. Any candidacy for what happened must explain not only the silence of the chroniclers but the silence of the clerks — and this brain files the cessation as data, not as proof: bureaucracies stop for deaths, for dispersals, and for removals, and the record does not say which."
+  },
+  {
+   "id": "boy-coronation-prep",
+   "ring": "boys",
+   "title": "A coronation cancelled mid-preparation",
+   "date": "Jun 1483",
+   "text": "Edward V's coronation was prepared in earnest: the date set, the robes and cloth of gold ordered, the peers summoned. Then the preparations were dismantled as the illegitimacy claim was published, and the crown prepared for the uncle instead. The material trail — orders placed, then a reign cancelled — is the crisis in miniature: nothing in the spring's paperwork anticipates June. It also fixes the boys' status at the moment they vanish from view: not prisoners of a settled regime but the displaced centre of a state that had been, weeks earlier, organising itself around the elder boy's crowning."
+  },
+  {
+   "id": "boy-sisters",
+   "ring": "boys",
+   "title": "The sisters — Elizabeth of York and the girls at court",
+   "date": "1484–86",
+   "text": "The boys' sisters spent the crisis in sanctuary, came out under Richard's oath in March 1484, and were received at his court — where, in the winter of 1484–85, after Queen Anne's death, a rumour ran that Richard meant to marry the eldest, Elizabeth of York, himself; Richard denied the intention publicly, in March 1485, before the mayor and citizens of London. Elizabeth instead married Henry VII in January 1486 and became queen; her coronation followed in 1487. The sisters' documented lives — marriages, children, deaths in childbed and at court — stand in this ring as the control group: what the record of a royal child's life looks like when it is not cut off."
+  },
+  {
+   "id": "boy-nofuneral",
+   "ring": "boys",
+   "title": "No funeral, no obits, no chantry",
+   "date": "1483–1509",
+   "text": "For two sons of a king, in a century that prayed for its dead as a matter of state, the record holds no funeral, no burial place, no anniversary masses, no chantry foundation — under Richard III, who owed them either a prisoner's discretion or a nephew's honours, and under Henry VII, who married their sister and restored their legitimacy. The Missing Princes Project presses the absence hard: a murdered king's sons would be prayed for somewhere. The traditional reading answers that no regime could acknowledge the boys publicly at all. Filed as an absence argued in both directions — which is to say, as this case's characteristic evidence."
+  },
+  {
+   "id": "boy-ages",
+   "ring": "boys",
+   "title": "The ages — twelve and nine",
+   "date": "1483",
+   "text": "Edward was twelve, Richard nine — ten that August. These two numbers are the yardstick every later piece of physical evidence would be measured against: the bones found in 1674 were accepted because they were 'proportionable' to these ages, and the 1933 examination's finding — an elder child of about twelve to thirteen, a younger of about nine to eleven — derives its whole force from matching them. This brain files the ages prominently and the caution with them: consistency with the princes' ages is a property shared with every pair of children of those ages in a city of thousands, and a match is not an identification."
+  },
+  {
+   "id": "boy-whatsurvives",
+   "ring": "boys",
+   "title": "What survives of them",
+   "date": "today",
+   "text": "Of Edward V: a handful of letters, the signature of a child king on documents of his nine weeks, his name in the records of a cancelled coronation. Of Richard of York: the record of a wedding, a dukedom, a sanctuary surrendered. No tomb with either name that any examination has confirmed; no portrait from life; no relic whose chain of custody reaches 1483. The boys survive as a shape in the documents — brightly lit until the summer of 1483, then absent — and everything in the rings that follow is an attempt, by five centuries of writers, examiners, and claimants, to fill that shape. The shape itself is the only certainty the case owns."
+  },
+  {
+   "id": "src-problem",
+   "ring": "sources",
+   "title": "The source problem — stated whole",
+   "date": "1483–present",
+   "text": "Stand back and count this case's foundations. No contemporary source says the boys were killed. No contemporary source names a killer, a method, a date, or a grave. The nearest narrative, Mancini's, ends in July 1483 with a suspicion. The next, Crowland's, records an autumn rumour and confesses the manner unknown. Everything fuller — the smothering, the named killers, the confession — was written twenty years and more after the event, under the dynasty that had destroyed Richard III, by men who had been children or foreigners in 1483. This does not make the later accounts false. It makes them what this ring files them as: testimony with a date, an author, and an interest, to be weighed — never a transcript of the event. Every candidacy in this brain is an inference built on this foundation, and the foundation is named here so that no ring borrows more certainty than exists."
+  },
+  {
+   "id": "src-mancini",
+   "ring": "sources",
+   "title": "Dominic Mancini — the foreign witness",
+   "date": "1483",
+   "text": "Dominic Mancini, an Italian cleric visiting London, wrote his account of the usurpation by December 1483, for Angelo Cato, Archbishop of Vienne — within months of the events, before any Tudor existed to please. His narrative is the case's bedrock: the arrests at Stony Stratford, the boys seen in the Tower garden, the attendants withdrawn after Hastings' death, Edward's melancholy as his physician reported it, and the suspicion, already current as Mancini left England in July, that the king had been done away with. The manuscript was lost for four and a half centuries and found in the municipal library at Lille in 1934; C. A. J. Armstrong's edition appeared in 1969. Mancini is hostile to Richard and dependent on London informants — but he is contemporary, foreign, and finished before the story had an official ending. The taper of the sightings, in the Boys ring, is substantially his."
+  },
+  {
+   "id": "src-crowland",
+   "ring": "sources",
+   "title": "The Crowland Chronicle — the insider's rumour",
+   "date": "1486",
+   "text": "The second continuation of the Crowland Abbey chronicle, written in the spring of 1486 by an author with the marks of a royal councillor — well informed, discreet, and hostile to Richard's regime — is the only near-contemporary English narrative. It gives this brain two of its load-bearing sentences: that in the autumn of 1483 a rumour spread that Edward IV's sons 'had died a violent death', and that 'in what manner, and by what kind of death, was not known'. It also reports the rebels' switch from Edward V to Henry Tudor on the strength of that rumour. A source that records a rumour as a rumour, and ignorance as ignorance, is worth a shelf of later certainty — and its author's anonymity, still argued over, is filed as part of its standing."
+  },
+  {
+   "id": "src-more",
+   "ring": "sources",
+   "title": "Thomas More — the account that ate the case",
+   "date": "c. 1513–18",
+   "text": "Thomas More's History of King Richard III, written about 1513–1518, unfinished, and published after his death, is the source from which the familiar story descends: Richard, resolved on the murder, sounds out Sir Robert Brackenbury, the Tower's constable, who refuses; sends Sir James Tyrrell; and Tyrrell's men, Miles Forrest and John Dighton, smother the sleeping boys with pillows, bury them at the foot of a stair, and — More adds — the bodies were later moved by a priest to a place known only to him. Every element of the popular case is here. And every element arrives with its cautions attached: More was five years old in 1483; he wrote thirty years on, under the Tudors; his likeliest informant tradition runs through John Morton, Archbishop and Richard's bitter enemy, in whose household the young More served; and the work is a literary construction — speeches invented, scenes staged — by the most gifted prose writer of his generation. Filed as the case's central text and its central problem in one: the fullest account, and the least checkable."
+  },
+  {
+   "id": "src-vergil",
+   "ring": "sources",
+   "title": "Polydore Vergil — the official history",
+   "date": "c. 1513–34",
+   "text": "Polydore Vergil, an Italian scholar commissioned by Henry VII, wrote the Anglica Historia — the Tudor court's history of England, published in 1534. Vergil gives the murder narrative its second pillar and reports that Tyrrell, before his execution in 1502, confessed the crime and named Forrest and Dighton — a report he attributes, in effect, to Henry VII's own disclosure. Vergil had access to the court's memory and its papers; he also had the court's commission. His account and More's agree in outline, and that agreement is usually read as corroboration; the revisionist literature answers that both men drank from the same court well. Filed with both readings standing: two pillars, one aquifer, argued ever since."
+  },
+  {
+   "id": "src-rous",
+   "ring": "sources",
+   "title": "John Rous — the pen that bent both ways",
+   "date": "1480s",
+   "text": "John Rous, a Warwickshire antiquary, wrote of Richard III twice. In the king's lifetime, in the Rous Roll, Richard is a good and gracious lord, a punisher of oppressors. After Bosworth, in Rous's History of the Kings of England, the same Richard is a monster — born after two years in the womb, with teeth and hair to his shoulders, an Antichrist whose reign Rous loads with crimes. Rous is this brain's cleanest single exhibit of what the record does when the throne changes hands: the facts did not change between the two portraits; the patron did. Every source in this ring is read under the shadow of Rous's two pens — including the ones whose authors never had the chance, or the need, to write twice."
+  },
+  {
+   "id": "src-commines",
+   "ring": "sources",
+   "title": "Philippe de Commines — what Europe believed",
+   "date": "c. 1490s",
+   "text": "Philippe de Commines, statesman and memoirist of the French and Burgundian courts, had no English patron to please and no Tudor to serve. Writing in the 1490s, he states as common report that Richard had his nephews put to death — and treats the crime as the cause of the ruin that followed, in the moral arithmetic of his memoirs. Commines proves nothing about the Tower; courts repeat what courts hear. What he documents is the belief of informed Europe within a decade of the event: the murder of the princes by their uncle was, by then, the continent's settled account. Whether that settlement was knowledge or merely the winning story, travelling fast, is precisely what this brain cannot decide — and files the distinction."
+  },
+  {
+   "id": "src-great-chronicle",
+   "ring": "sources",
+   "title": "The Great Chronicle of London — the city's memory",
+   "date": "c. 1512",
+   "text": "London's own civic chronicle, compiled in the early Tudor years, records the boys' disappearance and the tradition of their murder in the Tower as the city remembered it — a generation on, in a London that had lived under five regimes since 1483. Civic memory is a distinct kind of evidence: not court propaganda, but not testimony either; it preserves what a city found it necessary to believe about the summer its boy-king vanished. The Great Chronicle also preserves details of the crisis — the sermons, the penances, the mood of the streets — that the court histories omit, and this brain uses it at that value: the record of a rumour's home ground."
+  },
+  {
+   "id": "src-tyrrell-confession",
+   "ring": "sources",
+   "title": "Tyrrell's confession — a report of a report",
+   "date": "1502",
+   "text": "Sir James Tyrrell, Richard III's trusted servant, was executed on 6 May 1502 for treason — for aiding the Yorkist exile Edmund de la Pole, a charge unconnected on its face with 1483. More and Vergil both report that before his death Tyrrell confessed to ordering the princes' murder at Richard's command, and named the killers. No text of any such confession survives; no proclamation of it was made at the time; Henry VII, who on the Tudor account thereby learned the fate of his wife's brothers from the murderer's own mouth, published nothing and charged no one — Forrest was dead, Dighton lived unprosecuted and, More says, was examined and let go. The confession is filed as what it is: a report, by two Tudor writers, of words no document preserves, spoken by a man executed for something else. It may be the case's keystone. It may be its most convenient invention. The record cannot tell us which, and this brain leaves the weight exactly there."
+  },
+  {
+   "id": "src-buck",
+   "ring": "sources",
+   "title": "George Buck — the first defence, itself edited",
+   "date": "1619",
+   "text": "The revisionist tradition opens with George Buck's History of King Richard the Third, written in 1619 — the first systematic defence, arguing the murder charge a Tudor construction. Buck claimed access to documents now lost, among them a letter of Elizabeth of York that Ricardians have sought ever since; his own manuscript reached print, in 1646–47, only after alteration by descendants. Even the defence reaches us edited: the case's paper trail is mediated at every stage, by every party. Buck stands in this ring as the reminder that scepticism about the sources is as old as the sources' dominance — and that the sceptic's text needs the same audit as the believer's."
+  },
+  {
+   "id": "src-walpole-markham",
+   "ring": "sources",
+   "title": "Walpole and Markham — doubt becomes a literature",
+   "date": "1768–1906",
+   "text": "Horace Walpole's Historic Doubts on the Life and Reign of King Richard the Third (1768) made the defence an Enlightenment entertainment and a serious method at once: read the Tudor writers as advocates, and the case dissolves into advocacy. Clements Markham, writing in 1906, carried the argument to its alternative — the boys lived through Richard's reign, and Henry VII was their killer. Between Walpole and Markham the modern debate's shape was set: not new evidence, for there was almost none to be had, but new readings of the same five-century-old texts. The twentieth century's Richard III Society (founded 1924) institutionalised the doubt; the twenty-first's Missing Princes Project, in the Open File, claims to have broken the stalemate with archives. The ring closes where the brain does: on the difference between rereading and discovering."
+  },
+  {
+   "id": "src-stillington",
+   "ring": "sources",
+   "title": "Stillington and the precontract — the missing document",
+   "date": "1483–91",
+   "text": "Beneath the whole crisis lies a document that has never been seen: the alleged precontract of marriage between Edward IV and Eleanor Butler, which made — if it existed — Edward's marriage to Elizabeth Woodville void and the princes illegitimate in law. Its sole named witness was Robert Stillington, Bishop of Bath and Wells, who was said to have performed or known of the ceremony; Stillington was imprisoned briefly by Henry VII in 1485 and pardoned, and died in 1491 without leaving any account that survives. Modern scholarship divides: a precontract was a real and common instrument, and Edward IV's secret marriage to Elizabeth was itself irregular in form; the claim is neither absurd nor evidenced. Filed as the case's founding document-shaped hole: the boys' legal existence was abolished on the word of one bishop, and the word is lost."
+  },
+  {
+   "id": "can-standing",
+   "ring": "candidacies",
+   "title": "The scholarly map — where the profession stands",
+   "date": "today",
+   "text": "Before the candidacies, their standings, stated plainly. The majority of professional historians who have written on the case — A. J. Pollard, Michael Hicks, Stanley Chrimes among them — hold Richard III the most probable author of the princes' deaths, on circumstantial grounds: custody, opportunity, the pattern of deposed kings, and the silence that followed. All concede there is no direct proof. A serious revisionist literature, from Buck and Walpole to the Richard III Society's scholars and the Missing Princes Project, contests the majority at every point. The Henry VII and Buckingham candidacies are minority positions with credentialed advocates. The survival candidacy, long a fringe, has since 2023 been argued in print with new documents — and received, by the profession, as unproven. This ring files each candidacy with its case for and against; the map here is the ring's legend, and no candidacy in it is filed as a verdict."
+  },
+  {
+   "id": "can-richard-for",
+   "ring": "candidacies",
+   "title": "CANDIDACY: Richard III — the case for",
+   "date": "1483",
+   "text": "The case against Richard III, as the majority tradition makes it. Custody: the boys were in his keeping, in his fortress, under his constable, when they vanished. Motive: so long as Edward IV's sons lived, every malcontent in England had a king-in-waiting; deposed and declared illegitimate, they remained the focus of the autumn's first rising, which began in Edward V's name. Pattern: the fifteenth century's deposed kings — Edward II, Richard II, Henry VI — all died in custody, and everyone in 1483 knew the grammar. Silence: Richard, who could have ended every rumour by producing his nephews alive, never did, though rumour cost him a rebellion. Tradition: the Tudor writers name his servant Tyrrell and report a confession. Circumstantial, cumulative, and — in the majority view — convergent: the case is that no other reading explains all five strands at once."
+  },
+  {
+   "id": "can-richard-against",
+   "ring": "candidacies",
+   "title": "CANDIDACY: Richard III — the case against the case",
+   "date": "1483",
+   "text": "The defence, as the revisionist literature makes it. No contemporary accused Richard: not Mancini, who left suspecting a death but naming no killer; not Crowland, who confessed the manner unknown; not the autumn rebels, who rose first to free the boys, not to avenge them. The illegitimacy settlement made the boys, in law, no threat at all — bastards do not inherit, and Richard's title was parliament's act, not a nursery coup. Henry VII, who repealed that settlement and gained a throne's worth of legitimacy from Richard's blackening, never charged him with this crime even in an attainder that charged him with much else. The confession that convicts him survives in no document and was published by no one at the time. And the tradition that does convict him descends through the household of his mortal enemy Morton to the pens of the dynasty that supplanted him. Filed at full strength, as the majority's critics state it: a case built entirely of circumstances, retailed entirely by enemies."
+  },
+  {
+   "id": "can-buckingham",
+   "ring": "candidacies",
+   "title": "CANDIDACY: Buckingham — the duke with the keys",
+   "date": "1483",
+   "text": "Henry Stafford, Duke of Buckingham, was Richard's chief instrument in the summer of 1483 — and Constable of England, an office carrying authority over the Tower itself. He had, besides, a claim to the throne of his own, descending from Edward III's youngest son, and the ambition the chroniclers all remark. The candidacy, argued by a minority of historians: Buckingham had access no one else had, motive in double measure — to bind Richard to him by a shared crime, or to clear a path he might walk himself — and his spectacular fall, within four months of the coronation he had stage-managed, invites a cause beyond wounded pride. Against it: no source names him, his rebellion rose first in Edward V's name, and a duke who had murdered the boys for Richard's benefit gained nothing by rebelling in the dead boys' cause. Filed as a candidacy of access and timing, without a document to its name."
+  },
+  {
+   "id": "can-henry",
+   "ring": "candidacies",
+   "title": "CANDIDACY: Henry VII — the king who repealed",
+   "date": "1485",
+   "text": "The candidacy of Henry VII rests on the repeal. While Titulus Regius stood, the princes were bastards and no threat to anyone; Henry destroyed that statute, restored their legitimacy — and thereby, if either boy lived, made himself a usurper in his own law, with two better claims breathing in some custody he controlled. Markham built the case in 1906: the boys survived Richard, whose interest lay in their legal nullity, and died under Henry, whose interest lay in their non-existence. Against it stands the autumn of 1483: the rebels' switch, Crowland's rumour, and the continent's settled belief all date the deaths — or at least the universal belief in them — two years before Bosworth, when Henry was an exile with no access to the Tower and no power to silence England. The candidacy requires the boys to have lived, hidden, through two years of a reign that was hunting Yorkists — without one contemporary whisper. Filed as a minority candidacy, coherent in motive, unsupported in record."
+  },
+  {
+   "id": "can-beaufort",
+   "ring": "candidacies",
+   "title": "CANDIDACY: Margaret Beaufort — a modern popular theory",
+   "date": "1483",
+   "text": "A candidacy of the modern imagination: Margaret Beaufort, Henry Tudor's mother, acting through her affinity to clear her son's path. It circulates widely in popular fiction and the commentary around it. Its scholarly standing must be stated as plainly as this brain states any other: there is no evidence connecting Margaret Beaufort to the Tower, to its constable, or to any order touching the boys; in 1483 she was a watched woman whose husband's loyalty Richard was courting, without access to the fortress or its garrison. Filed because the theory is famous, and filed at its standing: a candidacy of narrative, not of record — included so that the map shows the whole terrain, with the contour lines honest."
+  },
+  {
+   "id": "can-tyrrell",
+   "ring": "candidacies",
+   "title": "Tyrrell — the instrument, whoever held him",
+   "date": "1483–1502",
+   "text": "Every version of the murder that names names names James Tyrrell as its organiser — and Tyrrell is a candidacy problem in himself, for he serves any principal. Richard's man in 1483: Groom of the Chamber, trusted with the Tower's business in More's account, rewarded under Richard, retained — remarkably — under Henry VII, who employed him for nineteen years, made him lieutenant of Guînes, and executed him only in 1502, for a different treason. If Henry believed Tyrrell had murdered his wife's brothers, the employment is inexplicable; if Henry invented the confession, the invention is inexplicable in the opposite direction — he never used it. Tyrrell's own voice does not survive in any document. He stands in this ring as the case's most useful dead man: the one figure every theory needs and none can examine."
+  },
+  {
+   "id": "can-brackenbury",
+   "ring": "candidacies",
+   "title": "Brackenbury — the constable who, in More, refused",
+   "date": "1483–85",
+   "text": "Sir Robert Brackenbury became Constable of the Tower in July 1483 — the man with the keys at the moment the sightings end. More's narrative gives him the case's most famous refusal: asked by Richard to do the murder, he answered that he would never put them to death. Brackenbury then served Richard faithfully to the end, dying beside him at Bosworth — a loyalty the tradition reads as innocence of this one crime, and the sceptics read as a story too good to check. If More invented the refusal, he invented it about a man safely dead; if he reported it, the Tower's keeper in the fatal summer is on record, at one remove, declining the order that someone else then carried out. Filed as the tradition gives him — with the remove stated."
+  },
+  {
+   "id": "can-survival",
+   "ring": "candidacies",
+   "title": "CANDIDACY: Survival — the boys lived",
+   "date": "1483–present",
+   "text": "The candidacy that reorganises all the others: one or both boys were not killed in 1483 at all — smuggled out, hidden, grown up under other names, their later lives surfacing in the pretenders' claims and in a scatter of continental documents. It is the Missing Princes Project's conclusion, argued since 2023 with archival exhibits: a Lille receipt of 1487 naming a son of Edward IV; a Gelderland narrative of the younger boy's escape; a Devon rector who might be Edward V; a London will bequeathing Edward V's chain. The candidacy's strength is that the murder itself is unproven — the space it fills is real. Its weakness is the autumn of 1483 and the silence of every custody record thereafter. Filed as a live candidacy with its evidence in the Pretenders and Open File rings, its reception stated there, and its standing here: argued, documented, and not accepted by the profession."
+  },
+  {
+   "id": "can-natural",
+   "ring": "candidacies",
+   "title": "CANDIDACY: No murder — death in custody",
+   "date": "1483",
+   "text": "The candidacy nobody argues and nobody can exclude: that one or both boys died without an order — of illness, in a summer when their physician already reported the elder sunk in decline, in an age when children of twelve died in palaces as readily as in cottages. It would explain the regime's silence as embarrassment rather than guilt, and the absence of funeral honours as the impossibility of acknowledging deaths it had not announced. Against it: no source reports an illness of the younger boy, no death was ever announced for either, and a natural death proclaimed would have served Richard better than a disappearance. Filed for completeness, at its standing: a possibility the record can neither feed nor starve, kept on the map because a map that omits it would be arguing, not organising."
+  },
+  {
+   "id": "can-motive",
+   "ring": "candidacies",
+   "title": "The grammar of deposed kings",
+   "date": "1327–1483",
+   "text": "The pattern beneath the majority case. Edward II, deposed 1327, dead at Berkeley Castle within the year. Richard II, deposed 1399, dead at Pontefract within months. Henry VI, deposed twice, dead in the Tower the night his son's defeat was complete in 1471 — in the same fortress, in the same circumstances of custody, twelve years before the princes vanished. Fifteenth-century England did not leave deposed anointed kings alive in keeping; the act was understood by every actor in 1483 as the ordinary, dreadful corollary of a usurpation. The majority candidacy leans on this grammar: Richard did not need a monster's motives, only a usurper's arithmetic. The defence answers in the same grammar's other rule: Edward V had been deposed already — by statute, in daylight, with the political nation's consent — and the arithmetic that kills an anointed king does not obviously extend to a boy the law had unmade. Both readings of the pattern are filed; the pattern itself is fact."
+  },
+  {
+   "id": "can-timing",
+   "ring": "candidacies",
+   "title": "The timing problem — every candidacy needs a different date",
+   "date": "1483–85",
+   "text": "No candidacy can be tested until it is dated, and no date is documented. More's narrative implies the summer of 1483, soon after the coronation. Mancini's suspicion was current by July. Crowland's rumour belongs to the autumn. The rebels acted on the belief by October. The survival candidacy requires dates after August 1485; the Henry VII candidacy requires the boys alive at his accession and dead at his hand thereafter; the Buckingham candidacy has a window of weeks between his access and his fall. Each theory quietly chooses the date that suits it, and the record ratifies none of them. This brain therefore files the timing as an open variable in every candidacy — the empty socket into which each account inserts its own key."
+  },
+  {
+   "id": "can-bodies",
+   "ring": "candidacies",
+   "title": "The missing bodies — an absence that serves everyone",
+   "date": "1483–85",
+   "text": "Victors display dead rivals: Henry VII would display Richard III's body naked at Leicester, and the fifteenth century understood the politics of the corpse. Of the princes there was no corpse — not displayed by Richard to end the rumours that were costing him a kingdom, not produced by Henry to damn the predecessor he damned in every other way he could. The absence is the candidacies' shared embarrassment and shared resource: Richard's silence reads as guilt or as the impossibility of exhibiting boys he had hidden; Henry's reads as ignorance, or as knowledge he could not use, or as the simple fact that there was nothing to exhibit that would not raise the question of when they died. Filed as the case's central negative fact: the dog that did not bark, in a case where every party had a dog."
+  },
+  {
+   "id": "pre-simnel",
+   "ring": "pretenders",
+   "title": "Lambert Simnel — the king crowned in Dublin",
+   "date": "1487",
+   "text": "The first pretender came within four years of the disappearance: a boy crowned in Dublin in May 1487 as king of England, backed by Margaret of Burgundy and the Irish lords, landed in England with German mercenaries, and was defeated at Stoke Field that June — the last battle of the wars. Henry VII's account made him Lambert Simnel, an Oxford tradesman's son, impersonating Edward, Earl of Warwick — who was demonstrably alive in Henry's own custody, which made the impersonation a strange choice. The official story has never sat comfortably, and the Missing Princes Project re-reads the continental receipts to argue the Dublin king was in truth Edward V. The mainstream record answers that Simnel, captured, was pardoned and set to work in the royal kitchens — a clemency easier to explain for a counterfeit than for a king. Filed with both readings: the boy's identity is a Tudor assertion, contested in print to this day."
+  },
+  {
+   "id": "pre-warbeck",
+   "ring": "pretenders",
+   "title": "Perkin Warbeck — the boy who said he was Richard",
+   "date": "1491–99",
+   "text": "In 1491 a young man appeared at Cork in Ireland and was received as Richard, Duke of York — the younger prince, escaped from the Tower. The story he told, and held to for eight years across the courts of Europe, was precise: his brother had been murdered, but the killers, moved by his innocence, spared him, swearing him to conceal his identity for a term of years. He was about the right age. He was recognised by the boys' aunt. He was, by every account, plausible in person — well-spoken, mannered as a prince, and able to sustain the part under examination by men who had known the real child. For eight years he was the princes' case walking about in the world: if he was false, he was the most successful impostor of the age; if he was true, the younger prince had lived, and the Tower's story was a lie in its central fact."
+  },
+  {
+   "id": "pre-margaret",
+   "ring": "pretenders",
+   "title": "Margaret of Burgundy — the aunt's recognition",
+   "date": "1487–99",
+   "text": "Margaret of York, Edward IV's sister and dowager Duchess of Burgundy, was the engine of both pretenders: her money hired the mercenaries of 1487, her court at Mechelen received Warbeck as her nephew, taught him — the Tudor writers said — the part he played, and called him the White Rose of England. Her recognition is the pretenders' strongest card and must be filed at full weight: she had known Richard of York as a small child, she was no fool, and she staked her treasure and her diplomacy on the identification. The Tudor answer is equally plain: she hated Henry VII, who had dispossessed her house, and a duchess's recognition of a useful claimant is a diplomatic act, not a family one. Both readings stand in the file. What cannot be argued away is that the person in Europe best placed to know the younger prince's face treated Warbeck as that prince for the rest of her life."
+  },
+  {
+   "id": "pre-courts",
+   "ring": "pretenders",
+   "title": "The recognitions — Maximilian, James IV, France",
+   "date": "1492–97",
+   "text": "Warbeck's progress through the courts is documented in the diplomatic record: received by Charles VIII of France until the Treaty of Étaples bought his expulsion; recognised by the Emperor Maximilian I, who styled him Richard IV and gave him a bodyguard and a place at the imperial court; welcomed by James IV of Scotland, who gave him his own kinswoman, Lady Catherine Gordon, in marriage, and launched a cross-border raid in his name in 1496. Filed with the caution this ring insists on: recognition is diplomacy, not identification. A living Yorkist claimant was a weapon every rival of Henry VII had reason to load and point; the courts that recognised Warbeck recognised his usefulness. Yet the file must also record the cost of the other reading — that kings and an emperor, with intelligencers in London, all publicly backed a fraud for the better part of a decade."
+  },
+  {
+   "id": "pre-confession",
+   "ring": "pretenders",
+   "title": "The confession — Piers Osbeck of Tournai",
+   "date": "1497–99",
+   "text": "Warbeck's end came in stages: a failed landing in Kent in 1495, the Scottish raid, a landing in Cornwall in 1497, surrender at Beaulieu Abbey, and then the confession — read aloud and put into print — in which he said he was Piers Osbeck, a boatman's son of Tournai, taught his part by others. He was kept at court, then in the Tower after an escape attempt; in 1499, after a plot hatched in custody with the real Earl of Warwick, both were executed — Warbeck hanged at Tyburn on 23 November, Warwick beheaded days later. The confession's standing is the pretenders' ring in miniature: for the mainstream, a fraud unmasked and Henry's clemency abused; for the sceptics, a text extracted from a prisoner in the power of the man it served, of a kind no court would now admit. This brain files the document and its circumstances together, and lets neither travel without the other."
+  },
+  {
+   "id": "pre-warwick",
+   "ring": "pretenders",
+   "title": "Edward of Warwick — the provable prince in the Tower",
+   "date": "1485–99",
+   "text": "While pretenders claimed Yorkist names abroad, one Yorkist prince was verifiably alive: Edward, Earl of Warwick, son of the Duke of Clarence, a boy of ten in 1485 with a claim to the throne that many reckoned better than Henry VII's. Henry kept him in the Tower for fourteen years — seen by almost no one, emerging into the record only at his end: implicated, on the evidence of the regime, in the 1499 plot with Warbeck, and executed on 28 November 1499. Warwick is this ring's control case: this is what the documented custody of a Yorkist prince under Henry VII looks like — a name in the records, a cell, a trial, a scaffold. The princes' file has none of these things under either king, and the contrast is the pretenders' era in one point."
+  },
+  {
+   "id": "pre-delapole",
+   "ring": "pretenders",
+   "title": "The de la Poles — the claim that outlived the pretenders",
+   "date": "1487–1525",
+   "text": "The Yorkist claim did not die at Tyburn. Edward IV's nephews of the de la Pole line carried it for a generation: John, Earl of Lincoln, died at Stoke Field in 1487 fighting for the Dublin king; Edmund, Duke of Suffolk, fled abroad, was surrendered by treaty, and executed by Henry VIII in 1513; Richard de la Pole — the last White Rose — was recognised by France as king of England and died at the battle of Pavia in 1525, forty years after Bosworth. The de la Poles matter to this brain because they define the pretenders' world: a Europe in which the house of York was a standing alternative government, every claimant a potential invasion, and the fate of two boys in 1483 a live question of state — not the antiquarian puzzle it later became."
+  },
+  {
+   "id": "pre-gelderland",
+   "ring": "pretenders",
+   "title": "The Gelderland narrative — a manuscript of the escape",
+   "date": "found 2020",
+   "text": "In 2020 the researcher Nathalie Nijman-Bleeker found, in the Gelderland archive at Arnhem, a manuscript narrative recounting in circumstantial detail the younger prince's escape from the Tower and his journey to his aunt's court — the story Warbeck's claim requires, told in a period document. Specialists consulted on the manuscript accepted it as an authentic period text; what it authenticates is the story's existence, in detail, in the Low Countries — not necessarily its truth, since its ultimate source can only be the claimant's own circle. The sequel is filed with it, because this brain files receptions with claims: three leading members of the Dutch research community who had assisted the Missing Princes Project later distanced themselves from the project's conclusions, writing that the documents found 'are in our own opinion open to various interpretations and do not constitute irrefutable proof' of survival. The manuscript is real. What it proves is the argument."
+  },
+  {
+   "id": "pre-lille",
+   "ring": "pretenders",
+   "title": "The Lille receipt — a son of Edward IV, December 1487",
+   "date": "1487",
+   "text": "The Missing Princes Project's central documentary exhibit, found by Albert Jan de Rooij in the archives at Lille: an accounting receipt of Maximilian I, dated 16 December 1487, recording payment for weapons — four hundred pikes — bought for Margaret of Burgundy in support of the Yorkist invasion of that year, and naming, in the project's reading, a son of the late King Edward as the enterprise's figurehead. The invasion was the one defeated at Stoke Field, whose crowned boy the Tudor record calls Lambert Simnel, an impostor earl. The project's argument: the receipt shows the continent's paymasters understood the 1487 claimant to be a true son of Edward IV — and, on the details they cite, Edward V himself. The reception is filed beside it: Michael Hicks, the period's senior biographer of Richard III, judged that the new documents 'add to knowledge of the Tudor impostors, but fall short of proof that either Edward V or Richard Duke of York survived beyond their disappearance in the autumn of 1483'. A real receipt, a contested reading, a named dissent — the exhibit stands at exactly that."
+  },
+  {
+   "id": "pre-coldridge",
+   "ring": "pretenders",
+   "title": "Coldridge — John Evans and the Devon chantry",
+   "date": "claimed 2021",
+   "text": "In the Devon village of Coldridge stands a chantry chapel built around 1511 by John Evans — a man who arrived in the village about 1484, was at once made lord of the manor and a royal parker, and filled his chapel with Yorkist suns and roses, stained glass of a boy-king, and an effigy whose face is said to bear a scar the project's researchers connect to Edward V. The Missing Princes Project's identification, announced in 2021: Evans was Edward V, living out his life under an alias on a remote estate, by an arrangement the project attributes to the boys' mother and the king who spared him. The claim is filed as the project makes it, with its evidence named — the glass, the effigy, the unexplained elevation of an obscure man — and with its standing: an identification argued from symbols and circumstance, received by the profession with interest and without assent. Coldridge is the survival candidacy made visible in stone, which is not the same as made good."
+  },
+  {
+   "id": "pre-capell",
+   "ring": "pretenders",
+   "title": "The Capell will — Edward V's chain, 1516",
+   "date": "1516",
+   "text": "Among the project's later exhibits: the will of Margaret Capell, a London gentlewoman, dated 1516, bequeathing a gold chain identified in the will itself as having belonged to King Edward V. How a chain of the vanished boy-king came into a London family's keeping, thirty-three years after his disappearance, the will does not say — and the unanswered provenance is the exhibit, argued both ways: a keepsake descending through Yorkist hands from a king who died a child in 1483, or a trace of a living Edward who parted with his own property as a man. The will is a genuine document; the chain's road to it is not documented at all. Filed as the project presents it — the most evocative of its recent finds, and, like the rest, a question wearing the clothes of an answer until its chain of custody is built."
+  },
+  {
+   "id": "bon-1674",
+   "ring": "bones",
+   "title": "17 July 1674 — the chest under the stair",
+   "date": "1674",
+   "text": "In 1674 workmen demolishing a forebuilding by the White Tower — the stair that led from the old royal lodgings up to the chapel of St John — dug down some ten feet and found a wooden chest containing the skeletons of two children. The discovery's power came from its address: More's narrative, by then the standard account, said the boys had been buried 'at the stair foot' — and here, at a stair foot in the Tower, were two small skeletons, of sizes a surgeon of Charles II's court judged proportionable to the princes' ages. Place and size were the whole of the identification. No inscription, no regalia, no dating evidence of any kind accompanied the bones; and other children's bones had been found in the Tower before without attracting a royal identity. The site had been a fortress, a palace, and a burial ground of one kind or another for six centuries — a fact the find's first interpreters had no reason to weigh."
+  },
+  {
+   "id": "bon-interval",
+   "ring": "bones",
+   "title": "The four years' interval — a porous custody",
+   "date": "1674–78",
+   "text": "The bones' road to Westminster was not a procession. Antiquarian report has them first thrown aside — by one account onto a rubbish heap — before their supposed identity was pressed and they were gathered up again; they then lay at the Tower for four years while the court decided their status. The chain of custody, in the forensic sense, does not exist: the bones venerated since 1678 as the princes' are the bones of 1674 as received through a seventeenth-century court's belief, with an interval of neglect in between that no documentation closes. This brain files the interval without dramatising it: it does not make the bones anyone else's; it makes certainty about them, of the kind the monument asserts, unavailable from the start."
+  },
+  {
+   "id": "bon-urn",
+   "ring": "bones",
+   "title": "1678 — the Wren urn and its inscription",
+   "date": "1678",
+   "text": "In 1678 Charles II had the bones placed in a white marble urn designed by Sir Christopher Wren and set in the Henry VII Lady Chapel at Westminster Abbey, in the corner since called Innocents' Corner. The royal warrant for the work speaks, with a lawyer's care, of the 'supposed bodies' of the two princes. The urn's Latin inscription does not hedge: it names Edward V and Richard of York, and states that they were smothered with pillows by their uncle's order and buried under the stair — identification, method, murderer, and grave delivered as settled fact in stone. The monument has been read as a verdict ever since, which is what monuments are for. This brain files it as what it is: a Restoration court's act of belief, carved thirty years before the science that might have tested it existed, and two centuries before the examination that finally tried."
+  },
+  {
+   "id": "bon-1933",
+   "ring": "bones",
+   "title": "6 July 1933 — the one examination",
+   "date": "1933",
+   "text": "The urn has been opened once. On 6 July 1933, with the permission of the Dean, William Foxley Norris, the bones were examined inside the Abbey by Lawrence Tanner, the Abbey's archivist; Professor William Wright, the anatomist; and George Northcroft, a dental surgeon. Their report, published in Archaeologia, sorted the jumbled contents — two incomplete child skeletons, many small bones missing, mixed with animal bones and three rusty nails — and estimated from the teeth and the fusion of the bones that the elder child was about twelve to thirteen years old, the younger about nine to eleven: ages consistent with Edward V and Richard of York in 1483. Wright further read a discoloration on the elder skull as the mark of suffocation. The bones were returned to the urn in a lead-lined box and resealed. It remains the only scientific examination ever permitted, and everything the Bones ring argues is argued about this one, four days' work, ninety years ago."
+  },
+  {
+   "id": "bon-1933-limits",
+   "ring": "bones",
+   "title": "What 1933 could not do",
+   "date": "1933",
+   "text": "The examination's limits are as documented as its findings. It did not determine the sex of either skeleton — a point its critics press: two children of the right ages are not yet two boys, let alone two princes. It could not date the bones: radiocarbon dating did not exist, and none has been applied since. And it worked — as its critics, including later anatomists who reviewed the published measurements, have charged — under the presumption of the answer: the question put to the examiners was whether the bones fitted the princes, and suffocation was sought where a modern examination would begin from ignorance. Wright's suffocation reading has not been sustained by later opinion. Filed at its exact standing: a careful examination by 1933's lights, which established that the urn holds two children of approximately the princes' ages, and established nothing else — not sex, not date, not identity, not cause of death."
+  },
+  {
+   "id": "bon-roman",
+   "ring": "bones",
+   "title": "The Tower's deep ground — whose children could these be?",
+   "date": "1674–today",
+   "text": "The critique of the urn's identification begins underground. The Tower stands on the edge of Roman London; its site and its surroundings carry burials of many periods, and the fortress itself was palace, prison, and place of execution for six hundred years, in which children died as they died everywhere in the medieval and Roman city. Two undated child skeletons found in its soil are therefore, without dating, evidence of two children — in a place where the prior probability of finding children of other centuries is not small. The 1674 identification rested on the match with More's stair; but More's account also says the bodies were afterwards moved from the stair to a secret place — a detail the find's interpreters set aside. Filed as the sceptical case at full strength: the bones may be the princes'; the record that they are is a place, a size, and a story that partly contradicts the place."
+  },
+  {
+   "id": "bon-windsor",
+   "ring": "bones",
+   "title": "The Windsor pair — the other unexamined children",
+   "date": "1810s",
+   "text": "During works in St George's Chapel, Windsor, in the early nineteenth century, a small vault adjoining Edward IV's was opened and found to contain the coffins of two of his younger children who had died in infancy — George, Duke of Bedford, and Mary of York — identified by their inscriptions; and with them, in the same discovery, two further child coffins that bore no identification and have never been examined. Those two have occasionally been proposed, in the literature's margins, as the true resting place of the princes — brought to lie near their father, as dynastic decency would suggest. The proposal is speculation without a document; the coffins are fact without an examination. Filed as the file's second unexamined address: the case has not one set of untested child remains, but two."
+  },
+  {
+   "id": "bon-refusals",
+   "ring": "bones",
+   "title": "The refusals — a Royal Peculiar's closed door",
+   "date": "1993–today",
+   "text": "Every request to re-examine the urn with modern methods has been refused. The BBC sought permission in 1993 and Channel 4 in 1995; the Dean of Westminster, Michael Mayne, declined, arguing on the science of the day that radiocarbon could then date only within half a century and could not prove identity — and raising the question of what would be done with the remains if they proved not to be the princes'. After the identification of Richard III in 2013 raised the obvious comparison, the request was renewed and refused again, with the Church of England, government ministers, and the late Queen reported in full agreement. Petitions to Parliament in 2017 and 2018 were rejected as outside Parliament's competence: Westminster Abbey is a Royal Peculiar, answerable to the monarch alone, and requests, as the official reply puts it, 'have always been rejected after consultation with representatives of The Queen'. The door is not locked by ignorance of what testing could do. It is locked by a decision, renewed across reigns, that the bones shall rest untested."
+  },
+  {
+   "id": "bon-dna",
+   "ring": "bones",
+   "title": "The DNA route that exists — and Pollard's caveat",
+   "date": "2013–today",
+   "text": "The test is feasible in principle, and the file should record why. Richard III was identified by mitochondrial DNA traced through the all-female line from his mother; for the princes, the researcher John Ashdown-Hill traced a comparable maternal-line descent from the boys' own family, so that — as a parliamentary petition put it — 'DNA matching can be achieved' against the urn's bones, if leave were ever given. Sex could be settled from DNA outright; radiocarbon could exclude or admit the fifteenth century. Against the campaign for testing stands the caveat A. J. Pollard, the princes' case's leading modern historian, has stated plainly: even proof that the bones are the princes' would not prove who killed them, or that anyone did. The test would close the Bones ring. It would not close the case. Both halves of that sentence are filed at full weight."
+  },
+  {
+   "id": "bon-urn-today",
+   "ring": "bones",
+   "title": "The urn today — a verdict in stone, a question in fact",
+   "date": "today",
+   "text": "The urn stands in the Henry VII Chapel where Wren placed it, its inscription still delivering, to every visitor, the complete Tudor account as fact: the boys, the pillows, the uncle, the stair. Beside it the Abbey's own modern materials are more careful — 'believed to be', 'traditionally said'. The bones inside have not been examined since 1933, by methods that could not sex or date them; they are simultaneously the case's only physical evidence and evidence that has never been allowed to become proof of anything beyond two children's deaths, at some date, from some cause. This brain leaves them exactly there: the most famous unexamined exhibit in English history, in a white marble urn, under an inscription that answers questions the bones beneath it have never been asked with modern tools."
+  },
+  {
+   "id": "opn-leicester",
+   "ring": "openfile",
+   "title": "Leicester 2012 — the adjacent miracle",
+   "date": "2012–15",
+   "text": "In September 2012, excavators in a Leicester car park, on the site of the Greyfriars church, found a skeleton with a curved spine and battle wounds; by February 2013, mitochondrial DNA, radiocarbon, and the wound record had identified it, beyond reasonable doubt, as Richard III. He was reburied in Leicester Cathedral in March 2015. For this case, Leicester is an adjacent record, and its adjacency must be stated precisely. It settled Richard's burial place, his scoliosis — one shoulder higher than the other, a spine, not Shakespeare's withered arm — and the manner of his death. It settled nothing about the princes directly: no document, no grave, no testimony about 1483's Tower came out of the Greyfriars trench. Its true effect on this file was demonstrative: it proved what modern forensics could extract from a fifteenth-century royal skeleton, and thereby sharpened, to a point, the question of the urn at Westminster — the skeleton that could be tested, and the two that may not."
+  },
+  {
+   "id": "opn-shakespeare",
+   "ring": "openfile",
+   "title": "Shakespeare — the literature that ate the history",
+   "date": "c. 1593",
+   "text": "William Shakespeare's Richard III, written about 1592–94 out of More and the chronicles, fixed the case for the world: the crookbacked uncle, 'deformed, unfinished', who sends Tyrrell to the Tower and hears the report of the smothering with the princes' innocence set against his deformity of soul. It is among the greatest history plays ever written, and as evidence it is worthless — a fact this brain files without hostility, because the play's conquest of the case is itself one of the case's facts. Most human beings who have an opinion about the princes hold Shakespeare's, at third hand, through paintings, novels, and schoolrooms. The monster of the play — hunchbacked, withered-armed — is not even More's Richard; the Leicester skeleton corrected the anatomy in 2013. The correction has made no dent in the portrait. That is what it means for literature to eat history: the meal is not given back."
+  },
+  {
+   "id": "opn-images",
+   "ring": "openfile",
+   "title": "The boys in art — innocence, framed",
+   "date": "1830–78",
+   "text": "The princes' modern image was painted in the nineteenth century: Paul Delaroche's Edward V and the Duke of York in the Tower (1830) set the type — two fair children in black, a small dog, a door ajar with light and menace in it — and John Everett Millais's The Princes in the Tower (1878) perfected it, the boys on the stair, hand in hand, in the dress the century thought medieval. These images did evidentiary work no document could: they made the princes children first and a case second, and made any reading of the record that did not end in their murder feel like a cruelty to the painted boys. This brain files the iconography in the Open File deliberately: the pictures are not sources for 1483, but they are primary sources for why the case is argued the way it is — with the feelings already assigned before the evidence is called."
+  },
+  {
+   "id": "opn-project",
+   "ring": "openfile",
+   "title": "The Missing Princes Project — the cold case reopened",
+   "date": "2015–25",
+   "text": "In 2015 Philippa Langley — who had led the search that found Richard III — opened the Missing Princes Project: a decade-long review of the princes' disappearance conducted, in the project's own description, on the methodology of a modern police missing-person investigation, with volunteer researchers searching archives in Britain and the Low Countries. Its findings were published in Langley's The Princes in the Tower (2023; updated 2025 with the claim, in its new subtitle, that history's greatest cold case was solved), and presented in a Channel 4 documentary in 2023. The project's conclusion: both princes survived Richard III's reign — Edward to a hidden life in Devon, Richard to the career the Tudor record calls Perkin Warbeck's. Its exhibits stand in this brain's Pretenders ring, each filed with its reception — the Dutch researchers' distancing, Michael Hicks's 'falls short of proof' — because the project's standing is precisely the distance between those two sentences: the most substantial challenge to the traditional account in a generation, and, in the profession's present judgement, not a proof."
+  },
+  {
+   "id": "opn-henry-silence",
+   "ring": "openfile",
+   "title": "Henry VII's silence — the file's strangest exhibit",
+   "date": "1485–1509",
+   "text": "Set the documents side by side. Henry VII destroyed Titulus Regius and restored the boys' legitimacy. He married their sister and founded his dynasty's claim partly on her blood. He attainted Richard III of tyranny, cruelty, and the shedding of infants' blood in general terms. And in twenty-four years he never charged Richard — or anyone — with the murder of Edward V and Richard of York; never produced their bodies; never proclaimed their deaths; never, so far as the record shows, ordered an inquiry whose findings survive. The readings divide by camp: for the traditionalists, a king does not indict a dead man for a crime all Europe already lays at his door, and the attainder's general words cover it; for the revisionists, Henry's silence is the silence of a man who could not prove the story he benefited from — or who knew a different one. Filed as the file's strangest exhibit precisely because both readings are load-bearing for their sides and neither can be discharged."
+  },
+  {
+   "id": "opn-autumn-switch",
+   "ring": "openfile",
+   "title": "The autumn switch — the belief that predates the victors",
+   "date": "Oct 1483",
+   "text": "The single hardest fact for any account that makes the murder a Tudor invention: the belief that the boys were dead was operational in England by October 1483, while Richard III sat secure on the throne and Henry Tudor was an exile in Brittany with no army, no press, and no prospect that anyone in England would ever need his version of anything. The southern rebels had risen to free Edward V; on the rumour of the boys' deaths they re-founded their rising on Henry — a desperate expedient, explicable only if the rumour was believed by men whose lives depended on judging it rightly. Tudor writers later gave the belief a narrative, a method, and a villain. They did not, on this record, give it its birth. Whatever happened in the Tower, England believed the boys dead within months of their disappearance — and any candidacy, survival included, must carry that belief as a fact of 1483, not a plant of 1485."
+  },
+  {
+   "id": "opn-what-would-settle",
+   "ring": "openfile",
+   "title": "What would settle it — and what would not",
+   "date": "today",
+   "text": "The file can name its own resolution, which is more than most cold cases can do. Open the urn: DNA would settle the bones' sex and, against the traced maternal line, their identity or exclusion; radiocarbon would admit or exclude the fifteenth century; together they would convert the Bones ring from argument to knowledge. A dated document of 1483–85 — a household account continued, a burial record, a letter — could do as much from the archive side, and the Missing Princes Project's decade shows the archives are not exhausted. But the file's honesty requires the second half: identity is not agency. Bones that are certainly the princes' would not say who killed them, or that they were killed; a document proving them alive in 1486 would not say when they died. The case has two locks — what happened, and who ordered it — and every proposed key fits, at most, the first. Filed so that no reader mistakes a future headline for a finished case."
+  },
+  {
+   "id": "opn-questions",
+   "ring": "openfile",
+   "title": "The open questions — filed open",
+   "date": "today",
+   "text": "The questions this brain was built to hold open, stated as questions. Were the boys killed in 1483 — and if so, when, and by whose order, and by whose hands? If they were not killed, where did they live, and when and where did they die? Are the bones in Wren's urn theirs — and if not, whose children lie under the princes' names in the Henry VII Chapel? Why did their mother surrender the younger boy, and why, eight months later, did she trust their sisters to the man the tradition calls their murderer? Why did Henry VII never charge the crime from which he drew so much legitimacy? Who was Perkin Warbeck? And beneath them all: how did a case with no body, no confession on record, and no contemporary accusation acquire the most confident verdict in English history? Each question stands in this sphere connected to the evidence that bears on it, and to nothing that answers it. That is the file's condition, five hundred and forty years on — and this brain's whole design is to leave a reader able to see it, whole, at a glance."
+  },
+  {
+   "id": "cri-progress",
+   "ring": "crisis",
+   "title": "September 1483 — a progress, an investiture, a settled reign",
+   "date": "Sep 1483",
+   "text": "While the rumours formed in the south, Richard III made a royal progress through his kingdom and came to York, where on 8 September 1483 he invested his own son, Edward of Middleham, as Prince of Wales, in a ceremony of deliberate magnificence. The regime's public life that autumn is documented in detail — grants, ceremonies, a parliament summoned — and it is the record of a government behaving as though its title were settled and its future dynastic. The point is filed without a reading attached: a usurper covering a crime and a king innocent of one would present, that September, in much the same way. The progress is the crisis's last calm surface; underneath it, the Boys ring's taper had already run out."
+  },
+  {
+   "id": "boy-kingship",
+   "ring": "boys",
+   "title": "Nine weeks of paperwork — Edward V as a working king",
+   "date": "Apr–Jun 1483",
+   "text": "Edward V's reign, though uncrowned, was not a fiction: documents issued in his name, grants were made, his signet and signature moved through the machinery of government, and the council governed in his name while the coronation was prepared. The paperwork matters to the file because it fixes the elder boy's status in the spring of 1483 beyond rhetoric: he was not a rumour or a pretender but a reigning king in the law's daily operation, whose reign the records show being wound down in June as deliberately as it had been wound up in April. When the documents in his name stop, they stop because the state had changed its king — the administrative fact beneath the chronicles' drama."
+  },
+  {
+   "id": "src-fabyan",
+   "ring": "sources",
+   "title": "Robert Fabyan — the draper who hedged",
+   "date": "c. 1516",
+   "text": "Robert Fabyan, a London draper and alderman who had lived through 1483 as a young man of the city, compiled his chronicle in the early Tudor years and recorded the princes' fate in the form in which careful Londoners held it: as common fame — the report that the boys were murdered in the Tower, carried in his pages with the caution of a man repeating what was said rather than what he saw. Fabyan's hedge is evidence of a kind the louder sources cannot give: it shows the murder story circulating as the city's settled belief within living memory of the event, while still wearing its label as belief. Filed beside the Great Chronicle as London's second voice — quieter, nearer the ground, and honest about its own distance."
+  },
+  {
+   "id": "can-killers",
+   "ring": "candidacies",
+   "title": "Forrest and Dighton — the named hands",
+   "date": "1483–1513",
+   "text": "More's narrative names the hands: Miles Forrest, a servant of Richard's household, keeper of the wardrobe at Barnard Castle; and John Dighton, a large, broad, strong man, Tyrrell's subordinate. Of the two men's documented lives the file can say this much: Forrest was dead by the time the story was told — More has him rotted away at St Martin's sanctuary — while Dighton lived on, unprosecuted, into Henry VIII's reign, ending his days at Calais; More writes that Dighton 'yet walks alive' and was examined under Henry VII and released. No record of any examination survives. The killers of the tradition are thus one dead man beyond questioning and one living man never charged — a distribution of convenience the sceptics note, and the traditionalists answer that Henry had no need of trials for a crime he chose to bury in amnesty. Filed as persons, not as proof: two real names, carrying the whole weight of the deed in every telling, examined by no court whose record we can read."
+  },
+  {
+   "id": "pre-wroe",
+   "ring": "pretenders",
+   "title": "Ann Wroe's Perkin — the modern biography",
+   "date": "2003",
+   "text": "The pretender's modern monument is Ann Wroe's Perkin: A Story of Deception (2003), a biography that works the European archives whole — Tournai, Mechelen, the Scottish court, the imperial diets — and declines, with great learning, to close the question it opens. Wroe establishes the confession's fragility as a document and the recognitions' weight as events, and leaves her subject suspended between the boatman's son of the confession and the prince of the courts' reception. Filed as the ring's scholarly standing in one volume: after Wroe, no honest account can treat Warbeck as a simple fraud tidily exposed — nor as a prince tidily stolen. He is the princes' case in the form of a person: documented at every step, and undecidable at the centre."
+  },
+  {
+   "id": "bon-restoration",
+   "ring": "bones",
+   "title": "The Restoration's use for two dead princes",
+   "date": "1674–78",
+   "text": "The bones' elevation cannot be separated from the court that elevated them. Charles II's restored monarchy had its own murdered innocents in living memory — a king executed in 1649, a dynasty restored over a republic's grave — and a narrative of royal children murdered by a usurping uncle carried, in the 1670s, a charge beyond antiquarianism. The identification of the bones, their four years' wait, and their final enshrinement with a verdict carved in Latin belong to that court's culture of loyalty and martyred kingship. This brain does not argue that the politics manufactured the bones; it files the politics as the context in which an identification on place and size alone was found sufficient, unexamined, for a hundred and ninety years — until a Dean, an archivist, and an anatomist were finally allowed to look inside the urn in 1933."
+  },
+  {
+   "id": "bon-innocents",
+   "ring": "bones",
+   "title": "Innocents' Corner — filed among the babies",
+   "date": "1678–today",
+   "text": "The urn stands in the north aisle of the Henry VII Chapel, in the corner the Abbey calls Innocents' Corner, among the tombs of royal infants — two small daughters of James I were already there when the princes' urn joined them in 1678. The placement is a curatorial sentence passed without argument: the bones are kept not with the kings in the Abbey's royal chapels, nor with the queens, but with the children who died as children, their story told by their company. Visitors read the corner before they read the inscription. Filed as the Abbey's own quiet contribution to the case — an arrangement of marble that embodies, to this day, the identification the Abbey has never permitted science to test."
+  },
+  {
+   "id": "opn-verdict-career",
+   "ring": "openfile",
+   "title": "The verdict's career — five centuries of default",
+   "date": "1485–today",
+   "text": "The murder of the princes by Richard III is the default setting of English history: taught in schools, assumed in novels, carved on the urn, and presupposed by the very name of the Bloody Tower. Its career is itself a document — of how a conclusion with Tudor paperwork behind it hardened, through Shakespeare and the Victorian painters, into something that feels like knowledge. The counter-career runs beside it: Buck, Walpole, the Richard III Society's century of organised doubt, and the strange year 2012, when the default's villain was dug up, measured, found gentler in the bone than in the play, and reburied with royal honours — after which public sympathy measurably moved, while the evidence about the princes moved not at all. Filed as the Open File's mirror: the case's history is, in large part, the history of what successive ages needed two dead boys to mean."
+  },
+  {
+   "id": "opn-tower-today",
+   "ring": "openfile",
+   "title": "The Tower today — the case as heritage",
+   "date": "today",
+   "text": "The Tower of London presents the princes to its million visitors a year in the rooms where tradition places their keeping — the Bloody Tower carrying its later name as an exhibit in itself, the story told by the Yeoman Warders in the form the centuries have settled: the boys, the uncle, the pillows, the stair. Heritage telling is not evidence, and this brain files the Tower's presentation as it files Shakespeare and Millais — as a primary source for the verdict's career, not for the event. But the presentation has a weight of its own in the file: so long as the story is told at the place, in the rooms, the disappearance remains what it has been since 1483 — an event England keeps in its most famous fortress, in a case that has never been closed because it has never, in the forensic sense, been opened."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "cri-death",
+   "why": "The Core's case begins with the sudden death that opened the succession."
+  },
+  {
+   "from": "core",
+   "to": "cri-titulus",
+   "why": "The statute that unmade the boys in law stands at the centre of every reading."
+  },
+  {
+   "from": "core",
+   "to": "boy-sightings",
+   "why": "The taper of the sightings is the disappearance itself, the fact all else explains."
+  },
+  {
+   "from": "core",
+   "to": "boy-edward",
+   "why": "The elder boy — king for nine weeks — is half of what the sphere holds."
+  },
+  {
+   "from": "core",
+   "to": "src-problem",
+   "why": "The source problem is the Core's spine: the verdict outran this foundation."
+  },
+  {
+   "from": "core",
+   "to": "src-more",
+   "why": "More's account is the well from which the familiar story is drawn."
+  },
+  {
+   "from": "core",
+   "to": "src-mancini",
+   "why": "Mancini is the nearest witness the case possesses; the Core rests its chronology on him."
+  },
+  {
+   "from": "core",
+   "to": "can-standing",
+   "why": "The candidacies are filed under a legend; the Core points every reader to it first."
+  },
+  {
+   "from": "core",
+   "to": "can-richard-for",
+   "why": "The majority candidacy is the verdict the culture reached; the Core names it as candidacy, not conclusion."
+  },
+  {
+   "from": "core",
+   "to": "pre-warbeck",
+   "why": "Warbeck is the disappearance walking about in the world — the Core holds him at its edge."
+  },
+  {
+   "from": "core",
+   "to": "bon-1674",
+   "why": "The 1674 bones are the only physical evidence ever offered; the Core keeps them in view."
+  },
+  {
+   "from": "core",
+   "to": "bon-urn",
+   "why": "The urn's inscription is the verdict in stone that the Core exists to re-open as a question."
+  },
+  {
+   "from": "core",
+   "to": "opn-questions",
+   "why": "The open questions are the Core's destination: the sphere is built to leave them visible."
+  },
+  {
+   "from": "core",
+   "to": "opn-shakespeare",
+   "why": "Shakespeare's play is why the world thinks the case is closed; the Core must name him."
+  },
+  {
+   "from": "cri-death",
+   "to": "cri-rivers",
+   "why": "The death set the escort and the council in motion within days."
+  },
+  {
+   "from": "cri-rivers",
+   "to": "cri-stony",
+   "why": "The two processions met, and the escort's leaders were arrested."
+  },
+  {
+   "from": "cri-stony",
+   "to": "cri-tower",
+   "why": "Custody taken at Stony Stratford delivered the king to his Tower lodging."
+  },
+  {
+   "from": "cri-tower",
+   "to": "cri-hastings",
+   "why": "The council that destroyed Hastings met inside the same fortress that lodged the king."
+  },
+  {
+   "from": "cri-hastings",
+   "to": "cri-sanctuary",
+   "why": "Hastings' fall frightened the queen mother deeper into sanctuary — and the surrender followed in three days."
+  },
+  {
+   "from": "cri-sanctuary",
+   "to": "cri-sermon",
+   "why": "With both boys in the Tower, the illegitimacy claim could be preached within the week."
+  },
+  {
+   "from": "cri-sermon",
+   "to": "cri-titulus",
+   "why": "Shaa's sermon is the claim; Titulus Regius is the claim enacted."
+  },
+  {
+   "from": "cri-titulus",
+   "to": "cri-coronation",
+   "why": "The petition the statute later codified was the coronation's warrant."
+  },
+  {
+   "from": "cri-coronation",
+   "to": "cri-rebellion",
+   "why": "The crowned uncle faced, within four months, a rising in his nephews' names."
+  },
+  {
+   "from": "cri-rebellion",
+   "to": "cri-mother-oath",
+   "why": "After the rebellion's failure, the queen mother's negotiation with the victor produced the oath."
+  },
+  {
+   "from": "cri-mother-oath",
+   "to": "cri-henry7",
+   "why": "The oath's settlement held until Bosworth replaced the king who swore it."
+  },
+  {
+   "from": "cri-henry7",
+   "to": "cri-progress",
+   "why": "The repeal and the silence close the crisis; the progress shows the reign that preceded them, performing its own permanence."
+  },
+  {
+   "from": "cri-progress",
+   "to": "cri-death",
+   "why": "The progress's settled surface and the sudden death that opened the crisis frame the ring: eleven weeks undid a dynasty's arrangements."
+  },
+  {
+   "from": "boy-edward",
+   "to": "boy-richard",
+   "why": "Brothers: the king and the duke, nine weeks and a sanctuary apart, then together in the Tower."
+  },
+  {
+   "from": "boy-richard",
+   "to": "boy-lodging",
+   "why": "The surrendered younger boy joined his brother in the royal lodgings."
+  },
+  {
+   "from": "boy-lodging",
+   "to": "boy-argentine",
+   "why": "Inside those lodgings, the physician watched the elder boy decline."
+  },
+  {
+   "from": "boy-argentine",
+   "to": "boy-sightings",
+   "why": "Argentine's report, through Mancini, is the sightings' last interior entry before they fade."
+  },
+  {
+   "from": "boy-sightings",
+   "to": "boy-household",
+   "why": "As the sightings taper, the household's paper stops — two registers of the same withdrawal."
+  },
+  {
+   "from": "boy-household",
+   "to": "boy-coronation-prep",
+   "why": "The cancelled coronation and the stopped accounts are the same dismantling, seen in cloth and in ink."
+  },
+  {
+   "from": "boy-coronation-prep",
+   "to": "boy-sisters",
+   "why": "The reign cancelled for the brother was, in the event, inherited by the sister's marriage."
+  },
+  {
+   "from": "boy-sisters",
+   "to": "boy-nofuneral",
+   "why": "The sisters' documented lives throw the brothers' missing funeral into relief."
+  },
+  {
+   "from": "boy-nofuneral",
+   "to": "boy-ages",
+   "why": "The absent obits leave the ages as the only biographical facts the bones could ever be matched against."
+  },
+  {
+   "from": "boy-ages",
+   "to": "boy-whatsurvives",
+   "why": "Twelve and nine: the numbers survive where the boys, in every material sense, do not."
+  },
+  {
+   "from": "boy-whatsurvives",
+   "to": "boy-kingship",
+   "why": "What survives includes the paperwork of a reign — the shape the documents preserve is a working king's."
+  },
+  {
+   "from": "boy-kingship",
+   "to": "boy-edward",
+   "why": "The nine weeks of documents are the elder boy's kingship, filed beside his person."
+  },
+  {
+   "from": "src-problem",
+   "to": "src-mancini",
+   "why": "The problem stated, its strongest witness follows: contemporary, foreign, unfinished business and all."
+  },
+  {
+   "from": "src-mancini",
+   "to": "src-crowland",
+   "why": "Mancini ends in July; Crowland, three years on, carries the record into the autumn's rumour."
+  },
+  {
+   "from": "src-crowland",
+   "to": "src-more",
+   "why": "Where Crowland confesses ignorance, More — thirty years later — supplies every detail."
+  },
+  {
+   "from": "src-more",
+   "to": "src-vergil",
+   "why": "More and Vergil agree in outline; the ring files them together so the agreement can be weighed."
+  },
+  {
+   "from": "src-vergil",
+   "to": "src-rous",
+   "why": "Vergil wrote the court's history; Rous shows what the court's changes did to a single pen."
+  },
+  {
+   "from": "src-rous",
+   "to": "src-commines",
+   "why": "Against the bending English pens, Commines files what an unbought foreign court believed."
+  },
+  {
+   "from": "src-commines",
+   "to": "src-great-chronicle",
+   "why": "Europe's settled account and London's civic memory converge — a generation on, in the same direction."
+  },
+  {
+   "from": "src-great-chronicle",
+   "to": "src-tyrrell-confession",
+   "why": "The city's tradition and the reported confession are the two channels through which the murder story reaches us."
+  },
+  {
+   "from": "src-tyrrell-confession",
+   "to": "src-buck",
+   "why": "The confession's report stood unchallenged in print until Buck took the tradition apart."
+  },
+  {
+   "from": "src-buck",
+   "to": "src-walpole-markham",
+   "why": "Buck opens the defence; Walpole and Markham make it a literature with an alternative villain."
+  },
+  {
+   "from": "src-walpole-markham",
+   "to": "src-stillington",
+   "why": "Beneath all the readings lies the one document none of them could produce: Stillington's precontract."
+  },
+  {
+   "from": "src-stillington",
+   "to": "src-fabyan",
+   "why": "Stillington's lost word abolished the boys in law; Fabyan's hedged fame records what the city made of their end."
+  },
+  {
+   "from": "src-fabyan",
+   "to": "src-problem",
+   "why": "Fabyan's caution closes the ring where it opened: the sources, read honestly, are a problem before they are a proof."
+  },
+  {
+   "from": "can-standing",
+   "to": "can-richard-for",
+   "why": "The map drawn, the majority candidacy is filed first."
+  },
+  {
+   "from": "can-richard-for",
+   "to": "can-richard-against",
+   "why": "Every candidacy in this ring is filed with its answer attached; the majority's answer stands beside it."
+  },
+  {
+   "from": "can-richard-against",
+   "to": "can-buckingham",
+   "why": "The defence's strongest alternative suspect is the duke who shared the summer's work."
+  },
+  {
+   "from": "can-buckingham",
+   "to": "can-henry",
+   "why": "Buckingham's window closes at his execution; Henry's candidacy opens at his accession."
+  },
+  {
+   "from": "can-henry",
+   "to": "can-beaufort",
+   "why": "From Henry the candidacy passes, in popular telling, to his mother — filed here at its true standing."
+  },
+  {
+   "from": "can-beaufort",
+   "to": "can-tyrrell",
+   "why": "Beneath every principal stands the instrument all traditions share."
+  },
+  {
+   "from": "can-tyrrell",
+   "to": "can-brackenbury",
+   "why": "More's chain of command runs Tyrrell below Richard and Brackenbury before him — the refusal and the compliance."
+  },
+  {
+   "from": "can-brackenbury",
+   "to": "can-survival",
+   "why": "If the constable refused and the boys lived, the file changes shape: the survival candidacy takes the ring's other road."
+  },
+  {
+   "from": "can-survival",
+   "to": "can-natural",
+   "why": "Survival and natural death are the two candidacies that acquit every named suspect; they stand together."
+  },
+  {
+   "from": "can-natural",
+   "to": "can-motive",
+   "why": "Set against the quiet possibilities, the period's grammar of deposed kings argues the loud one."
+  },
+  {
+   "from": "can-motive",
+   "to": "can-timing",
+   "why": "The grammar supplies a motive; it cannot supply a date, and the timing problem waits for every candidacy alike."
+  },
+  {
+   "from": "can-timing",
+   "to": "can-bodies",
+   "why": "No date, and no body: the ring's two empty sockets, filed side by side."
+  },
+  {
+   "from": "can-bodies",
+   "to": "can-killers",
+   "why": "No bodies were produced; the tradition produced names instead — the hands stand where the corpses should be."
+  },
+  {
+   "from": "can-killers",
+   "to": "can-standing",
+   "why": "The named hands lead back to the map: every route through this ring returns to standing, not verdict."
+  },
+  {
+   "from": "pre-simnel",
+   "to": "pre-warbeck",
+   "why": "The Dublin king of 1487 rehearsed the greater pretender of 1491."
+  },
+  {
+   "from": "pre-warbeck",
+   "to": "pre-margaret",
+   "why": "Warbeck's claim stands or falls with the aunt who recognised him."
+  },
+  {
+   "from": "pre-margaret",
+   "to": "pre-courts",
+   "why": "Margaret's recognition was the first; the courts of Europe followed her lead, for their own reasons."
+  },
+  {
+   "from": "pre-courts",
+   "to": "pre-confession",
+   "why": "Eight years of recognition ended in a printed confession — the ring files the fall beside the rise."
+  },
+  {
+   "from": "pre-confession",
+   "to": "pre-warwick",
+   "why": "The confession's author died in the plot that also killed the one provable prince."
+  },
+  {
+   "from": "pre-warwick",
+   "to": "pre-delapole",
+   "why": "Warwick's death extinguished the provable line; the de la Poles carried the claim abroad for another generation."
+  },
+  {
+   "from": "pre-delapole",
+   "to": "pre-gelderland",
+   "why": "The Yorkist Europe the de la Poles inhabited is the archive in which the Gelderland narrative slept."
+  },
+  {
+   "from": "pre-gelderland",
+   "to": "pre-lille",
+   "why": "Two continental documents, one project: the narrative of the escape and the receipt for the invasion."
+  },
+  {
+   "from": "pre-lille",
+   "to": "pre-coldridge",
+   "why": "From the paymaster's receipt the project's road runs to a Devon church and a rector's glass."
+  },
+  {
+   "from": "pre-coldridge",
+   "to": "pre-capell",
+   "why": "Coldridge's glass and the Capell chain are the project's English exhibits — objects that outlasted their owners' silence."
+  },
+  {
+   "from": "pre-capell",
+   "to": "pre-wroe",
+   "why": "The chain's unanswered provenance is the pretenders' question in miniature; Wroe's biography is where the ring sends the reader for the whole."
+  },
+  {
+   "from": "pre-wroe",
+   "to": "pre-simnel",
+   "why": "Wroe leaves Warbeck undecidable; the ring closes by returning to the first pretender, whose identity is likewise an assertion."
+  },
+  {
+   "from": "bon-1674",
+   "to": "bon-interval",
+   "why": "The chest was found; what happened to its contents next is the custody problem."
+  },
+  {
+   "from": "bon-interval",
+   "to": "bon-urn",
+   "why": "Through the porous interval the bones reached the urn and its unhedged inscription."
+  },
+  {
+   "from": "bon-urn",
+   "to": "bon-1933",
+   "why": "The verdict in stone stood unexamined for two hundred and fifty-five years; then the urn was opened."
+  },
+  {
+   "from": "bon-1933",
+   "to": "bon-1933-limits",
+   "why": "The findings and their limits are one exhibit, filed in two points so neither travels alone."
+  },
+  {
+   "from": "bon-1933-limits",
+   "to": "bon-roman",
+   "why": "Undated and unsexed, the bones meet the sceptics' question: whose children does the Tower's deep ground hold?"
+  },
+  {
+   "from": "bon-roman",
+   "to": "bon-windsor",
+   "why": "If not the Tower's children, perhaps Windsor's: the second unexamined address."
+  },
+  {
+   "from": "bon-windsor",
+   "to": "bon-refusals",
+   "why": "Neither set of remains has been tested; the refusals guard both doors."
+  },
+  {
+   "from": "bon-refusals",
+   "to": "bon-dna",
+   "why": "The refusals are renewed in full knowledge of the test that exists; the caveat stands beside the feasibility."
+  },
+  {
+   "from": "bon-dna",
+   "to": "bon-urn-today",
+   "why": "Feasible, refused, and — if done — indecisive on agency: the urn today is all three facts at once."
+  },
+  {
+   "from": "bon-urn-today",
+   "to": "bon-restoration",
+   "why": "The urn's present stillness was set by the Restoration court that first believed; the ring closes on the politics of that belief."
+  },
+  {
+   "from": "bon-restoration",
+   "to": "bon-innocents",
+   "why": "The Restoration's act of belief placed the bones where they still lie: among the innocents."
+  },
+  {
+   "from": "bon-innocents",
+   "to": "bon-1674",
+   "why": "Filed among the babies, the bones wait for a science their finders never imagined — the ring returns to the chest under the stair."
+  },
+  {
+   "from": "opn-leicester",
+   "to": "opn-shakespeare",
+   "why": "Leicester corrected the play's anatomy and left the play's verdict untouched — the adjacency in one line."
+  },
+  {
+   "from": "opn-shakespeare",
+   "to": "opn-images",
+   "why": "The play gave the case its villain; the painters gave it its children."
+  },
+  {
+   "from": "opn-images",
+   "to": "opn-project",
+   "why": "Against the inherited images, the Project set a police method and a decade of archives."
+  },
+  {
+   "from": "opn-project",
+   "to": "opn-henry-silence",
+   "why": "The Project's survival case must carry Henry's silence as the traditionalists carry Richard's: an exhibit that cuts at its holder."
+  },
+  {
+   "from": "opn-henry-silence",
+   "to": "opn-autumn-switch",
+   "why": "Henry's silence is strange; the autumn's belief is stranger for his defenders — it predates his power to invent it."
+  },
+  {
+   "from": "opn-autumn-switch",
+   "to": "opn-what-would-settle",
+   "why": "The belief of 1483 is fixed; what could still move is the evidence — the file names its own keys."
+  },
+  {
+   "from": "opn-what-would-settle",
+   "to": "opn-questions",
+   "why": "Two locks, and keys for at most one: the questions are therefore filed open, permanently, until both turn."
+  },
+  {
+   "from": "opn-questions",
+   "to": "opn-verdict-career",
+   "why": "The questions stay open; the verdict, meanwhile, has had a career — the ring files the career as the last exhibit."
+  },
+  {
+   "from": "opn-verdict-career",
+   "to": "opn-tower-today",
+   "why": "The career ends, for now, where the case began: in the Tower, told daily, in the rooms."
+  },
+  {
+   "from": "opn-tower-today",
+   "to": "opn-leicester",
+   "why": "Heritage tells the story whole at the Tower; science told one chapter whole at Leicester. The file holds both tellings."
+  },
+  {
+   "from": "cri-hastings",
+   "to": "boy-sightings",
+   "why": "Mancini ties the taper directly to Hastings' death: after it, the attendants were withdrawn."
+  },
+  {
+   "from": "cri-sanctuary",
+   "to": "boy-richard",
+   "why": "The surrender of 16 June is the younger boy's last documented act before the Tower."
+  },
+  {
+   "from": "cri-titulus",
+   "to": "src-stillington",
+   "why": "The statute's whole foundation is Stillington's unwitnessed word."
+  },
+  {
+   "from": "cri-sermon",
+   "to": "src-stillington",
+   "why": "Shaa preached the claim; Stillington was its alleged living source."
+  },
+  {
+   "from": "cri-rebellion",
+   "to": "opn-autumn-switch",
+   "why": "The rebellion's change of king is the autumn switch, filed in the Crisis as event and in the Open File as argument."
+  },
+  {
+   "from": "cri-rebellion",
+   "to": "can-buckingham",
+   "why": "Buckingham led the rising that first proclaimed the boys he is accused of murdering."
+  },
+  {
+   "from": "cri-mother-oath",
+   "to": "opn-questions",
+   "why": "The mother's trust of her daughters to Richard is among the questions no candidacy has answered to general assent."
+  },
+  {
+   "from": "cri-henry7",
+   "to": "opn-henry-silence",
+   "why": "The repeal's author and the silence's author are the same king; the Open File weighs them together."
+  },
+  {
+   "from": "cri-henry7",
+   "to": "can-henry",
+   "why": "The repeal that grounds Henry's candidacy was his own first parliament's act."
+  },
+  {
+   "from": "boy-argentine",
+   "to": "src-mancini",
+   "why": "Argentine is Mancini's named informant — the witness and the text are one chain."
+  },
+  {
+   "from": "boy-sightings",
+   "to": "src-crowland",
+   "why": "Mancini's taper ends in July; Crowland's autumn rumour is its next reading."
+  },
+  {
+   "from": "boy-nofuneral",
+   "to": "opn-project",
+   "why": "The absent obits are among the exhibits the Project's method presses hardest."
+  },
+  {
+   "from": "boy-ages",
+   "to": "bon-1933",
+   "why": "The 1933 ages derive their force entirely from matching twelve and nine."
+  },
+  {
+   "from": "boy-lodging",
+   "to": "opn-tower-today",
+   "why": "The Garden Tower of 1483 is the Bloody Tower of the heritage telling; the name is the legend's deposit."
+  },
+  {
+   "from": "src-more",
+   "to": "bon-1674",
+   "why": "The 1674 chest was believed because it lay where More said the bodies had lain — the text identified the bones."
+  },
+  {
+   "from": "src-more",
+   "to": "can-killers",
+   "why": "Forrest and Dighton exist as suspects because More named them; the candidacy and the source are inseparable."
+  },
+  {
+   "from": "src-more",
+   "to": "can-brackenbury",
+   "why": "Brackenbury's refusal is More's scene; the constable's candidacy hangs on the same page."
+  },
+  {
+   "from": "src-more",
+   "to": "opn-shakespeare",
+   "why": "Shakespeare took More's Richard from the chronicles and gave him to the world."
+  },
+  {
+   "from": "src-tyrrell-confession",
+   "to": "can-tyrrell",
+   "why": "The reported confession is the whole documentary basis for Tyrrell's place in the candidacies."
+  },
+  {
+   "from": "src-vergil",
+   "to": "src-tyrrell-confession",
+   "why": "Vergil is one of only two reporters of the confession; his court commission is part of its standing."
+  },
+  {
+   "from": "src-rous",
+   "to": "opn-verdict-career",
+   "why": "Rous's two pens are the verdict's career in embryo: the record bending to the throne, twice."
+  },
+  {
+   "from": "can-richard-for",
+   "to": "can-motive",
+   "why": "The majority case's engine is the period's grammar of deposed kings."
+  },
+  {
+   "from": "can-richard-against",
+   "to": "src-problem",
+   "why": "The defence is, at root, the source problem read from the other side."
+  },
+  {
+   "from": "can-henry",
+   "to": "cri-titulus",
+   "why": "Henry's candidacy exists only because his parliament destroyed the statute that made the boys harmless."
+  },
+  {
+   "from": "can-survival",
+   "to": "pre-warbeck",
+   "why": "Survival's strongest living exhibit is the man who claimed to be the younger prince."
+  },
+  {
+   "from": "can-survival",
+   "to": "pre-coldridge",
+   "why": "Coldridge is the survival candidacy's English address: a grave, a glass, a name changed."
+  },
+  {
+   "from": "can-timing",
+   "to": "src-crowland",
+   "why": "Every date in the timing problem hangs on two pegs: Mancini's July and Crowland's autumn."
+  },
+  {
+   "from": "can-bodies",
+   "to": "bon-1674",
+   "why": "The missing bodies of 1483 and the found bodies of 1674 are the same absence, two centuries apart."
+  },
+  {
+   "from": "pre-margaret",
+   "to": "cri-sanctuary",
+   "why": "The aunt who recognised Warbeck had last seen her nephew before the sanctuary surrender; her memory is the claim's measure."
+  },
+  {
+   "from": "pre-gelderland",
+   "to": "opn-project",
+   "why": "The Gelderland manuscript is the Project's find; its reception is the Project's standing."
+  },
+  {
+   "from": "pre-lille",
+   "to": "pre-simnel",
+   "why": "The receipt's reading reaches back to rename the Dublin king of 1487."
+  },
+  {
+   "from": "pre-warwick",
+   "to": "can-bodies",
+   "why": "Warwick's custody is documented to the scaffold; the princes' is documented to a silence — the contrast is the bodies problem in reverse."
+  },
+  {
+   "from": "bon-1933",
+   "to": "opn-leicester",
+   "why": "1933's examination and 2012's identification are the file's two forensic moments, eighty years apart in method."
+  },
+  {
+   "from": "bon-refusals",
+   "to": "opn-what-would-settle",
+   "why": "The refusals are the reason the file's own resolution remains hypothetical."
+  },
+  {
+   "from": "bon-dna",
+   "to": "opn-leicester",
+   "why": "The princes' DNA route exists because Leicester proved the method on their uncle."
+  },
+  {
+   "from": "bon-urn",
+   "to": "src-more",
+   "why": "The inscription carves More's narrative into marble: source become monument."
+  },
+  {
+   "from": "opn-leicester",
+   "to": "can-standing",
+   "why": "Leicester moved public sympathy measurably and the scholarly map not at all — the map records the difference."
+  },
+  {
+   "from": "opn-project",
+   "to": "can-survival",
+   "why": "The Project is the survival candidacy's modern form: its method, its exhibits, its claim to have closed the file."
+  },
+  {
+   "from": "opn-autumn-switch",
+   "to": "can-henry",
+   "why": "The autumn belief is the Henry candidacy's heaviest obstacle: England thought the boys dead before he could act."
+  },
+  {
+   "from": "boy-household",
+   "to": "can-timing",
+   "why": "The accounts' cessation is the nearest thing to a date the timing problem owns."
+  },
+  {
+   "from": "cri-coronation",
+   "to": "boy-sightings",
+   "why": "The coronation's triumph and the sightings' end occupy the same week of July."
+  },
+  {
+   "from": "src-commines",
+   "to": "can-richard-for",
+   "why": "Commines shows the majority's conclusion was Europe's common report within a decade — a strand of the case for, filed as belief."
+  },
+  {
+   "from": "bon-windsor",
+   "to": "can-bodies",
+   "why": "The Windsor pair is the bodies problem's second address: unexamined coffins where a family's vault would put them."
+  },
+  {
+   "from": "cri-rivers",
+   "to": "cri-hastings",
+   "why": "Rivers' arrest destroyed the Woodville party; Hastings, who had summoned Richard against them, was destroyed next — by Richard."
+  },
+  {
+   "from": "cri-stony",
+   "to": "src-mancini",
+   "why": "Stony Stratford is Mancini's set piece: the arrests open his narrative of the usurpation."
+  },
+  {
+   "from": "cri-tower",
+   "to": "bon-1674",
+   "why": "The palace of 1483 is the fortress soil of 1674; the chest was found in its ground."
+  },
+  {
+   "from": "boy-coronation-prep",
+   "to": "cri-sermon",
+   "why": "The coronation was cancelled on the very day set for it — the sermon was preached instead."
+  },
+  {
+   "from": "boy-sisters",
+   "to": "cri-mother-oath",
+   "why": "The sisters came to court under the oath's terms; their placement is the oath performed."
+  },
+  {
+   "from": "boy-whatsurvives",
+   "to": "opn-images",
+   "why": "What survives of the boys in the culture's hands is chiefly the painters' invention."
+  },
+  {
+   "from": "src-great-chronicle",
+   "to": "src-fabyan",
+   "why": "London's two civic voices corroborate the city's belief, each in its own register — chronicle and hedge."
+  },
+  {
+   "from": "src-buck",
+   "to": "opn-verdict-career",
+   "why": "Buck's defence is the counter-career's founding document."
+  },
+  {
+   "from": "src-walpole-markham",
+   "to": "can-henry",
+   "why": "Markham's alternative villain was Henry VII; the candidacy is his book's thesis."
+  },
+  {
+   "from": "can-beaufort",
+   "to": "opn-verdict-career",
+   "why": "The Beaufort candidacy's career runs through modern fiction — a chapter of the verdict's modern history."
+  },
+  {
+   "from": "can-natural",
+   "to": "boy-argentine",
+   "why": "The natural-death candidacy leans on Argentine's one report: a king already declining, seen by his physician."
+  },
+  {
+   "from": "pre-courts",
+   "to": "src-commines",
+   "why": "Commines wrote from inside the court world that performed the recognitions; his memoirs are its minute-book."
+  },
+  {
+   "from": "pre-confession",
+   "to": "can-tyrrell",
+   "why": "The confession of 1497 and the reported confession of 1502 are the Tudor state's two paper endings; each shadows the other."
+  },
+  {
+   "from": "pre-delapole",
+   "to": "can-survival",
+   "why": "The de la Poles are the survival the record can prove — of the claim, if not of the boys."
+  },
+  {
+   "from": "pre-capell",
+   "to": "bon-urn-today",
+   "why": "A chain in a will and bones in an urn: the case's two physical traces, both unprovenanced, face each other across the file."
+  },
+  {
+   "from": "bon-interval",
+   "to": "bon-1933",
+   "why": "The porous custody of 1674–78 is part of what the 1933 examiners inherited and could not repair."
+  },
+  {
+   "from": "bon-1933-limits",
+   "to": "opn-what-would-settle",
+   "why": "The limits of 1933 are the shopping list of any future examination."
+  },
+  {
+   "from": "bon-roman",
+   "to": "bon-1674",
+   "why": "The deep ground is the find's context: the chest came out of soil that had buried children for a millennium and more."
+  },
+  {
+   "from": "bon-urn-today",
+   "to": "opn-questions",
+   "why": "The urn's unanswered state is the open questions in physical form."
+  },
+  {
+   "from": "opn-images",
+   "to": "opn-verdict-career",
+   "why": "The painters supplied the verdict's emotional evidence; its career runs on their images."
+  },
+  {
+   "from": "cri-progress",
+   "to": "can-richard-against",
+   "why": "The settled progress is the defence's stage set: a regime performing permanence, filed against the portrait of haste."
+  },
+  {
+   "from": "boy-kingship",
+   "to": "cri-titulus",
+   "why": "The boy's working kingship in the records is what the statute had to unmake in law."
+  },
+  {
+   "from": "src-fabyan",
+   "to": "opn-verdict-career",
+   "why": "Fabyan's 'common fame' is the verdict in its first and honest form — fame, not fact."
+  },
+  {
+   "from": "pre-wroe",
+   "to": "src-problem",
+   "why": "Wroe's undecidable Warbeck is the source problem wearing a person's face."
+  },
+  {
+   "from": "bon-restoration",
+   "to": "opn-verdict-career",
+   "why": "The Restoration's use of the bones is a chapter of the verdict's career — an identification as an act of state."
+  },
+  {
+   "from": "bon-innocents",
+   "to": "bon-urn",
+   "why": "The corner and the inscription are the Abbey's two statements: company and text."
+  }
+ ]
+}

@@ -1,0 +1,1361 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "art",
+ "title": "THE SCREAM BRAIN — one walk at sunset, four versions, two thefts, and the most copied face in art, as one map",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of Edvard Munch's The Scream: a walk above the Oslofjord that the artist wrote down before he painted it, the image he made of it, the four versions and the lithograph that carried it, the sentence he pencilled into its sky, the two thefts that took both painted versions and the recoveries that brought them home, the conservation science now fighting the fading of its yellows, and the second life of a face that has escaped the paintings entirely. Where the record is a theory, a reading, or a reconstruction, the point says so in its first lines. The anxiety readings are filed as interpretations; the documents are stated plain. The brain organises evidence and open questions; it sensationalises nothing.",
+ "core": {
+  "id": "core",
+  "title": "The face the world took home",
+  "date": "1893-12-01",
+  "text": "In December 1893, in Berlin, Edvard Munch showed a picture of a walk he had taken above the Oslofjord: a figure stopped on a bridge, hands pressed to its ears, while the sky ran red and two friends walked on without him. He had written the moment down a year earlier — a sunset that turned to blood, and, in his own words, a vast infinite scream passing through nature. He called the picture The Scream of Nature. He made it four times — twice in paint, twice in pastel, between 1893 and about 1910 — and once more as a lithograph that carried the face across Europe. The four originals are thin paint and pastel on cardboard, fragile as manuscripts, and they live, when they are shown at all, in two museums in Oslo. Both painted versions have been stolen — one in fifty seconds on the morning of the Winter Olympics, one at gunpoint in front of museum visitors — and both have come home. The first carries a sentence in pencil in its sky that scholars blamed on a vandal for a century, until Norway's National Museum proved the hand was Munch's own. The last is losing its sunset: its cadmium yellows are turning white, molecule by molecule, and the science of that decay is now part of the painting's biography. And the face itself has long since left the paintings — into Warhol prints, a horror film's mask, an emoji, and a million parodies — until it became the most copied face in art. This sphere maps the whole file: the moment, the work, the versions, the thefts, the fading, the second life, and the questions that remain open."
+ },
+ "rings": [
+  {
+   "id": "moment",
+   "name": "The Moment",
+   "title": "The Moment"
+  },
+  {
+   "id": "work",
+   "name": "The Work",
+   "title": "The Work"
+  },
+  {
+   "id": "versions",
+   "name": "The Four Versions",
+   "title": "The Four Versions"
+  },
+  {
+   "id": "thefts",
+   "name": "The Two Thefts",
+   "title": "The Two Thefts"
+  },
+  {
+   "id": "science",
+   "name": "The Fading",
+   "title": "The Fading"
+  },
+  {
+   "id": "icon",
+   "name": "The Second Life",
+   "title": "The Second Life"
+  },
+  {
+   "id": "questions",
+   "name": "The Open Questions",
+   "title": "The Open Questions"
+  }
+ ],
+ "memories": [
+  {
+   "id": "mom-diary",
+   "ring": "moment",
+   "title": "The diary — Nice, 22 January 1892",
+   "date": "1892-01-22",
+   "text": "The Scream exists in writing before it exists in paint. In his diary at Nice, on 22 January 1892, Munch set down a walk he had taken in Kristiania: he was out with two friends when the sun went down and the sky turned, suddenly, a bloody red; he stopped at the railing, tired to death, while his friends walked on — and, in the entry's closing words, he stood trembling with anxiety and felt 'a vast infinite scream' pass 'through nature'. The entry is a recollection, written in France about Norway, and the walk it describes is earlier than the writing; scholars have not fixed its date. But the document is the motif's birth certificate: the painting illustrates a text, and the text survives to be checked against the painting."
+  },
+  {
+   "id": "mom-walk",
+   "ring": "moment",
+   "title": "The walk — two friends walk on",
+   "date": "1892-01-22",
+   "text": "Everything in the composition is already in the diary's small drama. Three men walk; one stops. The friends continue along the road, indifferent or unhearing, and the one who stopped is left alone with the sky. Munch kept that structure in every version: two dark, upright figures receding along the railing, and in the foreground the stopped man, turned toward us. The painting's loneliness is not the landscape's emptiness — the road is populated — but the gap between the man who felt the scream and the men who did not. The diary names no names, and this brain does not guess them: the friends are in the record as figures, not as portraits."
+  },
+  {
+   "id": "mom-place",
+   "ring": "moment",
+   "title": "Ekeberg — the road above the fjord",
+   "date": "1892-01-22",
+   "text": "The place is identified. The view is from a road on Ekeberg, the hill east of Kristiania's harbour, looking over the Oslofjord and the island of Hovedøya toward the city: a road with a railing above a steep drop, which Munch painted repeatedly in these years. Scholars have walked the ground and matched the prospect — the fjord's curve, the shoreline, the city's position. The identification matters because it disciplines the picture's strangeness: the geography is real and accurately observed, which makes the departures from nature — the blood sky, the dissolving figure — choices, not errors. The scream happened, if it happened, at a specific railing above a specific fjord."
+  },
+  {
+   "id": "mom-despair",
+   "ring": "moment",
+   "title": "Despair (1892) — the first form",
+   "date": "1892-01-01",
+   "text": "The motif's first painting is not The Scream but Despair — Sick Mood at Sunset (1892, Thiel Gallery, Stockholm). The road, the railing, the red sky and the two walking figures are all present, but the stopped man is still a man: hatted, coated, seen from behind and the side, leaning on the railing and looking down at the water. Munch himself considered Despair an early version of The Scream. The distance between the two pictures is the whole story of the motif's making: everything in the scene was settled in 1892 except the figure, and the figure was the problem he had to solve."
+  },
+  {
+   "id": "mom-turn",
+   "ring": "moment",
+   "title": "The turn — the figure faces us",
+   "date": "1893-01-01",
+   "text": "Between Despair and The Scream, in studies made along the way, Munch rotated his central figure. The man who leaned away from us, looking out at the fjord, turns around — and loses his face in the turning: the jaw, the hat, the profile dissolve into the hairless, open-mouthed head the world now knows. The Sotheby's scholarship on the motif's drawings traces the rotation study by study. It is the single most consequential edit in the work's making: a private sensation, watched from behind, becomes a confrontation. The figure no longer shows us what he sees; he shows us what he feels, and he shows it to us."
+  },
+  {
+   "id": "mom-krakatoa",
+   "ring": "moment",
+   "title": "Theory — Krakatoa's sky",
+   "date": "2004-01-01",
+   "text": "One explanation of the red sky has a date and a volcano. In 2004 the astronomer Donald W. Olson and his colleagues argued that Munch's blood-red heavens remember the eruption of Krakatoa in August 1883, whose aerosols tinted twilights red across the northern hemisphere for months; the Royal Society's records document fiery sunsets over Oslo from November 1883 into February 1884, when Munch was a twenty-year-old painter in the city. This brain files the idea as a THEORY. It is disputed — Munch was an expressive painter, not a meteorological one, and the diary's sky belongs to an experience a decade later — but it is a theory with documents behind it, and it has never been closed."
+  },
+  {
+   "id": "mom-nacreous",
+   "ring": "moment",
+   "title": "Theory — mother-of-pearl clouds",
+   "date": "2018-07-01",
+   "text": "The rival explanation is weather of a rarer kind. In 2017 the Norwegian meteorologist Svein M. Fikke and colleagues proposed that what Munch saw was a display of nacreous clouds — mother-of-pearl clouds, ice-crystal veils in the stratosphere that ignite with colour at sunset and are seen, rarely, over southern Norway. In 2018 Fred Prata, Alan Robock and Richard Hamblyn tested the idea by colour analysis in the Bulletin of the American Meteorological Society and found the paintings' skies match nacreous displays better than volcanic sunsets. Filed as a THEORY — the meteorologists' current favourite, and by its nature unprovable: no instrument recorded the sky of Munch's walk."
+  },
+  {
+   "id": "mom-asylum",
+   "ring": "moment",
+   "title": "Suggestion — the asylum below the hill",
+   "date": "1892-01-01",
+   "text": "Scholarship has also pointed at what stood near the Ekeberg road: a slaughterhouse, and the city asylum in which Munch's younger sister Laura — herself an artist, and mentally ill — was a patient. The suggestion is that the place itself carried a charge for Munch: the scream located where his family's illness was housed. This brain files the point as a SUGGESTION in the literature, not a document. No writing of Munch's connects the asylum to the walk; the proximity is real, the inference is the scholars'. It stands in the record the way such points should — visible, labelled, and load-bearing for nothing."
+  },
+  {
+   "id": "mom-panic",
+   "ring": "moment",
+   "title": "Reading — a panic attack",
+   "date": "2000-01-01",
+   "text": "Clinicians and scholars have read the diary entry as the description of a panic attack: the sudden dread at sunset, the trembling, the sense of a world turned hostile and unreal, described by a man whose family history of illness he knew intimately. Filed as an INTERPRETATION. Retrospective diagnosis at a distance of more than a century is not medicine and not quite history either; what can be said plainly is that the account Munch wrote — of terror arriving from outside, through nature itself, while companions felt nothing — is the account the twentieth century would learn to call anxiety, and that this is why the picture painted from it became that century's emblem of the condition."
+  },
+  {
+   "id": "mom-retellings",
+   "ring": "moment",
+   "title": "The text he kept rewriting",
+   "date": "1895-01-01",
+   "text": "Munch did not write the moment once. The prose account recurs across his diaries, letters and notes in variant forms, was painted onto the frame of the 1895 pastel in red, and was printed beneath the 1895 lithograph in German — the wording shifting from version to version and again in every translation. The document at the motif's origin is therefore a family of texts, not a single page. This brain quotes only the diary's closing clause, and files the rest as what they are: an artist returning for years to the same few sentences, polishing the memory the way he repainted the picture."
+  },
+  {
+   "id": "mom-returns",
+   "ring": "moment",
+   "title": "Seventeen years of returns",
+   "date": "1910-01-01",
+   "text": "From the 1893 debut to the last painted version of about 1910, Munch remade the motif for seventeen years — in pastel, in paint, in lithography, and in the sibling compositions that share its road and sky. He did this with many of his Frieze of Life subjects, but The Scream is the extreme case: the moment would not stay finished. The returns are themselves evidence about the motif's place in his work — not a picture he made once and left, but a fixed point he re-approached from different ages of his life: the bohemian of 1893, the printmaker of 1895, and the chastened, clinic-treated painter of 1910 who set the scene down one last time."
+  },
+  {
+   "id": "wrk-image",
+   "ring": "work",
+   "title": "The image — a diagonal against the waves",
+   "date": "1893-12-01",
+   "text": "The composition is a machine of two orders. Across the picture cuts one hard straight line: the bridge or road, railing and all, driving diagonally from the lower corner into the distance, with the two friends striding along it. Everything else — the fjord, the shoreline, the banded sky of red, orange and yellow — moves in long undulating waves, and the foreground figure is built of those same waves: the head, the body, the hands echo the landscape's curves. Norway's National Museum calls the work a turning point from Symbolism toward Expressionism, and the mechanism is this contrast: perspective's straight line against nature's swell, and a man made of the swell, stopped on the line."
+  },
+  {
+   "id": "wrk-figure",
+   "ring": "work",
+   "title": "The figure — no face, no sex, no age",
+   "date": "1893-12-01",
+   "text": "The stopped man of Despair has become a being without attributes: hairless, skull-headed, the eyes wide and dark, the mouth an open oval, the body a single dark column that bends with the fjord's rhythm. Nothing in it is a portrait — not of Munch, whose bearded face is documented in a dozen self-portraits, and not of anyone else. Its hands are pressed not over the mouth but against the sides of the head, at the ears. Art history's attempts to source the apparition — most famously to a mummy Munch may have seen in Paris — are filed on the Open Questions ring. What the painting itself establishes is deliberate subtraction: identity removed until only the sensation remains, wearing a body."
+  },
+  {
+   "id": "wrk-hearer",
+   "ring": "work",
+   "title": "Hearer, not screamer — the record's reading",
+   "date": "1893-12-01",
+   "text": "The world's caption for this picture is wrong, and Munch's own words correct it. The figure is not screaming: its hands are clasped to its ears, and the diary says the scream was in nature — 'I felt a vast infinite scream pass through nature' — heard, or felt, by a man who stopped while others walked on. The German title settles the grammar: Der Schrei der Natur, the scream OF nature, not of the man. The popular misreading — the figure as the screamer — is itself part of the record, and this brain files both: the work's documented sense, and the century of captions that reversed it. The Open Questions ring keeps the residue that even the correction cannot close."
+  },
+  {
+   "id": "wrk-title",
+   "ring": "work",
+   "title": "The title — Skrik, Der Schrei der Natur",
+   "date": "1893-12-01",
+   "text": "Munch's Norwegian title is Skrik — The Scream. In Germany, where the picture was first shown, he called it Der Schrei der Natur: The Scream of Nature. The difference is the picture's whole interpretation in miniature. The English title, The Scream, drops the genitive and leaves the scream ownerless, to be assigned by default to the figure with the open mouth. The German keeps it where the diary puts it: in the sky, the fjord, the world — a sound the landscape makes and the man endures. Titles are small documents, and this brain treats the longer one as the load-bearing text: when in doubt, the work is about a scream that belongs to nature."
+  },
+  {
+   "id": "wrk-frieze",
+   "ring": "work",
+   "title": "The Frieze of Life",
+   "date": "1910-01-01",
+   "text": "The Scream was conceived as one panel in a larger argument. Munch's Frieze of Life — described by him in a 1910 letter to the collector Johan Rohde — gathered his great subjects of the 1890s into a cycle on love, anxiety and death: the Madonna, the Vampire, Melancholy, Anxiety, and The Scream among them. The picture was first exhibited inside that company, as a study for the series, and its meaning in 1893 was partly the company's: the scream is the climax of the anxiety sequence, the point where the cycle's dread stops being about other people — lovers, crowds, the dying — and becomes the weather of the world itself."
+  },
+  {
+   "id": "wrk-anxiety",
+   "ring": "work",
+   "title": "Anxiety (1894) — the crowd on the same road",
+   "date": "1894-01-01",
+   "text": "A year after The Scream, Munch painted its sibling. Anxiety (1894) returns to the same road above the same fjord under a swirling sky — but the lone stopped figure is replaced by a crowd of pale, staring faces advancing toward the viewer, the motif of his Evening on Karl Johan (1892) carried onto the bridge. The two pictures are controlled variations of one another: dread alone, and dread in company. Where The Scream isolates one hearer against an empty road, Anxiety asks what the scream sounds like in a crowd — and the crowd's faces, each a small mask of the same alarm, answer that it sounds the same, multiplied."
+  },
+  {
+   "id": "wrk-debut",
+   "ring": "work",
+   "title": "Berlin, December 1893 — the debut",
+   "date": "1893-12-01",
+   "text": "The Scream was first exhibited in Berlin in December 1893, shown by Munch himself at Unter den Linden as part of his 'Study for a Series: Love' — the Frieze in embryo. The city was prepared ground: a year earlier, in November 1892, Munch's exhibition for the Association of Berlin Artists had been shut down within a week amid conservative outrage, a scandal that made his name across Germany. Notoriety was the launchpad. The picture that would become the century's face of anxiety entered the world not in Norway but in the capital that had already booed its painter — under the German title that states its meaning: The Scream of Nature."
+  },
+  {
+   "id": "wrk-kristiania",
+   "ring": "work",
+   "title": "Kristiania, 1895 — the sanity debate",
+   "date": "1895-10-01",
+   "text": "When The Scream was first shown in Norway, at Blomqvist Kunsthandel in Kristiania in the autumn of 1895, the reception was fury. The work was attacked in the press, and at a discussion evening in the Students' Association the young medical student Johan Scharffenberg publicly argued — with Munch believed present — that the paintings proved their maker was not of sound mind. The National Museum's research treats that evening as the likely catalyst for the sentence Munch afterwards pencilled into the painting's sky. The episode is filed plainly because it is the hinge between the picture and its inscription: the criticism was not of the work's skill but of the painter's sanity, and the painter answered it on the canvas."
+  },
+  {
+   "id": "wrk-inscription",
+   "ring": "work",
+   "title": "The sentence in the sky",
+   "date": "1895-01-01",
+   "text": "In the upper left corner of the 1893 painted version, written in pencil on top of the finished paint, in letters so small they are easy to miss, stands a sentence in Norwegian: 'Kan kun være malet af en gal Mand!' — 'Could only have been painted by a madman!' It is the only writing on any version of The Scream, and for most of a century nobody could say whose it was. The pencil sits on the paint's surface, so it was added after the picture was complete. Everything else about it — the hand, the date, the intention — had to be established by research, and the research took until 2021. The sentence and its investigation occupy the next three points of this ring."
+  },
+  {
+   "id": "wrk-vandal",
+   "ring": "work",
+   "title": "A century of the vandal theory",
+   "date": "1904-01-01",
+   "text": "The inscription was first noticed in 1904, when the painting was exhibited in Copenhagen and a Danish critic remarked on it. The standing assumption for the century that followed was that some outraged spectator had scribbled it — an act of vandalism by an offended viewer, preserved by accident. Gerd Woll's catalogue raisonné of Munch's paintings (2008), the standard scholarly inventory, still recorded the sentence on that footing. The vandal theory had a quiet logic: the words sounded like the Kristiania critics, not like the painter. What nobody had done, in a hundred years, was compare the handwriting."
+  },
+  {
+   "id": "wrk-finding",
+   "ring": "work",
+   "title": "2021 — the hand is Munch's own",
+   "date": "2021-02-22",
+   "text": "The question was closed by Norway's National Museum during the conservation research for its new building. Infrared photography made the faint pencil legible — the carbon lines standing clear of the paint — and curator Mai Britt Guleng, with conservator Thierry Ford and the Munch Museum's research librarian Lasse Jacobsen, compared the sentence letter by letter against Munch's handwriting in his diaries and letters, quirks and all, down to the distinctive N and the final D. The conclusion, announced on 22 February 2021, was stated without hedging: 'The writing is without a doubt Munch's own.' The script's smallness argued the same way — a vandal writes to be seen; this was written to be found, if at all, by looking closely."
+  },
+  {
+   "id": "wrk-occasion",
+   "ring": "work",
+   "title": "Why he wrote it — a reconstruction",
+   "date": "2021-02-22",
+   "text": "When and why remain reconstruction, and the museum presents them as such. The likely moment, on Guleng's argument, is 1895 or shortly after — the season of the Kristiania showing and Scharffenberg's public judgment on Munch's mind. On that reading the sentence is the critics' own verdict, taken up by the painter and written back onto his most attacked picture in the smallest hand he could manage: an irony kept at pencil scale, where almost nobody would ever see it. Two facts discipline the romance. Munch could have painted the words out at any time, and never did. And the finding settles the hand, not the motive — the brain files the motive as the museum files it: probable, argued, and open."
+  },
+  {
+   "id": "wrk-materials",
+   "ring": "work",
+   "title": "Cardboard and thin paint — the fragile object",
+   "date": "1893-12-01",
+   "text": "The most famous painting of anxiety is made of almost nothing. The 1893 version is oil, tempera, pastel and crayon on unprimed cardboard, the board left bare or thinly covered in places — its brown showing through the road and the landscape — at 91 by 73.5 centimetres. Pastel and crayon sit on the surface rather than in it; cardboard warps, drinks moisture, and tears. This material poverty is not a footnote to the work's biography but a condition of it: every later event in this brain — the thefts, the recoveries, the display regimes, the chemistry of the Fading ring — happens to an object with the constitution of a manuscript, not a monument."
+  },
+  {
+   "id": "ver-four",
+   "ring": "versions",
+   "title": "Four versions, one motif",
+   "date": "1910-01-01",
+   "text": "The Scream is not one picture but four, made across seventeen years: two in paint and two in pastel, all between 1893 and about 1910, plus a lithograph that is a fifth statement of the motif in black and white. Three of the four hang in Oslo — two at the Munch Museum, one at the National Museum — and the fourth, the 1895 pastel, is the only one in private hands. They seldom travel and are rarely seen together. The world's image of The Scream is a composite of all of them, but each object has its own biography, its own theft or sale or chemistry, and this ring keeps them separate, as the record does."
+  },
+  {
+   "id": "ver-pastel1893",
+   "ring": "versions",
+   "title": "1893, pastel — the Munch Museum's first draft",
+   "date": "1893-01-01",
+   "text": "The pastel of 1893, now at the Munch Museum in Oslo, may be the earliest execution of the composition — the version in which Munch first mapped the scene whole: road, railing, fjord, sky, and the turned figure. MoMA's scholarship reads the painted version as depending on this pastel, a first draft of the idea; the order of the two 1893 versions is debated and is filed open on the Questions ring. What is not debated is the pastel's standing as a full statement, not a sketch: the motif arrives in it complete, in the dry, matte medium that would carry two of the four versions."
+  },
+  {
+   "id": "ver-tempera1893",
+   "ring": "versions",
+   "title": "1893, paint — the National Museum's version",
+   "date": "1910-01-01",
+   "text": "The painted 1893 version — oil, tempera, pastel and crayon on cardboard — is the most reproduced of the four and the one the world means by The Scream. It came to the National Gallery in Oslo in 1910 as the gift of the industrialist and collector Olaf Schou, and hangs today in the National Museum's new building. It is the version that carries the pencil inscription in its sky, and the version that was stolen in 1994. Its biography is the fullest of the four: debut in Berlin, the Kristiania scandal, the sentence, the theft, the sting, the infrared cameras — the whole file of this brain runs through this one sheet of cardboard."
+  },
+  {
+   "id": "ver-pastel1895",
+   "ring": "versions",
+   "title": "1895, pastel — the private version",
+   "date": "1895-01-01",
+   "text": "The pastel of 1895 is the only Scream that can be owned. It was painted probably for Arthur von Franquet, a German coffee merchant and collector, and it is the most finished of the pastels — and the only version whose frame speaks. Around the image Munch painted, in red, the prose poem of the walk, ending with the words: 'I felt the great Scream in Nature.' Where the 1893 painting hides eight pencilled words in a corner of its sky, the 1895 pastel publishes the whole text on its frame, signed with his initials — the same impulse at the opposite scale: the moment, annotated by its maker, for whoever would look."
+  },
+  {
+   "id": "ver-tempera1910",
+   "ring": "versions",
+   "title": "c. 1910, paint — the last return",
+   "date": "1910-01-01",
+   "text": "The second painted version, in tempera on board at the Munch Museum, dates from about 1910, when Munch — in his late forties, after the breakdown and clinic treatment of 1908–09 that reorganised his life — revisited a series of his earlier compositions. It is the motif painted by an older man: the same road and sky, restated. Its later biography is the darkest of the four. It was the version taken at gunpoint in 2004 and missing for two years; it came home with moisture damage that still marks it; and it is the version whose cadmium yellows are now the subject of the conservation science filed on the Fading ring. It is seldom exhibited, and lives mostly in the dark."
+  },
+  {
+   "id": "ver-lithograph",
+   "ring": "versions",
+   "title": "The 1895 lithograph — the image goes out",
+   "date": "1895-12-01",
+   "text": "In 1895 Munch translated the motif into lithography, in Berlin. Stripped of the Symbolist colour, the composition survives on line alone — and gains force by it: the black-and-white figure is, if anything, more spectral than the painted ones. Some impressions carry his sentence printed beneath the image in German: 'Ich fühlte das grosse Geschrei durch die Natur' — I felt the great scream through nature. The print appeared in the Paris periodical La Revue Blanche on 1 December 1895. The lithograph is how the image travelled in Munch's own lifetime, and the seed of everything on the Second Life ring: The Scream was a reproduced image before it was a famous painting."
+  },
+  {
+   "id": "ver-stone",
+   "ring": "versions",
+   "title": "The ground-down stone",
+   "date": "1895-01-01",
+   "text": "The lithograph's scarcity is an accident of housekeeping. Munch left the stone with his Berlin printer, and before he returned for it the stone had been ground down for reuse — no further impressions could ever be pulled. Only about forty-five impressions survive from the printing that was done, a few of them hand-coloured by Munch. The episode is filed because it is the motif's first lesson in its own economics: the image that would become the most reproduced in modern art began its print life as a small, closed, accidental edition, its matrix destroyed by a printer who needed the stone."
+  },
+  {
+   "id": "ver-olsen",
+   "ring": "versions",
+   "title": "The Olsen provenance — the pastel's keepers",
+   "date": "1937-01-01",
+   "text": "After von Franquet, the 1895 pastel passed, by 1937, to Thomas Fredrik Olsen, the Norwegian shipping magnate who was Munch's friend, neighbour and patron, and who assembled one of the great Munch collections. The sale record reports that Olsen's Munch pictures were hidden through the war years of the occupation; what is certain is that the pastel stayed in the family's hands for three-quarters of a century, little seen, while its three siblings hung in museums. His son Petter Olsen — who had, in his own words, lived with the work all his life — brought it to market in 2012. The pastel's privacy is part of its record: the most valuable version is the one the public has seen least."
+  },
+  {
+   "id": "ver-sale",
+   "ring": "versions",
+   "title": "2 May 2012 — the record price",
+   "date": "2012-05-02",
+   "text": "On 2 May 2012, at Sotheby's in New York, the 1895 pastel was sold for $119,922,600 — at that moment the highest price ever paid for a work of art at auction, surpassing the record held by Picasso's Nude, Green Leaves and Bust. The bidding opened at $40 million and ran twelve minutes. The consignor was Petter Olsen, who directed the proceeds to his Ramme Gaard project — a museum, art centre and hotel at Hvitsten dedicated to Munch — and the buyer, anonymous on the night, was later reported in the press as the financier Leon Black. The record has since been surpassed, and this brain files it as what it was: the price of the icon, at its peak, for the one version that could be bought."
+  },
+  {
+   "id": "ver-moma",
+   "ring": "versions",
+   "title": "MoMA, 2012–13 — the pastel's public season",
+   "date": "2012-10-24",
+   "text": "After the sale, the 1895 pastel was lent to the Museum of Modern Art in New York, where it was displayed from October 2012 to April 2013 — the version's one extended public season, and the only time any Scream has been shown in America at such length. For six months the private picture hung in the world's most visited modern museum, guarded and queued for, while its three siblings stayed home in Oslo. Then the loan ended and the pastel returned to private life. The episode is the pastel's whole modern biography in miniature: a record price, a brief blaze of access, and a door closing — with the question of its next appearance filed open."
+  },
+  {
+   "id": "ver-travel",
+   "ring": "versions",
+   "title": "The versions that never travel",
+   "date": "2022-06-11",
+   "text": "The three Oslo versions effectively do not move. Their materials — pastel, crayon, thin tempera on cardboard and board — make every journey a conservation risk, and the thefts wrote the risk into policy: the National Museum's and the Munch Museum's Screams stay home, under the regimes filed on the Fading ring, and the world comes to them. The consequence is a strange geography of fame: the most recognised image in modern art can be seen in the original in exactly one city, in two buildings a short walk apart — and even there, the 1910 version is shown only rarely, resting in storage between appearances."
+  },
+  {
+   "id": "thf-1994-morning",
+   "ring": "thefts",
+   "title": "Olympics morning — 12 February 1994",
+   "date": "1994-02-12",
+   "text": "The first theft was timed to a nation's distraction. On 12 February 1994 — the opening day of the Winter Olympics at Lillehammer, with Norway's attention and its police leadership turned north — two men came to the National Gallery in Oslo at about half past six in the morning. The gallery's Scream had been moved to a lower, street-facing gallery as part of the Olympic festivities, a gesture of hospitality to the world's visitors. A ladder went up against the wall, a window was smashed, and the most famous painting in Norway was cut from its wire. The whole intrusion was recorded by the security cameras the thieves had counted on being watched too late."
+  },
+  {
+   "id": "thf-1994-fifty",
+   "ring": "thefts",
+   "title": "Fifty seconds — and a thank-you note",
+   "date": "1994-02-12",
+   "text": "The break-in took about fifty seconds. One man through the window, the painting snipped free with wire cutters, down the ladder and gone — and left behind, on the gallery floor, a postcard bearing the sentence that made the theft famous: 'Takk for dårlig sikring' — 'Thanks for the poor security.' The note did the thieves' work twice over: it mocked the museum in the world's press, and it told the truth about the arrangements — a national treasure hung by a wire beside a ground-floor window, on a morning when the country's eyes were elsewhere. The painting was undamaged by the taking; it was simply, briefly, gone."
+  },
+  {
+   "id": "thf-1994-frame",
+   "ring": "thefts",
+   "title": "Frame pieces in Nittedal — and a false claim",
+   "date": "1994-03-01",
+   "text": "The investigation's first physical evidence was the painting's frame, pieces of which were found at Nittedal, north of Oslo. Its strangest episode was a claim: days after the theft, a Norwegian anti-abortion group announced that it could have the painting returned if Norwegian television broadcast an anti-abortion film. The claim was investigated and proved false — an attempt to rent the theft's publicity. The episode is filed because it set the pattern the police would face all spring: the painting was unsellable and priceless at once, so everyone with an agenda tried to speak for its captors, and the only message that mattered — the ransom demand — arrived in March."
+  },
+  {
+   "id": "thf-1994-ransom",
+   "ring": "thefts",
+   "title": "The million-dollar demand, refused",
+   "date": "1994-03-03",
+   "text": "On 3 March 1994 the demand came: one million dollars for the painting's return. The gallery refused to pay — officially for want of proof that the demand was genuine, and in substance because paying ransoms for national treasures is a policy with no end. The refusal was a gamble with a sheet of painted cardboard as the stake: a refused ransom can end in a bonfire. It did not, because the thieves' problem was the mirror of the museum's. They held an object that every police force in Europe could recognise and no legitimate buyer could touch; its value existed only if it went home. That shared trap is what made the next move — the sting — possible."
+  },
+  {
+   "id": "thf-1994-sting",
+   "ring": "thefts",
+   "title": "The sting — a Getty buyer who did not exist",
+   "date": "1994-05-07",
+   "text": "The recovery was theatre answering theatre. Norwegian police, assisted by the British police's art squad (Scotland Yard's SO10) and using the Getty Museum as the cover story, fielded an undercover officer posing as a Getty buyer, who negotiated the thieves down from the ransom to a reported $250,000. On 7 May 1994 the painting was recovered — undamaged — at a hotel in Åsgårdstrand, the seaside town where Munch himself had kept a cottage and painted for decades. The detail is in every account because it is irresistible, and it is also true: the stolen Scream surfaced, after eighty-four days, in the one town in Norway most soaked in its painter's life."
+  },
+  {
+   "id": "thf-1994-trial",
+   "ring": "thefts",
+   "title": "Convictions — and the appeal that undid them",
+   "date": "1996-01-01",
+   "text": "In January 1996 four men were convicted in connection with the theft, among them Pål Enger — named here as the public court record names him — who was sentenced to six years and three months and who had been convicted in 1988 of stealing another Munch, the Love and Pain, from the Munch Museum. Then the case turned on its own machinery: the convictions were overturned on appeal, on legal grounds arising from the sting — the British undercover agents had entered Norway under false identities. The record therefore stands in two parts that this brain does not merge: a theft solved and a painting recovered undamaged, and a prosecution that the courts, in the end, would not sustain."
+  },
+  {
+   "id": "thf-2004-morning",
+   "ring": "thefts",
+   "title": "Sunday morning at Tøyen — 22 August 2004",
+   "date": "2004-08-22",
+   "text": "The second theft was the first one's opposite: not stealth at dawn but force at midday. On Sunday 22 August 2004, during opening hours at the Munch Museum in Tøyen, Oslo, two masked men entered the galleries, one of them armed, threatened the staff, and took two paintings off the walls in front of the visitors: the c. 1910 Scream and the Madonna of 1894. There was no ladder, no window, no fifty seconds of darkness — the works were lifted down in a room full of witnesses and carried out to a waiting car. The museum's treasures, like the National Gallery's a decade before, were secured by little more than wire and assumption."
+  },
+  {
+   "id": "thf-2004-photo",
+   "ring": "thefts",
+   "title": "The bystander's photograph",
+   "date": "2004-08-22",
+   "text": "What fixed the 2004 theft in the world's memory was not a note but a photograph: a bystander outside the museum photographed the robbers as they loaded the paintings into their getaway car — the framed Scream visible in a thief's hands in broad daylight. The image ran in newspapers worldwide within the day. The car and the paintings' broken frames were later found in Oslo; the pictures themselves had vanished. The photograph is filed as a document, not an illustration: it is the reason this theft, unlike 1994's, was never a mystery of method. Everyone saw how it was done. Nobody knew where the paintings were."
+  },
+  {
+   "id": "thf-2004-missing",
+   "ring": "thefts",
+   "title": "Two years missing — the burned-painting rumour",
+   "date": "2005-06-01",
+   "text": "The paintings were gone for two years, and the silence filled with the worst hypothesis: that the robbers, unable to sell the world's most recognisable pictures, had burned them to destroy the evidence. Arrests were made — a suspect was detained in April 2005 — without the pictures surfacing. On 1 June 2005 the City of Oslo offered a reward of two million kroner for information leading to their recovery. Meanwhile the Munch Museum closed for ten months for a complete security overhaul. The file for those years is a record of institutional dread: two masterpieces unaccounted for, a reward unanswered, and a rumour that could neither be believed nor dismissed."
+  },
+  {
+   "id": "thf-2004-trial",
+   "ring": "thefts",
+   "title": "The 2006 trial",
+   "date": "2006-05-01",
+   "text": "Six men went on trial in early 2006, charged variously with planning or taking part in the robbery. In May 2006 three were convicted and sentenced to between four and eight years in prison; two of the convicted — Bjørn Hoen and Petter Tharaldsen, named as the public court record names them — were also ordered to pay the City of Oslo 750 million kroner in compensation, a sum calibrated to the paintings' value rather than to any prospect of payment. The trial concluded while the paintings were still missing: the court could punish the robbery but could not produce the pictures, and the verdicts settled everything about the crime except the only thing anyone wanted to know."
+  },
+  {
+   "id": "thf-2004-recovery",
+   "ring": "thefts",
+   "title": "31 August 2006 — recovered, circumstances undisclosed",
+   "date": "2006-08-31",
+   "text": "On 31 August 2006, Norwegian police announced that a police operation had recovered both The Scream and the Madonna. The circumstances of the recovery were not revealed — not then, and not in the years since; the file's one deliberate silence, filed open on the Questions ring. What the police gave the press was certainty and relief. Police chief Iver Stensrud, in his public role, told the news conference: 'We are 100 percent certain they are the originals. The damage was much less than feared.' After two years of the burned-painting rumour, the pictures existed. The question that remained was what the two years had done to them."
+  },
+  {
+   "id": "thf-2004-damage",
+   "ring": "thefts",
+   "title": "The damage — and the five-day showing of the wounds",
+   "date": "2006-09-27",
+   "text": "The damage was real and specific. The Scream had moisture damage at its lower-left corner; the Madonna had tears along its right side and two holes in the figure's arm. Before conservation began, the Munch Museum did something unusual: from 27 September 2006 it put the damaged paintings on public display for five days, and 5,500 people came to look at the wounds. The showing was a kind of testimony — the city examining what had been done to its pictures before the restorers set to work. The conserved pair returned to display together on 23 May 2008, in the exhibition 'Scream and Madonna — Revisited'; but the Scream's moisture stain, as the Fading ring records, was judged beyond justifiable repair, and remains in its surface."
+  },
+  {
+   "id": "thf-security",
+   "ring": "thefts",
+   "title": "After the thefts — the security era",
+   "date": "2008-05-23",
+   "text": "The two thefts permanently changed the conditions under which the originals exist. The Munch Museum's ten-month closure and overhaul after 2004, the National Museum's own regimes, the end of lending, the choreography of guards, glass, alarms and climate that now surrounds four sheets of cardboard — all of it descends from a ladder in 1994 and a handgun in 2004. The 1994 note thanked the museum for its poor security as a joke; the institutions took it as a specification. This brain files the security era as part of the works' biography: The Scream the world may look at now hangs inside the answer to its own thefts."
+  },
+  {
+   "id": "sci-cadmium",
+   "ring": "science",
+   "title": "Cadmium yellow — the sunset's pigment",
+   "date": "2020-05-15",
+   "text": "The reds of Munch's sky get the attention, but the sunset's heart is a yellow: cadmium yellow, the cadmium sulfide pigment that nineteenth- and early twentieth-century painters — Van Gogh, Matisse, Ensor, Munch — reached for when they wanted light itself. In the c. 1910 Scream, Munch used it for the sky's blaze and for the figure's neck. Cadmium sulfide is also a semiconductor with a weakness: under the wrong conditions it oxidises, and the brilliant yellow degrades toward white compounds. The science of The Scream's survival is therefore the science of one pigment — and because the same pigment carries so many modern masterpieces, the painting became a test case for a whole era's chemistry."
+  },
+  {
+   "id": "sci-fading",
+   "ring": "science",
+   "title": "The yellows are going white",
+   "date": "2020-05-15",
+   "text": "The change is visible to any careful eye. In the 1910 version, the cadmium-yellow brushstrokes of the sunset sky and of the figure's neck have altered toward off-white — the fire cooling, chemically, into ash — while the thick yellow paint of the lake in the foreground is flaking and losing its surface. The 1893 version shows its own parallel decay, examined by a different laboratory. Filed plainly: the most famous sunset in art is fading, measurably, in both painted versions, and the process is not an aesthetic judgment but a chemical measurement, made on the paintings' surfaces and published in the conservation literature."
+  },
+  {
+   "id": "sci-monico",
+   "ring": "science",
+   "title": "The 2020 study — MOLAB, synchrotron, mock-ups",
+   "date": "2020-05-15",
+   "text": "The definitive investigation was published on 15 May 2020 in Science Advances by Letizia Monico and an international team, studying the Munch Museum's c. 1910 version. The method had three arms: in-situ, non-invasive spectroscopy on the painting itself by the MOLAB mobile laboratory; synchrotron X-ray micro-spectroscopy at the European Synchrotron (ESRF) on a micro-sample from the painting; and artificially aged mock-ups — test paints made and degraded in the laboratory so the chemistry could be watched rather than inferred. The study is the Fading ring's anchor document: peer-reviewed, instrument-based, and specific about mechanisms rather than impressions."
+  },
+  {
+   "id": "sci-moisture",
+   "ring": "science",
+   "title": "Moisture and chlorides — not light",
+   "date": "2020-05-15",
+   "text": "The finding overturned the obvious suspect. The oxidation of cadmium sulfide to white cadmium sulfate and sulfites is driven, the study showed, primarily by moisture, and promoted by mobile chlorine compounds present as impurities in the historical pigment — Munch's cadmium yellow was not a pure material. Light, the usual villain of conservation, played only a minor role. The counterintuitive result rewrote the painting's care: darkness alone would not save it, because darkness was never the main threat. Humidity was. A painting famous for a scream turned out to be dying of damp — which is also, not coincidentally, what its two stolen years had threatened it with."
+  },
+  {
+   "id": "sci-mockups",
+   "ring": "science",
+   "title": "Munch's own paint tube, aged in a laboratory",
+   "date": "2020-05-15",
+   "text": "The mock-ups carried the proof. The team made test paints from an early twentieth-century cadmium yellow powder and from a tube of cadmium yellow oil paint that had belonged to Munch himself, then aged them under controlled conditions. At high relative humidity — 95 percent — the paint degraded in light and in darkness alike. At moderate humidity — 45 percent — it stayed stable even in the light. The experiment's elegance is filed as part of the record: the artist's own paint, drawn from his own tube a century on, demonstrated in a laboratory the conditions under which his sunset survives — and the conditions under which it does not."
+  },
+  {
+   "id": "sci-1893study",
+   "ring": "science",
+   "title": "The 1893 version's parallel decay",
+   "date": "2020-02-01",
+   "text": "The National Museum's 1893 version is fading by a different road. Research on its cadmium yellows — including work at the Scientific Analysis of Fine Art laboratory in New York, reported in February 2020 — found the pigment degrading toward whitish cadmium carbonate, growing microscopic crystals that dull the surface: a different chemistry from the 1910 version's sulfate route, toward the same destination. Two paintings, two laboratories, two mechanisms, one conclusion — the sunset is leaving both of them. The difference matters to conservators, because a treatment aimed at one mechanism does nothing for the other; the versions must be saved separately, each on its own chemistry."
+  },
+  {
+   "id": "sci-stain",
+   "ring": "science",
+   "title": "The stain they chose to keep",
+   "date": "2008-01-01",
+   "text": "Conservation is also the discipline of refraining. When the 1910 Scream came home in 2006, its moisture-damaged lower-left corner presented a choice: intervene, and risk the intervention's own damage, or stabilise and leave the mark. In 2008 the Munch Museum's head of conservation, Mette Havrevold, stated the decision in public: treating the stain could make matters worse, and it would remain. The painting that returned to view that May therefore carries its biography in its surface — the theft is legible in the object, deliberately, forever. This brain files the decision as the Fading ring's ethic in one act: preservation sometimes means keeping the wound."
+  },
+  {
+   "id": "sci-storage",
+   "ring": "science",
+   "title": "A life in the dark, at fifty percent",
+   "date": "2020-05-15",
+   "text": "The 1910 version's present life follows from the science. Because it is so delicate, it is seldom exhibited; between rare appearances it is kept in protected storage, in low light, at about 50 percent relative humidity and a cool, steady temperature — the regime the Monico study's numbers dictate. The paradox is filed without decoration: the version whose sunset is most studied is the one the public can least often see. The painting's fame runs on reproductions; the original rests in a dark, damp-proof room in Oslo, its yellows holding — for now — at the humidity the laboratory prescribed."
+  },
+  {
+   "id": "sci-cardboard",
+   "ring": "science",
+   "title": "Cardboard — the support is the risk",
+   "date": "1893-12-01",
+   "text": "Three of the four versions are on cardboard or board, and the fourth is on board too — none is on canvas. Cardboard is acidic, hygroscopic and mechanically weak; pastel and crayon rest on it rather than binding into it; thin tempera cracks as the board breathes with the weather of a room. The support explains the whole conservation posture of the Scream file: why the versions do not travel, why humidity is the enemy, why a theft's two hidden years were feared as a death sentence, and why the objects are handled with the protocol of manuscripts. The Fading ring begins from this fact: the paintings' fragility is not an accident of age but a property of their making."
+  },
+  {
+   "id": "sci-endowment",
+   "ring": "science",
+   "title": "The Idemitsu endowment — the theft's institutional legacy",
+   "date": "2008-01-01",
+   "text": "Recovery had a budget line. In 2008 Idemitsu Petroleum Norge committed four million kroner to the conservation, research and presentation of The Scream and the Madonna — the two paintings stolen in 2004 — funding the scientific and public work that their return required. The endowment is filed here because it belongs to the science: the 2004 theft's most durable product was not the crime's notoriety but a funded programme of conservation, of which the great cadmium study of 2020 is a descendant. What the thieves took in minutes, an institution paid to understand for decades."
+  },
+  {
+   "id": "sci-homes",
+   "ring": "science",
+   "title": "Two new buildings — architecture as conservation",
+   "date": "2022-06-11",
+   "text": "The versions' final homes were built around the science. The Munch Museum's new building at Bjørvika, MUNCH, opened on 22 October 2021; the National Museum's new building opened on 11 June 2022 — each with the climate systems, secure galleries and conservation laboratories that the Scream file's history demanded. It was the preparation for the National Museum's move that produced the inscription research of 2021: the hand in the sky was identified because the painting was being studied for its journey across town. The buildings are the security era and the fading era built in stone — the two thefts and the chemistry, answered architecturally."
+  },
+  {
+   "id": "ico-recognition",
+   "ring": "icon",
+   "title": "Second only to the Mona Lisa",
+   "date": "2012-05-02",
+   "text": "The standing assessment, in Sotheby's framing at the 2012 sale, is that The Scream is perhaps the most recognisable image in art and popular culture after the Mona Lisa. The ranking is informal — no registry measures recognisability — but the evidence for it is the rest of this ring: no other modern painting's central figure circulates so freely, so far from its source, still instantly identified. The Mona Lisa comparison is filed as the auction house's claim, endorsed by a century of behaviour: advertisers, cartoonists, filmmakers and protesters reach for the screaming head the way they reach for the Mona Lisa's smile, expecting to be understood without a caption, anywhere on earth."
+  },
+  {
+   "id": "ico-detached",
+   "ring": "icon",
+   "title": "The face, detached",
+   "date": "1895-12-01",
+   "text": "The icon's precondition is amputation. The figure circulates alone — head and hands, severed from the bridge, the fjord, the sunset and the friends — and loses nothing by it: the head by itself still says the whole picture. That detachability is a property of the design: the figure was already a sign in 1893, a shape reduced until it could be read at any size, in any medium, by anyone. Every parody on this ring depends on it. A painting whose meaning required its landscape could not have become a mask, an emoji and a logo; The Scream's meaning was always concentrated in the face, waiting to be cut out."
+  },
+  {
+   "id": "ico-warhol",
+   "ring": "icon",
+   "title": "Warhol, 1984 — pop's blessing",
+   "date": "1984-01-01",
+   "text": "In 1984 Andy Warhol made a series of screenprints after Munch — The Scream (After Munch) among them — re-drawing the motif in pop's flat colours and hard contours. The gesture mattered beyond homage: the artist who had made reproduction itself the subject of art certified Munch's figure as a found icon, raw material for the image economy. Warhol's Screams are the hinge of this ring — the moment the motif passed, with the blessing of the twentieth century's great reproducer, from a painting that is reproduced into an image whose native state is reproduction."
+  },
+  {
+   "id": "ico-ghostface",
+   "ring": "icon",
+   "title": "Ghostface — the horror mask",
+   "date": "1996-01-01",
+   "text": "The figure's largest audience never saw a painting. The white, gaunt, open-mouthed mask of the Ghostface killer — a commercial Halloween design by Fun World, adopted by Wes Craven's film Scream (1996) and its franchise — is widely identified with Munch's figure: the same elongated skull, the same hollow eyes, the same oval of a mouth. The identification is the culture's, not a documented design brief, and this brain files it as such. But the resemblance did the work: for a generation, the face of anxiety in art became, simultaneously and uncredited, the face of horror at the movies — each sighting reinforcing the other."
+  },
+  {
+   "id": "ico-emoji",
+   "ring": "icon",
+   "title": "The emoji — 😱",
+   "date": "2010-01-01",
+   "text": "The figure has a key on every phone. The emoji 'Face Screaming in Fear' — hands pressed to cheeks, mouth open in an oval — entered Unicode in 2010 and is popularly read as The Scream rendered for text messages; Norway's National Museum itself notes, in its account of the motif's spread, that the figure has its own emoji. The emoji's designers left no statement this brain can file as a documented source, so the link is recorded as the culture's reading, not a citation. Either way, the fact stands: a 120-year-old pastel figure now punctuates the world's sentences, billions of times a year, as the standard pictogram of alarm."
+  },
+  {
+   "id": "ico-parody",
+   "ring": "icon",
+   "title": "The parody record — shorthand for anxiety",
+   "date": "2000-01-01",
+   "text": "Around the famous appropriations spreads the general record: posters, album covers, advertisements, editorial cartoons, The Simpsons' gags, the widely noted echo of the figure's pose on the Home Alone poster — the pose of a small boy, hands to cheeks, screaming. Parody at this scale is a cultural document in itself: it certifies that the reference needs no explanation in any country, and that the meaning carried is always the same — anxiety, alarm, the feeling of the world screaming. The parodies are filed here as evidence, the way the brain files reviews: not as art history's ornaments, but as the measurable reach of a cardboard painting in Oslo."
+  },
+  {
+   "id": "ico-protest",
+   "ring": "icon",
+   "title": "The protest placard",
+   "date": "2000-01-01",
+   "text": "The figure also marches. The National Museum's own account of the motif's afterlife lists political posters alongside horror films in its range, and the record bears it out: the screaming head recurs on protest signs and campaign imagery wherever a cause wants a face for dread — of war, of debt, of climate. The borrowing is the diary's revenge on the caption-writers: on the placards the scream is usually not the figure's but the world's, nature's or the public's — Munch's genitive restored by anonymous sign-painters who had likely never heard of Der Schrei der Natur. Filed as cultural record: the icon at work, unlicensed and unmistakable."
+  },
+  {
+   "id": "ico-merch",
+   "ring": "icon",
+   "title": "The museum shop — the reproduction economy",
+   "date": "2021-10-22",
+   "text": "The originals rest in the dark; the copies work for a living. The Scream's image sells the museums that guard it — on the posters, books, scarves and mugs through which institutions like MUNCH and the National Museum convert fame into the income that pays for conservation. The economy is circular and this brain files it whole: the fragile cardboard funds its own protection by being infinitely reproducible everywhere except in fact. A visitor to Oslo can carry the sunset home on a tote bag in colours the original no longer has — the copy preserving, in commerce, the brilliance the chemistry is taking from the paint."
+  },
+  {
+   "id": "ico-meme",
+   "ring": "icon",
+   "title": "A meme before memes",
+   "date": "1895-12-01",
+   "text": "The spread did not begin with the internet; it began with Munch's own printmaking. The lithograph of 1895 and its publication in La Revue Blanche put the face into circulation across Europe while the paintings were still scandalous novelties, and the twentieth century's critics registered the result early — the image was already being called one of the most incisive of its era generations before social media. The Second Life ring therefore opens its chronology in 1895, not 1995: The Scream is not a painting that became a meme. It is a meme — in the strict sense, a self-copying cultural unit — that has paintings attached."
+  },
+  {
+   "id": "ico-paradox",
+   "ring": "icon",
+   "title": "The paradox — the copy immortal, the originals mortal",
+   "date": "2026-11-30",
+   "text": "This ring's points sum to the paradox the whole brain documents. The most copied face in art belongs to four objects of thin paint and pastel on cardboard, three of which sit in two buildings in Oslo and one in private hands, shown rarely, travelling never, their yellows measurably fading in the dark. The copy cannot be stolen, cannot fade, cannot be ransomed; it multiplies for free forever. The originals have been stolen twice, recovered twice, and are being conserved against chemistry itself. Fame, in this file, is not a property of the paintings. It is a property of the face — and the paintings are its increasingly fragile evidence."
+  },
+  {
+   "id": "qst-sky",
+   "ring": "questions",
+   "title": "What did he see in the sky?",
+   "date": "2018-07-01",
+   "text": "OPEN. Krakatoa's volcanic afterglow, remembered from the red winters of 1883–84; a rare display of nacreous clouds over the fjord; or a sunset that was never only weather, described by a mind already in the state the diary records. The documents support the experience, not the optics: the diary is a text, not an instrument reading, and no observation of that evening's sky survives. The meteorologists' colour analysis currently favours the mother-of-pearl clouds; the astronomers' archives keep Krakatoa in play; Munch scholarship notes that an expressive painter's sky need not report any sky at all. The brain files the question open because the evidence cannot close it."
+  },
+  {
+   "id": "qst-first",
+   "ring": "questions",
+   "title": "Which 1893 version came first?",
+   "date": "1893-01-01",
+   "text": "OPEN. Two versions of The Scream are dated 1893 — the pastel at the Munch Museum and the painted version at the National Museum — and their order is debated. MoMA's reading makes the pastel the composition's first mapping, the painting its dependent; the painted version's authority — it is the one inscribed, stolen and reproduced — pulls the other way. The question is not pedantry: whichever came first is the moment the figure turned to face us, and the other is the first copy Munch ever made of his own icon. The record, as it stands, dates both to the same year and orders neither."
+  },
+  {
+   "id": "qst-figure",
+   "ring": "questions",
+   "title": "Whose face is it? — the mummy hypothesis",
+   "date": "1978-01-01",
+   "text": "OPEN. In 1978 Robert Rosenblum proposed a source for the figure: a Peruvian mummy, bound in the foetal crouch with its hands at its face, of the kind Munch could have seen displayed at the Exposition Universelle in Paris in 1889. In 2004 the scholar Marzia Mannucci argued instead for a mummy in Florence's museum of natural history — a variant disputed on chronology, since Munch's documented Florence visit came after The Scream was painted. The resemblance is striking and the documentation is absent: no writing of Munch's mentions a mummy. The brain files the hypothesis visible, attributed, and unproven — the figure's source, if it has one, remains open."
+  },
+  {
+   "id": "qst-occasion",
+   "ring": "questions",
+   "title": "When exactly did he write the sentence — and what did he mean by it?",
+   "date": "2021-02-22",
+   "text": "OPEN. The 2021 finding settled the hand and opened everything else. The National Museum's reconstruction places the pencilling in 1895 or shortly after, answering the Kristiania critics — but no dated document fixes the moment, and the motive admits several readings that the evidence cannot separate: irony at the critics' expense, defiance, a private joke, or a genuine piece of self-diagnosis by a painter who feared his family's illness in himself. The sentence is eight words long and the file on its meaning is a century deep. The brain files the hand as fact and the occasion as the museum files it — argued, probable, open."
+  },
+  {
+   "id": "qst-recovery2006",
+   "ring": "questions",
+   "title": "How were the paintings recovered in 2006?",
+   "date": "2006-08-31",
+   "text": "OPEN. On 31 August 2006 the police announced a successful operation and two recovered masterpieces, and declined — then and since — to say what the operation was. No account of who held the paintings for two years, where they were kept, or what brought them home has entered the public record. The silence may protect methods, informants or agreements; the record does not say. This brain files the gap exactly as it stands: the 2004 theft is the best-documented crime in this file and its ending is a closed door — a recovery with the circumstances permanently, deliberately undisclosed."
+  },
+  {
+   "id": "qst-pastel",
+   "ring": "questions",
+   "title": "Will the 1895 pastel be seen again?",
+   "date": "2013-04-29",
+   "text": "OPEN. Since the MoMA loan closed in April 2013, the only privately owned Scream has returned to private life. It may be lent again, sold again, bequeathed to a museum, or not seen in public for a generation; all of these are its owner's choices, and none is documented. The question is filed because the pastel is not a minor version — it is the most finished pastel, the framed poem's carrier, and for one season in New York the most visited Scream on earth. A quarter of the motif's originals are behind a door the record cannot open."
+  },
+  {
+   "id": "qst-sunset",
+   "ring": "questions",
+   "title": "How long does the sunset last?",
+   "date": "2020-05-15",
+   "text": "OPEN. The cadmium chemistry can be slowed — the dark, dry, cool regime now does so — but it cannot be reversed, and the 1893 version's carbonate route proceeds under its own conditions. Whether the painted Screams can ever again be travelling, ordinarily displayed paintings, or whether their future is the 1910 version's present — rare appearances from protective dark — is a conservation question without a current answer. The icon will not notice: the copies carry the full red sky forever. The originals carry what is left of it, and the brain files their remaining span as the file's most quietly open question."
+  },
+  {
+   "id": "qst-meaning",
+   "ring": "questions",
+   "title": "What is the scream?",
+   "date": "1892-01-22",
+   "text": "OPEN — the question the whole brain circles. The document is plain: a man at a railing felt a vast infinite scream pass through nature, and the picture's German title gives the scream to nature, not to him. The readings keep arriving anyway — existential dread, a mind's illness made visible, an age's anxiety, and, in the 2012 seller's framing, a statement about humanity's relation to nature — each generation captioning the figure with its own fear. This brain has filed the readings as readings and the document as the document. What the scream is, beyond what Munch wrote, it leaves where he left it: in the sky, unanswered."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "mom-diary",
+   "why": "The Core opens with the diary: the walk was written before it was painted, and the text is the motif's birth certificate."
+  },
+  {
+   "from": "mom-diary",
+   "to": "mom-walk",
+   "why": "The diary's small drama — three men walk, one stops — is the composition's whole structure."
+  },
+  {
+   "from": "mom-diary",
+   "to": "mom-place",
+   "why": "The entry describes a real, identified place: the road on Ekeberg above the Oslofjord."
+  },
+  {
+   "from": "mom-diary",
+   "to": "mom-retellings",
+   "why": "The diary entry is the first of a family of texts Munch kept rewriting for years."
+  },
+  {
+   "from": "mom-diary",
+   "to": "wrk-hearer",
+   "why": "The diary's words settle the work's central reading: the scream was felt passing through nature, not uttered by the figure."
+  },
+  {
+   "from": "mom-walk",
+   "to": "mom-place",
+   "why": "The walk happened at the Ekeberg railing; the place disciplines the picture's strangeness."
+  },
+  {
+   "from": "mom-walk",
+   "to": "mom-despair",
+   "why": "The stopped man appears first, still naturalistic, in Despair — the walk's first painted form."
+  },
+  {
+   "from": "mom-place",
+   "to": "mom-despair",
+   "why": "Despair paints this exact prospect: the road, the railing, the fjord below Ekeberg."
+  },
+  {
+   "from": "mom-place",
+   "to": "mom-asylum",
+   "why": "The asylum and slaughterhouse stood near this road — the ground of the scholars' suggestion."
+  },
+  {
+   "from": "mom-despair",
+   "to": "mom-turn",
+   "why": "Between Despair and The Scream the leaning man rotates to face the viewer — the motif's decisive edit."
+  },
+  {
+   "from": "mom-despair",
+   "to": "wrk-anxiety",
+   "why": "Despair and Anxiety are the Scream's sibling compositions, sharing its road and sky."
+  },
+  {
+   "from": "mom-turn",
+   "to": "wrk-figure",
+   "why": "The turn produced the figure: identity dissolved into the hairless, open-mouthed head."
+  },
+  {
+   "from": "mom-krakatoa",
+   "to": "mom-nacreous",
+   "why": "The two sky theories are rivals for the same sunset — volcanic afterglow against mother-of-pearl clouds."
+  },
+  {
+   "from": "mom-krakatoa",
+   "to": "qst-sky",
+   "why": "The Krakatoa theory is one of the answers the open question weighs and cannot close."
+  },
+  {
+   "from": "mom-nacreous",
+   "to": "qst-sky",
+   "why": "The nacreous-cloud analysis is the meteorologists' current candidate in the same open question."
+  },
+  {
+   "from": "mom-krakatoa",
+   "to": "wrk-image",
+   "why": "If the theory holds, the painting's banded red sky is a remembered atmospheric event, not an invention."
+  },
+  {
+   "from": "mom-nacreous",
+   "to": "wrk-image",
+   "why": "The colour analysis was performed on the painted sky itself — the image is the theory's evidence."
+  },
+  {
+   "from": "mom-asylum",
+   "to": "mom-panic",
+   "why": "The asylum suggestion and the panic reading both locate the scream's charge in Munch's family history of illness."
+  },
+  {
+   "from": "mom-asylum",
+   "to": "mom-diary",
+   "why": "Filed beside the diary precisely because the diary never mentions it — proximity is not testimony."
+  },
+  {
+   "from": "mom-panic",
+   "to": "qst-meaning",
+   "why": "The panic-attack reading is one of the interpretations the open question of meaning must hold as a reading."
+  },
+  {
+   "from": "mom-panic",
+   "to": "wrk-kristiania",
+   "why": "The Kristiania critics made the same move in 1895, publicly and hostilely: judging the painter's mind from the picture."
+  },
+  {
+   "from": "mom-retellings",
+   "to": "ver-pastel1895",
+   "why": "The fullest retelling is painted in red around the 1895 pastel's frame."
+  },
+  {
+   "from": "mom-retellings",
+   "to": "ver-lithograph",
+   "why": "The lithograph prints the text beneath the image — the retelling that travelled."
+  },
+  {
+   "from": "mom-returns",
+   "to": "ver-tempera1910",
+   "why": "The last return is the c. 1910 painted version, made by the older, clinic-treated Munch."
+  },
+  {
+   "from": "mom-returns",
+   "to": "mom-turn",
+   "why": "Each return re-approached the turned figure the studies of 1893 had produced."
+  },
+  {
+   "from": "mom-returns",
+   "to": "ver-four",
+   "why": "The seventeen years of returns are what the four versions, as a set, are the residue of."
+  },
+  {
+   "from": "core",
+   "to": "wrk-image",
+   "why": "The Core names the picture's machinery: the diagonal road against the waves of fjord and sky."
+  },
+  {
+   "from": "core",
+   "to": "wrk-inscription",
+   "why": "The Core carries the sentence in the sky — the finding that the hand was Munch's own is one of the file's hinges."
+  },
+  {
+   "from": "wrk-image",
+   "to": "wrk-figure",
+   "why": "The figure is built of the landscape's own curves — the image's two orders meet in its body."
+  },
+  {
+   "from": "wrk-image",
+   "to": "wrk-hearer",
+   "why": "The composition stages a hearer: one figure stopped by a sound the others do not register."
+  },
+  {
+   "from": "wrk-figure",
+   "to": "wrk-hearer",
+   "why": "The hands are at the ears, not the mouth — the figure's anatomy is the hearing reading's evidence."
+  },
+  {
+   "from": "wrk-figure",
+   "to": "qst-figure",
+   "why": "The figure's strangeness generated the mummy hypothesis, filed open."
+  },
+  {
+   "from": "wrk-hearer",
+   "to": "wrk-title",
+   "why": "The German title's genitive — the scream OF nature — is the hearing reading in three words."
+  },
+  {
+   "from": "wrk-hearer",
+   "to": "qst-meaning",
+   "why": "Even corrected, the reading leaves the open question: what the scream is remains unanswered."
+  },
+  {
+   "from": "wrk-title",
+   "to": "wrk-frieze",
+   "why": "The picture was titled and shown as part of the Frieze of Life's series on love, anxiety and death."
+  },
+  {
+   "from": "wrk-title",
+   "to": "ver-lithograph",
+   "why": "The lithograph prints the title's sentence in German beneath the image."
+  },
+  {
+   "from": "wrk-frieze",
+   "to": "wrk-anxiety",
+   "why": "Anxiety belongs to the Frieze's anxiety sequence beside The Scream — the crowd to its solo."
+  },
+  {
+   "from": "wrk-frieze",
+   "to": "wrk-debut",
+   "why": "The Frieze was first shown, in embryo, at the Berlin debut as a 'Study for a Series: Love'."
+  },
+  {
+   "from": "wrk-anxiety",
+   "to": "mom-walk",
+   "why": "Anxiety fills the walk's road with a crowd — the same stage, the stopped man multiplied."
+  },
+  {
+   "from": "wrk-debut",
+   "to": "wrk-kristiania",
+   "why": "Berlin's debut and Kristiania's scandal are the picture's two first receptions, two years and one reputation apart."
+  },
+  {
+   "from": "wrk-debut",
+   "to": "ver-tempera1893",
+   "why": "The version that debuted in Berlin in December 1893 is the National Museum's painted one."
+  },
+  {
+   "from": "wrk-kristiania",
+   "to": "wrk-inscription",
+   "why": "The sanity debate is the museum's identified catalyst for the pencilled sentence."
+  },
+  {
+   "from": "wrk-inscription",
+   "to": "wrk-vandal",
+   "why": "The sentence spent a century under the vandal assumption before its hand was examined."
+  },
+  {
+   "from": "wrk-inscription",
+   "to": "wrk-finding",
+   "why": "The 2021 research programme was, in essence, an investigation of these eight pencilled words."
+  },
+  {
+   "from": "wrk-inscription",
+   "to": "ver-tempera1893",
+   "why": "The inscription exists on this version only — the painted 1893 in the National Museum."
+  },
+  {
+   "from": "wrk-vandal",
+   "to": "wrk-finding",
+   "why": "The infrared and handwriting work retired the vandal theory after a hundred years."
+  },
+  {
+   "from": "wrk-vandal",
+   "to": "qst-occasion",
+   "why": "The century of the wrong attribution is part of why the occasion question stayed invisible so long."
+  },
+  {
+   "from": "wrk-finding",
+   "to": "wrk-occasion",
+   "why": "Settling the hand opened, rather than closed, the questions of date and motive."
+  },
+  {
+   "from": "wrk-finding",
+   "to": "sci-homes",
+   "why": "The research was a by-product of preparing the painting for the National Museum's new building."
+  },
+  {
+   "from": "wrk-occasion",
+   "to": "wrk-kristiania",
+   "why": "The reconstruction answers the Kristiania evening: the critics' verdict, written back at pencil scale."
+  },
+  {
+   "from": "wrk-occasion",
+   "to": "qst-occasion",
+   "why": "The reconstruction is filed by the museum as probable — the question ring holds it open."
+  },
+  {
+   "from": "wrk-materials",
+   "to": "sci-cardboard",
+   "why": "The 1893's unprimed cardboard is the Fading ring's founding fact: the support is the risk."
+  },
+  {
+   "from": "wrk-materials",
+   "to": "ver-tempera1893",
+   "why": "The materials described are this object's: oil, tempera, pastel and crayon on cardboard, 91 × 73.5 cm."
+  },
+  {
+   "from": "wrk-materials",
+   "to": "ver-pastel1893",
+   "why": "The pastel versions share the cardboard support — dry medium on a fragile ground."
+  },
+  {
+   "from": "core",
+   "to": "ver-four",
+   "why": "The Core counts four versions across seventeen years; this ring keeps their separate biographies."
+  },
+  {
+   "from": "ver-four",
+   "to": "ver-pastel1893",
+   "why": "The 1893 pastel is the set's candidate for first execution."
+  },
+  {
+   "from": "ver-four",
+   "to": "ver-tempera1893",
+   "why": "The painted 1893 is the set's most reproduced and most documented member."
+  },
+  {
+   "from": "ver-four",
+   "to": "ver-pastel1895",
+   "why": "The 1895 pastel is the set's only privately owned member."
+  },
+  {
+   "from": "ver-four",
+   "to": "ver-tempera1910",
+   "why": "The c. 1910 tempera is the set's last member and its darkest biography."
+  },
+  {
+   "from": "ver-four",
+   "to": "ver-lithograph",
+   "why": "The lithograph is the motif's fifth statement — the one that travelled."
+  },
+  {
+   "from": "ver-pastel1893",
+   "to": "qst-first",
+   "why": "This pastel is one side of the open question of the two 1893 versions' order."
+  },
+  {
+   "from": "ver-tempera1893",
+   "to": "ver-pastel1893",
+   "why": "The two 1893 versions face each other across the priority debate."
+  },
+  {
+   "from": "ver-tempera1893",
+   "to": "thf-1994-morning",
+   "why": "This is the painting the ladder reached on Olympics morning, 1994."
+  },
+  {
+   "from": "ver-tempera1893",
+   "to": "sci-1893study",
+   "why": "This version's cadmium yellows are the subject of the parallel-decay research."
+  },
+  {
+   "from": "ver-pastel1895",
+   "to": "ver-olsen",
+   "why": "The pastel's documented keepers: from von Franquet to the Olsen family by 1937."
+  },
+  {
+   "from": "ver-pastel1895",
+   "to": "ver-sale",
+   "why": "The pastel is the only version that could be sold — and in 2012 it was, for a record."
+  },
+  {
+   "from": "ver-pastel1895",
+   "to": "qst-pastel",
+   "why": "The pastel's return to private life after 2013 is the open question of its future visibility."
+  },
+  {
+   "from": "ver-tempera1910",
+   "to": "thf-2004-morning",
+   "why": "This is the painting taken at gunpoint from the Munch Museum in 2004."
+  },
+  {
+   "from": "ver-tempera1910",
+   "to": "sci-cadmium",
+   "why": "This version's sky and the figure's neck are the cadmium study's subject."
+  },
+  {
+   "from": "ver-lithograph",
+   "to": "ver-stone",
+   "why": "The lithograph's edition was closed by accident: the stone was ground down."
+  },
+  {
+   "from": "ver-lithograph",
+   "to": "ico-meme",
+   "why": "The lithograph began the image's self-copying life a century before the internet."
+  },
+  {
+   "from": "ver-stone",
+   "to": "wrk-debut",
+   "why": "The stone was lost in Berlin — the city of the debut kept the matrix and destroyed it."
+  },
+  {
+   "from": "ver-stone",
+   "to": "ico-meme",
+   "why": "A destroyed matrix and forty-five impressions: the meme began as a scarcity."
+  },
+  {
+   "from": "ver-olsen",
+   "to": "ver-sale",
+   "why": "Petter Olsen, the patron's son, consigned the pastel to the 2012 sale."
+  },
+  {
+   "from": "ver-olsen",
+   "to": "qst-pastel",
+   "why": "Three-quarters of a century in one family's hands is the pattern the pastel has returned to."
+  },
+  {
+   "from": "ver-sale",
+   "to": "ver-moma",
+   "why": "The sale's sequel was the pastel's six-month public season at MoMA."
+  },
+  {
+   "from": "ver-sale",
+   "to": "ico-recognition",
+   "why": "The record price was the market's measure of the recognisability this ring documents."
+  },
+  {
+   "from": "ver-sale",
+   "to": "qst-meaning",
+   "why": "The seller framed the work, at the sale, as a statement about humanity and nature — a reading filed among readings."
+  },
+  {
+   "from": "ver-moma",
+   "to": "qst-pastel",
+   "why": "The MoMA loan is the last public chapter; the question is whether there is a next one."
+  },
+  {
+   "from": "ver-moma",
+   "to": "ico-recognition",
+   "why": "For six months the icon's most valuable original hung in the world's most visited modern museum."
+  },
+  {
+   "from": "ver-travel",
+   "to": "ver-tempera1910",
+   "why": "The no-travel regime falls hardest on this version, which is shown rarely even at home."
+  },
+  {
+   "from": "ver-travel",
+   "to": "thf-security",
+   "why": "The thefts wrote the travel policy: the versions stay home, inside the security era."
+  },
+  {
+   "from": "ver-travel",
+   "to": "sci-storage",
+   "why": "Not travelling means, for the 1910 version, a life in protective storage between rare appearances."
+  },
+  {
+   "from": "core",
+   "to": "thf-1994-morning",
+   "why": "The Core counts two thefts; the first was timed to the opening morning of the Lillehammer Olympics."
+  },
+  {
+   "from": "core",
+   "to": "thf-2004-morning",
+   "why": "The second theft was the first one's opposite: daylight, witnesses, a gun."
+  },
+  {
+   "from": "thf-1994-morning",
+   "to": "thf-1994-fifty",
+   "why": "The break-in itself took about fifty seconds — the note was left in the same minute."
+  },
+  {
+   "from": "thf-1994-fifty",
+   "to": "thf-1994-frame",
+   "why": "The frame pieces found in Nittedal were the investigation's first physical evidence."
+  },
+  {
+   "from": "thf-1994-fifty",
+   "to": "thf-security",
+   "why": "The thank-you note mocked the security whose absence the security era was built to answer."
+  },
+  {
+   "from": "thf-1994-fifty",
+   "to": "thf-2004-photo",
+   "why": "Each theft left a signature image: 1994 a written taunt, 2004 a bystander's photograph."
+  },
+  {
+   "from": "thf-1994-frame",
+   "to": "thf-1994-ransom",
+   "why": "The false claim and the found frame preceded the only message that mattered: the ransom demand."
+  },
+  {
+   "from": "thf-1994-frame",
+   "to": "thf-1994-sting",
+   "why": "The investigation that the frame began ended in the sting's theatre."
+  },
+  {
+   "from": "thf-1994-ransom",
+   "to": "thf-1994-sting",
+   "why": "The refused million became the sting's negotiated, fictitious $250,000."
+  },
+  {
+   "from": "thf-1994-ransom",
+   "to": "thf-1994-trial",
+   "why": "The refusal and the sting together produced the prosecution — and its undoing."
+  },
+  {
+   "from": "thf-1994-sting",
+   "to": "thf-1994-trial",
+   "why": "The sting recovered the painting and, on appeal, sank the convictions it had made possible."
+  },
+  {
+   "from": "thf-1994-sting",
+   "to": "ver-tempera1893",
+   "why": "The sting's prize: the National Museum's painting, recovered undamaged at Åsgårdstrand."
+  },
+  {
+   "from": "thf-1994-trial",
+   "to": "thf-2004-trial",
+   "why": "The two prosecutions bookend the thefts: 1996's convictions overturned, 2006's concluded with the pictures still missing."
+  },
+  {
+   "from": "thf-2004-morning",
+   "to": "thf-2004-photo",
+   "why": "The robbery was photographed by a bystander as the paintings were loaded into the car."
+  },
+  {
+   "from": "thf-2004-photo",
+   "to": "thf-2004-missing",
+   "why": "Everyone saw how it was done; for two years nobody knew where the paintings were."
+  },
+  {
+   "from": "thf-2004-missing",
+   "to": "thf-2004-trial",
+   "why": "The trial ran its course inside the paintings' absence."
+  },
+  {
+   "from": "thf-2004-missing",
+   "to": "thf-2004-recovery",
+   "why": "Two years of silence, a reward, and a rumour ended in a single undisclosed operation."
+  },
+  {
+   "from": "thf-2004-trial",
+   "to": "thf-2004-recovery",
+   "why": "The verdicts settled the crime; the recovery, three months later, settled the pictures."
+  },
+  {
+   "from": "thf-2004-recovery",
+   "to": "thf-2004-damage",
+   "why": "Recovery turned the question from existence to condition: what had the two years done?"
+  },
+  {
+   "from": "thf-2004-recovery",
+   "to": "qst-recovery2006",
+   "why": "The recovery's undisclosed circumstances are the file's one deliberate silence, filed open."
+  },
+  {
+   "from": "thf-2004-damage",
+   "to": "thf-security",
+   "why": "The damage showing and the security overhaul were the museum's two answers to the robbery."
+  },
+  {
+   "from": "thf-2004-damage",
+   "to": "sci-stain",
+   "why": "The moisture damage the city filed past for five days became the stain conservators chose to keep."
+  },
+  {
+   "from": "thf-security",
+   "to": "sci-homes",
+   "why": "The security era is built into the two new museum buildings the versions now inhabit."
+  },
+  {
+   "from": "core",
+   "to": "sci-fading",
+   "why": "The Core closes its catalogue with the fading: the sunset is leaving both painted versions."
+  },
+  {
+   "from": "sci-cadmium",
+   "to": "sci-fading",
+   "why": "Cadmium sulfide's oxidation is the mechanism behind the visible whitening."
+  },
+  {
+   "from": "sci-fading",
+   "to": "sci-monico",
+   "why": "The visible change was measured and mechanised by the 2020 Science Advances study."
+  },
+  {
+   "from": "sci-fading",
+   "to": "qst-sunset",
+   "why": "A measurable fade poses the open question of the originals' remaining span."
+  },
+  {
+   "from": "sci-monico",
+   "to": "sci-moisture",
+   "why": "The study's central finding: moisture and chlorides drive the decay, light barely."
+  },
+  {
+   "from": "sci-monico",
+   "to": "sci-mockups",
+   "why": "The mock-ups were the study's experimental arm — the chemistry watched, not inferred."
+  },
+  {
+   "from": "sci-moisture",
+   "to": "sci-mockups",
+   "why": "The mock-ups proved the moisture thesis: degradation at 95 percent humidity, stability at 45."
+  },
+  {
+   "from": "sci-moisture",
+   "to": "sci-storage",
+   "why": "The finding converted directly into the storage regime: dry, cool, dark."
+  },
+  {
+   "from": "sci-moisture",
+   "to": "sci-stain",
+   "why": "Moisture is the thread from the theft damage to the pigment decay — damp is this file's recurring enemy."
+  },
+  {
+   "from": "sci-mockups",
+   "to": "sci-cadmium",
+   "why": "The mock-ups were made from the pigment itself — including a tube that had belonged to Munch."
+  },
+  {
+   "from": "sci-1893study",
+   "to": "sci-cadmium",
+   "why": "Two versions, two decay chemistries — sulfate in 1910, carbonate in 1893 — from the one pigment family."
+  },
+  {
+   "from": "sci-1893study",
+   "to": "sci-monico",
+   "why": "The 1893 research and the 2020 study are parallel investigations of the same sunset."
+  },
+  {
+   "from": "sci-stain",
+   "to": "sci-storage",
+   "why": "After the decision to keep the stain, the regime around the painting became permanent protection."
+  },
+  {
+   "from": "sci-storage",
+   "to": "sci-homes",
+   "why": "The storage regime is housed, now, in buildings designed around it."
+  },
+  {
+   "from": "sci-cardboard",
+   "to": "sci-fading",
+   "why": "The cardboard support drinks the moisture that drives the fade — support and chemistry are one problem."
+  },
+  {
+   "from": "sci-cardboard",
+   "to": "ver-pastel1893",
+   "why": "Pastel on cardboard: the most fragile medium on the most fragile support."
+  },
+  {
+   "from": "sci-endowment",
+   "to": "thf-2004-recovery",
+   "why": "The endowment was the recovery's institutional sequel: money for the returned paintings' care."
+  },
+  {
+   "from": "sci-endowment",
+   "to": "sci-monico",
+   "why": "The funded conservation programme of 2008 descends, in spirit and support, to the great study of 2020."
+  },
+  {
+   "from": "sci-endowment",
+   "to": "sci-homes",
+   "why": "Endowment and architecture are the theft's two institutional legacies."
+  },
+  {
+   "from": "core",
+   "to": "ico-recognition",
+   "why": "The Core ends where this ring begins: the face the world took home."
+  },
+  {
+   "from": "ico-recognition",
+   "to": "ico-detached",
+   "why": "Recognisability at this scale requires the detachable face — the head that carries the whole reference alone."
+  },
+  {
+   "from": "ico-recognition",
+   "to": "ico-protest",
+   "why": "Protest art borrows the face precisely because the recognition is universal and instant."
+  },
+  {
+   "from": "ico-detached",
+   "to": "ico-ghostface",
+   "why": "The detached face, elongated and open-mouthed, is what the culture recognised in the Ghostface mask."
+  },
+  {
+   "from": "ico-detached",
+   "to": "ico-emoji",
+   "why": "The emoji is the detached face at its smallest: two hands, two eyes, one oval mouth."
+  },
+  {
+   "from": "ico-detached",
+   "to": "ico-meme",
+   "why": "Detachment is the meme's mechanism: the unit that copies is the head, not the painting."
+  },
+  {
+   "from": "ico-warhol",
+   "to": "ico-detached",
+   "why": "Warhol's screenprints isolate and repeat the figure — pop's method applied to the detachable face."
+  },
+  {
+   "from": "ico-warhol",
+   "to": "ico-ghostface",
+   "why": "Warhol certified the motif as pop raw material a decade before the horror mask carried it further."
+  },
+  {
+   "from": "ico-warhol",
+   "to": "ico-meme",
+   "why": "The reproduction lineage runs from Munch's lithograph through Warhol to the feed."
+  },
+  {
+   "from": "ico-ghostface",
+   "to": "ico-parody",
+   "why": "The mask is the parody record's largest single entry: a franchise built on a resemblance."
+  },
+  {
+   "from": "ico-emoji",
+   "to": "ico-parody",
+   "why": "The emoji is parody's endpoint — the reference so complete it became a punctuation mark."
+  },
+  {
+   "from": "ico-emoji",
+   "to": "wrk-figure",
+   "why": "The emoji's design restates the figure's own anatomy: hands to the head, mouth an open oval."
+  },
+  {
+   "from": "ico-parody",
+   "to": "ico-protest",
+   "why": "Protest placards are the parody record's serious wing — the same shorthand, aimed."
+  },
+  {
+   "from": "ico-parody",
+   "to": "ico-merch",
+   "why": "Parody and merchandise are the icon's two economies: the joke and the shop."
+  },
+  {
+   "from": "ico-protest",
+   "to": "qst-meaning",
+   "why": "On the placards the scream belongs to the world again — Munch's genitive restored by anonymous hands."
+  },
+  {
+   "from": "ico-merch",
+   "to": "sci-homes",
+   "why": "The reproduction economy funds the institutions whose new buildings house the originals."
+  },
+  {
+   "from": "ico-merch",
+   "to": "ico-paradox",
+   "why": "The shop's bright copies and the dark storage rooms are the paradox's two poles."
+  },
+  {
+   "from": "ico-paradox",
+   "to": "sci-storage",
+   "why": "The paradox stated physically: immortality for the image, a dark room at fifty percent for the paint."
+  },
+  {
+   "from": "ico-paradox",
+   "to": "qst-sunset",
+   "why": "If the sunset finishes fading, the paradox completes itself — the copies will hold colours the originals lost."
+  },
+  {
+   "from": "qst-sky",
+   "to": "wrk-image",
+   "why": "The question is asked of the painted sky itself — the only witness that survives."
+  },
+  {
+   "from": "qst-first",
+   "to": "ver-tempera1893",
+   "why": "The painted 1893 is the other side of the priority question."
+  },
+  {
+   "from": "qst-first",
+   "to": "mom-turn",
+   "why": "Whichever version came first is where the figure's turn was first made."
+  },
+  {
+   "from": "qst-figure",
+   "to": "mom-turn",
+   "why": "The mummy hypothesis tries to source the very figure the turn produced."
+  },
+  {
+   "from": "qst-figure",
+   "to": "mom-despair",
+   "why": "Despair's naturalistic man is the before-picture against which the apparition demands a source."
+  },
+  {
+   "from": "qst-occasion",
+   "to": "wrk-inscription",
+   "why": "The question hangs on the sentence itself: a fact of handwriting, a mystery of occasion."
+  },
+  {
+   "from": "qst-recovery2006",
+   "to": "thf-2004-missing",
+   "why": "The silence covers exactly the two missing years this point chronicles."
+  },
+  {
+   "from": "qst-recovery2006",
+   "to": "thf-2004-trial",
+   "why": "The trial named the robbers; the recovery's method stayed outside every record, including the court's story."
+  },
+  {
+   "from": "qst-sunset",
+   "to": "sci-storage",
+   "why": "The storage regime is the present answer to the question — a slowing, not a stop."
+  }
+ ]
+}

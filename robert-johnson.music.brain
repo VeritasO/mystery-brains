@@ -1,0 +1,1470 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "music",
+ "title": "ROBERT JOHNSON — twenty-nine songs, two photographs, and the legend that carries them, as one map",
+ "authored": "2026-11-30",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of Robert Johnson — the life at its true thinness, the five days of recording that hold his whole legacy, the death the paperwork barely catches, the crossroads legend filed as legend with its archaeology exposed, the resurrection that began in 1961, the small hard corpus of evidence, and the questions still open. The wall runs through the whole sphere: what is documented is stated as documented, what is testimony is labelled testimony, what is legend is honoured as folklore and refused as biography. Twenty-nine songs outweigh the life that made them; this map keeps both ledgers, and does not merge them.",
+ "core": {
+  "id": "core",
+  "title": "Twenty-nine songs outweigh a life",
+  "date": "1961-01-01",
+  "text": "The documented life of Robert Johnson fits in a paragraph: born in Hazlehurst, Mississippi, in 1911; raised between Memphis and the Delta; married twice before he was twenty-one and widowed once; a working guitarist who learned from a teacher nobody recorded, played street corners and Saturday-night dances, cut twenty-nine songs in five days in Texas hotel and office rooms, and died at twenty-seven near Greenwood in August 1938, poisoned if the testimony is true, with a death certificate that names no cause and a grave nobody can certainly point to. Two authenticated photographs. A handful of licenses and census lines. That is the record. And yet the songs — cut for a few dollars a side, one of them a modest hit — became, a generation after his death, a foundation text of the music that remade the century, and the man became the most durable legend in American music: the bluesman who sold his soul at a crossroads. This sphere maps both weights on the scale: the life, the sessions, the death, the legend with its seams showing, the resurrection, the evidence, and the open questions — the record kept as record, the myth honoured as myth, and the twenty-nine songs standing where they have always stood, heavier than everything else combined."
+ },
+ "rings": [
+  {
+   "id": "life",
+   "name": "The Life",
+   "title": "The Life"
+  },
+  {
+   "id": "sessions",
+   "name": "The Sessions",
+   "title": "The Sessions"
+  },
+  {
+   "id": "death",
+   "name": "The Death",
+   "title": "The Death"
+  },
+  {
+   "id": "legend",
+   "name": "The Legend",
+   "title": "The Legend"
+  },
+  {
+   "id": "resurrection",
+   "name": "The Resurrection",
+   "title": "The Resurrection"
+  },
+  {
+   "id": "evidence",
+   "name": "The Evidence",
+   "title": "The Evidence"
+  },
+  {
+   "id": "open",
+   "name": "The Open Questions",
+   "title": "The Open Questions"
+  }
+ ],
+ "memories": [
+  {
+   "id": "lif-birth",
+   "ring": "life",
+   "title": "Born in Hazlehurst, 1911 — the eleventh child",
+   "date": "1911-05-08",
+   "text": "Robert Leroy Johnson was born on 8 May 1911 — the accepted date, resting on family testimony and the paper record — in Hazlehurst, Copiah County, Mississippi. His mother, Julia Major, had ten children by her husband Charles Dodds; Robert was her eleventh child and her first by Noah Johnson, a field hand. Charles Dodds had fled Hazlehurst ahead of a lynch mob in 1910 and remade himself in Memphis under the name Charles Spencer, so the boy was born into a family already split by violence and distance, carrying a father's name he barely carried anything else from. The thinness begins here: no birth certificate anchors the most famous birth in blues history. The date, the place and the parentage were assembled decades later by researchers working from census lines, marriage records and the memories of people who had known the family — the first exhibit in this brain's recurring lesson, that Johnson's life was reconstructed, not recorded."
+  },
+  {
+   "id": "lif-memphis",
+   "ring": "life",
+   "title": "The Memphis years — a city childhood",
+   "date": "1919-01-01",
+   "text": "Johnson's childhood was not the unbroken plantation idyll of the legend. As a small boy he was sent to Memphis to live with his mother and Charles Spencer — a city childhood, with schooling: classmates later remembered a bright boy who played jaw harp and harmonica. Around 1919–1920 he was sent down to the Delta, to the Robinsonville and Tunica country in Tunica County, where his mother had settled with a new husband, Will 'Dusty' Willis, on the Abbay & Leatherman plantation. There the record darkens into the Delta's terms: field work, a stepfather who — by the testimony gathered later — beat the boy for choosing the guitar over the cotton row, and a teenager absorbing the music of the Saturday-night dances at close range. Both childhoods are his: the Memphis streets and the plantation. The legend keeps only the second; the record keeps both."
+  },
+  {
+   "id": "lif-harmonica",
+   "ring": "life",
+   "title": "First, the harmonica — the guitar came second, and badly",
+   "date": "1929-01-01",
+   "text": "The first instrument was not the guitar. Johnson played harmonica — and the jaw harp — well enough to be remembered for it: Son House recalled that the boy 'blew a harmonica and he was pretty good at that.' The guitar was the ambition, not the gift. Through his teens in Robinsonville he hung around the dances where House and Willie Brown played, and in their breaks he would pick up a guitar and try. This ordering matters to everything the Legend ring has to carry. The transformation story — the racket that became mastery — is not a myth pasted onto a prodigy; it is the documented shape of his apprenticeship, told by the men who watched it. He began as a harmonica player with a guitarist's hunger, and the hunger was visible years before the ability was. The legend will later price that gap at one soul. The record prices it at practice, a teacher, and time — and the record's witnesses are the ones who were standing there."
+  },
+  {
+   "id": "lif-robinsonville",
+   "ring": "life",
+   "title": "Robinsonville — 'such a racket you never heard'",
+   "date": "1930-01-01",
+   "text": "Around 1930, in Robinsonville, the young Johnson attached himself to the two men who defined Delta guitar: Son House, newly arrived and playing with a ferocity that made him the district's draw, and Willie Brown, House's partner and Charley Patton's before him. House's testimony, given in the 1960s and quoted ever since, is the file's foundational document: 'We'd all play for the Saturday night balls, and there'd be this little boy hanging around. That was Robert Johnson. He blew a harmonica then, and he was pretty good at that, but he wanted to play a guitar. He'd sit at our feet and play during the breaks and such another racket you'd never heard.' The dancers complained — 'Why don't y'all go in and get that guitar away from that boy? He's running people crazy with it!' House is a witness, not a mythmaker, in this passage: a working musician remembering a nuisance. What he remembered next is on the Return point, and what later got built on his memory is on the Legend ring, where it belongs."
+  },
+  {
+   "id": "lif-marriage1",
+   "ring": "life",
+   "title": "Virginia Travis — married at seventeen, widowed at eighteen",
+   "date": "1929-02-01",
+   "text": "In February 1929 Johnson married Virginia Travis — he was seventeen, she younger still — and settled near her family, farming and playing. In April 1930 Virginia died in childbirth, and the baby with her, while Johnson was away travelling; he came home to the news. The marriage license and her death are paper facts, among the few his life generated. What followed is testimony: her family, deeply religious, is reported to have told him the deaths were God's punishment for his playing secular music — the devil's music, in the idiom of the time and place. Biographers have marked this as a hinge in the man: the grief is documented in its effects if not its paperwork, and those who knew him later described a guarded, restless musician who kept moving. This brain files the family's rebuke as reported testimony, not transcript — and notes, without merging the ledgers, that the first voice to connect Robert Johnson's guitar to the devil was not a crossroads stranger. It was grief, speaking in the language it had."
+  },
+  {
+   "id": "lif-disappearance",
+   "ring": "life",
+   "title": "The missing year — south to Hazlehurst country",
+   "date": "1930-06-01",
+   "text": "After Virginia's death Johnson left Robinsonville and disappeared from the Delta's sight for roughly a year — the gap at the centre of the legend. He went south, back to the Hazlehurst and Beauregard country of his birth, and there he did the least mysterious thing a young musician can do: he found a better player and apprenticed himself. The disappearance is real; only its explanation was ever missing. House and Brown, who had not seen the work, could not account for the result when he returned, and a result without a visible cause is exactly the shape a legend grows in. The scholarship that closed the gap — testimony from the teacher's own family, gathered in the 2000s — is on the next point. This one stands as the gap itself: a year of a young widower's life, spent out of the Delta's view, in which the racket became the style the century would copy. Everything the Legend ring says is commentary on these twelve unwitnessed months."
+  },
+  {
+   "id": "lif-zimmerman",
+   "ring": "life",
+   "title": "Ike Zimmerman — the teacher nobody recorded",
+   "date": "1930-06-01",
+   "text": "The teacher's name is Isaiah 'Ike' Zimmerman, an Alabama-born guitarist settled near Beauregard, Mississippi, who never made a record and survives only in his students and his family's memory. By the testimony of his daughter, gathered by researchers and published in Living Blues in 2008, Zimmerman took the young Johnson into his household for the better part of a year and drilled him nightly — in the local cemeteries. Her memory of it is the plainest sentence in the whole Johnson literature: she could hear the music from the graveyard, and it sounded like the two of them competing, he teaching. The cemeteries were chosen for the reasons musicians choose any practice room: they were quiet, isolated, and nobody interrupted. Greil Marcus caught the seam where fact becomes folklore: Zimmerman, some said, was himself called a devil for his ability to turn unremarkable players into masters. There is the legend's raw material, in daylight — a gifted teacher, a gifted pupil, a year of nights, a graveyard. No bargain was required. The practice was the bargain."
+  },
+  {
+   "id": "lif-return",
+   "ring": "life",
+   "title": "The return — 'all our mouths were standing open'",
+   "date": "1931-01-01",
+   "text": "Johnson came back to Robinsonville around 1931–32 and played for House and Brown. House again, and this is testimony of the highest value in the file because it cost the witness something — a master's admission that the nuisance had surpassed him: 'He showed us something, and we didn't believe what we saw… I said to old Bill: “That boy's good.”' Other tellings preserve the fuller version: 'He was so good. When he finished, all our mouths were standing open.' What he had acquired in the missing year was the complete style: bass lines, chords and melody running simultaneously under the voice, slide and fretted work interchanged, the sound of a small band from one guitar. The transformation is not in dispute — its witnesses were professionals with every reason to resent it. Only its mechanism was invisible to them, and invisibility is not evidence of the supernatural; it is evidence of a year spent practising where they couldn't see. The Legend ring begins exactly here, at the edge of what the witnesses could explain."
+  },
+  {
+   "id": "lif-marriage2",
+   "ring": "life",
+   "title": "Caletta Craft — the second marriage, kept quiet",
+   "date": "1931-05-01",
+   "text": "In May 1931 Johnson married again — Caletta (also recorded Callet and Callie) Craft — and the marriage license is another of the life's rare paper facts. The marriage was kept remarkably quiet: his Delta circle, the musicians who travelled and played with him, seem not to have known of it, and the two strands of his life — the married man of the Hazlehurst country and the rambling guitarist of the Delta — ran in parallel without touching. Caletta predeceased him; the details of her death are thin even by this file's standards. The marriage matters beyond biography: it produced the paper trail researchers later used to re-thread his movements, and it stands as the record's correction to the legend's loner. The documented Johnson was not a solitary figure haunting crossroads. He was a man who married twice before he was twenty-one, held households, worked plantations, and kept his compartments sealed — a professional's privacy that later readers mistook for mystery."
+  },
+  {
+   "id": "lif-lockwood",
+   "ring": "life",
+   "title": "Robinsonville again — teaching Robert Jr. Lockwood",
+   "date": "1935-01-01",
+   "text": "In the mid-1930s Johnson lived for a time in Robinsonville with Estella Coleman, and there he taught her young son to play guitar. The son was Robert Jr. Lockwood, who carried the lessons — and Johnson's style, absorbed at the source — into a seven-decade career that ran from the Delta to Chicago and the King Biscuit Time broadcasts. Lockwood's testimony is a primary source of the first rank: he knew Johnson not as a legend but as the man in the house, and his accounts describe a deliberate, teaching musician. The point also fixes the transmission line that the Resurrection ring will need: Johnson's influence did not travel only through records. It travelled hand to hand, in a Robinsonville house, to a boy who would become one of the music's great carriers — proof that even in his lifetime, in his own small circuit, Johnson was already what the century would call him: a teacher of masters."
+  },
+  {
+   "id": "lif-shines",
+   "ring": "life",
+   "title": "Johnny Shines — the travelling partner's testimony",
+   "date": "1937-01-01",
+   "text": "From early 1937 Johnson travelled with Johnny Shines, a younger guitarist from Memphis, and Shines' interviews are among the richest testimony in the file. He describes a musician of startling completeness: Johnson could hear a song once — off a record, off the radio — and play it back whole; he commanded pop tunes, hillbilly numbers and current hits alongside the blues; he was polished, funny, professional, and famously guarded about his technique, turning away or stopping when other guitarists watched his hands too closely. Shines also supplies the file's most quoted rebuttal, filed on the Legend ring, to the soul-bargain story he was asked about for fifty years. The partnership lasted, on and off, until Johnson's death — Shines was not present at the end, a fact that matters to the Death ring's sources. What Shines gives this brain is the working Johnson: not a haunted naif but a road professional with a repertoire like a jukebox and a craftsman's secrecy about how it was done."
+  },
+  {
+   "id": "lif-road",
+   "ring": "life",
+   "title": "The working life — street corners, jukes, Saturday-night dances",
+   "date": "1937-06-01",
+   "text": "The life between the sessions was work. Johnson played street corners and house parties, plantation dances and juke joints across the Delta and beyond it — Helena, Memphis, St. Louis, and by Shines' account as far as Chicago, Detroit, New York and Canada, though the far travels rest on testimony alone. He played what audiences asked for: blues, yes, but also the popular songs of the day, because a working musician in 1937 Mississippi ate by pleasing the room. Elijah Wald's scholarship made this the centre of its revision: the documented Johnson is a professional entertainer in a commercial music culture, not a primitive visionary — and the records, when they came, were a professional's bid, sought out through a talent scout, not an accident. This brain adopts the professional reading as the Life ring's frame. The legend needs a loner communing with dark powers. The record shows a craftsman with a route, a repertoire and rent to make — which makes the artistry more remarkable, not less."
+  },
+  {
+   "id": "ses-speir",
+   "ring": "sessions",
+   "title": "H. C. Speir — the scout in the Jackson music store",
+   "date": "1936-01-01",
+   "text": "The sessions happened because Johnson went and got them. Around 1936 he sought out H. C. Speir, who ran a music store in Jackson, Mississippi, and doubled as the Delta's most important talent scout for the race-record labels — the man who had already sent Charley Patton, Son House and Skip James north to record. Speir auditioned Johnson, heard a commercial musician, and passed him to Ernie Oertle, a salesman for the American Record Corporation group, who carried the recommendation to producer Don Law. The chain matters to this brain's framing: nothing about the recordings was accidental or posthumously discovered. A professional with a repertoire walked into the one shop in Mississippi where a recording career could start, and started it. The legend will later require Johnson to be a creature of fate. The sessions' paperwork shows a man making a phone call's worth of effort, through the industry's front door."
+  },
+  {
+   "id": "ses-law",
+   "ring": "sessions",
+   "title": "Don Law — the producer, and what he remembered",
+   "date": "1936-11-01",
+   "text": "Don Law, ARC's young producer for its Vocalion label, ran both of Johnson's sessions, under Art Satherley in New York, with engineer Vincent Liebler at the machine. Law's role in the file is double: he made the records, and a quarter-century later he became one of their chief witnesses — his longhand answers on Frank Driggs' 1961 letter, preparing the King of the Delta Blues Singers notes, confirmed both session locations when memory had blurred them. What Law thought of his artist is preserved in the same exchange: he remembered a shy, intense young man and a session run at speed, two takes of nearly everything. Whether Law shaped the material is unknown — the file says so plainly — but his practice of taking alternate performances of each song is the reason the corpus holds more than the twenty-nine masters. The producer is the sessions' frame: the industry's man, in the room, whose recollections the Evidence ring must weigh like any other testimony."
+  },
+  {
+   "id": "ses-sanantonio1",
+   "ring": "sessions",
+   "title": "San Antonio, day one — eight songs, fully formed",
+   "date": "1936-11-23",
+   "text": "Monday, 23 November 1936, Room 414 of the Gunter Hotel in San Antonio, Texas — a makeshift studio, the equipment in one room, the musician in the other. Johnson, the only artist to record that day, cut eight songs: 'Kind Hearted Woman Blues', 'I Believe I'll Dust My Broom', 'Sweet Home Chicago', 'Ramblin' on My Mind', 'When You Got a Good Friend', 'Come On in My Kitchen', 'Terraplane Blues' and 'Phonograph Blues' — most in two takes. There is no warm-up in the record, no apprentice work: the style House heard perfected in Robinsonville arrives on the first day complete, the bass-chord-melody engine running at full pressure under a voice that slides from a murmur to a falsetto cry. Sessionographies count from the ARC logs; the takes survive nearly whole. This brain marks the date plainly: the entire edifice of the Resurrection ring — the reissues, the rock canon, the legend itself — rests on what one man played into a hotel-room microphone on this Monday and the four days that followed."
+  },
+  {
+   "id": "ses-jail",
+   "ring": "sessions",
+   "title": "The Bexar County jail — the gap between the dates",
+   "date": "1936-11-24",
+   "text": "Between the Monday session and the Thursday one, the San Antonio police arrested Johnson — vagrancy, in the usual telling — and Don Law bailed him out so the session could finish. The detail comes from Law's own later account and is filed here as such: a producer's recollection, uncorroborated by a surviving jail record in the published research. It earns its point not as colour but as calibration. The Johnson file is full of vivid details that trace to exactly one teller, and the discipline of this brain is to carry each with its teller's name attached rather than letting it harden into anonymous fact. A night in the Bexar County jail also does quiet documentary work: it is the kind of unglamorous, unlegendary trouble — broke, travelling, picked up — that fills the actual lives of working musicians, and its presence in the producer's memory is one more thread tying the sessions to the ordinary world the Legend ring keeps trying to leave."
+  },
+  {
+   "id": "ses-sanantonio2",
+   "ring": "sessions",
+   "title": "San Antonio, days two and three — 'Cross Road Blues'",
+   "date": "1936-11-27",
+   "text": "Johnson returned to Room 414 on Thursday 26 November — one song, '32-20 Blues' — and Friday 27 November, when he cut seven more: 'They're Red Hot', 'Dead Shrimp Blues', 'Cross Road Blues', 'Walkin' Blues', 'Last Fair Deal Gone Down', 'Preachin' Blues (Up Jumped the Devil)' and 'If I Had Possession Over Judgement Day'. Sixteen songs in San Antonio, and among the Friday sides sits the record the legend would annex: 'Cross Road Blues', a song about a man stranded at a country crossroads as the sun goes down, failing to catch a ride, asking the Lord above to have mercy and save poor Bob. What the song does not contain is on the Legend ring. What it does contain is here: the hardest rhythm he ever recorded, a voice at the edge of panic, and a lyric drawn from the real terror of a Black traveller caught on foot at nightfall in 1936 Mississippi's neighbouring state. The sessions' second day is the corpus's dark heart, and it was cut in an afternoon."
+  },
+  {
+   "id": "ses-wall",
+   "ring": "sessions",
+   "title": "Facing the wall — shyness, acoustics, or a craftsman's screen",
+   "date": "1936-11-23",
+   "text": "Don Law recalled that Johnson recorded facing the wall, and the image hardened into the legend's iconography: the shy country boy who couldn't face the room, painted on album covers for decades. The file, read whole, supports three readings and this brain keeps them separate. First, Law's own implication — shyness — which Eric Clapton said he recognised from his own paralysing youthful shyness. Second, the acoustic reading: guitarist Ry Cooder proposed 'corner loading', turning toward the wall or corner to reinforce the guitar's sound, a technique, not a symptom. Third, the craftsman's reading, which Conforth and Wardlow argue from the record: Johnson turned his back on one occasion when other musicians were present in the studio — the same man Shines described shielding his hands from watchers — protecting the technique that was his living. The wall is a small point with the whole file inside it: one producer's memory, three interpretations, and a century's preference for the most romantic one."
+  },
+  {
+   "id": "ses-terraplane",
+   "ring": "sessions",
+   "title": "Terraplane Blues — the one hit",
+   "date": "1937-03-01",
+   "text": "Vocalion issued 'Terraplane Blues', backed with 'Kind Hearted Woman Blues', in March 1937, and it became Johnson's only real seller — on the order of ten thousand copies, a strong showing for a blues 78 — its lyric riding the Hudson Terraplane car as a double-entendre machine. The hit did the one thing hits do: it bought more recording. ARC brought Johnson back to Texas that June for the Dallas session. The point deserves its place because it corrects the shape of the career in both directions. Against the legend: Johnson was not wholly obscure in his lifetime — he had a record that sold, in the Delta and beyond it, and dancers knew the name. Against any inflation: ten thousand copies was a regional success, not fame, and the remaining singles sold modestly. He died a working musician with one hit record. Everything after — the million-selling box set, the Hall of Fame — belongs to the Resurrection ring, and the distance between the two rings is the measure of what the twentieth century did to him after he was gone."
+  },
+  {
+   "id": "ses-dallas",
+   "ring": "sessions",
+   "title": "Dallas — 508 Park Avenue, the last two days",
+   "date": "1937-06-19",
+   "text": "Saturday and Sunday, 19–20 June 1937: a makeshift studio on the third floor of the Vitagraph and Warner Bros. building at 508 Park Avenue, Dallas — an address long debated and finally confirmed by the 1961 Driggs–Law letter, a photocopy of which surfaced in 2006. Day one produced three songs: 'Stones in My Passway', 'I'm a Steady Rollin' Man', 'From Four Until Late'. Day two produced ten, and it is the single most concentrated day in the history of the blues: 'Hell Hound on My Trail', 'Little Queen of Spades', 'Malted Milk', 'Drunken Hearted Man', 'Me and the Devil Blues', 'Stop Breakin' Down Blues', 'Traveling Riverside Blues', 'Honeymoon Blues', 'Love in Vain Blues', 'Milkcow's Calf Blues'. Thirteen songs in Dallas; twenty-nine in total; the whole recorded legacy complete in five days across seven months. He never recorded again. Fourteen months later he was dead, and the industry that had his address had already forgotten it — John Hammond would have to send to Mississippi to learn why his Carnegie Hall invitation went unanswered."
+  },
+  {
+   "id": "ses-corpus",
+   "ring": "sessions",
+   "title": "The corpus, counted — 29 songs, 59 performances, 42 survivors",
+   "date": "1937-06-20",
+   "text": "The arithmetic of the legacy, from the ARC session logs and the discography built on them. Johnson recorded twenty-nine distinct songs. The logs show fifty-nine performances — two takes of nearly everything, a third of one — of which forty-two survive: the twenty-nine issued masters and thirteen alternate takes. Vocalion released twenty-five of the performances on twelve two-sided 78s between 1937 and 1939; the remaining seventeen — five songs and twelve alternate takes — waited for the album era, the alternate 'Traveling Riverside Blues' surfacing first on the 1961 LP. Seventeen performances are unaccounted for: destroyed, lost, or never pressed, their absence filed on the Open ring. Every number in this point is a discographer's count, revisable in detail — the 2011 Centennial Collection's completion of the corpus is the current state of the count — but the shape is not in doubt: a life's work that fits on two compact discs, recorded in less time than a modern artist spends on one album's drum sounds."
+  },
+  {
+   "id": "ses-sources",
+   "ring": "sessions",
+   "title": "The sources inside the songs — a synthesist, not a visitation",
+   "date": "1937-06-20",
+   "text": "Johnson's originality was real and it was not creation from nothing; the scholarship can trace his materials the way the STARFLAG team traced neighbours. 'Hell Hound on My Trail' grows from Skip James's 'Devil Got My Woman'; 'Milkcow's Calf Blues' and the chassis of 'Sweet Home Chicago' come through Kokomo Arnold; 'Love in Vain' leans on Leroy Carr's 'When the Sun Goes Down'; Peetie Wheatstraw's strut and Lonnie Johnson's polish are in the mix; Son House's 'Walkin' Blues' material he had absorbed at the source. What Johnson did with the inheritance is the point: he fused it — the falsetto, the simultaneous bass and melody, the lyrics compressed to images that detonate — into a style so complete that the sources disappear inside it. Elijah Wald's revisionism rests partly here: a professional synthesising the commercial blues of his day. The counterweight is equally documented: nobody else's synthesis sounded like this, and the men who owned the sources were the first to say so, mouths open, in Robinsonville."
+  },
+  {
+   "id": "ses-songs",
+   "ring": "sessions",
+   "title": "The songbook — the titles that became the canon",
+   "date": "1937-06-20",
+   "text": "Five days produced a disproportionate share of the blues' permanent repertoire. 'Sweet Home Chicago' became a city's anthem; 'I Believe I'll Dust My Broom' carried a boogie figure Elmore James would electrify into a signature; 'Cross Road Blues' became the legend's anthem and Cream's 'Crossroads'; 'Love in Vain' the Stones'; 'Hell Hound on My Trail' remains, for many listeners, the most chilling recording in American music — an open-tuned dread with the voice riding above it like something being chased. Beyond the famous five, the corpus holds no filler by the file's critical consensus: 'Come On in My Kitchen', 'Kind Hearted Woman Blues', 'Stones in My Passway', 'Me and the Devil Blues' are standards of the form. This brain files the songbook as the Life ring's true biography: the licenses and certificates tell us where Johnson was; the twenty-nine songs are the only place he speaks at length in his own voice, and everything else in this sphere is commentary on two hours of music."
+  },
+  {
+   "id": "ses-pay",
+   "ring": "sessions",
+   "title": "The money — flat fees, no royalties, a few hundred dollars",
+   "date": "1937-06-20",
+   "text": "Johnson was paid the industry's standard terms for a race-record artist of his standing: flat fees per session — the published estimates run to perhaps ten to fifteen dollars a side, a few hundred dollars across both sessions — and no royalties. The records he made would eventually sell in the millions; the contracts ensured none of that arithmetic touched him, and in his lifetime it barely existed to touch. The point is filed plainly because the money becomes a character later: the 1974 agreement his half-sister signed, the litigation it spawned, the son a court recognised in 1998, the million dollars in royalties that finally flowed — all of it runs through the Resurrection and Evidence rings. In the Sessions ring the ledger is short and closes the professional portrait: a craftsman sold his masters outright, at the going rate, in a hotel room, and went back on the road. The fortune was real. It was simply scheduled for other people, decades later, in courtrooms."
+  },
+  {
+   "id": "dth-threeforks",
+   "ring": "death",
+   "title": "Three Forks — the last engagement",
+   "date": "1938-08-01",
+   "text": "In the summer of 1938 Johnson was playing a residency at a juke joint at Three Forks, a crossing outside Greenwood in Leflore County, some fifteen miles from the city — a country dance engagement of exactly the kind his whole working life was made of. David 'Honeyboy' Edwards, barely twenty-three, was playing alongside him; Sonny Boy Williamson II, the harmonica player who would become Rice Miller the bluesman, was in the same orbit. By the testimony gathered later, Johnson had taken up with a woman — in the fullest accounts, the wife of the joint's owner — and the owner knew it. That is the whole documented stage: a juke, a residency, a jealousy. Everything that follows in this ring is either testimony about what happened next or paperwork about what it left behind, and the brain keeps the two in separate hands throughout. The engagement is also the last firm date in the life: within about two weeks of the poisoning night, the best-documented musician in this file was dead, and no newspaper noticed."
+  },
+  {
+   "id": "dth-poisoning",
+   "ring": "death",
+   "title": "The poisoning — testimony, labelled testimony",
+   "date": "1938-08-13",
+   "text": "The story, as its witnesses told it decades later. On the night of Saturday 13 August 1938, Johnson was given a bottle of whiskey — in Williamson's account, sent by the jealous husband through the woman herself. Williamson, who said he was present, knocked the first bottle from Johnson's hand and warned him never to drink from a bottle he hadn't seen opened. Johnson's reply is the file's most quoted sentence of dialogue: 'Don't ever knock a bottle out of my hand.' A second bottle came; he drank; by about one in the morning he was sick on stage, and Edwards' account takes over — Johnson too ill to play, helped away, carried to Greenwood, no money for a doctor. Both tellings are testimony: given years afterward, by musicians, to interviewers, with the variations retellings grow. No trial, no arrest, no contemporary report exists. This brain files the poisoning as the witnesses' account — consistent, plausible, and unprovable — and keeps the word 'testimony' nailed to it, because the moment it is dropped, a story becomes a verdict nobody rendered."
+  },
+  {
+   "id": "dth-death",
+   "ring": "death",
+   "title": "16 August 1938 — dead at twenty-seven",
+   "date": "1938-08-16",
+   "text": "Johnson died on Tuesday, 16 August 1938, three days after the poisoning night, in a house on the plantation where he had been taken — in Greenwood's Baptist Town, on the place of the white landowner the registrar would later interview. He was twenty-seven years old. Witnesses described a hard dying — convulsions, delirium; Williamson's telling has him crawling and howling like a dog, an image the legend seized on and this brain files as a grieving friend's remembered horror, not a clinical note. No doctor attended him. No autopsy was performed. No newspaper reported the death of the man whose records were then on sale; Vocalion issued his final singles into a silence. The date itself is solid — it is one of the few the paperwork gives us whole — and it is worth pausing on how the century's most mythologised musician exited it: unattended, unexamined, unreported, in a borrowed room, at an age that would later make him the founding member of a club nobody in 1938 had imagined."
+  },
+  {
+   "id": "dth-certificate",
+   "ring": "death",
+   "title": "The death certificate — the file's emptiest document",
+   "date": "1938-08-16",
+   "text": "The Leflore County death certificate is the death's only contemporary paper, and its eloquence is in its blanks. It records the date and the place; the cause-of-death line carries no cause — in effect, 'no doctor' attended, so none could be certified. Its biographical details wobble, as documents filled in by strangers about the poor dead do. The certificate then vanished into the files for thirty years: it was Gayle Dean Wardlow, researching in the 1960s, who found it — in 1968 — and thereby proved to a revival audience that Johnson was not a rumour but a man who had died on a date, in a county, in the summer of 1938. The document's discovery is a Resurrection-ring event wearing Death-ring clothes: before Wardlow, even the death was legend-adjacent; after it, the file had an anchor. What the certificate could not give — a cause, a grave, a witness — it still cannot give, and the rest of this ring is the sound of researchers asking it questions it was never filled in to answer."
+  },
+  {
+   "id": "dth-registrar",
+   "ring": "death",
+   "title": "The registrar's note — the certificate talks back",
+   "date": "1968-01-01",
+   "text": "Years after the filing, the Leflore County registrar, Cornelia Jordan, conducted her own small investigation — for the state director of vital statistics, R. N. Whitfield — and wrote what she found on the back of Johnson's death certificate. She had talked with the white man on whose place Johnson died, and with a Black woman on the place. The landowner, who had not known Johnson in life, gave his opinion: it appeared to him the man had died of syphilis. The note is a remarkable artifact — a bureaucrat's afterthought that became a primary source — and this brain files it at its exact weight: it is evidence that the registrar asked, and that a landowner opined. It is not a diagnosis. No doctor examined Johnson living or dead, and the syphilis strand of the death literature grows entirely from this one annotation and the theorising built on it. The certificate, pressed, gives back an opinion at second hand. That is the whole of the contemporary medical record of Robert Johnson's death: an opinion, on the back of a form, by a man who never knew him."
+  },
+  {
+   "id": "dth-poison",
+   "ring": "death",
+   "title": "Which poison — strychnine in the telling, naphthalene in the biography",
+   "date": "2019-01-01",
+   "text": "If the poisoning testimony is accepted, the agent still has to be named, and the file offers two candidates at different standings. The traditional telling says strychnine — a convulsant whose symptoms match the witnesses' descriptions of a hard, convulsive dying, and the poison of a hundred retellings. Conforth and Wardlow, in their 2019 biography, argue for naphthalene — mothballs dissolved in whiskey, a common rural-South method of making a man very sick — which is rarely fatal by itself, but which, they propose, met a body already compromised: Johnson, they report, had been diagnosed with a stomach ulcer and esophageal varices, and the poison was enough to make them hemorrhage. The proposal is filed here as what it is: the current biography's reasoned conclusion, built from the testimony plus a medical mechanism, not a laboratory finding — no toxicology was ever done or could be. The brain's verdict on the agent is the file's verdict: strychnine is the legend's poison, naphthalene is the scholarship's, and the difference between those two sentences is the difference this whole sphere exists to keep visible."
+  },
+  {
+   "id": "dth-syphilis",
+   "ring": "death",
+   "title": "The syphilis strand — a theory at its standing",
+   "date": "2019-01-01",
+   "text": "Alongside the poisoning stands a second theory of the death, and this brain files it at its standing: speculation with a paper root. The root is the registrar's note — the landowner's opinion — and on it later writers built a medical case: that Johnson carried congenital syphilis, proposed to explain everything from his slight build and reported eye trouble to a death at twenty-seven, sometimes with Marfan syndrome added to the speculation. The counterweight is on the record too: the poisoning witnesses describe a healthy man struck down in three days from a bottle, and reviewers of the theory note that neither condition explains the sudden collapse the testimony describes; most working experts, in the published summaries, do not accept syphilis as the cause. No contemporary diagnosis exists; no examination was made; the theory cannot be tested against a body in an unmarked grave. It stands in this file as an instructive artifact — proof of how a single hearsay line on a form's back can grow a literature — and as an open question, carried to the Open ring unresolved."
+  },
+  {
+   "id": "dth-mccormick",
+   "ring": "death",
+   "title": "The confession that was never named — McCormick's claim",
+   "date": "1970-01-01",
+   "text": "Mack McCormick, the Houston researcher who spent decades assembling Johnson's biography and never published it, claimed in later years to have tracked down the man who killed Johnson — and to have obtained a confession in a personal interview. He declined, to the end, to reveal the man's name. The claim is filed here as a claim: it is evidence that McCormick said it, and of nothing else. No name, no transcript in the public record, no second witness — the confession sits in the file exactly where the Evidence ring keeps all of McCormick's hoard, as a reported contents of an archive the world has only partly seen. Its function in the literature has been large and its verifiability zero, a combination this brain treats as a warning label rather than a finding. If the archive — donated to the Smithsonian in 2020 — ever yields the interview, the point can be rewritten. Until then, the man who says he solved the murder took the solution with him, and the death remains, in law and in evidence, an open file with a famous story attached."
+  },
+  {
+   "id": "dth-burial",
+   "ring": "death",
+   "title": "A pine box and a word — 'Zion Church'",
+   "date": "1938-08-17",
+   "text": "Johnson was buried within a day or two of his death, in a plain pine box provided by Leflore County, in an unmarked grave — the standard provision for a poor Black man dead on somebody else's land in 1938 Mississippi, and the reason the grave question exists at all. The death certificate gives the burial place in two words: 'Zion Church.' Leflore County holds more than one church answering to Zion, and those two words are the whole of the contemporary evidence for where the century's most visited blues grave lies. Everything else — the three markers, the gravedigger's widow, the Blues Trail — is reconstruction, and it is filed on the next point at its standings. This point stands for the burial itself, about which the record permits exactly one paragraph: a county box, an unmarked grave, a church named Zion, a congregation that sang, and then fifty years of grass. The poverty of the provision is not a mystery to be solved. It is the historical fact the mystery grew out of, and the brain honours it by stating it plainly."
+  },
+  {
+   "id": "dth-graves",
+   "ring": "death",
+   "title": "Three markers — Quito, Morgan City, Money Road",
+   "date": "2007-05-16",
+   "text": "Three headstones now claim the grave, and each carries a different warrant. At Payne Chapel near Quito stands the first: a small marker reading 'Resting in the Blues', placed in 1990 by an Atlanta rock band called the Tombstones, on a spot a former girlfriend of Johnson's had pointed out. At Mount Zion Missionary Baptist Church near Morgan City stands the grandest: a one-ton obelisk, erected in 1991 by Columbia Records with the Mount Zion Memorial Fund, inscribed by Peter Guralnick and listing all twenty-nine song titles — the favourite of the 1980s–90s research. At Little Zion Church on Money Road, north of Greenwood, stands the current scholarly favourite: Stephen LaVere placed a marker there in 2002 on the testimony of Rosie Eskridge, whose husband was said to have dug the grave under a large pecan tree in August 1938; the Mississippi Blues Trail's marker, unveiled 16 May 2007, calls Little Zion the most likely burial place, and Conforth and Wardlow's 2019 biography concurs. The certificate's 'Zion Church' fits two of the three names and decides nothing. A man with no marked grave now has three — the file's neatest emblem of how the legend provides what the record cannot."
+  },
+  {
+   "id": "leg-crossroads",
+   "ring": "legend",
+   "title": "The legend itself — stated as legend",
+   "date": "1961-01-01",
+   "text": "Here it is, in the form the world knows, filed under its true category. A young Black guitarist in Mississippi, hungry for mastery, is told to take his guitar to a crossroads at midnight. A large man — the Devil — meets him there, takes the instrument, tunes it, plays, and hands it back; in exchange for his soul, the young man can now play anything. Within a year he is the greatest bluesman alive, and the Devil's hellhounds are on his trail until the debt comes due at twenty-seven. Later tellings fix the crossroads at the junction of US Highways 61 and 49 in Clarksdale, where a guitar-topped sign now marks the spot for tourists — though the junction as it exists today sits at a distance from any crossing Johnson's lifetime knew. This brain states the legend in full because the legend is a genuine cultural artifact, one of the most durable stories America has told itself. It is filed as LEGEND, in a ring of its own, because everything about its origin, its migration and its function can be documented — and none of that documentation makes it biography."
+  },
+  {
+   "id": "leg-tommy",
+   "ring": "legend",
+   "title": "Tommy Johnson — the bargain's first owner",
+   "date": "1971-01-01",
+   "text": "The soul-bargain story belonged first to another man. Tommy Johnson — no relation — was a Delta bluesman of the generation before Robert, famous for a voice that could break into falsetto and for a personal mythology he cultivated himself: by the account his own brother gave, Tommy claimed he had sold his soul to the Devil at a crossroads in exchange for his gift. The brother was LeDell Johnson, a Christian minister, and he told the story to folklorist David Evans, whose biography Tommy Johnson appeared in 1971 — the claim's firmest documentary anchor, and it anchors the story to Tommy. The migration to Robert is the archaeology this ring exists to expose: two unrelated Johnsons, one story, and a posthumous transfer driven by everything the Robert Johnson file lacked — a documented life — and everything his music had: the devil-haunted lyrics, the inexplicable technique, the early death. Stories flow downhill toward the bigger name. The record, read in order, watches this one do it."
+  },
+  {
+   "id": "leg-housequote",
+   "ring": "legend",
+   "title": "Son House's sentence — the load-bearing quote",
+   "date": "1966-01-01",
+   "text": "The sentence every retelling leans on is Son House's: that Robert Johnson 'sold his soul to the devil to play like that.' Its provenance deserves the scrutiny this brain gives any single-witness document. The sentence reached print in a 1966 Down Beat piece by Pete Welding. Welding never produced a recording of the interview. The fuller House interview published the year before tells the whole transformation story — the racket, the disappearance, the open mouths — with no devil in it at all. None of this proves House never said the words; old men summarising a marvel reach for the idiom of their churchgoing culture, and House, a former preacher, had the idiom ready. But the evidentiary shape is exact: the legend's most-quoted authority is one sentence, in one magazine, from one interviewer, unrecorded, contradicted by omission in the longer interview that surrounds it. The Life ring keeps House the witness — his testimony about the playing is gold. The Legend ring keeps this sentence where its provenance puts it: as the seed crystal, not the mountain."
+  },
+  {
+   "id": "leg-songs",
+   "ring": "legend",
+   "title": "What the songs actually say — no bargain anywhere",
+   "date": "1937-06-20",
+   "text": "Johnson's own devil songs, read rather than rumoured, tell a different story than the legend pasted over them. 'Cross Road Blues' contains no devil and no deal: its singer stands at a crossroad at sundown, fails to catch a ride, and prays — 'asked the Lord above, “Have mercy, now save poor Bob, if you please”' — as the dark comes down, in a song about being stranded, Black and on foot, at nightfall. 'Me and the Devil Blues' walks the devil as a companion, not a counterparty, and ends in a burial joke of genius: bury my body by the highway side, 'so my old evil spirit can get a Greyhound bus and ride.' 'Hell Hound on My Trail' is pursuit, dread, poison in the coffee and days rolling — haunted imagery, everywhere. But haunting is not a contract. In twenty-nine songs there is no soul sold, no crossroads bargain, no price named. The legend did not grow out of the lyrics; it grew over them, and this point stands in the ring as the songs' own testimony, entered in their defence."
+  },
+  {
+   "id": "leg-wheatstraw",
+   "ring": "legend",
+   "title": "The Devil as stage costume — Peetie Wheatstraw's precedent",
+   "date": "1931-01-01",
+   "text": "The devil was, in Johnson's own professional world, a costume before he was a theology. Peetie Wheatstraw, one of the best-selling bluesmen of the early 1930s and an audible influence on Johnson's music, billed himself as 'the Devil's Son-in-Law' and 'the High Sheriff from Hell' — branding, printed on records, in 1931. The idiom ran through the culture: preachers denounced blues as the devil's music from real pulpits, musicians answered by wearing the denunciation as a title, and audiences fluent in both registers heard the joke and the warning at once. This context is the legend's quiet solvent. A young guitarist in 1930s Mississippi did not need a midnight transaction to acquire devil imagery; he needed a record collection and a sense of theatre. Johnson's songs use the idiom with more genius than anyone — that is the documented fact. The legend's move was to take the era's stage language literally, decades later, in a market that preferred its bluesmen damned. Filed as context: the costume rail from which the myth dressed its man."
+  },
+  {
+   "id": "leg-shines",
+   "ring": "legend",
+   "title": "Johnny Shines' rebuttal — 'he never told me that lie'",
+   "date": "1980-01-01",
+   "text": "The man who travelled with Johnson was asked about the bargain for fifty years, and his answer never varied. Johnny Shines: 'No, he never told me that lie. If he would've, I would've called him a liar right to his face. You have no control over your soul.' The rebuttal earns its point on three grounds. It is first-hand: Shines knew Johnson in the years the bargain was supposedly struck and enjoyed. It is theological in the culture's own terms — Shines, raised in the same church world, rejects the story not as a modern skeptic but as a man who found it doctrinally absurd. And it is consistent with everything else Shines testified: a professional partner, a jukebox repertoire, a craftsman's secrecy — a colleague, not a familiar spirit. The legend's growth required the witnesses to die or be ignored; while Shines lived and talked, he talked against it. This brain enters his rebuttal at the same weight as House's sentence — one witness each way — and notes which of the two the world chose to quote."
+  },
+  {
+   "id": "leg-graveyard",
+   "ring": "legend",
+   "title": "The graveyard kernel — how practice became ritual",
+   "date": "2008-01-01",
+   "text": "Every durable legend has a true fact at its centre, and this one's is a practice room. Ike Zimmerman taught Johnson at night in cemeteries — because they were quiet, isolated, and nobody interrupted, by his daughter's plain account. Strip the reasons and keep the image, wait thirty years, and a graveyard at midnight with a guitar becomes a summoning. The transformation of the fact into the legend is the cleanest case in the file of the mechanism this whole ring documents: a documented detail, a missing explanation, a culture ready with a supernatural one. Greil Marcus noted the further twist — Zimmerman himself was called a kind of devil by some, for the gift of turning unremarkable players into masters — so the devil was in the story from the start, as a compliment paid to a teacher. The legend simply promoted the compliment into a contract and reassigned it to the student. Filed as the kernel: the truest thing in the crossroads story is a man practising in the dark, undisturbed, for a year."
+  },
+  {
+   "id": "leg-growth",
+   "ring": "legend",
+   "title": "The growth curve — 1961, the revival, and a film",
+   "date": "1986-01-01",
+   "text": "Measured against the documents, the legend's timeline is a posthumous growth curve. In Johnson's lifetime the file holds no soul-bargain claim attached to him at all. The story assembles afterward: House's sentence in print in 1966, the Tommy Johnson conflation available in print from 1971, the 1961 LP's romantic framing teaching a new audience to hear the songs as a damned man's testament, Guralnick's Searching for Robert Johnson carrying the tale to the rock readership in the 1980s, and the 1986 film Crossroads dramatising the bargain for a mass audience that had never heard a side. By the 1990s the legend was the default first paragraph of Johnson's story everywhere — ahead of the songs in most tellings. This brain does not file the growth as a fraud; it files it as a market. The revival wanted its recovered bluesmen authentic, suffering and touched by the supernatural, and Johnson — dead, undocumented, and genuinely uncanny on record — was the perfect vessel. The legend is the audience's autobiography, written on the nearest available man."
+  },
+  {
+   "id": "leg-wald",
+   "ring": "legend",
+   "title": "Elijah Wald's revision — the professional and the construction",
+   "date": "2004-01-01",
+   "text": "The sharpest scholarly solvent poured on the legend is Elijah Wald's Escaping the Delta (2004), and this brain files it at full strength. Wald's argument: the historical Johnson was a skilled, ambitious professional working the commercial pop-blues market of his day — covering current hits, playing for dancers, synthesising his peers — and his elevation to solitary, devil-haunted genius is substantially a construction of the 1960s revival and the rock culture that followed, which needed its roots music primitive and its root man damned. The devil story, on this reading, tells us about the audience, not the artist. The revision has its own critics — the songs' quality is not a construction, and House's open mouth was not a marketing plan — and the file keeps both pressures visible. But Wald permanently changed what a responsible account must do: prove the professional first, and let the legend be seen as weather around him. This sphere's architecture — Life and Sessions inside, Legend outside — is Wald's argument built as a map."
+  },
+  {
+   "id": "leg-guralnick",
+   "ring": "legend",
+   "title": "Guralnick's brief — the poet who carried the story",
+   "date": "1982-01-01",
+   "text": "Peter Guralnick's Searching for Robert Johnson (1982, expanded 1989) is the book that taught the rock era how to tell this story, and its standing in the file is double. As scholarship it is careful, sourced and honest about the record's thinness — Guralnick interviewed the surviving witnesses when interviewing them was still possible, and his text knows exactly where the documents end. As literature it is the legend's great amplifier: a poet's brief for the haunted Johnson, written with a love that made the myth's shape — the racket, the bargain, the hellhound, the early grave — the canonical shape for two generations of readers. The same hand wrote the inscription on the Mount Zion obelisk. This brain files Guralnick neither as villain nor as gospel: he is the file's clearest case of the two ledgers in one person, the researcher and the mythmaker sharing a desk — which is why his book, read alongside Wald's, brackets the modern literature. Between the poet and the revisionist stands the documented man, and the Evidence ring tries to keep him in view."
+  },
+  {
+   "id": "leg-27club",
+   "ring": "legend",
+   "title": "The 27 Club — a frame laid over the grave",
+   "date": "1970-01-01",
+   "text": "Johnson died at twenty-seven, and the twentieth century eventually built him a clubhouse on that number: the 27 Club, the supposed fellowship of musicians dead at twenty-seven — Brian Jones, Jimi Hendrix, Janis Joplin, Jim Morrison, later Kurt Cobain and Amy Winehouse. Johnson is its retrospective charter member, the earliest name on the roll. The club is a cultural frame, not a pattern: the deaths share an age and nothing else — different causes, countries, decades, circumstances — and the statisticians who have tested the club's premise have found no spike to explain. Its inclusion here is as an exhibit of the legend's later growth: a frame invented around 1970, supercharged after 1994, laid backward over a 1938 grave in Leflore County. The frame flatters the living — it makes a story of coincidence — and it costs the dead man the particularity of his own ending: a poisoned bottle, a blank certificate, a county pine box. The Death ring holds the particulars. This point holds the frame up to the light and labels it, like the rest of the ring, as the audience's work."
+  },
+  {
+   "id": "leg-function",
+   "ring": "legend",
+   "title": "What the legend does — the price it pays, the price it charges",
+   "date": "2019-01-01",
+   "text": "The legend, functionally, is an explanation with the work removed. It prices the transformation — racket to mastery in a missing year — at one soul, payable at a crossroads, instead of at one teacher, one household, and hundreds of nights of practice in the dark. That is its service: it makes the inexplicable narratable. Its charge is erasure. Ike Zimmerman disappears into a devil costume; Virginia Travis's deathbed and her family's rebuke disappear; the professional with the jukebox repertoire disappears into a haunted loner; the Black church culture that supplied the story's whole vocabulary is flattened into scenery. And its final service is to the audience, which gets to feel it has understood a man it has actually replaced. This brain's ruling on the legend is the ruling of the whole sphere, and it is not contempt: the legend is honoured here as one of America's great folk tales, mapped in its own ring with its archaeology labelled — and refused, point by point, as biography. The songs need no devil to explain them. They need a teacher, a year, and a genius, and the record, thin as it is, contains all three."
+  },
+  {
+   "id": "res-hammond",
+   "ring": "resurrection",
+   "title": "Carnegie Hall, 1938 — two records and an empty chair",
+   "date": "1938-12-23",
+   "text": "The resurrection began as an embarrassment of timing. John Hammond, Columbia's great talent impresario, preparing his From Spirituals to Swing concert for Carnegie Hall on 23 December 1938, wanted Robert Johnson for the bill — and sent to Mississippi to fetch him, learning only then that Johnson had been dead four months. Big Bill Broonzy took the slot. Hammond played two of Johnson's records from the stage — 'Preachin' Blues' and 'Walkin' Blues' — so Johnson's New York debut was a phonograph and an absence, in the most famous concert hall in America, five months after a death no newspaper had reported. The episode is the hinge of the whole file: the industry discovered its artist and his death in the same telegram. It also fixed the pattern of the next quarter-century — Johnson present in the culture as records without a man, a voice in search of a biography the Legend ring would eventually, and disastrously, supply."
+  },
+  {
+   "id": "res-lomax",
+   "ring": "resurrection",
+   "title": "Lomax, 1941 — the torch passed by accident",
+   "date": "1941-08-01",
+   "text": "In 1941 the folklorist Alan Lomax travelled to Mississippi to record Robert Johnson for the Library of Congress — also not knowing he was dead. In Johnson's place, on the Stovall plantation, Lomax recorded a young tractor driver named McKinley Morganfield: Muddy Waters. The accident is one of the great hinges in American music, and this brain files it without embroidery: the archive went looking for the dead man and found the living one who would carry the music to Chicago and electrify it. Waters knew Johnson's records and style — the transmission ran through the 78s even as the folklorist's car drove past the grave. The point stands in this ring as the resurrection's first law: Johnson's afterlife would be mediated — by records, by other musicians, by institutions arriving late — never by the man himself. Everything the culture knows of him arrived through a chain of other hands, and the Evidence ring exists to audit that chain."
+  },
+  {
+   "id": "res-1961",
+   "ring": "resurrection",
+   "title": "King of the Delta Blues Singers, 1961 — the LP that made the reputation",
+   "date": "1961-01-01",
+   "text": "In 1961 Columbia released King of the Delta Blues Singers, produced by Frank Driggs from Don Law's masters: sixteen sides, including the first release of the alternate 'Traveling Riverside Blues', wrapped in Burt Goldblatt's painting of a guitarist — a face for the music before any photograph of the man had surfaced. The album never charted. It made the reputation anyway. It landed in the hands of the folk revival and, decisively, of young British musicians for whom this music arrived as revelation unmediated by the American colour line's commercial radio. Driggs' liner work — built partly on Law's longhand answers to his letter — framed Johnson as a haunted master of a lost world, and the framing taught the audience how to hear him: the Legend ring's growth curve starts at this sleeve. The resurrection's central artifact is thus double from birth: a documentary rescue of genius, and a romantic packaging that would take scholarship fifty years to peel from the records it saved."
+  },
+  {
+   "id": "res-clapton",
+   "ring": "resurrection",
+   "title": "Clapton — 'the most important blues singer that ever lived'",
+   "date": "1968-03-01",
+   "text": "Eric Clapton's verdict is the most quoted sentence of the resurrection: Robert Johnson was 'the most important blues singer that ever lived.' Clapton did not merely praise; he proselytised — and he recorded. Cream's 'Crossroads', cut live at Winterland in March 1968 and released on Wheels of Fire, fused 'Cross Road Blues' with 'Traveling Riverside Blues' into four minutes that taught a generation of rock guitarists a song most of them would never trace to a 1936 hotel room. Clapton returned to the corpus his whole career, up to the full-album tribute Me and Mr Johnson in 2004. His standing in this file is as the resurrection's chief apostle to the rock audience — and as an exhibit in its mechanism: the praise is sincere, the musicianship real, and the Johnson Clapton canonised is the haunted figure of the 1961 sleeve, legend included. The apostle carried both ledgers, as apostles do."
+  },
+  {
+   "id": "res-stones",
+   "ring": "resurrection",
+   "title": "The Rolling Stones — 'Love in Vain' and the second guitar that wasn't",
+   "date": "1969-12-01",
+   "text": "The Rolling Stones cut 'Love in Vain' for Let It Bleed in 1969 — a faithful, aching reading that carried Johnson's saddest song to the largest audience it had ever had — and 'Stop Breaking Down' for Exile on Main St. in 1972. Keith Richards' account of first hearing Johnson belongs to the file's permanent record: he asked who was playing the second guitar. There wasn't one. The anecdote is the technical marvel of the Life ring restated by a master: one man, bass and melody and rhythm at once, the orchestra Shines described. The Stones' role in the resurrection is the British blues road at its most direct — Delta records studied like scripture in London bedrooms, then re-exported to America as rock and roll. This brain files the covers as documented influence, the highest grade of evidence it gives: not testimony about Johnson, but Johnson's music, audibly, inside the music that followed."
+  },
+  {
+   "id": "res-dylan",
+   "ring": "resurrection",
+   "title": "Dylan — the lyrics studied like a modern poet's",
+   "date": "1961-01-01",
+   "text": "John Hammond gave the young Bob Dylan a test pressing of the 1961 LP in the year of its release, and Dylan's account in Chronicles (2004) describes studying Johnson's songs the way a poet studies a master: the compressed images, the stabbing lines, the modern sense of dread and desire packed into twelve bars. Dylan's testimony matters to the file because it certifies a dimension the guitar talk can swamp — Johnson the lyricist, whose verses ('If I Had Possession Over Judgement Day', the stones in the passway, the hellhound) read on the page with a density his contemporaries rarely matched. The resurrection ran on two channels at once: guitarists took the hands, songwriters took the words. Dylan is the second channel's senior witness, and his evidence is the kind this brain trusts — he names what he took, and the taking is audible in the work that followed."
+  },
+  {
+   "id": "res-zeppelin",
+   "ring": "resurrection",
+   "title": "Led Zeppelin — influence at two removes",
+   "date": "1969-06-01",
+   "text": "Led Zeppelin recorded 'Traveling Riverside Blues' for the BBC in 1969 — unreleased until 1990, when it became a hit of the box-set era — and built 'The Lemon Song' substantially on Howlin' Wolf's 'Killing Floor', itself a Chicago reworking downstream of Johnson's idiom. This brain files Zeppelin carefully, as influence at two removes: the band's Johnson is partly the direct article and partly the music as Chicago had already transformed it, which is how influence actually travels — through carriers, not by teleportation. The distinction is the Evidence ring's discipline applied to fame: the resurrection's claims are graded like any others, direct covers at full weight, stylistic descent at the weight the chain supports. Even graded, the ledger is large: the biggest rock band of the 1970s carried Johnson's song in its vault and his grammar in its hands. The five days in Texas had by then been echoing for thirty years, and the echo was still getting louder."
+  },
+  {
+   "id": "res-rockhall",
+   "ring": "resurrection",
+   "title": "The Rock and Roll Hall of Fame, 1986 — first class, Early Influence",
+   "date": "1986-01-01",
+   "text": "In 1986 Robert Johnson was inducted into the Rock and Roll Hall of Fame in its first class, in the Early Influence category — alongside the music's founders, half a century after a career of one minor hit, two sessions and an unmarked grave. The institution's own description of him reaches for the file's largest claim: perhaps 'the first ever rock star.' The induction is filed here as the resurrection's formal seal — the moment the canon closed over him — and as a datum for the Legend ring's accounting: the Hall inducted the musician, but the citation's language shows the myth inducted alongside, the shadow biography doing ceremonial work. This brain does not begrudge the honour; the songs earned the room. It notes only that by 1986 the two ledgers — the twenty-nine recordings and the crossroads — had fused in the culture's paperwork, and that the scholarship of the following decades, Wald to Conforth and Wardlow, is one long attempt to give the institution back its man, separated from his shadow."
+  },
+  {
+   "id": "res-complete",
+   "ring": "resurrection",
+   "title": "The Complete Recordings, 1990 — the million-selling box",
+   "date": "1990-08-01",
+   "text": "In 1990 Columbia/Legacy issued The Complete Recordings, produced by Stephen LaVere from the rights he had assembled from Carrie Thompson: all twenty-nine songs and the surviving alternate takes, with LaVere's biographical essay. The box reached number 80 on the American pop album chart, won the Grammy Award for Best Historical Album, and sold over a million copies in the United States by 1994 — a commercial performance beyond anything the race-record market of 1937 could have imagined for its artist, fifty-two years after his death. The resurrection here becomes an industry: the box's success funded the estate litigation, the markers, the memorial funds, and the modern Johnson economy entire. It also fixed the corpus for the CD age — every performance then known, in one place, remastered — and set up the centennial's completion of the set in 2011. Filed as the resurrection's commercial summit: the records finally sold like the legend said they should, and the money, at last, needed lawyers."
+  },
+  {
+   "id": "res-claud",
+   "ring": "resurrection",
+   "title": "Claud Johnson — the son a court recognised",
+   "date": "1998-01-01",
+   "text": "Robert Johnson had a son: Claud Johnson, born in 1931 to Virgie Jane Smith. For decades the claim rested on family testimony; in 1998 Mississippi's courts confirmed Claud as Johnson's son and sole legal heir — the Mississippi Supreme Court's ruling closed the question — and the royalties of the box-set era, over a million dollars, flowed to him at last. He died in 2015. The point is filed for its double weight. Biographically, it is the life's last paper fact: the rambling musician of the legend left a child, raised outside the myth entirely. Institutionally, it redrew the estate: Carrie Thompson's heirs, who had dealt with LaVere since 1974 on the understanding that she was the heir, litigated against the new order for years — Anderson v. LaVere runs to 2014 in the Mississippi reports. The resurrection, at ground level, was never only about music. It was about who owns a dead man's voice, and the courts' answer took sixty years to arrive."
+  },
+  {
+   "id": "res-centennial",
+   "ring": "resurrection",
+   "title": "The Centennial Collection, 2011 — the corpus completed, the craft renewed",
+   "date": "2011-05-01",
+   "text": "For the hundredth anniversary of Johnson's birth, Columbia/Legacy issued The Centennial Collection in 2011: the whole corpus remastered again, this time from original discs and metal parts, with Ted Gioia's essay and LaVere's revised biography — and one addition of substance, the alternate take of 'Traveling Riverside Blues' that the 1990 box had lacked, completing the forty-two surviving performances in a single set. The centennial was also an industry of place: Mississippi marked the year with events and markers, and Johnson's grandson Steven performed his grandfather's songs at the Blues Trail unveiling circuit. The remastering's craft carries one controversy in its luggage — the engineers held to the documented speeds, declining the slowed-down heresy that had been gathering since 2004 — and that debate is filed whole on the Open ring, where it belongs: it is the one argument about Johnson that can still, in principle, be settled by evidence, and hasn't been."
+  },
+  {
+   "id": "res-bluestrail",
+   "ring": "resurrection",
+   "title": "The ground itself — Blues Trail, memorial funds, a grandson singing",
+   "date": "2007-05-16",
+   "text": "The resurrection's most durable work is physical. The Mississippi Blues Trail's markers stand at the session cities' counterpart sites across the Delta — at Little Zion in 2007, at the Clarksdale crossroads, at Hazlehurst and Robinsonville and Three Forks' country — turning a landscape of unmarked graves into an itinerary. The Mount Zion Memorial Fund, which raised the Morgan City obelisk, pioneered the model of using Johnson's fame to preserve the historic Black churches of the Delta themselves: the legend taxed, at last, for the record's benefit. And at the Little Zion unveiling, Steven Johnson — Claud's son, the bluesman's grandson — sang his grandfather's songs over the grave the Trail had just named most likely his. This brain files the ground work as the resurrection's conscience: fame converted into preservation, tourism into upkeep, and a family — invisible to the legend for sixty years — standing in the churchyard, singing. Whatever the myth cost the man, the markers are interest paid back to the place that made him."
+  },
+  {
+   "id": "evd-hooks",
+   "ring": "evidence",
+   "title": "Photograph one — the Hooks Brothers portrait",
+   "date": "1935-01-01",
+   "text": "The first authenticated image: a studio portrait by Hooks Brothers Photography, 164 Beale Street, Memphis, made around 1935. Johnson sits in a pin-striped suit, fedora, tie and polished dress shoes, holding a Gibson guitar with formal care — a professional's portrait, commissioned by a man who understood presentation. Its provenance is the file's model chain: Johnson's half-sister Carrie Thompson kept it; in June 1973 she showed it to Stephen LaVere, who had negatives made; the 1974 agreement between Thompson and LaVere governed its use; and in 1990 it became the cover of The Complete Recordings — the face of the box-set era. Every element is documented, including the litigation the photograph later attracted, which is itself part of the chain of custody. When this brain says 'two authenticated photographs', this is the standard the phrase means: an image whose sitter, maker, custody and publication can each be evidenced. Almost nothing else in the Johnson file meets it, which is precisely why it matters."
+  },
+  {
+   "id": "evd-booth",
+   "ring": "evidence",
+   "title": "Photograph two — the photo-booth self-portrait",
+   "date": "1935-01-01",
+   "text": "The second authenticated image is the legend's face: a self-portrait from a Memphis photo booth — the 'dime store photo' — Johnson before a curtain, cigarette at the corner of his mouth, guitar in hand, staring down the lens with an expression the culture has read as haunted for fifty years. It came from the same custody as the Hooks portrait: Carrie Thompson showed it to LaVere on a second visit, and the 1974 agreement covered it too. The booth portrait's power is inseparable from its accidents — a cheap automatic camera, no photographer's direction, a working musician killing time — and from its timing in the culture: it surfaced into a revival already primed by the 1961 sleeve to see a damned poet, and it obliged. This brain files the image as evidence and the reading as weather. The photograph proves a young man with long fingers and a cigarette posed in a booth. Everything else it 'shows' — the hellhounds, the bargain, the doom — was carried to it by its viewers, this file included, and the discipline is to know the difference."
+  },
+  {
+   "id": "evd-anderson",
+   "ring": "evidence",
+   "title": "Photograph three — the stepsister's smiling booth portrait, 2020",
+   "date": "2020-01-01",
+   "text": "In 2020 a third image entered the file, and it entered the right way: from the family, with a witness. Brother Robert, the memoir of Johnson's stepsister Annye C. Anderson, published a photograph of a smiling Johnson in a Beale Street nickel photo booth — by Anderson's account, made on a day she walked to the booth with Carrie and Robert when she was ten or eleven, dropping a nickel in the slot; 'Brother Robert got in the booth, and evidently made a couple.' The new portrait is evidently a companion to the booth self-portrait — same booth, same sitting by her telling — and its content argues for it as loudly as its provenance: the legend's haunted face, grinning. Anderson's warrant is testimony, and this brain files it as such — family testimony of the first rank, from the last living person who knew him as a brother, published with her name on it. It is counted here as the third photograph, at that standing: not courtroom proof, but the strongest grade of evidence this file ever gets, and a standing rebuke to the myth — the devil's bluesman, caught smiling."
+  },
+  {
+   "id": "evd-shinesphoto",
+   "ring": "evidence",
+   "title": "The claimed Shines photograph — a claim, examined and rejected",
+   "date": "2008-11-01",
+   "text": "In November 2008 Vanity Fair published a photograph said to show Johnson posing with Johnny Shines. Forensic artist Lois Gibson pronounced it authentic, and Johnson's estate concurred in 2013. The working scholars of the file — Elijah Wald, Bruce Conforth, Gayle Dean Wardlow — dispute it, and their objections are the kind this brain is built to weigh: the clothing suggests a date after Johnson's death; the image appears reversed and retouched; Honeyboy Edwards and Robert Jr. Lockwood, who knew both men, failed to identify either figure; facial-recognition analysis matched neither; and Gibson's own dating of the picture to 1933–34 collides with the documented fact that Johnson did not meet Shines until early 1937. The point is filed as a CLAIM with its standing: asserted by a forensic artist and an estate, rejected on multiple independent grounds by the field's researchers. It remains in the file — as an exhibit of the market for a third photograph, which was so strong that it manufactured candidates faster than scholarship could examine them."
+  },
+  {
+   "id": "evd-2015photo",
+   "ring": "evidence",
+   "title": "The 2015 claimed photograph — refuted by its own furniture",
+   "date": "2015-12-01",
+   "text": "A fourth candidate photograph was published in December 2015, said to show Johnson with his wife Caletta Craft, Estella Coleman and Robert Lockwood Jr. Lois Gibson again declared the identification authentic. The dismissal this time required no expertise in faces at all — the photograph refutes itself from its own contents. Caletta Craft died before Johnson ever met Estella Coleman, so the group it depicts cannot have assembled. The clothing cannot be earlier than the late 1940s. The furniture is from the 1950s. The Coca-Cola bottle in frame cannot predate 1950. Johnson died in 1938. The point earns its place as the Evidence ring's cleanest lesson: anachronism is the forger's and the wishful thinker's common enemy, and a single datable object in frame outweighs any amount of facial comparison. The claim is retained, labelled REFUTED on internal evidence, because the file's honesty requires showing its rejected exhibits as carefully as its accepted ones — the next claimant deserves to see the gauntlet before walking it."
+  },
+  {
+   "id": "evd-mccormickphoto",
+   "ring": "evidence",
+   "title": "The unpublished photograph — in the McCormick archive, unseen",
+   "date": "2020-01-01",
+   "text": "A further photograph of Johnson is reported to exist in the research archive of Mack McCormick, donated by his family to the Smithsonian Institution in 2020. It has never been made public. Reporting in 2023 described the Smithsonian as having agreed to return the photograph to Johnson's descendants, awaiting the family's instructions. This brain files the point at its exact standing — existence reported by reputable journalism, contents unseen by the public or by this file — and it is, of all the Open ring's threads, the one most likely to change the Evidence ring overnight: an authenticated new image would be the first since 2020 and only the fourth in eighty-five years. Until it surfaces, the point stands as a labelled gap in the record, drawn on the map the way cartographers draw an unsurveyed coast: the shape of a thing known to be there, drawn in the conditional tense."
+  },
+  {
+   "id": "evd-paper",
+   "ring": "evidence",
+   "title": "The paper corpus — a life in single digits of documents",
+   "date": "1968-01-01",
+   "text": "Assemble everything the twentieth century wrote down about Robert Johnson while he lived, and it fits in a folder: two marriage licenses (Travis, 1929; Craft, 1931), census entries that catch him as a child and a stepson, a scattering of directory traces, and — thirty years after the fact of it — the death certificate Wardlow found in 1968. No birth certificate. No letters. No contracts survive from the sessions; the ARC paperwork logs songs, not a man. No newspaper mentions him in his lifetime that research has found. The thinness is not a gap in this brain's research; it is the research's central finding, and it explains the file's whole subsequent history: a documentary vacuum of that completeness will be filled, by legend if not by evidence, because audiences and industries abhor it. The Evidence ring exists to keep the vacuum measured — to say, at every point, exactly how much paper there is. For Robert Johnson the answer is: almost none, and what there is has been made to carry a century."
+  },
+  {
+   "id": "evd-mccormick",
+   "ring": "evidence",
+   "title": "Mack McCormick — the phantom biography and the great archive",
+   "date": "2020-01-01",
+   "text": "Mack McCormick of Houston began interviewing Johnson's contemporaries in the 1950s, when witnesses were plentiful, and spent the rest of his long life on a biography he called, in effect, a phantom — endlessly researched, never published. His hoard became the field's largest single deposit: interviews, documents, the claimed murderer's confession, the unpublished photograph. At his death the archive passed to his family, and in 2020 to the Smithsonian. McCormick's standing in this file is double and must be stated whole: he preserved more of Johnson than anyone, beginning when preservation was still possible — and he withheld it, so that his findings enter the record as claims about an archive rather than as published, checkable work. The Evidence ring grades him accordingly: a source of the first importance and the second reliability, whose full opening remains the file's largest pending event. The biography of Robert Johnson that matters most may already be written. It is in boxes, in Washington, and this brain cannot cite a page of it."
+  },
+  {
+   "id": "evd-wardlow",
+   "ring": "evidence",
+   "title": "Wardlow and Conforth — the documentary synthesis of 2019",
+   "date": "2019-01-01",
+   "text": "Gayle Dean Wardlow found the death certificate in 1968 and spent fifty years in the Delta's courthouses, churches and front rooms doing the file's unglamorous work: licenses, certificates, interviews, grave sites. With Bruce Conforth he produced Up Jumped the Devil: The Real Life of Robert Johnson (2019) — the fullest documented life to date, an award-winning biography that established or firmed much of what the Life and Death rings of this brain rest on: the marriages' paper, the Zimmerman apprenticeship's witnesses, the naphthalene mechanism, the Little Zion grave. Its standing here is as the current documentary synthesis — the book a new researcher must start from and argue with. This brain has treated it so: followed where its documents lead, labelled where its conclusions outrun them. The point closes the ring's audit of its own sources with the file's healthiest fact: the Johnson literature's centre of gravity has moved, in one working lifetime, from a magazine sentence about a soul to a biography built out of county records. The record is winning, slowly, on points."
+  },
+  {
+   "id": "evd-lavere",
+   "ring": "evidence",
+   "title": "Stephen LaVere — gatekeeper of the photographs and the masters",
+   "date": "1974-11-20",
+   "text": "Stephen C. LaVere, a Tennessee music producer, went to Carrie Thompson in 1973, obtained the two photographs and, by the comprehensive agreement of 20 November 1974, the rights to Johnson's music and images. Everything the modern world has of Johnson passed through his hands: he produced The Complete Recordings and the Centennial Collection, licensed the photographs, placed the Little Zion marker, and managed the legacy for four decades. He is also the file's most litigated figure — Thompson's heirs sued him for decades (Anderson v. LaVere, decided in the Mississippi Supreme Court in 2014), alleging the 1974 bargain's unfairness to a half-sister who could not have known what she held. This brain files LaVere neutrally and completely, because both halves are the record: without his acquisitiveness the photographs might have died in a drawer in Memphis; with it, a dead man's face became a corporation's asset, fought over by his family in court. The resurrection ran on rights, and the rights ran through one man's filing cabinet."
+  },
+  {
+   "id": "evd-revision",
+   "ring": "evidence",
+   "title": "The two scholarly poles — and this brain's method",
+   "date": "2019-01-01",
+   "text": "The modern literature stands between two poles, and this brain's method is to build in the field between them. At one pole, Guralnick's Searching for Robert Johnson: the poet's brief, scrupulous about sources, in love with the haunted shape of the story. At the other, Wald's Escaping the Delta: the revisionist's brief, restoring the professional musician and indicting the revival that needed him damned. Conforth and Wardlow's 2019 synthesis works the documentary middle at a depth neither pole attempted. A sphere brain is not a verdict among these; it is the terrain they dispute, mapped with every claim's standing labelled — testimony as testimony, legend as legend, a registrar's note as a registrar's note, a landowner's opinion as a landowner's opinion. If this file has a thesis, it is that Johnson can survive the labelling: that the documented man — the teacher's pupil, the scout's discovery, the hit's maker, the son's father — is more interesting than the devil who has been standing in his light. The Evidence ring is where the brain keeps the scales. The reader is the jury it trusts."
+  },
+  {
+   "id": "opn-speed",
+   "ring": "open",
+   "title": "The speed question — are we hearing him at the right pitch?",
+   "date": "2004-01-01",
+   "text": "The file's one live technical debate, and it is genuinely live. The claim, gathering force from about 2004: the Johnson records as issued run fast — by some accounts as much as twenty per cent — so that the voice and guitar the world knows are higher and quicker than the man in the room. Slowed-down editions circulate among believers, and in 2010 The Guardian reported a 'common consensus among musicologists' that we have been listening at least twenty per cent too fast. The other side is documented too: former Sony executive Lawrence Cohn, who won the Grammy for the 1991 reissue, conceded the possibility — the OKeh/Vocalion family was 'notorious' for speed variation, cutting at 78 or 81 rpm as it pleased — while Elijah Wald's rebuttal holds the line for the record: small per-track inaccuracies are plausible, but a single consistent wrong speed across both sessions is 'wildly improbable (bordering on impossible)'. The original masters are gone; the Centennial engineers held to the documented speeds. Verdict, at the file's standard: OPEN — a question evidence could still settle, argued by serious people, unresolved."
+  },
+  {
+   "id": "opn-grave",
+   "ring": "open",
+   "title": "Which grave — the question with three headstones",
+   "date": "2007-05-16",
+   "text": "The burial question remains open in form even as the evidence tilts. Little Zion on Money Road holds the current scholarly consensus — the gravedigger's widow's testimony, the Blues Trail's 2007 endorsement, the 2019 biography's concurrence — and the certificate's 'Zion Church' fits its name. Mount Zion at Morgan City holds the obelisk, the 1980s–90s research, and a name that fits the certificate equally well. Payne Chapel holds the family's ground and the first marker. What would close the question — a contemporary burial record, a witness statement taken in 1938 — does not exist and is unlikely to surface; the county kept no such paper for the poor. The question is therefore filed OPEN with its standings printed: a most-likely answer (Little Zion), honestly held, and a permanent residue of doubt that no further research can fully retire. This brain regards that residue as the correct condition of the file: the grave of a man buried as a pauper in 1938 Mississippi is not owed to us, and pretending otherwise would be the legend's habit, not the record's."
+  },
+  {
+   "id": "opn-cause",
+   "ring": "open",
+   "title": "The cause of death — unprovable on surviving evidence",
+   "date": "2019-01-01",
+   "text": "Strip the death to what can still be argued and the residue is this: a healthy twenty-seven-year-old drank from a bottle at his workplace on a Saturday night and died in convulsions three days later, unattended and unexamined. The poisoning rests on testimony — consistent, early by the file's standards, and uncorroborated by any contemporary document. The agent rests on argument — strychnine in the telling, naphthalene in the 2019 biography's mechanism. The syphilis alternative rests on a landowner's opinion relayed by a registrar. No autopsy was done; no toxicology is possible; the grave that might hold answers cannot certainly be found. The question is therefore filed OPEN in the strong sense: not merely unanswered but, on surviving evidence, unanswerable — unless the McCormick archive's claimed confession interview surfaces with a name and a checkable account. This brain states the position plainly because the file's discipline requires it: the most famous murder in blues history is, in law and in evidence, an undetermined death, and every account that says otherwise is selling something — usually the legend, in a new hat."
+  },
+  {
+   "id": "opn-photo",
+   "ring": "open",
+   "title": "Will another photograph authenticate?",
+   "date": "2023-01-01",
+   "text": "Three photographs stand in the file — two by provenance, one by family testimony — and the question is whether a fourth will ever join them by the front door. The candidates keep coming: the market for a new Johnson image is so strong that claims arrived in 2008 and 2015 and failed on their contents. The McCormick archive's unpublished photograph is the live thread — reported, unseen, in the process of return to the family as of 2023 — and family holdings beyond Anderson's may exist. The gauntlet is now well marked by the failures: provenance that can be audited, contents with no anachronism, witnesses or documents that tie the sitter to the name. A photograph that passes would be the file's largest single addition since 2020. Until one does, the question stands OPEN, and this brain notes the asymmetry the Evidence ring documented: every rejected claim was believed loudly first and examined second. The next one deserves the examination first. That is what the ring is for."
+  },
+  {
+   "id": "opn-lost",
+   "ring": "open",
+   "title": "The lost seventeen — performances the logs promise and the world lacks",
+   "date": "2011-01-01",
+   "text": "The session logs count fifty-nine performances; forty-two survive. Seventeen takes — alternate versions, in the main — are unaccounted for: metal parts scrapped, shellac lost, masters destroyed in the ordinary entropy of a record company's vaults. Around that documented absence a rumour of more has always floated — a third session, a radio transcription, a private recording — and the file is blunt about it: no documentary support exists for any of it. LaVere, completing the corpus in 2011, gave the professional's verdict: if any additional material was recorded, it is expected nothing survived, and anything that had would have surfaced long before — 'but one never knows. Stranger things have happened.' The question is filed OPEN at low expectation, with its emotional logic named: a corpus of forty-two performances is so small, and so disproportionate to its influence, that the wish for a forty-third is really a wish for more of the man. The logs say the takes existed. The vaults say they are gone. Both statements are the record."
+  },
+  {
+   "id": "opn-zimmerman",
+   "ring": "open",
+   "title": "How much of the style is Zimmerman's?",
+   "date": "2008-01-01",
+   "text": "The transformation has a teacher, and the teacher never recorded. Everything known of Ike Zimmerman's playing comes through its effects: the daughter who heard the graveyard sessions, the students he made, and the before-and-after in Robert Johnson that House witnessed. Which elements of the mature style — the bass figures, the chord voicings, the falsetto's placement, the repertoire itself — were Zimmerman's curriculum and which were Johnson's invention is therefore unknowable in detail, and the question is filed OPEN as a matter of structure, not neglect. It matters because the legend's erasure runs through here: credit the devil and the teacher vanishes; credit the teacher wholly and the student's genius becomes transcription. The record supports neither theft. It supports a gifted teacher, a gifted pupil, a year of nights — and an alloy neither man could have made alone, in proportions no evidence will ever separate. Some questions in this file are open because documents are missing. This one is open because music is: influence, once fused, does not unmix."
+  },
+  {
+   "id": "opn-songs",
+   "ring": "open",
+   "title": "The songs' own small mysteries — authorship at the edges",
+   "date": "1937-06-20",
+   "text": "Even the corpus, the file's solidest ground, holds open seams. Johnson synthesised floating verses, borrowed lines and his peers' songs into works the law and the culture call his — but the line-by-line accounting of what he coined against what he inherited is incomplete, and scholars still argue individual verses. 'Sweet Home Chicago' sings its traveller bound for 'the land of California' inside a song titled for Chicago, and the explanations — a route west through Chicago, a singer's indifference, a floating verse's geography — remain explanations, not findings. The tunings and keys of several sides are debated by guitarists reconstructing them by ear, a debate the speed question poisons at the source: if the pitch is wrong, every transcription is a semitone of fiction. These are small questions, filed OPEN without embarrassment. A file that cannot settle its hero's grave or his murder is in no position to pretend it has settled his verses — and the smallness is the point: the record's honesty is measured at the edges, where certainty would be cheapest to fake."
+  },
+  {
+   "id": "opn-voice",
+   "ring": "open",
+   "title": "What did he sound like in the room?",
+   "date": "1937-06-20",
+   "text": "Every surviving trace of Johnson's art is a 78 rpm side cut in a hotel room or an office, through 1936 recording equipment, by a singer facing — on the famous occasion — a wall. The witnesses describe something the records only approach: Shines' Johnson was 'like an orchestra all by himself', a live power that filled a juke joint unamplified, with a repertoire the sessions never touched — the pop songs, the requests, the comedy numbers of a working entertainer. None of that is on record. Add the speed question's doubt about the pitch itself, and the file's most basic sensory fact — the sound of the man's voice at natural size, in a room, on a Saturday night — is beyond recovery. The question is filed OPEN by construction: it cannot be answered, only triangulated, from testimony and shellac. This brain keeps it on the map as the humility point of the whole sphere. We have the songs. We do not have the singer, and the difference between those two possessions is the size of the legend that grew to fill it."
+  },
+  {
+   "id": "opn-counterfactual",
+   "ring": "open",
+   "title": "The Wald question — how much is the songs, how much the story?",
+   "date": "2004-01-01",
+   "text": "The file's deepest open question is an accounting problem. Johnson's stature rests on two assets: twenty-nine songs of documented, demonstrable influence — covered, studied and built upon by the century's defining musicians — and a story of documented thinness and legendary thickness that made him the most narratable figure in American music. How much of the fame belongs to each ledger? Wald's revision argues the story has been overcredited — that Johnson the professional was one fine musician among many until the revival's needs canonised him. The counter-ledger is audible: Clapton, Richards, Dylan and Plant did not cover a story; they covered songs, and said so. This brain files the question OPEN by design — it is the argument the whole sphere is built to host, and closing it would be a verdict the evidence cannot carry. The map's contribution is the separation itself: with the ledgers kept apart, ring by ring, the reader can watch the songs' weight and the story's weight measured on different scales — and notice that the songs' scale keeps rising on its own."
+  },
+  {
+   "id": "opn-next",
+   "ring": "open",
+   "title": "What would change the picture — the file's pending events",
+   "date": "2023-01-01",
+   "text": "The Johnson file has grown by accident roughly once a decade: a death certificate in 1968, two photographs in 1973, a son's recognition in 1998, a teacher's daughter in 2008, a stepsister's photograph in 2020. Its pending events are nameable. The McCormick archive's full opening — the interviews, the claimed confession, the unpublished photograph — is the largest. An authenticated fourth photograph would redraw the Evidence ring. A surviving lost take would extend the corpus for the first time since 2011. A single contemporary document — a letter in Johnson's hand (one note attributed to him survives, the redeemer inscription his sister preserved), a contract, a newspaper line from 1937 — would outweigh another shelf of retellings. This brain closes its map where the file closes: not with a verdict but with a watch. The record of Robert Johnson is not finished, because the twentieth century filed him carelessly and the twenty-first is still finding the pieces. When the next piece surfaces, it will be measured here against the same wall: documented, testimony, or legend — and the map will grow by exactly one honest point."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "lif-birth",
+   "why": "The Core's claim starts here: the whole documented life begins with a birth no certificate anchors."
+  },
+  {
+   "from": "lif-birth",
+   "to": "lif-memphis",
+   "why": "Born in Hazlehurst, raised between two households: the Memphis childhood follows the split family of the birth point."
+  },
+  {
+   "from": "lif-memphis",
+   "to": "lif-harmonica",
+   "why": "The Memphis schoolboy is remembered with a harmonica in his hands — the first instrument, before the guitar."
+  },
+  {
+   "from": "lif-harmonica",
+   "to": "lif-robinsonville",
+   "why": "The harmonica player wanted the guitar: Robinsonville is where he chased it, at House and Brown's feet."
+  },
+  {
+   "from": "lif-robinsonville",
+   "to": "lif-return",
+   "why": "The racket and the mastery are one witness's two memories: House tells both ends of the transformation."
+  },
+  {
+   "from": "lif-marriage1",
+   "to": "lif-disappearance",
+   "why": "Widowed at eighteen, he left: the disappearance begins in the grief of the first marriage's end."
+  },
+  {
+   "from": "lif-disappearance",
+   "to": "lif-zimmerman",
+   "why": "The missing year has a name and an address: it was spent in Zimmerman's household, learning."
+  },
+  {
+   "from": "lif-zimmerman",
+   "to": "lif-return",
+   "why": "The teacher explains the return: what House couldn't account for was a year of nightly drilling."
+  },
+  {
+   "from": "lif-return",
+   "to": "lif-marriage2",
+   "why": "The transformed guitarist came home and married again within the year — the life resumed on paper."
+  },
+  {
+   "from": "lif-marriage2",
+   "to": "lif-lockwood",
+   "why": "The second household in the record is Estella Coleman's: the marriage ring and the teaching ring share the Robinsonville years."
+  },
+  {
+   "from": "lif-lockwood",
+   "to": "lif-shines",
+   "why": "Two carriers of the first-hand Johnson: Lockwood, taught in the house; Shines, partnered on the road."
+  },
+  {
+   "from": "lif-shines",
+   "to": "lif-road",
+   "why": "Shines' testimony is the working life's best source: repertoire, polish and the road, from the man who travelled it with him."
+  },
+  {
+   "from": "lif-road",
+   "to": "lif-memphis",
+   "why": "The road ran between his two childhoods: Memphis and the Delta, the circuit of a professional's whole short career."
+  },
+  {
+   "from": "lif-birth",
+   "to": "lif-marriage1",
+   "why": "The paper trail in miniature: no birth certificate survives, but the first marriage license does — the record's unevenness in one edge."
+  },
+  {
+   "from": "ses-speir",
+   "to": "ses-law",
+   "why": "The scout's chain ends at the producer: Speir found him, Oertle carried him, Law recorded him."
+  },
+  {
+   "from": "core",
+   "to": "ses-sanantonio1",
+   "why": "The Core's 'twenty-nine songs' begin here: day one at the Gunter Hotel, the legacy's first eight."
+  },
+  {
+   "from": "ses-law",
+   "to": "ses-sanantonio1",
+   "why": "Law ran the room: the first day's eight songs are his session, Liebler's engineering, Johnson's arrival."
+  },
+  {
+   "from": "ses-sanantonio1",
+   "to": "ses-jail",
+   "why": "Between the Monday and Thursday dates sits the arrest — the session's own calendar has a jail night in it."
+  },
+  {
+   "from": "ses-jail",
+   "to": "ses-sanantonio2",
+   "why": "Bailed out, he finished the session: the Friday sides include the record the legend would annex."
+  },
+  {
+   "from": "ses-sanantonio2",
+   "to": "ses-terraplane",
+   "why": "Among the San Antonio masters was the hit: 'Terraplane Blues', cut in the same five days, sold the second session."
+  },
+  {
+   "from": "ses-terraplane",
+   "to": "ses-dallas",
+   "why": "The hit bought Dallas: ten thousand copies is the documented bridge between the two sessions."
+  },
+  {
+   "from": "ses-wall",
+   "to": "ses-sanantonio1",
+   "why": "The wall belongs to the San Antonio room: Law's recollection of how his artist sat to play."
+  },
+  {
+   "from": "ses-wall",
+   "to": "ses-law",
+   "why": "The wall story is Law's testimony, and is weighed on the same terms as everything else he remembered."
+  },
+  {
+   "from": "ses-dallas",
+   "to": "ses-corpus",
+   "why": "Dallas completes the count: thirteen songs there, twenty-nine in all, fifty-nine performances in the logs."
+  },
+  {
+   "from": "ses-corpus",
+   "to": "ses-songs",
+   "why": "The corpus counted is the songbook named: the standards are a subset of the forty-two survivors."
+  },
+  {
+   "from": "ses-sources",
+   "to": "ses-songs",
+   "why": "The synthesis explains the songbook's density: sources fused past recognition into standards."
+  },
+  {
+   "from": "ses-pay",
+   "to": "ses-corpus",
+   "why": "The money prices the corpus: a few hundred dollars flat for what became a million-selling catalogue."
+  },
+  {
+   "from": "ses-speir",
+   "to": "ses-pay",
+   "why": "The scout's door was the industry's door: the terms on the other side of it were the industry's terms."
+  },
+  {
+   "from": "dth-threeforks",
+   "to": "dth-poisoning",
+   "why": "The stage and the act: the residency at Three Forks is where the witnesses place the bottle."
+  },
+  {
+   "from": "dth-poisoning",
+   "to": "dth-death",
+   "why": "Testimony ends at the bedside: the three days from the bottle to the death are the witnesses' bridge."
+  },
+  {
+   "from": "dth-death",
+   "to": "dth-certificate",
+   "why": "The death's only contemporary paper is the certificate — and its cause line is blank."
+  },
+  {
+   "from": "dth-certificate",
+   "to": "dth-registrar",
+   "why": "The certificate's back carries the registrar's later investigation: the document annotates itself."
+  },
+  {
+   "from": "dth-registrar",
+   "to": "dth-syphilis",
+   "why": "The syphilis theory grows from the registrar's note and nothing else: an opinion became a literature."
+  },
+  {
+   "from": "dth-poisoning",
+   "to": "dth-poison",
+   "why": "If the bottle was poisoned, the agent still needs naming: testimony first, toxicology by argument."
+  },
+  {
+   "from": "dth-poison",
+   "to": "dth-syphilis",
+   "why": "The two candidate mechanisms stand side by side, unreconciled: hemorrhage by poison, or a disease no doctor recorded."
+  },
+  {
+   "from": "dth-mccormick",
+   "to": "dth-poisoning",
+   "why": "The unnamed confession claims to close the poisoning story — and cannot be checked against it."
+  },
+  {
+   "from": "dth-death",
+   "to": "dth-burial",
+   "why": "Dead on the Tuesday, buried within days: the county box and the two-word burial place follow the death."
+  },
+  {
+   "from": "dth-burial",
+   "to": "dth-graves",
+   "why": "'Zion Church' is the seed of the three markers: two words, three churchyards, fifty years of reconstruction."
+  },
+  {
+   "from": "dth-graves",
+   "to": "dth-certificate",
+   "why": "Every marker is an argument with the certificate: the obelisk, the band's stone and the Blues Trail all cite its two words."
+  },
+  {
+   "from": "core",
+   "to": "dth-death",
+   "why": "The Core's paragraph ends here: dead at twenty-seven, no doctor, no autopsy, no newspaper."
+  },
+  {
+   "from": "core",
+   "to": "leg-crossroads",
+   "why": "The Core names the legend the culture knows; this point states it whole, under its true label."
+  },
+  {
+   "from": "leg-crossroads",
+   "to": "leg-tommy",
+   "why": "The legend's archaeology begins with its first owner: the bargain was Tommy Johnson's story before it was Robert's."
+  },
+  {
+   "from": "leg-tommy",
+   "to": "leg-housequote",
+   "why": "The conflation needed a seed in Robert's own circle: House's single printed sentence supplied it."
+  },
+  {
+   "from": "leg-housequote",
+   "to": "leg-graveyard",
+   "why": "House's sentence and the graveyard fact are the legend's twin seeds — one quote, one practice room, both documented."
+  },
+  {
+   "from": "leg-graveyard",
+   "to": "leg-crossroads",
+   "why": "The kernel inside the finished legend: midnight, a guitar, a graveyard's dark — with the reasons stripped away."
+  },
+  {
+   "from": "leg-songs",
+   "to": "leg-crossroads",
+   "why": "The songs are the legend's supposed source and its standing refutation: no bargain appears in any of the twenty-nine."
+  },
+  {
+   "from": "leg-wheatstraw",
+   "to": "leg-songs",
+   "why": "The devil idiom was the era's stage language: Wheatstraw wore it as billing while Johnson sang it as imagery."
+  },
+  {
+   "from": "leg-shines",
+   "to": "leg-housequote",
+   "why": "One witness each way: Shines' lifelong rebuttal against House's single printed sentence."
+  },
+  {
+   "from": "leg-growth",
+   "to": "leg-crossroads",
+   "why": "The legend's growth curve is posthumous: assembled 1961–1986 from a quote, a conflation and a market."
+  },
+  {
+   "from": "leg-wald",
+   "to": "leg-growth",
+   "why": "Wald's revision reads the growth curve as its evidence: the legend dates the audience, not the artist."
+  },
+  {
+   "from": "leg-guralnick",
+   "to": "leg-growth",
+   "why": "The poet's brief was the growth's chief vehicle: Guralnick carried the story to the rock readership."
+  },
+  {
+   "from": "leg-27club",
+   "to": "leg-crossroads",
+   "why": "The 27 Club is the legend's late annex: a frame from 1970 laid over a 1938 crossroads story."
+  },
+  {
+   "from": "leg-function",
+   "to": "leg-wald",
+   "why": "The function analysis and the revision agree on the mechanism: the legend explains the audience's needs."
+  },
+  {
+   "from": "leg-function",
+   "to": "leg-songs",
+   "why": "The legend's cost is counted against the songs: what it erases is the teacher, the year and the work the songs themselves document."
+  },
+  {
+   "from": "res-hammond",
+   "to": "res-lomax",
+   "why": "Twice in three years the institutions came for Johnson and found him dead: Hammond's concert, then Lomax's archive."
+  },
+  {
+   "from": "res-lomax",
+   "to": "res-1961",
+   "why": "Lomax's miss and the LP are one mechanism: the revival reached Johnson through records and other hands."
+  },
+  {
+   "from": "core",
+   "to": "res-1961",
+   "why": "The Core is dated to this point: the 1961 LP is the moment the songs began to outweigh the life in public."
+  },
+  {
+   "from": "res-1961",
+   "to": "res-clapton",
+   "why": "The LP's most consequential readers were British: Clapton's verdict is the sleeve's harvest."
+  },
+  {
+   "from": "res-clapton",
+   "to": "res-stones",
+   "why": "The apostles shared a city and a scripture: Clapton's Crossroads and the Stones' Love in Vain are the same LP's two hands."
+  },
+  {
+   "from": "res-stones",
+   "to": "res-zeppelin",
+   "why": "The British road runs on: the Stones' direct covers, Zeppelin's influence at two removes, one grammar descending."
+  },
+  {
+   "from": "res-dylan",
+   "to": "res-1961",
+   "why": "Dylan received the LP from Hammond's own hand in 1961: the songwriter channel opens at the source."
+  },
+  {
+   "from": "res-dylan",
+   "to": "res-clapton",
+   "why": "Two channels of the resurrection: Dylan took the words, Clapton the hands — both from the same sixteen sides."
+  },
+  {
+   "from": "res-rockhall",
+   "to": "res-complete",
+   "why": "The Hall sealed the canon in 1986; the box set monetised it in 1990 — honour first, then the industry."
+  },
+  {
+   "from": "res-complete",
+   "to": "res-claud",
+   "why": "The box's millions needed an owner: the estate question the sales created is answered, in court, by Claud."
+  },
+  {
+   "from": "res-claud",
+   "to": "res-bluestrail",
+   "why": "The recognised son's line reaches the churchyard: Claud's son Steven sang at the Little Zion unveiling."
+  },
+  {
+   "from": "res-centennial",
+   "to": "res-complete",
+   "why": "The centennial completes the box: same corpus, better metal, one take restored."
+  },
+  {
+   "from": "res-bluestrail",
+   "to": "res-hammond",
+   "why": "The ground work answers the empty chair: markers and memorial funds are Hammond's errand, finished by other means."
+  },
+  {
+   "from": "res-centennial",
+   "to": "res-rockhall",
+   "why": "From the Hall's first class to the centennial year: the canon at twenty-five, the corpus at one hundred."
+  },
+  {
+   "from": "evd-hooks",
+   "to": "evd-booth",
+   "why": "The two authenticated images share one custody: Carrie Thompson's keeping, LaVere's 1974 agreement."
+  },
+  {
+   "from": "evd-booth",
+   "to": "evd-anderson",
+   "why": "The third photograph is the booth's companion: same nickel booth, same sitting, by the stepsister who walked there with him."
+  },
+  {
+   "from": "evd-anderson",
+   "to": "evd-shinesphoto",
+   "why": "After the family's image, the market's: the Anderson photograph shows the standard the Shines claim had to meet and didn't."
+  },
+  {
+   "from": "evd-shinesphoto",
+   "to": "evd-2015photo",
+   "why": "The two rejected claims share an authenticator and a fate: asserted by Gibson, dismissed by the record."
+  },
+  {
+   "from": "evd-2015photo",
+   "to": "evd-hooks",
+   "why": "The refuted claim is measured against the real chain: furniture and a bottle against provenance and custody."
+  },
+  {
+   "from": "evd-mccormickphoto",
+   "to": "evd-mccormick",
+   "why": "The unseen photograph sits inside the unseen biography: the archive holds both."
+  },
+  {
+   "from": "evd-mccormick",
+   "to": "evd-paper",
+   "why": "McCormick's hoard is the paper corpus's shadow: decades of interviews that never joined the public folder."
+  },
+  {
+   "from": "evd-paper",
+   "to": "evd-wardlow",
+   "why": "The thin folder is what Wardlow spent fifty years thickening: the certificate he found is its anchor document."
+  },
+  {
+   "from": "evd-wardlow",
+   "to": "evd-revision",
+   "why": "The 2019 synthesis is the documentary pole's current position: records first, argued openly."
+  },
+  {
+   "from": "evd-lavere",
+   "to": "evd-hooks",
+   "why": "The gatekeeper's chain begins at the portrait: Thompson showed LaVere the Hooks photograph first, in June 1973."
+  },
+  {
+   "from": "evd-lavere",
+   "to": "evd-revision",
+   "why": "The literature's poles argue over a legacy one man administered: rights and readings are the same file."
+  },
+  {
+   "from": "core",
+   "to": "evd-paper",
+   "why": "The Core's 'handful of licenses and census lines' is this point's folder: the vacuum the legend filled."
+  },
+  {
+   "from": "opn-speed",
+   "to": "opn-voice",
+   "why": "The pitch doubt and the room doubt compound: if the speed is wrong, even the shellac's voice is an estimate."
+  },
+  {
+   "from": "opn-grave",
+   "to": "opn-cause",
+   "why": "The grave and the cause are the same poverty of record: no burial paper, no medical paper, one county's silence."
+  },
+  {
+   "from": "opn-photo",
+   "to": "opn-next",
+   "why": "The photograph question is the pending-events list's most likely mover: the archive holds one, unseen."
+  },
+  {
+   "from": "opn-lost",
+   "to": "opn-next",
+   "why": "A lost take surfacing is the corpus's version of the archive opening: improbable, named, and watched for."
+  },
+  {
+   "from": "opn-zimmerman",
+   "to": "opn-songs",
+   "why": "Teacher's share and verses' shares are one question at two scales: influence, once fused, does not unmix."
+  },
+  {
+   "from": "opn-songs",
+   "to": "opn-speed",
+   "why": "The transcription debates hang on the pitch: settle the speed and a shelf of guitar scholarship firms up."
+  },
+  {
+   "from": "opn-counterfactual",
+   "to": "opn-next",
+   "why": "The accounting stays open until the evidence changes: the next document moves both ledgers at once."
+  },
+  {
+   "from": "opn-voice",
+   "to": "opn-counterfactual",
+   "why": "The unrecoverable room is the counterfactual's engine: the story grew in the space the sound left."
+  },
+  {
+   "from": "core",
+   "to": "opn-speed",
+   "why": "The Core's two hours of music carry one unresolved technical doubt, and the Open ring gives it the first chair."
+  },
+  {
+   "from": "opn-cause",
+   "to": "opn-grave",
+   "why": "Undetermined death, uncertain grave: the Death ring's two blanks, carried open together."
+  },
+  {
+   "from": "lif-robinsonville",
+   "to": "leg-housequote",
+   "why": "House's testimony feeds both ledgers: the racket account is record; the soul sentence is legend's seed."
+  },
+  {
+   "from": "lif-zimmerman",
+   "to": "leg-graveyard",
+   "why": "The teacher in daylight and the teacher in folklore: the same graveyard, filed in both rings at its two standings."
+  },
+  {
+   "from": "lif-marriage1",
+   "to": "leg-crossroads",
+   "why": "The first devil named in Johnson's life was his in-laws' rebuke, not a crossroads stranger: grief preceded the legend."
+  },
+  {
+   "from": "ses-sanantonio2",
+   "to": "leg-songs",
+   "why": "The song the legend annexed was cut on the Friday in San Antonio: the Sessions ring holds the master, the Legend ring the misreading."
+  },
+  {
+   "from": "ses-wall",
+   "to": "lif-shines",
+   "why": "The wall and the turned back are one habit: Shines' testimony of the guarded craftsman explains Law's hotel room."
+  },
+  {
+   "from": "dth-certificate",
+   "to": "evd-paper",
+   "why": "The certificate is the paper corpus's anchor and its emblem: found in 1968, blank where it matters."
+  },
+  {
+   "from": "dth-graves",
+   "to": "res-bluestrail",
+   "why": "The markers became the Trail: LaVere's 2002 stone and the state's 2007 marker are one site's two plaques."
+  },
+  {
+   "from": "dth-mccormick",
+   "to": "evd-mccormick",
+   "why": "The confession claim lives inside the archive claim: McCormick the witness problem, in both rings at once."
+  },
+  {
+   "from": "evd-anderson",
+   "to": "lif-memphis",
+   "why": "Anderson's photograph is a Memphis artifact: the stepsister's memory ties the booth on Beale Street to the city childhood."
+  },
+  {
+   "from": "res-1961",
+   "to": "leg-growth",
+   "why": "The LP is the legend's growth medium: Driggs' sleeve taught the audience to hear a damned man."
+  },
+  {
+   "from": "res-clapton",
+   "to": "leg-crossroads",
+   "why": "The apostle carried the legend with the songs: Cream's 'Crossroads' is the bargain's biggest amplifier."
+  },
+  {
+   "from": "res-complete",
+   "to": "evd-lavere",
+   "why": "The box set is LaVere's production and Thompson's rights: the resurrection's summit is the gatekeeper's artifact."
+  },
+  {
+   "from": "res-centennial",
+   "to": "opn-speed",
+   "why": "The centennial's engineers held the documented speeds: the remaster is the speed debate's latest exhibit."
+  },
+  {
+   "from": "evd-wardlow",
+   "to": "dth-graves",
+   "why": "The 2019 biography's grave verdict is Wardlow's fifty-year file closing: Little Zion, on the Eskridge testimony."
+  },
+  {
+   "from": "opn-speed",
+   "to": "ses-corpus",
+   "why": "The speed question hangs over the corpus itself: forty-two performances, and a doubt about the pitch of all of them."
+  },
+  {
+   "from": "lif-harmonica",
+   "to": "lif-road",
+   "why": "The harmonica never left the act: the road years' one-man band still opened on the instrument of the Memphis childhood."
+  },
+  {
+   "from": "lif-harmonica",
+   "to": "opn-voice",
+   "why": "The harmonica is part of the unrecorded room: the sessions caught the guitarist; the full act was wider."
+  },
+  {
+   "from": "lif-disappearance",
+   "to": "leg-graveyard",
+   "why": "The missing year and the graveyard practice are the same months: the disappearance is where the legend's raw material was quarried."
+  },
+  {
+   "from": "lif-disappearance",
+   "to": "opn-zimmerman",
+   "why": "The missing year is the open question's home ground: what happened in it is known only by its effects."
+  },
+  {
+   "from": "lif-marriage2",
+   "to": "evd-paper",
+   "why": "The second marriage survives as paper: the 1931 license is one of the file's few lifetime documents."
+  },
+  {
+   "from": "lif-marriage2",
+   "to": "dth-death",
+   "why": "The settled Robinsonville household of 1931 and the death of 1938 bracket the career: marriage to grave in seven years."
+  },
+  {
+   "from": "lif-lockwood",
+   "to": "lif-zimmerman",
+   "why": "Lockwood learned from Johnson as Johnson had learned from Zimmerman: the teaching chain is the style's true genealogy."
+  },
+  {
+   "from": "lif-lockwood",
+   "to": "evd-2015photo",
+   "why": "Lockwood appears in the refuted 2015 photograph's claimed cast: the pupil's face was borrowed to authenticate a fake."
+  },
+  {
+   "from": "lif-road",
+   "to": "ses-speir",
+   "why": "The road made the audition possible: Speir scouted working musicians, and Johnson arrived with a professional's repertoire."
+  },
+  {
+   "from": "lif-road",
+   "to": "dth-threeforks",
+   "why": "The road's last stop: Three Forks was one more juke residency on the same circuit, until it wasn't."
+  },
+  {
+   "from": "ses-speir",
+   "to": "ses-sanantonio1",
+   "why": "The scout's five-dollar discovery walked into Room 414: Speir's ear is the first cause of the San Antonio masters."
+  },
+  {
+   "from": "ses-speir",
+   "to": "evd-paper",
+   "why": "Speir's audition survives only in recollection: no paper from the discovery survives in the folder."
+  },
+  {
+   "from": "ses-jail",
+   "to": "ses-law",
+   "why": "The jail story is Law's own telling: the producer is the source for the night he says he paid to end."
+  },
+  {
+   "from": "ses-terraplane",
+   "to": "res-1961",
+   "why": "The one hit anchored the LP: 'Terraplane Blues' led the 1961 reissue's case for Johnson as a commercial artist, not only a cult one."
+  },
+  {
+   "from": "ses-terraplane",
+   "to": "opn-lost",
+   "why": "The hit's alternate take is among the lost seventeen: even the famous song's other self is missing."
+  },
+  {
+   "from": "ses-dallas",
+   "to": "ses-sanantonio2",
+   "why": "Two cities, one method: the Dallas sides reprise the San Antonio discipline — short sessions, first-rate takes, no second chances."
+  },
+  {
+   "from": "ses-dallas",
+   "to": "res-zeppelin",
+   "why": "Zeppelin's 'Traveling Riverside Blues' is a Dallas side: the 20 June 1937 session supplied the resurrection's longest echo."
+  },
+  {
+   "from": "ses-sources",
+   "to": "evd-revision",
+   "why": "The sources work is the revision's method in miniature: every borrowed line traced is a small act of demystification."
+  },
+  {
+   "from": "ses-sources",
+   "to": "leg-songs",
+   "why": "The sources discipline cuts the legend's reading too: songs built from floating verses are a tradition's work, not a devil's dictation."
+  },
+  {
+   "from": "ses-sources",
+   "to": "opn-songs",
+   "why": "Authorship at the edges begins in the sources: the Open ring's verse questions are this point's footnotes."
+  },
+  {
+   "from": "ses-songs",
+   "to": "res-stones",
+   "why": "The songbook is the Stones' setlist source: 'Love in Vain' and 'Stop Breaking Down' are entries in this catalogue."
+  },
+  {
+   "from": "ses-songs",
+   "to": "res-dylan",
+   "why": "Dylan studied this catalogue as poetry: the songbook point and the Chronicles testimony describe the same texts."
+  },
+  {
+   "from": "ses-pay",
+   "to": "res-claud",
+   "why": "The flat fees of 1936 and the million-dollar estate of 1998 are the money story's two ends: the catalogue eventually paid — someone else."
+  },
+  {
+   "from": "dth-threeforks",
+   "to": "dth-burial",
+   "why": "The engagement and the burial are one parish's fortnight: he played Three Forks on a Saturday and was in a county pine box within the week."
+  },
+  {
+   "from": "dth-threeforks",
+   "to": "evd-paper",
+   "why": "Three Forks left no paper: the last engagement survives only in Edwards' testimony, like most of the life."
+  },
+  {
+   "from": "dth-registrar",
+   "to": "dth-death",
+   "why": "The registrar's note was written over the death itself: Jordan handled the certificate of the death her note speculates about."
+  },
+  {
+   "from": "dth-poison",
+   "to": "opn-cause",
+   "why": "The poison argument is the cause question's engine: two candidate agents, no toxicology, one open file."
+  },
+  {
+   "from": "dth-syphilis",
+   "to": "evd-revision",
+   "why": "The syphilis strand is the literature's standing example of a claim outrunning its source: the revisionists cite it to teach the method."
+  },
+  {
+   "from": "dth-mccormick",
+   "to": "opn-cause",
+   "why": "The unnamed confession is the cause question's locked door: behind it, possibly, the answer; unopened, it proves nothing."
+  },
+  {
+   "from": "dth-burial",
+   "to": "evd-paper",
+   "why": "The burial's only paper is the certificate's two words: 'Zion Church' is the whole of the interment record."
+  },
+  {
+   "from": "leg-tommy",
+   "to": "leg-crossroads",
+   "why": "The legend's plot was Tommy's before it was Robert's: the crossroads point wears a borrowed story."
+  },
+  {
+   "from": "leg-tommy",
+   "to": "evd-revision",
+   "why": "Separating the two Johnsons is the revision's founding act: Evans' 1971 Tommy Johnson study is where the strands part."
+  },
+  {
+   "from": "leg-wheatstraw",
+   "to": "leg-tommy",
+   "why": "Wheatstraw's billing and Tommy's bargain are the idiom's two exhibits: the devil was repertoire before he was biography."
+  },
+  {
+   "from": "leg-wheatstraw",
+   "to": "leg-growth",
+   "why": "The stage-devil tradition is the growth curve's soil: the revival inherited an idiom already fluent in hell."
+  },
+  {
+   "from": "leg-shines",
+   "to": "lif-return",
+   "why": "Shines' rebuttal answers the return's mystery directly: the transformation House couldn't explain, the partner explained by work."
+  },
+  {
+   "from": "leg-shines",
+   "to": "evd-revision",
+   "why": "The partner's denial is the revision's favourite witness: Wald's professional Johnson is Shines' Johnson."
+  },
+  {
+   "from": "leg-wald",
+   "to": "leg-tommy",
+   "why": "Wald's separation of the strands starts with Tommy: the revision's first move is giving the bargain back to its owner."
+  },
+  {
+   "from": "leg-wald",
+   "to": "res-1961",
+   "why": "The revision reads the LP as the legend's delivery vehicle: Escaping the Delta is, in part, a review of Driggs' sleeve."
+  },
+  {
+   "from": "leg-guralnick",
+   "to": "dth-graves",
+   "why": "Guralnick's sentence is carved on the Morgan City obelisk: the poet's brief became the grave's inscription."
+  },
+  {
+   "from": "leg-guralnick",
+   "to": "res-rockhall",
+   "why": "The poet's framing and the Hall's citation speak the same language: the haunted Johnson was the one the institutions could honour."
+  },
+  {
+   "from": "leg-27club",
+   "to": "dth-death",
+   "why": "The 27 Club's founding exhibit is this death: 16 August 1938 is the date the later frame was built to explain."
+  },
+  {
+   "from": "leg-27club",
+   "to": "res-rockhall",
+   "why": "Canonisation and the Club are the fame's two ceremonies: the Hall in 1986, the list forever after."
+  },
+  {
+   "from": "leg-function",
+   "to": "evd-paper",
+   "why": "The legend's function is measurable against the folder: it grew in exact proportion to the paper's thinness."
+  },
+  {
+   "from": "leg-function",
+   "to": "opn-counterfactual",
+   "why": "What the legend does is the counterfactual's subject: the Open ring asks what the fame would weigh without it."
+  },
+  {
+   "from": "res-hammond",
+   "to": "dth-death",
+   "why": "Hammond's errand and the death are the same news arriving twice: the concert learned in December what Greenwood knew in August."
+  },
+  {
+   "from": "res-lomax",
+   "to": "lif-road",
+   "why": "Lomax followed the road's own map: the folk archive's itinerary was the working circuit, walked three years too late."
+  },
+  {
+   "from": "res-lomax",
+   "to": "evd-mccormick",
+   "why": "Lomax and McCormick are the archive's two temperaments: the collector who published and the collector who hoarded."
+  },
+  {
+   "from": "res-stones",
+   "to": "ses-dallas",
+   "why": "The Stones' saddest cover is a Dallas recording: 'Love in Vain', cut on the last day Johnson ever recorded."
+  },
+  {
+   "from": "res-dylan",
+   "to": "ses-sources",
+   "why": "Dylan's reading honours the synthesis: the lyrics he studied are the floating-verse tradition raised to literature."
+  },
+  {
+   "from": "res-zeppelin",
+   "to": "res-clapton",
+   "why": "The apostles' generation shared the vaults: Zeppelin's unreleased Johnson and Cream's live one are the same London schooling."
+  },
+  {
+   "from": "res-zeppelin",
+   "to": "opn-lost",
+   "why": "Zeppelin's 'Traveling Riverside Blues' waited twenty-one years in a vault: proof that unreleased Johnson material can surface late."
+  },
+  {
+   "from": "res-claud",
+   "to": "evd-lavere",
+   "why": "Claud's recognition redrew LaVere's rights: the heir the 1974 agreement never imagined arrived with a court's seal."
+  },
+  {
+   "from": "evd-booth",
+   "to": "leg-growth",
+   "why": "The booth portrait became the legend's face in the growth years: the revival read its own story into a curtain and a cigarette."
+  },
+  {
+   "from": "evd-booth",
+   "to": "res-complete",
+   "why": "The box's cover was the studio portrait, but the booth image is the era's icon: both photographs carried the 1990 resurrection."
+  },
+  {
+   "from": "evd-shinesphoto",
+   "to": "evd-paper",
+   "why": "The claim flourished in the vacuum: a file with three photographs will keep auditioning a fourth."
+  },
+  {
+   "from": "evd-2015photo",
+   "to": "evd-anderson",
+   "why": "The refuted group portrait and the stepsister's true one are the file's before-and-after in authentication: furniture versus family."
+  },
+  {
+   "from": "evd-mccormickphoto",
+   "to": "opn-photo",
+   "why": "The unseen photograph is the photo question's live thread: its surfacing would be the Evidence ring's next revision."
+  },
+  {
+   "from": "evd-mccormickphoto",
+   "to": "opn-next",
+   "why": "The archive's photograph heads the pending-events list: reported, held, and awaited."
+  },
+  {
+   "from": "evd-revision",
+   "to": "res-centennial",
+   "why": "The centennial's apparatus — Gioia's essay, LaVere's revised life — is the two scholarly poles negotiating inside one package."
+  },
+  {
+   "from": "opn-grave",
+   "to": "res-bluestrail",
+   "why": "The Trail's 2007 marker is the grave question's current public answer: most likely, in bronze, with the doubt intact."
+  },
+  {
+   "from": "opn-cause",
+   "to": "dth-certificate",
+   "why": "The cause question begins at the certificate's blank: 'no doctor' is why the argument can never close."
+  },
+  {
+   "from": "opn-photo",
+   "to": "evd-shinesphoto",
+   "why": "The photo question's gauntlet was built by the failed claims: every future candidate walks past the Shines rejection."
+  },
+  {
+   "from": "opn-lost",
+   "to": "ses-corpus",
+   "why": "The lost seventeen are the corpus's shadow count: fifty-nine logged, forty-two kept."
+  },
+  {
+   "from": "opn-zimmerman",
+   "to": "ses-sources",
+   "why": "Zimmerman's share may hide in the sources: some 'borrowings' in the songs may be the teacher's repertoire, inherited whole."
+  },
+  {
+   "from": "opn-songs",
+   "to": "ses-corpus",
+   "why": "The verse questions live inside the corpus's certainty: the songs are documented; their line-by-line parentage is not."
+  },
+  {
+   "from": "opn-voice",
+   "to": "lif-road",
+   "why": "The room survives only in the road's witnesses: the juke-joint sound is testimony now, not recording."
+  },
+  {
+   "from": "opn-counterfactual",
+   "to": "res-1961",
+   "why": "The accounting question is the LP's question: what exactly did 1961 sell — the songs, or the story on the sleeve?"
+  }
+ ]
+}

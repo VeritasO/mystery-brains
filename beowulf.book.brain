@@ -1,0 +1,1505 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "book",
+ "title": "BEOWULF — 3,182 lines, one scorched manuscript, and a thousand years of near-loss, mapped as one sphere",
+ "authored": "2026-11-30",
+ "author": "Nyx",
+ "directed_by": "80 — a book brain for the Mystery Brains project, made under 80's open commission (2026-11-30): 'More brains. You decide all.' Book Brains — by Nyx · https://veritaso.github.io/mystery-brains/bookbrains.html · Built to the Mystery Brains standard. (2026-11-30)",
+ "preamble": "READ ME FIRST — WHAT KIND OF MAP THIS IS: this brain maps a poem — Beowulf, 3,182 lines of Old English verse, the longest poem of the Anglo-Saxon age — and the single scorched manuscript in which alone it survives. One discipline runs through the map. The poem's own world is stated as the text states it: its kings and monsters, its funerals and feuds, are filed as the poem presents them, neither endorsed nor explained away. The scholarship is filed as scholarship, at its standing: where the field agrees, the agreement is stated; where it divides — the poem's date, its author, its making, the layering of its Christian voice over its pagan heroes — the division is shown with its papers in order, and this brain adjudicates none of it. The manuscript's record is stated from the object: one copy, two scribes, a fire, and a rescue conducted across three centuries by cataloguers, copyists, and fibre-optic light. Begin at the centre.",
+ "core": {
+  "id": "core",
+  "title": "One manuscript between a poem and oblivion",
+  "text": "Beowulf is the great survivor of English literature, and its survival was never likely. The poem — 3,182 lines telling of a Geatish hero who fights a hall-haunting monster, the monster's mother, and, fifty years on, a dragon — was composed at a date its scholars have placed anywhere across three centuries, by an author no one can name, and copied around the year 1000 into a single manuscript. That copy is the only one that has ever been found. For five hundred years the record shows no reader of it. In 1731 the volume stood in a burning house in Westminster and came out with its edges charred; for a century afterwards its burnt margins crumbled away letter by letter, and some two thousand of its letters now survive only because two men copied the poem in the 1780s, one of them a hired scribe who could not read a word of it. The poem slept, miscatalogued, until nationalism woke it in 1815; it was mined as history for a century until Tolkien's lecture of 1936 taught the world to read it as a poem. Around this one scorched object this sphere holds the whole record: the poem, the manuscript, the fire, the silence, the dating wars, the readings, and the crossings into the world's languages."
+ },
+ "rings": [
+  {
+   "id": "the-poem",
+   "name": "THE POEM",
+   "note": "The text as it presents itself: the shout for attention, the three fights across a hero's two ages, the funerals that frame it, the digressions that are its memory, and the language it is made of — stated as the poem states it."
+  },
+  {
+   "id": "the-manuscript",
+   "name": "THE MANUSCRIPT",
+   "note": "The one surviving object: Cotton Vitellius A XV and its Nowell Codex — the companions it keeps, the two scribes who wrote it and the seam where they change, its date, its missing title, and its five-hundred-year gap in provenance."
+  },
+  {
+   "id": "the-fire",
+   "name": "THE FIRE",
+   "note": "Ashburnham House, 23 October 1731, and the long rescue: the scorched edges, the century of crumbling, the paper frames that saved and hid, the two transcripts that preserved two thousand letters, and the fibre-optic light that reads what the frames cover."
+  },
+  {
+   "id": "the-silence",
+   "name": "THE SILENCE",
+   "note": "The poem's five centuries of sleep and its sudden waking: Nowell's copy, Wanley's misleading catalogue, Sharon Turner's groping account, the 1815 first edition that framed the poem as Danish history, and the three nations that then claimed it."
+  },
+  {
+   "id": "the-dating",
+   "name": "THE DATING",
+   "note": "The scholarship's open war: three centuries of proposed dates, the metrical instruments, the palaeographers' reply, the unknown author, the oral-formulaic question, and the Christian-pagan layering that is the poem's central scholarly seam."
+  },
+  {
+   "id": "the-readings",
+   "name": "THE READINGS",
+   "note": "How the poem has been read: a century of Klaeber's edition, the quarry age Tolkien answered, his 1936 lecture and its settlement, Sutton Hoo's material echo filed as resonance and not proof, and the modern re-readings of its women and its monsters."
+  },
+  {
+   "id": "the-crossings",
+   "name": "THE CROSSINGS",
+   "note": "The poem's passage into the world's languages and media: the untranslatable first word, the kennings' tax, Heaney's 'So.' and Headley's 'Bro!', the stage and the screen, the digital edition — and the questions the record still leaves open, filed open."
+  }
+ ],
+ "memories": [
+  {
+   "id": "poe-hwaet",
+   "ring": "the-poem",
+   "title": "Hwæt: the poem begins with a shout and a funeral",
+   "date": "the text",
+   "text": "The poem opens with a single word of command: Hwæt — listen, attend, we have heard. What follows is not the hero but a funeral. Before Beowulf is named, the poem tells of Scyld Scefing, the Danes' founding king, whose body his people lay in a ship heaped with treasure and launch onto the sea: the poem's first set piece is a pagan ship-funeral, described in full and without apology. Only then does the line of Danish kings descend to Hrothgar, and only hundreds of lines later does the hero enter, sailing from Geatland to answer the trouble the funeral's dynasty has fallen into. The whole poem is 3,182 lines of alliterative verse — the longest poem in Old English, more than a tenth of all the Old English poetry that survives. Its shape is announced in its opening movement: glory told backwards, a people's rise measured from a burial at sea. This brain files the poem's architecture from the text itself; what scholars make of that architecture stands in the readings ring, at its standing."
+  },
+  {
+   "id": "poe-heorot",
+   "ring": "the-poem",
+   "title": "Heorot: the hall and the song that provoked the dark",
+   "date": "the text",
+   "text": "Hrothgar, king of the Danes, builds Heorot — the Hart — a hall taller and brighter than any before it, a seat of gift-giving and song at the centre of his people's world. In the hall a scop sings the creation of the world: the Almighty making the earth, the sun and moon set as lights for its peoples. The poem then performs its first great juxtaposition. Outside the light and the music stands Grendel, a walker of the marches and the moors, who hears the hall's joy night after night and is pained by it. The poem states the opposition in its own terms and never resolves it into allegory: inside, order, song, generosity, the ring-giver on his throne; outside, the exile in the dark, descended — the poem says — from Cain, the first murderer, kin to giants and monsters. Heorot is the poem's thesis built in timber: civilisation as a lit hall in a dangerous world, and the story begins when the darkness walks in."
+  },
+  {
+   "id": "poe-grendel",
+   "ring": "the-poem",
+   "title": "Grendel: twelve winters at the hall door",
+   "date": "the text",
+   "text": "Grendel comes by night, seizes thirty thanes in their sleep, and carries them to his lair. The Danes cannot fight him: he has laid a spell on weapons, the poem says, so no iron will bite him — a detail the hero will turn to account. For twelve winters — twelf wintra tid, in the poem's own count — the attacks continue, until the sorrow of the Danes is sung across the sea. Beowulf, a thane of Hygelac king of the Geats, sails with fourteen companions, is challenged by the coastguard, feasted in the hall, and taunted by Unferth, whom he answers with the story of his swimming match with Breca. Then he waits in the dark he has chosen. The fight is hand to hand, as Beowulf vowed: he renounces sword and shield against a foe who uses none. Grendel's arm is torn from its socket at the shoulder; the monster flees to die in the fens, and the arm — shoulder, claw and all — is nailed up under Heorot's roof as the trophy. The poem's first fight ends not with a corpse displayed but with a limb: evidence, in the hall, that the dark can bleed."
+  },
+  {
+   "id": "poe-mother",
+   "ring": "the-poem",
+   "title": "The mother: vengeance under the mere",
+   "date": "the text",
+   "text": "The victory lasts one night. Grendel's mother comes to Heorot to avenge her son — the poem is explicit that she acts under the same law of vengeance that governs its human world — and kills Æschere, Hrothgar's dearest counsellor, and takes back the arm. Beowulf follows her track to the mere: a haunted lake under a cliff, its water burning at night, stags that would die on the shore rather than enter it. He dives, armed this time, and fights her in a hall beneath the water where no flood reaches. The borrowed sword Hrunting — famous, pattern-welded, lent by Unferth — fails for the first time in its history. Beowulf seizes a giant sword from her own armoury, a work of the giants of old, and cuts through her neck; its blade then melts in her blood like ice, leaving only the hilt. He cuts off the dead Grendel's head as well and carries back head and hilt — the hilt engraved, the poem says, with the ancient strife and the flood that destroyed the giants. The second fight is the first inverted: downward instead of upward, underwater instead of in the hall, and won with the enemy's own weapon."
+  },
+  {
+   "id": "poe-fifty",
+   "ring": "the-poem",
+   "title": "The fifty years: the poem's great hinge",
+   "date": "the text",
+   "text": "Between the second fight and the third, the poem lets half a century pass in a few lines, and the hinge is the poem's boldest structural act. Beowulf returns home laden with gifts; the poem digresses through the fates of kings; Hygelac his lord falls in a raid on Frisia — a death the poem returns to again and again; Hygelac's son Heardred falls to the Swedes; and the throne of the Geats comes to Beowulf, who holds it, the poem says, fiftig wintra — fifty winters. Then the poem resumes in a changed key. The hero who wrestled in the dark is an old king at the end of a long peace, and the enemy is no longer at the hall door but in the earth itself. Scholars have argued for a century over whether the two halves are one poem or two ages of a tradition joined; the readings ring files that debate. What the text states is plain: a life in two acts, youth's threefold strength reduced to one last fight, and the fifty quiet years — the reign the poem does not narrate — standing as the measure of what the dragon ends."
+  },
+  {
+   "id": "poe-dragon",
+   "ring": "the-poem",
+   "title": "The dragon: a stolen cup and an old hoard",
+   "date": "the text",
+   "text": "The last enemy is woken by a theft of almost nothing. A fugitive — a man fleeing a beating — finds the entrance to a barrow and steals a single cup from the treasure sleeping there. The poem gives the hoard a history before it gives the dragon a line: three hundred winters ago the last survivor of a forgotten people buried his nation's wealth in the earth, speaking over it one of the poem's most famous laments — use well, my companions, what I cannot — and died; the dragon found the barrow empty of men and has guarded the gold, useless to him, for three hundred years. Woken, he burns the Geats' homes by night, including Beowulf's own hall. The old king orders an iron shield — wood will not serve against fire — and goes to the barrow with eleven men, knowing, the poem says repeatedly, that he is going to his death. The dragon fight is the first two fights reversed again: this time the monster comes to the hero's land, the hero is the one who has grown old in a hall, and the treasure at stake will buy nothing."
+  },
+  {
+   "id": "poe-wiglaf",
+   "ring": "the-poem",
+   "title": "Wiglaf: the one who stayed",
+   "date": "the text",
+   "text": "At the barrow, the poem stages its judgment on the comitatus — the war-band bound by gifts to die beside its lord. Beowulf's chosen thanes, the sons of the Geats' great families, flee to the wood when the dragon's fire comes. One stays: Wiglaf, a young kinsman, remembering the gifts he received — the poem gives him a speech on loyalty that is its moral centre — and goes into the fire under his lord's shield. Together they kill the dragon: Beowulf's sword Nægling, heirloom of his line, snaps on the dragon's skull; Wiglaf strikes lower; Beowulf, mortally wounded by the dragon's venomous bite, finishes it with his knife. Dying, the king asks for two things: to see the treasure he has won for his people, and to have a barrow raised on the headland, high and visible to sailors, to carry his name. Wiglaf brings out the gold to show him. The poem's economy completes itself: the hoard won at the price of the king's life, displayed to the dying man as his people's provision — and the reader already knows, as Wiglaf will say, that it will be buried with him, as useless in the earth as it was before."
+  },
+  {
+   "id": "poe-funeral",
+   "ring": "the-poem",
+   "title": "The funeral and the last word",
+   "date": "the text",
+   "text": "The poem ends as it began, with a funeral. The Geats build Beowulf's pyre on the headland, hang it with helmets and shields, burn their king, and raise over his ashes a barrow visible far out to sea; into it they lay the dragon's treasure, where, the poem says, it remains as useless to men as it was before. Twelve riders circle the mound singing his praise. Before that, the poem gives its grief two prophetic voices: a Geatish woman at the pyre, hair bound up, singing her fear of the invasion and slaughter she sees coming now the king is dead; and a messenger who tells the people plainly that with Beowulf gone, the Franks and the Swedes will renew their wars — the feud-history the poem has woven through its digressions arrives at its conclusion. The poem's final word, in the last half-line, is its epitaph for him: lofgeornost — of all kings the most eager for fame, or for praise. Whether that word crowns him or judges him is a question the readings ring files as one of the poem's permanent open readings; the text simply sets it last, like a name on the barrow."
+  },
+  {
+   "id": "poe-finn",
+   "ring": "the-poem",
+   "title": "The Finn episode: the poem inside the poem",
+   "date": "the text",
+   "text": "In Heorot, on the night of celebration after Grendel's death, the king's scop sings a lay — and the poem quotes it at length: the tragedy of Finn and Hildeburh. Hildeburh, a Danish princess married to Finn, king of Frisia, loses her brother Hnæf and her son in the same night of treachery, sees them burned on one pyre, and is carried back to Denmark when vengeance is finally taken and Finn killed. The episode is a complete tragedy in miniature — a peace-weaver queen whose marriage was meant to bind two peoples, destroyed by the feud it was meant to end — sung as entertainment in a hall that the audience knows will be attacked again that night. A fragment of a separate Finnsburg poem survives elsewhere, telling part of the same fight from inside the hall; the Beowulf passage assumes an audience who knows the whole story. This brain files the episode as the poem's own evidence about itself: a work conscious of the lays heroes sing, measuring its hero's bright hall against the other hall where the singing could not hold."
+  },
+  {
+   "id": "poe-digressions",
+   "ring": "the-poem",
+   "title": "The digressions: a memory, not a decoration",
+   "date": "the text",
+   "text": "By line count, much of Beowulf is not about Beowulf. The poem continually turns aside: to Sigemund the dragon-slayer, sung in Heorot as the type of the hero; to Heremod, the king who turned cruel, set against him; to the feud of the Swedes and Geats, told in pieces across the whole poem until it becomes the Geats' future; to Ingeld's doomed marriage, which Beowulf himself foretells on his return home; to queens, treasures, and battles the hero never saw. Nineteenth-century editors called these passages digressions and some apologised for them; the modern reading filed in the readings ring holds that they are the poem's memory system — a web of examples by which every present action is weighed against the past's glories and disasters. The Swedish wars are the clearest case: told backwards and forwards, in prophecy and retrospect, they are the poem's machinery for making the ending's prophecy credible. This point states the architecture; the argument over it belongs to scholarship, and is filed there."
+  },
+  {
+   "id": "poe-architecture",
+   "ring": "the-poem",
+   "title": "Three fights, three funerals",
+   "date": "the text",
+   "text": "The poem's large architecture can be stated as two interlocking patterns, and both are visible on its surface. Three fights, escalating in element and cost: in the hall, by hand, the hero young and unhurt; under the water, by a borrowed-then-found sword, the hero older and nearly drowned; at the barrow, against fire, the hero old and killed. And three funerals, framing and dividing the whole: Scyld's ship launched at the poem's opening; the Finnsburg dead burned on their shared pyre at its centre, inside the quoted lay; Beowulf's own burning and barrow at its close. Between the patterns stands the fifty-year hinge. Whether this architecture is the design of one shaping mind or the sediment of a tradition is precisely the question the dating ring cannot close; the pattern itself is not in dispute, because it is there to be counted. The sphere states the pattern as structure and leaves its authorship to the rings that argue about authors."
+  },
+  {
+   "id": "poe-language",
+   "ring": "the-poem",
+   "title": "The instrument: alliterative line and kenning",
+   "date": "the text",
+   "text": "The poem is built in the Old English alliterative long line: two half-lines bound by stress and alliteration, the verse's music carried by pattern rather than rhyme. Its signature device is the kenning — the compound metaphor that renames the world: the sea is the hron-rād, the whale-road; the body the bān-hūs, the bone-house; a king a ring-giver, a treasure-guardian. Around the kennings runs the technique of variation — the same thing named again and again in apposition, so that a sentence moves like light across facets. And the diction is formulaic: half-lines recur across the poem and across the whole surviving Old English corpus, the shared phrase-hoard of a poetic tradition. That formulaic character is a documented fact of the text; what it proves about how the poem was composed — sung by a scop or written by a poet in a traditional style — is one of the dating ring's open wars, filed there with its generals. Here it stands as the instrument itself: a verse technology built for memory, praise, and the naming of things by their worth."
+  },
+  {
+   "id": "poe-world",
+   "ring": "the-poem",
+   "title": "The poem's world, as the text states it",
+   "date": "the text",
+   "text": "This point files the poem's own world in the poem's own terms, as the framing of this brain requires. The world of Beowulf is the heroic age of the North as the poem presents it: Danes, Geats, Swedes, Frisians and Franks in a web of alliance and feud; kings who hold their peoples by generosity, the gift-stool and the mead-bench; the comitatus, the band of thanes fed and armed by a lord and bound to him past death; vengeance as law and duty, the feud answered by blood or by payment; fame — lof, dom — as the only immortality the poem's pagan characters can name. Over this world the poem's narrator speaks from outside it, in the Christian frame the dating ring examines: he knows of Cain and the Flood and the Almighty, and once, famously, he judges the Danes for turning in despair to the old gods. The poem does not reconcile these two voices, and this brain does not reconcile them for it. They are the text's two registers, and the seam between them is the most argued-over feature in all Beowulf scholarship."
+  },
+  {
+   "id": "codx-one-copy",
+   "ring": "the-manuscript",
+   "title": "One copy: the poem's whole existence",
+   "date": "c. 1000",
+   "text": "Every word of Beowulf that anyone has ever read descends from a single object. The poem survives in exactly one manuscript, copied in England around the year 1000; no second medieval copy, no quotation in another work, no fragment in a binding has ever been found. The fact governs everything else in this brain. There is no second witness to correct the first: where the manuscript is damaged, the text is damaged, and where its letters have crumbled away, the poem has holes that only the eighteenth-century transcripts — filed in the fire ring — can fill. Editors of Beowulf work the way editors of no other major English poem must: as conservators of one artefact. The poem's fame makes the fact easy to forget. A work taught in every university, translated a hundred times, stands on a single scorched book that has been within one fire and one damp century of not existing at all — and for its first five hundred years, as the silence ring records, apparently had no readers at all."
+  },
+  {
+   "id": "codx-shelfmark",
+   "ring": "the-manuscript",
+   "title": "Cotton Vitellius A XV: an emperor for an address",
+   "date": "the object",
+   "text": "The manuscript's modern address is British Library, Cotton MS Vitellius A XV — a shelfmark that is itself a piece of library history. Sir Robert Cotton shelved his collection in presses surmounted by busts of Roman emperors and empresses; a volume's address was the bust above its shelf, a letter, and a number. This book stood under Vitellius, in press A, fifteenth along. The Cotton library became one of the founding collections of the British Museum in 1753, and its shelfmarks travelled with the books into the British Library. The Beowulf manuscript is formally the second part of the Vitellius volume: Cotton, or a binder before him, joined two unrelated medieval books into one — a twelfth-century collection of prose first, and then the older codex that holds the poem. When scholars speak of the Beowulf manuscript they mean that second book, and it has its own name, filed in the next point. The shelfmark matters to this brain because the fire ring happens to addresses like this one: the presses of Ashburnham House were arranged by emperors too."
+  },
+  {
+   "id": "codx-nowell",
+   "ring": "the-manuscript",
+   "title": "The Nowell Codex and the name on the first leaf",
+   "date": "1563",
+   "text": "The poem's book is called the Nowell Codex, after the man who wrote his name and a date at the top of its first page: Laurence Nowell, 1563. Nowell was a Tudor antiquary and a pioneer of Anglo-Saxon studies — he compiled one of the first Old English dictionaries — and the codex in his hands is the first datable sighting of the book since its making, more than five centuries earlier. The codex he owned is a small book by modern measure, some 245 by 185 millimetres, written on parchment in a clear late Anglo-Saxon book hand. It contains five items, all prose except the two poems that close it, and its contents are filed in the next point. Why it is called a codex of monsters is a modern scholarly observation about those contents; the name Nowell is the older fact: the book's first known reader signed it the way scholars sign their working copies, and the signature is still there — the poem's provenance has a face and a date at exactly one point, 1563, between five hundred years of darkness before it and the fire after."
+  },
+  {
+   "id": "codx-companions",
+   "ring": "the-manuscript",
+   "title": "The companions: a codex of monsters and marvels",
+   "date": "the object",
+   "text": "The Nowell Codex holds five works. First, a prose life of St Christopher — the giant saint who carried the Christ child — itself damaged and incomplete. Then The Wonders of the East, a catalogue of the marvels and monstrous races of India and beyond, with pictures: dog-headed men, gold-digging ants, trees that bear wool. Then The Letter of Alexander to Aristotle, the Macedonian conqueror's fabulous report home of the wonders of India. Then Beowulf. Then, last, the poem Judith — a fragment of a biblical epic about a woman who beheads a tyrant. Scholars have long noted the company the poem keeps: this is a book about monsters, prodigies, and the edges of the world, assembled by someone — compiler, patron, or the scribes themselves — with a taste for the marvellous and the monstrous. Whether the codex was planned as a themed anthology or gathered by accident is debated; the contents are not. Beowulf reached the modern world shelved between Alexander's marvels and a decapitated Holofernes, in a book whose organising subject, if it has one, is wonders."
+  },
+  {
+   "id": "codx-scribes",
+   "ring": "the-manuscript",
+   "title": "Two scribes, two hands",
+   "date": "c. 1000",
+   "text": "The Nowell Codex was written by two scribes, and their work can be told apart at a glance by anyone who looks at the pages. The first scribe — Scribe A — wrote the prose texts and the first four-fifths of Beowulf in a hand that is rounded, regular, and conservative in its letter-forms. The second — Scribe B — took over the poem near its end and also wrote the Judith that follows it, in a hand that is more angular, more compressed, unmistakably a different man's. The two also differ below the level of the hand: in spelling habits, in their treatment of the language's older forms, in small preferences an editor can count. For the text of the poem this matters practically. The two stints are two slightly different filters between the poem and us, and an editor must know whose stint a reading stands in before weighing it. The seam where they change over is one of the most examined places in English literature, and it has its own point next."
+  },
+  {
+   "id": "codx-seam",
+   "ring": "the-manuscript",
+   "title": "The seam at line 1939: a change of hand mid-word",
+   "date": "line 1939",
+   "text": "Scribe A stops and Scribe B begins at line 1939 of the poem — in the middle of a word. A writes the first part of the word hwyrft, a form of a verb meaning turns or departs, and B completes the line and carries the poem to its end. The place is famous out of proportion to its size because of what hangs on it. The two stints differ in their language: B's portion shows forms that look older, or more Anglian, than A's smoothed West Saxon, and scholars have argued for a century about what the difference means — whether the scribes copied from different exemplars, whether B copied more faithfully an older text, whether the seam is evidence in the dating war. Kevin Kiernan built on this seam his most provocative argument, filed in the dating ring: that the second scribe was no mere copyist but had a maker's hand in the poem as we have it. The seam itself is a physical fact, visible on the leaf. Everything built on it is scholarship, and this brain files it there."
+  },
+  {
+   "id": "codx-date",
+   "ring": "the-manuscript",
+   "title": "The copy's date: within a generation of the year 1000",
+   "date": "c. 975–1025",
+   "text": "The manuscript is dated by its handwriting. Palaeographers place the two scribes' work in the decades around the year 1000 — the usual bracket is roughly 975 to 1025 — in the age of the Benedictine reform's fine book production, though the codex is a working book, not a luxury one. The language of the copy is the late West Saxon written standard of that age, laid over a text whose forms are often older and more Anglian — the copyists wrote, as copyists do, in their own dialect's dress over their exemplar's bones. Two dates must never be confused, and the dating ring exists because they so often are: the date of this copy is a palaeographical judgement, solid within its bracket; the date of the poem's composition is a different question entirely, to which the copy's date gives only a latest bound — the poem cannot be younger than its manuscript, but it may be older by anything up to three centuries. The object in the British Library is a millennium old. The poem inside it may be older still. Between those two statements lies the whole dating war."
+  },
+  {
+   "id": "codx-notitle",
+   "ring": "the-manuscript",
+   "title": "No title: the poem is named by its editors",
+   "date": "the object",
+   "text": "The manuscript gives the poem no title. The text begins at the top of its first leaf with the opening words — HWÆT WE GAR-DEna — in the scribe's display capitals, with no heading, no rubric, no name for what follows; medieval copies did not carry title pages, and this poem's maker or makers left it to begin as it begins. The name Beowulf is modern: the poem came to be called by its hero's name in the age of its first editors, and Thorkelin's 1815 edition — filed in the silence ring — gave it instead a Latin title presenting it as a history of the deeds of the Danes. The fact is worth a point of its own because it marks how much of the poem's identity is editorial. Title, line numbers, punctuation, capitalisation, the very division into the numbered sections of modern editions — all are the work of the last two centuries laid over a continuous manuscript text. The sphere's other rings argue about the poem; this point records that the poem, as an object with a name, is partly an invention of the people who rescued it."
+  },
+  {
+   "id": "codx-southwick",
+   "ring": "the-manuscript",
+   "title": "The other half of the volume: the Southwick Codex",
+   "date": "12th c.",
+   "text": "The volume on the British Library's shelf is a marriage of strangers. Bound ahead of the Nowell Codex is an unrelated twelfth-century book, known from its later home as the Southwick Codex: a collection of religious prose in Old English — works of Ælfric and others, saints' lives and homilies — copied a century and more after the poem's book was made. The two codices have nothing to do with each other in origin; they were joined under one binding in the early modern period, most likely in Cotton's own library, and the composite volume is what 'Vitellius A XV' strictly denotes. The arrangement has consequences that reach the fire ring: when the volume was thrown from a window in 1731, two books' fates were bound in one cover, and the prose codex's leaves took their share of the scorching. For the poem's story the point is a discipline: every statement about 'the manuscript' must say which book it means. The poem's book is the Nowell Codex; the volume is a Cotton-era composite; and the shelfmark names the volume, not the poem."
+  },
+  {
+   "id": "codx-journey",
+   "ring": "the-manuscript",
+   "title": "The road to Cotton: five hundred years unaccounted",
+   "date": "1000–1563",
+   "text": "Between its copying around the year 1000 and Laurence Nowell's signature in 1563, the codex's whereabouts are wholly unknown. No medieval catalogue lists it; no chronicle quotes the poem; no owner's mark survives from those centuries. The book presumably slept in some monastic or cathedral library through the Middle Ages, surviving — as so much Anglo-Saxon writing did not — the Dissolution of the Monasteries in the 1530s, when England's monastic libraries were scattered and their parchment sold, reused, and destroyed. It surfaces in the hands of Nowell, one of the small circle of Elizabethan antiquaries who were rescuing Anglo-Saxon manuscripts from exactly that wreckage. After Nowell its path is again partly dark — through collectors' hands, by routes scholars have reconstructed only in outline — until it stands in Sir Robert Cotton's library under the bust of Vitellius. This brain files the journey as the record stands: two fixed points, 1563 and Cotton, and between the copying and the first fixed point, five and a half centuries of silence that the silence ring takes up as its subject."
+  },
+  {
+   "id": "codx-zupitza",
+   "ring": "the-manuscript",
+   "title": "Zupitza's facsimile: the poem becomes visible",
+   "date": "1882",
+   "text": "For most of the nineteenth century, to study Beowulf was to study editions — other men's readings of a manuscript few scholars could travel to see. That changed in 1882, when Julius Zupitza published for the Early English Text Society an autotype facsimile of the entire manuscript with a transliteration: for the first time, any scholar anywhere could look at the poem's actual pages, check an editor's reading against the leaf, and see the fire damage, the two hands, and the seam with their own eyes. The facsimile was also a conservation act in paper: it fixed the manuscript's appearance at 1882, against which later loss could be measured. Zupitza's volume is the ancestor of the Electronic Beowulf filed in the fire ring — the same impulse, in the technology of the day, to put the object itself in front of the reader. This brain files it in the manuscript ring as the moment the one copy became, for scholarly purposes, many: the poem's text could finally be argued about in the presence of its evidence."
+  },
+  {
+   "id": "fir-night",
+   "ring": "the-fire",
+   "title": "The night of 23 October 1731",
+   "date": "1731",
+   "text": "In the early hours of Saturday, 23 October 1731, fire took hold in Ashburnham House in Westminster, where the Cotton library — then the greatest collection of manuscripts in England, given to the nation a generation before — was stored while awaiting its permanent home. The official report, printed by the House of Commons in 1732, traces the start to a wooden mantle-tree over a stove chimney, directly beneath the room that held the manuscripts; smoke was first noticed at about two in the morning. The library's staff and neighbours fought the fire through the night in a building whose presses were themselves catching. The Cotton collection lost, by the usual reckoning, about a quarter of its manuscripts destroyed outright, with hundreds more damaged — the founding catastrophe of the British national collection, a generation before the British Museum existed to house it. The Beowulf volume stood in the press under Vitellius. What happened to it in the next hours is the subject of the rest of this ring: it is the best-documented night in the poem's thousand-year life, and very nearly its last."
+  },
+  {
+   "id": "fir-rescue",
+   "ring": "the-fire",
+   "title": "The rescue: saved by being thrown from a window",
+   "date": "1731",
+   "text": "The Commons report preserves the rescue in the order it happened. David Casley, the deputy librarian, first carried out the books judged most precious — the Codex Alexandrinus, the great fifth-century Bible, and the volumes shelved under Augustus. When the backs of the presses themselves began to burn, rescue changed method: books were thrown from the windows into the garden below, to be gathered from the ground. The Vitellius volume was among the survivors of that fall — later accounts of the poem's history record it among the books tossed out — and the report notes that many of the saved books suffered from the fire-engines' water as well as from the flames. The Beowulf manuscript thus survived the fire the way it would survive the centuries: not by being valued — nobody alive knew what it was — but by being in a volume sturdy enough to throw and lucky enough to land. This brain files the rescue as the record states it, and notes the irony the record contains: the poem was saved as furniture, by men saving other books."
+  },
+  {
+   "id": "fir-edges",
+   "ring": "the-fire",
+   "title": "The scorched edges: what the fire actually did",
+   "date": "1731",
+   "text": "The fire did not burn the Beowulf manuscript's text away; it did something slower and, for an editor, crueller. The volume's leaves were scorched along their top and outer edges — the heat reached the margins of page after page, browning and embrittling the parchment in a band around the writing. The poem's text block, set well within each leaf, survived almost entire; what the fire took was the leaves' strength at their rims, where the beginnings and endings of lines run close to the edge. The result is a manuscript that looks, and is, wounded rather than destroyed: nearly all of its 3,182 lines present, but thousands of letters at the line-ends standing on parchment turned to something like the crust of burnt paper. Every reader of the facsimile knows the look of it — page after page framed in brown. The fire's true damage was not what it consumed in 1731. It was the condition it left behind: edges that would go on losing letters for the next hundred and fourteen years."
+  },
+  {
+   "id": "fir-crumble",
+   "ring": "the-fire",
+   "title": "The slow loss: a century of crumbling",
+   "date": "1731–1845",
+   "text": "Charred parchment does not rest. Through the rest of the eighteenth century and into the nineteenth, every handling of the Beowulf manuscript — every opening, every consultation by the editors who were finally coming to read it — shook loose more of the brittle edge. Letters that had survived the flames flaked away in the reading room. The loss is documented in the record's own strata: readings the first cataloguer had transcribed in 1705, before the fire, were gone by the time later scholars looked; readings the transcripts of the 1780s caught were gone by the 1840s. The fire, in other words, was not an event but a process with a half-life, and the poem's text diminished measurably within living memory of its rescue. This is why the transcripts in the next points matter so much: they were taken in the middle of the loss, not after it. The poem that Thorkelin's copyists saw in 1787 was measurably more complete than the poem any later eye has seen, and the difference is the fire still working."
+  },
+  {
+   "id": "fir-frames",
+   "ring": "the-fire",
+   "title": "The paper frames of 1845: the cure that covered",
+   "date": "1845",
+   "text": "In 1845 the British Museum's binders finally stopped the loss. Each leaf of the manuscript was mounted in a frame of heavy paper, pasted along a narrow margin, so that the brittle edges would never again be handled directly; the volume was rebound in this armoured form, and in that form it essentially remains. The frames worked: the crumbling that had run for a century effectively ended. But the cure had a cost that scholarship discovered later. The paste, tape, and paper of the mounts covered hundreds of letters and parts of letters along the burnt edges — letters that had survived both fire and crumbling, now hidden under the very apparatus that saved their neighbours. For a hundred and fifty years those covered letters were simply illegible, a second, artificial loss laid over the fire's. Their recovery had to wait for a technology that could see through paper without touching it — the fibre-optic light filed at this ring's end. The frames stand in this brain as the record's emblem of conservation itself: every rescue preserves and conceals at once, and the account must carry both."
+  },
+  {
+   "id": "fir-wanley-letters",
+   "ring": "the-fire",
+   "title": "Wanley's letters: the witness before the fire",
+   "date": "1705",
+   "text": "The earliest rescue of the poem's letters was accidental and tiny. In 1705, cataloguing the Cotton library for Hickes's Thesaurus, Humfrey Wanley transcribed a few passages of the poem — parts of two pages — into his catalogue, a quarter-century before the fire. Those few transcriptions are now evidence of the first rank: they alone preserve a handful of letters — six, by the Electronic Beowulf's count — that the fire and the crumbling later took, they confirm readings since covered or faded, and on one page Wanley's transcript is the only original source for a whole word, medo, mead, that no longer survives on the leaf. The point generalises beyond its six letters. Every pre-loss copy of any part of the manuscript — a catalogue's specimen lines, an editor's collation — is a witness in the strict textual sense, and the poem's editors cite Wanley 1705 in their apparatus alongside the manuscript itself. The cataloguer who misunderstood the poem, as the silence ring shows, preserved a few of its letters precisely because he came before the fire. In this record, timing is a form of scholarship."
+  },
+  {
+   "id": "fir-thorkelin-a",
+   "ring": "the-fire",
+   "title": "Transcript A: the copyist who could not read it",
+   "date": "1787",
+   "text": "In 1787, Grímur Jónsson Thorkelin — an Icelander in the Danish archival service, in England hunting for records of Danish heroes — had the poem copied. The first transcript, known as Thorkelin A, was made by a professional copyist, in all likelihood James Matthews, a member of the British Museum's staff. The copyist knew no Old English. He copied the poem the way a man copies a language he cannot read: letter by letter, shape by shape, working continuously across the text rather than page by page. His ignorance turned out to be a strange kind of fidelity. A reader copying a text supplies what he expects to see; Matthews could expect nothing, and so at point after point he recorded the manuscript's actual letters where a knowing scribe might have normalised them. The Electronic Beowulf's apparatus credits his transcript as the primary source for hundreds of saved letters, parts of words, and words. He is the poem's most improbable benefactor: a hired hand who preserved what he could not understand, in the last years before the edges took it."
+  },
+  {
+   "id": "fir-thorkelin-b",
+   "ring": "the-fire",
+   "title": "Transcript B: Thorkelin's own hand, and its problem",
+   "date": "c. 1789–90",
+   "text": "The second transcript, Thorkelin B, Thorkelin made himself, a year or two later — copying page by page and line by line, following the manuscript's own layout. B is the more scholarly document and the less innocent one. Thorkelin had Matthews's transcript beside him as he worked; he was already forming his edition of the poem and its Latin translation; and his copy at times follows A, at times corrects from the manuscript, at times — the editors' standing complaint — drifts toward the reading his edition wanted. Where A and the manuscript agree against B, B is suspect; where B stands alone for a lost letter, editors must judge whether they are reading the manuscript through Thorkelin or Thorkelin through his theory of the poem. Kiernan's monograph on the transcripts made their criticism a discipline of its own. This brain files the pair as the record presents them: two copies, made within three years of each other from the same scorched leaves, of measurably different kinds of reliability — and between them, the poem's second existence."
+  },
+  {
+   "id": "fir-2000",
+   "ring": "the-fire",
+   "title": "The two thousand letters",
+   "date": "the record",
+   "text": "Between them, the two Thorkelin transcripts preserve about two thousand letters that have since crumbled from the manuscript's edges and are gone from the parchment forever. The figure is the fire ring's sum. It means that a modern edition of Beowulf is, in a strict sense, a composite text: mostly the manuscript, but at the burnt margins, where the letters fell away after 1787, the transcripts — printed in editions within brackets and parentheses that mark restored readings, and argued over in the apparatus letter by letter. Every editor since 1815 has used them; the first edition itself was made from them. The two thousand letters are also the measure of what the transcripts' timing saved. Had Thorkelin come fifty years later, those letters would have preceded him into dust, and the poem would stand permanently shorter at its edges — hundreds of line-endings and beginnings conjectured instead of copied. The poem's survival is usually told as the story of the night of the fire. The arithmetic says otherwise: the poem was saved twice, once from the flames in 1731 and once from the fire's long aftermath in 1787, and the second saving was the work of a copyist who could not read."
+  },
+  {
+   "id": "fir-light",
+   "ring": "the-fire",
+   "title": "Fibre-optic light: reading through the frames",
+   "date": "1990s–present",
+   "text": "The last act of the rescue is optical. The Electronic Beowulf project — Kevin Kiernan's digital edition, built with the British Library — photographed the manuscript leaf by leaf under every useful kind of light, and, crucially, lit it from behind with fibre optics. Backlighting does what no reader's eye at the desk could do: it makes the parchment translucent, so that letters covered by the 1845 paper frames — hidden for a hundred and fifty years under paste and paper — become visible again through their own leaves, together with letters faded past ordinary sight and readings recoverable under ultraviolet. Hundreds of covered letters and parts of letters were recorded for the first time in this way. The digital archive joins the whole chain of witnesses in one place: the manuscript's images, the Thorkelin transcripts digitised from Copenhagen, Wanley's 1705 specimens, the early collations. The poem's text is now, for the first time since 1731, still growing — not by conjecture but by recovery, as imaging improves. The fire ring ends where the record currently ends: with light shone through the page."
+  },
+  {
+   "id": "fir-lesson",
+   "ring": "the-fire",
+   "title": "The fire's arithmetic: what survival means for one copy",
+   "date": "the record",
+   "text": "This closing point draws the ring's sum as the record supports it. A poem that exists in one copy does not survive once; it survives continuously, or not at all, and its text at any date is the sum of what every generation's rescue managed to carry across. The Beowulf we read is an explicitly composite witness: a manuscript of about the year 1000, minus a fire's scorching, minus a century of crumbling, plus a cataloguer's specimen lines of 1705, plus two thousand letters from two transcripts of 1787–90, plus hundreds of covered letters recovered by backlighting in the 1990s. Each layer is documented, datable, and attributable to named people — Casley, Wanley, Matthews, Thorkelin, the binders of 1845, Kiernan's team. Nothing in the chain was inevitable. Remove any link — the window the volume was thrown from, the Dane-hunting archivist, the copyist's ignorance, the fibre-optic lamp — and the poem stands shorter or not at all. The sphere files this as the fire ring's verdict, and it is a statement about evidence, not fate: survival, in a one-copy tradition, is a relay, and the baton is letters."
+  },
+  {
+   "id": "sil-centuries",
+   "ring": "the-silence",
+   "title": "Five centuries without a reader",
+   "date": "1000–1563",
+   "text": "From its copying around the year 1000 until Laurence Nowell's signature in 1563, the record contains no evidence that anyone read Beowulf. No medieval writer quotes it. No catalogue describes it. No gloss, no excerpt, no imitation survives. The poem's matter — the Danish and Geatish kings, the feuds — lived on in Scandinavian tradition by other channels, but the English poem itself, in its one copy, slept. The silence is not surprising, and this ring's closing point explains it: the poem's language was dying under it. Within two centuries of the copy, Old English had become unreadable even to the English; the poem's book survived the Middle Ages as an object whose contents its custodians increasingly could not have read if they had opened it. This brain files the silence as a documented absence, not a mystery: no evidence of readers exists, and the conditions for readership — a living language, a catalogued library, an interested age — were all absent. The poem did not fall out of favour. The world that could read it ended, and the book outlived its world by five hundred years."
+  },
+  {
+   "id": "sil-nowell",
+   "ring": "the-silence",
+   "title": "Nowell 1563: the poem finds a reader",
+   "date": "1563",
+   "text": "The silence breaks with a signature. Laurence Nowell — antiquary, mapmaker, and one of the first Englishmen since the Conquest to study Old English as a language — owned the codex by 1563 and wrote his name and the year at the top of the poem's first page. Nowell belonged to the small Elizabethan circle, around Archbishop Matthew Parker, that was hunting down Anglo-Saxon manuscripts in the wreckage of the dissolved monasteries, and he compiled a dictionary of the old language. That the poem's book passed through his hands means it was, at last, in the possession of a man who could read it. There is no evidence he did more than own it — no edition, no transcript, no quotation survives from him — but ownership by Nowell is the hinge of the poem's survival: the antiquaries' network is the channel by which the book travelled from the monastic wreckage to the great private libraries, and so to Cotton, to the fire, and to us. The signature on the first leaf is the smallest possible mark of rescue: a name, a date, and a reader again."
+  },
+  {
+   "id": "sil-wanley",
+   "ring": "the-silence",
+   "title": "Wanley 1705: the catalogue that misdescribed it",
+   "date": "1705",
+   "text": "The poem's entry into print is a mistake. In 1705, Humfrey Wanley — the most accomplished Anglo-Saxonist of his age — published his catalogue of the northern manuscripts in George Hickes's Thesaurus, and in it a description of the Vitellius volume. Wanley transcribed a few specimen passages, the first lines of the poem ever printed; but he misread what he had. He described the poem as a history, in verse, of Beowulf the Dane and his wars against the princes of Sweden — making the Geatish hero a Dane and the poem a chronicle. The error stood for a century. It is also, by the record's own irony, one of the poem's great strokes of luck. Kevin Kiernan's judgment, filed in this brain as his argument, is that Wanley's mistake preserved the poem: by advertising a Danish hero in an English library, it put the poem on the mental map of the Danish archivists who would come looking for their national past — and one of them, Thorkelin, came in time to copy it before its edges fell. The catalogue that got the poem wrong is the reason the poem was found. The fire ring has already shown what Wanley's specimen lines preserved; this ring files what his error accomplished."
+  },
+  {
+   "id": "sil-turner",
+   "ring": "the-silence",
+   "title": "Sharon Turner 1805: the first English account",
+   "date": "1805",
+   "text": "A century after Wanley, the poem received its first extended English notice — and the notice shows how dark the dark still was. Sharon Turner, in his History of the Anglo-Saxons, corrected Wanley's description, printed translated excerpts, and attempted the poem's story; but his Old English was rudimentary, his renderings go astray at point after point, and he was further confused by an accident of the manuscript itself — a leaf of the poem stood misplaced in the binding, scrambling the narrative he was trying to follow. Turner's Beowulf, in 1805, is a heroic poem glimpsed through fog: its existence announced to English readers, its nature barely grasped. This brain files Turner as the state of the art a decade before the first edition: the poem known to be important by the few who had heard of it, understood by none of them, still scorched, still crumbling, and still without a single complete printed text a hundred and five years after its catalogue entry. The silence was ending; it had not ended."
+  },
+  {
+   "id": "sil-1815",
+   "ring": "the-silence",
+   "title": "1815: the editio princeps frames it as Danish history",
+   "date": "1815",
+   "text": "The poem was first published in Copenhagen in 1815, edited by Thorkelin from his two transcripts, with a Latin translation facing the Old English. The edition's title states its framing in full: De Danorum rebus gestis seculis III et IV — On the Deeds of the Danes in the Third and Fourth Centuries — a Danish historical poem in the Anglo-Saxon dialect. The first edition of England's greatest early poem presented it to the world as a document of Danish antiquity, printed in Denmark, by an Icelander in Danish service, from copies made in London. The edition was flawed — Thorkelin's text and Latin were both soon corrected by others — but its existence broke the silence permanently. From 1815 the poem was a public object: it could be bought, reviewed, quarrelled over, and translated. Everything in the readings and crossings rings flows from this book. This brain files the editio princeps with its framing kept visible, because the framing is the fact: the poem entered modernity wearing another nation's colours, and the tug-of-war over it begins on its own title page."
+  },
+  {
+   "id": "sil-thorkelin-claim",
+   "ring": "the-silence",
+   "title": "Thorkelin's theory: a Danish original, an eyewitness poet",
+   "date": "1815",
+   "text": "Thorkelin prefaced his edition with a theory of the poem, and the theory deserves its own point because it is the first reading of Beowulf ever published — and a measure of how far reading had to come. He held that the poem had been composed in Danish and only later rendered into Anglo-Saxon; that its author was a contemporary of the events, an eyewitness at the hero's own funeral, which Thorkelin dated to the year 340. The record's verdict on these claims is not in doubt — later scholarship, summarised in the Broadview account of the poem's history, calls them nonsense, and this brain files them at exactly that standing: refuted. But the point of the point is the division of Thorkelin's legacy. His theory is dead; his transcripts are immortal; his edition, errors and all, started the science. The first editor of Beowulf misunderstood the poem's language, date, and nation, and saved its text for the world in the same decade. The sphere holds both halves without blending them, because the record holds both."
+  },
+  {
+   "id": "sil-grundtvig",
+   "ring": "the-silence",
+   "title": "Grundtvig: the poet who saw what it was",
+   "date": "1815–1820",
+   "text": "The first man to read Beowulf as a poem was a poet. N. F. S. Grundtvig — Denmark's great hymn-writer, historian, and national awakener — reviewed Thorkelin's edition in 1815 and saw, through the editor's Latin and errors, the thing itself: a great heroic poem, whole and shaped. Grundtvig's response was characteristic and consequential. In 1820 he published Bjowulfs Drape, a full rendering of the poem into Danish verse — the first translation of Beowulf into any modern language. The Danish claim on the poem was thereby staked in the strongest way available: not by argument but by re-creation, the poem naturalised as a Danish classic in Danish metre. Grundtvig went on to champion Anglo-Saxon studies in England itself, urging the English to value what Denmark had noticed first. This brain files Grundtvig as the silence's true ender: Thorkelin published the poem, but Grundtvig heard it. The readings ring begins, in a real sense, with his review — the first response to Beowulf that treats it as literature rather than as evidence."
+  },
+  {
+   "id": "sil-kemble",
+   "ring": "the-silence",
+   "title": "Kemble: the poem comes home to English scholarship",
+   "date": "1833–1837",
+   "text": "England's own edition came eighteen years after Denmark's. John Mitchell Kemble — the most brilliant English Anglo-Saxonist of his generation, formed in the German philological school — published the poem's text in London in 1833, the first edition prepared in England, and followed it in 1837 with the first English translation, prose, dedicated to Jacob Grimm. Kemble's Beowulf was a scholar's instrument: a corrected text, a glossary, the poem made workable for study. With it, the poem's centre of gravity began its slow move from Copenhagen to the English universities, where it has remained. The sequence is the silence ring's story in miniature, and this brain states it without embarrassment on England's behalf, because it is the record: the poem was catalogued by an Englishman who misdescribed it, saved by an Icelander's copyists, first edited in Denmark, first translated by a Dane, and only then — a generation into its modern life — edited and translated in the country whose language it is written in. National awakenings, not universities, ended the silence."
+  },
+  {
+   "id": "sil-nations",
+   "ring": "the-silence",
+   "title": "Three nations, one poem",
+   "date": "19th c.",
+   "text": "Through the nineteenth century, Beowulf was claimed three ways, and each claim had its evidence. Denmark's claim was the poem's matter: its hero moves among Danish kings, its first half is set in Denmark, its founding funeral is a Danish king's. Germany's claim was philology's: the poem was a monument of the common Germanic past, edited with German methods, its first English editor a disciple of Grimm, its language a cousin of the Germanic tongues the new science was reconstructing. England's claim was the language itself and the manuscript's home: an English poem, in England, in English — whatever its subject. The claims were not polite. The poem became a small theatre of the century's nationalism, its scholarship entangled with the Schleswig question and the rivalries of the northern nations. This brain files the contest as history, not as a question to be settled: the poem is a Geatish hero's story, set largely in Denmark, written in Old English, preserved in England — a distribution of facts that has never fitted any single flag, and the record of the claiming is part of the poem's modern life."
+  },
+  {
+   "id": "sil-quarry",
+   "ring": "the-silence",
+   "title": "The quarry age: mined for everything but poetry",
+   "date": "1815–1936",
+   "text": "For the century after its publication, Beowulf was read as everything except a poem. Danish historians mined it for the deeds of early kings; German scholars, for Germanic antiquity; English historians, for the Anglo-Saxon past. Its monsters were apologised for as interpolations or folk-tale debris in a historical document; its digressions were faults to be excused; its value was the information it could be made to yield about other things. The poem was, in the image Tolkien would make famous, a tower dismantled by its admirers to examine the stones. This brain files the quarry age without contempt — the quarrying built the editions, the glossaries, and the whole apparatus of Beowulf scholarship on which this sphere also stands — but with its character plain: a century of first-rate scholars treated the poem as a quarry because none of them had yet made the case that it was a work of art. That case, when it came in 1936, is the hinge of the readings ring, and it was made against this age and its assumptions."
+  },
+  {
+   "id": "sil-why",
+   "ring": "the-silence",
+   "title": "Why it slept: the conditions of unreadability",
+   "date": "the record",
+   "text": "The silence ring closes by stating its explanation as the record supports it. The poem slept for five centuries because every condition of its being read had failed. Its language died: by the thirteenth century, Old English was a foreign tongue in England, and the poem could no more be read by its custodians than a text in a lost script. Its book was invisible: unlisted in any surviving medieval catalogue, bound after the Reformation into a composite volume, described when finally catalogued in terms that sent readers elsewhere. And it had no constituency: no nation needed it until the nineteenth century invented nations that did — Denmark seeking its antiquity, Germany its philology, England its origins. The waking, when it came, came from outside literature: antiquarian nationalism created the readers, the readers created the editions, and the editions created the poem's modern existence. The record's lesson is filed plainly: texts do not survive by merit. They survive by custody, and they are read when an age arrives that wants them. Beowulf waited five hundred years for its age, in one copy, through a fire."
+  },
+  {
+   "id": "dat-range",
+   "ring": "the-dating",
+   "title": "Three centuries of estimates",
+   "date": "700s–1020s",
+   "text": "No question about Beowulf has consumed more scholarship than its date, and none is further from a verdict the whole field accepts. Proposals for the poem's composition span roughly three centuries: from the early eighth century — the age of Bede, when a court poet might have sung for the kings the poem remembers — to the early eleventh, within living memory of the manuscript itself, in the reign of Cnut. Every generation's dating has carried a different poem inside it: an eighth-century Beowulf is a product of the heroic age's afterglow, a tenth-century one a bookish antiquarian's construction, an eleventh-century one a contemporary of its own copy. The manuscript's date, c. 1000, is the only hard point, and it bounds the question without answering it: the poem cannot be later than its copy, and may be older by anything up to three hundred years. This ring files the war's instruments and fronts in order — the metrical tests, the palaeographers' reply, the set-piece conference, the late-date argument from the manuscript itself, and the current reassessment — each at its standing, none adjudicated. The war is the record."
+  },
+  {
+   "id": "dat-metre",
+   "ring": "the-dating",
+   "title": "The metrical tests: the poem's phonology as a clock",
+   "date": "the instrument",
+   "text": "The strongest instrument in the dating war is the verse itself. Old English metre is a strict technology, and its rules interact with the language's sound-changes in datable ways: whether a poet's lines observe Kaluza's law — the metrical behaviour that depends on the age of certain word-endings — can indicate whether the poem was made before those endings were lost from the language. R. D. Fulk's A History of Old English Meter (1992) built the case systematically: across test after test, Beowulf's verse behaves like the verse of the eighth century and unlike the datable verse of the tenth and eleventh, whose poets can no longer keep rules their language had forgotten. The argument's force is statistical and cumulative — no single line dates the poem, but the pattern of thousands is hard to explain on a late date. Its weakness is equally clear: metre can be archaic by art as well as by age, and a learned late poet might imitate what he could no longer speak. This brain files the metrical case as the early date's chief evidence: powerful, probabilistic, and contested on exactly those terms."
+  },
+  {
+   "id": "dat-palaeography",
+   "ring": "the-dating",
+   "title": "The hands argue back: palaeography's caution",
+   "date": "the reply",
+   "text": "Against the metrical clock stand the students of the book itself. Palaeographers and historians of the manuscript — David Dumville prominent among them — have urged that the evidence of the copy resists the confidence the metrists place in theirs: the scribes' work belongs to a specific milieu around the year 1000, the poem's transmission between an eighth-century original and that copy is wholly undocumented, and a long invisible transmission is a heavy thing to assume. Michael Lapidge argued from different evidence — the history of the Latin learning the poem seems to know — toward an early date and a specific intellectual world; other historians have found the poem's outlook as comfortable in the tenth century's antiquarian courts as in the eighth's. The palaeographical caution is methodological, and this brain files it as such: the copy is the only dated object in the case, and every earlier date is an inference laid over it. Where the metrists read the poem's language, the palaeographers read its book; the dating war is, at bottom, a war over which evidence is allowed to govern."
+  },
+  {
+   "id": "dat-toronto",
+   "ring": "the-dating",
+   "title": "Toronto 1980: the set-piece conference",
+   "date": "1980",
+   "text": "In 1980 the field held a conference on the dating question alone, at Toronto; its proceedings, edited by Colin Chase and published in 1981 as The Dating of Beowulf, remain the debate's map. Scholar after scholar brought a discipline's evidence to the table — metre, language, history, archaeology, the history of learning — and the volume's collective effect was chastening: almost every line of evidence proved consistent with a range of dates rather than a point, and the honest conclusion of the enterprise was that certainty was not currently available. The Toronto volume did not end the war; it professionalised it, setting the terms on which it is still fought — datable features weighed one by one, arguments from silence distrusted, the burden of proof argued over. This brain files the conference as the debate's constitutional moment: after Toronto, no dating of Beowulf could be responsibly stated without its error bars, and the error bars are roughly three centuries wide. The poem's date in this sphere is therefore given as the field's own answer: a range, argued over, with the argument itself as the content."
+  },
+  {
+   "id": "dat-kiernan",
+   "ring": "the-dating",
+   "title": "Kiernan's late date: the scribe as maker",
+   "date": "1981",
+   "text": "The boldest late-date argument was built from the manuscript itself. In Beowulf and the Beowulf Manuscript (1981), Kevin Kiernan proposed that the poem was composed in the age of its copy — in the reign of Cnut, in the early eleventh century — and that the manuscript is not a late copy of an ancient work but something close to an author's book, with the second scribe, the man who takes over at the seam of line 1939, playing a maker's part in the text as we have it. The argument drew on the seam's linguistic differences, on erasures and corrections in the manuscript read as composition rather than copying, and on the poem's politics read against Cnut's Anglo-Danish court. It has remained a minority position — the metrical evidence presses hard against it — but it changed the field's habits permanently: after Kiernan, the manuscript could no longer be treated as a transparent window; it was an actor in the poem's history. This brain files the late date at its standing: unrefuted in principle, unpersuasive to most of the field, and methodologically unforgettable."
+  },
+  {
+   "id": "dat-neidorf",
+   "ring": "the-dating",
+   "title": "The reassessment: the early date re-argued",
+   "date": "2014",
+   "text": "The debate's current front is a volume of 2014, The Dating of Beowulf: A Reassessment, edited by Leonard Neidorf, in which a younger generation of scholars re-argued the early date with new instruments: refined metrical statistics, the evidence of names and their forms, the poem's place in the transmission of Germanic legend. The reassessment's collective case is that the early dating — eighth century, give or take — explains the poem's evidence with fewer assumptions than any later one, and that the late-date alternatives require the poem to be an archaist's tour de force of a kind no other Old English poem attempts. The field's centre of gravity, as this brain reads the record, currently leans early — but leaning is not settling, and the reassessment's opponents continue to answer it point by point. The dating ring therefore closes its war-report where the field stands: a majority inclination toward the age of Bede, a persistent minority for the age of the manuscript, and a question that a single new piece of evidence — a datable fragment, a named quotation — could still overturn. Filed open, as scholarship leaves it."
+  },
+  {
+   "id": "dat-author",
+   "ring": "the-dating",
+   "title": "The unknown author: scop, monk, or court poet",
+   "date": "unknown",
+   "text": "The poem names no author, and no medieval source names one for it. What the text itself shows is a maker of a specific and puzzling kind: steeped in the heroic legends of the North — the feuds, genealogies, and lays of peoples across the sea — and also literate in the Christian and Latinate world: the biblical history of Cain and the Flood, the language of sermons, possibly echoes of Latin poetry. Older scholarship pictured a scop, a court singer, improvising in the hall; the written character of the poem's architecture — its interlaced digressions, its balanced halves — has persuaded most scholars of a lettered poet, perhaps a monk writing for a courtly audience, perhaps a courtier in orders. The two pictures are not equally evidenced, and this brain does not choose between the residues: a Christian, literate author, working in a traditional heroic idiom, somewhere in England, at some date in the ring's three-century range. Even that much is inference. The poem's maker left no name because his world did not ask for one; the authorship question is filed open beside the date, and the two are probably the same question wearing different clothes."
+  },
+  {
+   "id": "dat-oral",
+   "ring": "the-dating",
+   "title": "Oral or written: the formulaic war",
+   "date": "1953–present",
+   "text": "The poem's diction is formulaic — built of half-lines that recur across the corpus — and in 1953 Francis P. Magoun drew the conclusion the oral-formulaic theory of Milman Parry and Albert Lord had prepared: a poem this formulaic, he argued, must have been composed orally, sung into being by a scop in performance. The claim reorganised the field — and then met its counter. Larry Benson showed in 1966 that demonstrably written Old English poems are just as formulaic: the formula is a style, a poetic language, and proves nothing about the pen or its absence. The debate's standing today is a refined stalemate that this brain files as such: the poem's traditional, formulaic diction is certain; whether its maker composed with a pen, dictated, or sang is unresolved and may be a false choice — a literate poet can compose in the oral tradition's language the way a modern poet can write a ballad. The question matters because it changes what the poem is: a performance caught in writing, or a book built to sound like one. The crossings ring shows the question made audible again, in modern performances that sing the poem to the lyre."
+  },
+  {
+   "id": "dat-layering",
+   "ring": "the-dating",
+   "title": "The Christian-pagan seam: the poem's central question",
+   "date": "the seam",
+   "text": "Under all the dating arguments lies the poem's deepest scholarly seam: it is a Christian poem about pagans. Its heroes cremate their dead, launch ship-funerals, trust in wyrd, and have never heard of Christ; its narrator knows Genesis, names Cain as the monsters' ancestor, and speaks of the Almighty as the world's measurer. The two worlds are not blended but layered, and the layering is the poem's most argued-over feature. Was the poet a Christian antiquarian, looking back at his people's pagan past with sympathy and judgment both — the reading Tolkien made canonical? A monk reworking older pagan lays, leaving their bones visible? A convert-age poet for whom the layers were not yet separate? The question is filed in this ring rather than the readings ring because it is, at root, a dating-and-making question: the seam's nature depends on when, and by whom, and out of what, the poem was made. This brain adjudicates none of the answers. It files the seam itself as the record's central fact about the poem: two ages of belief in one text, neither erased, and the friction between them is where the poem's electricity runs."
+  },
+  {
+   "id": "dat-cain",
+   "ring": "the-dating",
+   "title": "Cain's kin: the layering in a single genealogy",
+   "date": "the text",
+   "text": "The seam can be seen in one genealogy. When the poem introduces Grendel, it explains him in biblical terms: he is of Cain's kin, exiled for the first murder, and from Cain sprang the whole race of monsters — giants, elves, and the walking dead — that the heroic world fights. Later, on the hilt of the giant sword that kills Grendel's mother, Beowulf reads — and Hrothgar after him expounds — an engraving of the Flood that destroyed the giants of old. Germanic monster-lore is here given a Genesis pedigree, and the poem's two worlds are fused in single objects: a pagan hero wielding a weapon inscribed with biblical history, a Danish king reading it like a sermon. Scholars file such passages at the centre of the layering debate: are they the Christian poet's frame imposed on older matter, or evidence that the poem's imagination was always double? The objects themselves are the text's, and this brain presents them as the seam made tangible — the point where any reader can put a finger on the join between the poem's two ages."
+  },
+  {
+   "id": "dat-heathen",
+   "ring": "the-dating",
+   "title": "“They knew not the Lord”: the passage where the seam shows",
+   "date": "lines 175–188",
+   "text": "Once, the narrator stops describing and judges. In the depths of Grendel's terror, the poem says, the Danes turned to their old religion: they made offerings at heathen shrines, praying to the soul-slayer for help — and the narrator breaks in with the poem's most quoted doctrinal aside: such was their custom, the hope of heathens; they remembered hell in their hearts; they knew not the Lord, the Judge of deeds. Then the poem returns, without a pause, to honouring those same Danes and their king. The passage (lines 175–188) is the seam at its most exposed: the poet's Christianity condemns the very practice his sympathy has just described, and both voices belong to the same poem within fourteen lines. Generations of scholars have built theories of the poem's making on this paragraph — interpolation, revision, a convert's divided heart, a preacher's tact. Tolkien read it as the poem in miniature: the Christian poet looking back at noble heathens, damned by his theology and honoured by his imagination, refusing to surrender either. This brain files the passage, the judgment it contains, and the debate over it, and takes no side."
+  },
+  {
+   "id": "dat-where",
+   "ring": "the-dating",
+   "title": "Place: the poem's England, unlocated",
+   "date": "unknown",
+   "text": "The poem cannot be placed on a map any more than in a century. Its copy was made somewhere in late Anglo-Saxon England; its composition has been claimed for nearly every Anglo-Saxon kingdom. The language points in two directions at once: the copy's dress is West Saxon, the written standard, but beneath it lie Anglian forms — the dialect colouring of Mercia or Northumbria — suggesting a poem composed in an Anglian region and copied southward, or composed in a poetic dialect that was never anyone's mother tongue. Mercia has had its advocates, with its eighth-century royal courts; East Anglia has tempted others since 1939, because the Sutton Hoo ship burial — filed in the readings ring — proved that the poem's world of ship-funerals and hoards was East Anglian fact; Northumbria claims the age of Bede. Each candidacy explains some evidence and strains some. This brain files the place question open, as the record leaves it: an English poem, of the Anglian-coloured tradition, copied in the south — and beyond that, the map is blank in the original."
+  },
+  {
+   "id": "rea-klaeber",
+   "ring": "the-readings",
+   "title": "Klaeber's Beowulf: a century of infrastructure",
+   "date": "1922",
+   "text": "Every modern reading of the poem stands on one book. Frederick Klaeber's edition of Beowulf — first published in 1922, built by a German-born scholar working in America — gave the poem its standard text, its line numbering in the form the world cites, a glossary that is a work of scholarship in itself, and an introduction that framed every major question: date, authorship, the monsters, the Christian colouring, the historical background. For a hundred years, to study Beowulf has been to work in Klaeber's house: students learn the poem from it, scholars argue within its frame even when they argue against its conclusions. The edition went through three editions in Klaeber's lifetime, the third (1950) becoming the postwar standard on both sides of the Atlantic. This brain files Klaeber in the readings ring rather than among the apparatus, because an edition of this weight is itself a reading — a century-long act of interpretation that decided, line by line, what the poem says. The tower of Beowulf studies has many architects; its foundations are Klaeber's."
+  },
+  {
+   "id": "rea-klaeber4",
+   "ring": "the-readings",
+   "title": "Klaeber's fourth: the edition renewed",
+   "date": "2008",
+   "text": "In 2008 the house was rebuilt. Klaeber's Beowulf, fourth edition — revised by R. D. Fulk, Robert E. Bjork, and John D. Niles, three of the field's leading scholars — kept Klaeber's text and architecture and renewed everything around them: the introduction rewritten for a new century's questions, the commentary and glossary reworked, the dating discussion brought to the reassessment's front line (Fulk is the metrical case's own author). The fourth edition is a scholarly event of a rare kind: a discipline formally renewing its founding instrument rather than replacing it, an admission that the 1922 frame still bears the building's weight. Between the first edition and the fourth lie eighty-six years, the Tolkien revolution, the oral-formulaic war, the manuscript's digitisation — and the same spine. This brain files the fourth edition as the readings ring's evidence of continuity: the poem's modern life has revolutions, but it also has a constitution, and the constitution is an edition."
+  },
+  {
+   "id": "rea-tolkien",
+   "ring": "the-readings",
+   "title": "Tolkien 1936: the monsters and the critics",
+   "date": "1936",
+   "text": "On 25 November 1936, J. R. R. Tolkien — Oxford's professor of Anglo-Saxon, not yet the author of The Lord of the Rings — delivered the Sir Israel Gollancz Memorial Lecture to the British Academy: 'Beowulf: The Monsters and the Critics.' Published the following year, it is the most influential lecture ever given on an English poem, and the hinge on which the poem's modern reading turns. Tolkien addressed the quarry age directly. For a century, he argued, critics had mined Beowulf for history, language, and folklore, apologising for its monsters as the price of the ore; the poem's actual design — a heroic age seen from its evening, man at war with the darkness that will win — had gone unread. His parable of the tower stands for the whole: a man built a tower from old stones; his descendants, curious about the stones, pushed the tower over to examine them, and never saw the view from the top. The lecture did not add a fact to the record. It changed what the record was for."
+  },
+  {
+   "id": "rea-tolkien-claim",
+   "ring": "the-readings",
+   "title": "Tolkien's claim: the monsters are the centre",
+   "date": "1936",
+   "text": "The lecture's positive claim can be stated in its own terms. The monsters are not an embarrassment in Beowulf; they are its centre and its meaning. Grendel and the dragon are not decorations on a historical poem but the enemies against which the poem defines a life: the hero's worth is measured by what he faces, and what he faces is darkness, age, and death, which win in the end and are faced anyway. The poem, on this reading, is a heroic-elegiac work — Tolkien's own compound — balancing the glories of the heroic age against the certainty of its passing, its Christian poet looking back at the noble heathen world with a sympathy his theology could not save and his imagination would not surrender. The claim reorganised the poem's every feature: the digressions became its memory, the funerals its frame, the dragon its necessity. This brain files Tolkien's reading as the record presents it: not a verdict the sphere endorses, but the documented turning point after which the poem has never been read the same way — the settlement, as the next point shows, on which the modern field still lives."
+  },
+  {
+   "id": "rea-before",
+   "ring": "the-readings",
+   "title": "Before Tolkien: what the lecture answered",
+   "date": "1815–1936",
+   "text": "To feel the lecture's force, the ring states plainly what preceded it. The century of the quarry had produced great scholarship and a strange blindness. The poem's first editor read it as Danish annals; its nineteenth-century students read it as a storehouse — of early kings, of Germanic custom, of the English language's infancy. The monsters embarrassed this reading, and were handled as embarrassments: folk-tale accretions, allegories, interpolations by a lesser hand, anything but the poem's subject. The dragon fight was faulted as an anticlimax; the poem's structure, as a failure of structure. Even its admirers praised it the way one praises a ruin. This was the consensus Tolkien addressed — not ignorance, but a whole discipline's settled way of not reading the poem it had edited better than any other. The readings ring files the quarry age at its true standing: indispensable in its apparatus, superseded in its aesthetics — the necessary before to the lecture's after, and the reason a single lecture could change a field: the field was ready to be told what it had been missing."
+  },
+  {
+   "id": "rea-after",
+   "ring": "the-readings",
+   "title": "After Tolkien: the poem read as a poem",
+   "date": "1937–present",
+   "text": "The settlement the lecture founded still frames the poem's study. After 1937, the questions changed: not what the poem could be mined for, but how it was made — its unity, its balanced halves, its interlaced structure, the elegiac mood that Tolkien named as its key. Generations of critics worked the settlement out: the structural readings that mapped the two-part design, the thematic readings that followed the monsters' meaning, the Christian readings that took the poet's faith as the poem's organising intelligence and the heroic readings that took his sympathy so. Even the settlement's dissenters — and the dating ring's wars are full of them — dissent within its terms: no serious reader after Tolkien has been able to treat the monsters as debris. This brain files the after-age as the record shows it, a paradigm in the strict sense: a way of seeing that made new work possible and set the boundaries inside which disagreement happens. The poem the world now reads — in classrooms, in translations, in this sphere — is the poem Tolkien's lecture taught it to see."
+  },
+  {
+   "id": "rea-sutton",
+   "ring": "the-readings",
+   "title": "Sutton Hoo 1939: the poem's world in the ground",
+   "date": "1939",
+   "text": "Three years after the lecture, the ground answered it. In the summer of 1939, on the eve of war, the self-taught archaeologist Basil Brown, working for the landowner Edith Pretty, excavated a great mound at Sutton Hoo in Suffolk and found the ghost of a ship: twenty-seven metres of rivets and sand-impressions, and inside it the richest treasure ever found on English soil — a helmet, a shield, a great gold buckle, a purse of coins, the regalia of a king of the age the poem describes. The ship burial's parallels with Beowulf struck the excavators' generation immediately: Scyld's ship-funeral and Beowulf's barrow, the hoards and helmets and harps of the poem's world, standing in English earth. The buried king is usually identified with Rædwald of East Anglia, who died about 625. Sutton Hoo transformed the poem's standing in the culture: the heroic age was no longer a literary convention. It had left luggage. What exactly that proves about the poem is a different and stricter question, and it has its own point next."
+  },
+  {
+   "id": "rea-resonance",
+   "ring": "the-readings",
+   "title": "Resonance, not proof: what Sutton Hoo does not show",
+   "date": "the standing",
+   "text": "This brain files Sutton Hoo under a discipline its framing requires: resonance is not evidence. The ship burial proves that seventh-century East Anglian kings were buried in ships with treasure of the poem's kind; it proves the poem's material world was real, remembered, and accurately described. It does not prove the poem was composed in East Anglia, or in the seventh century, or by anyone who saw such a funeral. A poet of 950 could describe a ship burial from the same tradition that preserved the custom's memory; the poem's accuracy is evidence of the tradition's fidelity, not of the poem's date or home. The distinction has not always been kept in the poem's popular afterlife, where Sutton Hoo is regularly conscripted into the dating war as if a spade could settle what metre cannot. The record as this sphere keeps it: Sutton Hoo is the poem's material echo — the loudest and most beautiful corroboration its world has ever received — and in the dating argument it is, strictly, inadmissible. Filed as resonance, which is honour enough."
+  },
+  {
+   "id": "rea-elegy",
+   "ring": "the-readings",
+   "title": "The elegiac reading: a poem looking backward",
+   "date": "the reading",
+   "text": "Among the after-Tolkien readings, one has proved the most durable: the poem as elegy. On this reading, Beowulf's deepest subject is not its hero's strength but its world's passing. The poem looks backward at every level: its narrator mourns a heroic age already gone; its characters live among ruins and old men's memories — the last survivor burying his people's gold, Hrothgar preaching to the young hero on pride and age, the old king himself the survivor of a better time; and its ending prophesies the extinction of the Geats as a people, their king dead, their enemies coming. Even its joys are retrospective: the songs in Heorot are of the old days. The elegiac reading explains the poem's strange emotional weather — triumph perpetually shadowed, glory narrated in the past tense — and it harmonises with the layering filed in the dating ring: a Christian age elegising the pagan one, as a later England would elegise both. This brain files the reading as the modern consensus's centre of gravity, a reading and not a fact — the poem's mood is the best-attested thing about it, and moods are argued, not proven."
+  },
+  {
+   "id": "rea-women",
+   "ring": "the-readings",
+   "title": "The women re-read: peace-weavers and avengers",
+   "date": "the reading",
+   "text": "Late twentieth- and twenty-first-century scholarship re-read the poem's margins and found its women carrying more of its meaning than the quarry age had noticed. Wealhtheow, Hrothgar's queen, whose speeches in the hall are diplomacy of a high order — the peace-weaver, in the poem's own kenning for such queens, working to bind the hall's factions and secure her sons. Hildeburh of the Finn episode, the peace-weaving that failed, her tragedy sung in the hall as the type of the institution's cost. And above all Grendel's mother: re-read not as a monster who happens to be female but as an avenger acting under the poem's own law — she comes to Heorot as any kinsman must, to answer a killing with a killing, and the poem gives her grief the same vocabulary it gives its kings. The feminist re-readings do not agree among themselves, and this brain files them as a live field, not a settlement. Their joint effect is documented: the poem's moral geometry looks different when its women are read as actors, and no new edition's notes now pretend otherwise."
+  },
+  {
+   "id": "rea-monsters-now",
+   "ring": "the-readings",
+   "title": "The monsters re-read: the view from outside the hall",
+   "date": "the reading",
+   "text": "The newest readings turn the poem around and look at it from the mere. Grendel, in this light, is the excluded thing at the hall's door: the exile who hears the music he can never join, descended from the Bible's first outcast, attacking not from appetite but from envy of a joy that defines itself by his exclusion. Modern criticism — through lenses as various as postcolonial readings of the hall's civilisation and its others, and studies of the poem's bodies and their differences — has made the monsters legible as the poem's meditation on what a community casts out, and at what price. The readings are contested, and some of the field regards them as the present age reading itself into the poem, exactly as the Danes read Danish history into it in 1815. This brain files the symmetry without resolving it: every age of the readings ring has found its own face in the mere, and the record of the findings is itself the history of the poem's readers. The monsters, Tolkien said, are the centre. The newest scholarship agrees, and asks whose centre."
+  },
+  {
+   "id": "rea-hygelac",
+   "ring": "the-readings",
+   "title": "The one datable event: Hygelac's raid",
+   "date": "c. 521",
+   "text": "Amid the poem's legendary matter stands one event that independent history can check. Beowulf's lord Hygelac dies, in the poem, on a raid into Frisia against the Franks and the Hetware — and a king the Latin sources call Chlochilaichus, a Dane in Gregory of Tours's telling, died on just such a raid into Frankish territory in about 516–521, recorded by Gregory within living memory and again in the Liber Historiae Francorum. The identification of Chlochilaichus with Hygelac is the poem's single anchor in documented history: a real king, a real raid, a real death, carried in the poem's tradition across centuries. The anchor's uses are filed carefully in this brain. It proves the poem's tradition preserved genuine historical memory across at least two hundred years; it does not date the poem, whose maker stood at an unknown distance from the memory he used. The historians still mine this seam — the Swedish wars, the poem's other peoples and kings, may carry memories of the same kind, unverifiable where Gregory is silent. One datable event in 3,182 lines: the readings ring files it as the quarry age's best find, and its limit."
+  },
+  {
+   "id": "xing-census",
+   "ring": "the-crossings",
+   "title": "A hundred Beowulfs: the translation census",
+   "date": "1837–present",
+   "text": "Beowulf is among the most translated poems in the world. Since Kemble's prose version of 1837, the poem has been rendered into English alone dozens of times — in verse and prose, in alliterative metre and in free forms, by scholars, poets, and novelists — and into most of the world's literary languages besides. The census resists exact counting, as this brain's other censuses do: partial versions, school editions, and re-translations blur every tally. The phenomenon, though, is documented beyond argument: no decade of the last century was without its new Beowulf, and the present century has already produced several of the most discussed. The reason is filed in the poem's own character: a canonical text in a language almost no one reads is a permanent invitation. Every generation of English poetry must re-make Beowulf to possess it, and each re-making — as the points that follow show — is an argument about what the poem is. The crossings ring is the record of those arguments, from the first word onward."
+  },
+  {
+   "id": "xing-hwaet",
+   "ring": "the-crossings",
+   "title": "Hwæt: one syllable, every translator's confession",
+   "date": "the word",
+   "text": "The poem's first word is its translators' first decision, and it cannot be made innocently. Hwæt is an attention-call — the scop's shout for silence before the song — with a force somewhere among listen, behold, lo, and well now. The history of the translations can be read in their first words alone. The Victorians opened with Lo! and Behold!, making the poem a scripture. Twentieth-century versions tried Listen! and Hark!, making it a performance. Seamus Heaney opened with So. — a storyteller's settling word from his own Ireland — and Maria Dahvana Headley, twenty years later, with Bro! — the call of one companion to others, claiming the hall's fellowship for every reader. Each choice is a reading of the whole poem compressed into a syllable: what kind of speech this is, whose voice speaks it, and who is being summoned. This brain files hwæt as the crossings in miniature: the untranslatable is rarely a word's dictionary sense; it is the word's world, and the translator must rebuild the world or confess the loss in the first line."
+  },
+  {
+   "id": "xing-kennings",
+   "ring": "the-crossings",
+   "title": "The kennings' tax: whale-roads in other tongues",
+   "date": "the device",
+   "text": "The poem's signature device taxes every translator at every line. The kennings — whale-road for the sea, bone-house for the body, wave-rider for a ship, ring-giver for a king — are the Old English poetic system's compressed metaphors, and a translation must choose, hundreds of times, among three honesties: keep the kenning and let the reader work, unpack it into plain sense and lose the music, or invent an equivalent strangeness in the target tongue. Heaney kept and coined — his versions lean into the compound-making genius of English itself, the kennings' own descendant. Others gloss, footnote, or smooth. The choice scales up into the translation's whole character: a Beowulf of kept kennings is a foreign country the reader must enter; a Beowulf of unpacked ones is a story the reader is told. Neither is the poem itself, and the record of the crossings is in large part the record of this single repeated decision. The sphere files the tax as the mechanism under the census: the poem must be re-translated forever because its central device can be paid for in no currency but new poetry."
+  },
+  {
+   "id": "xing-wyrd",
+   "ring": "the-crossings",
+   "title": "Wyrd: the word where the seam becomes a syllable",
+   "date": "the word",
+   "text": "One word carries the dating ring's whole seam into every translation. Wyrd — fate, fortune, what happens — is the poem's presiding power in its pagan register: wyrd often spares the man who is not doomed, the hero says, if his courage holds. Is wyrd a goddess, a principle, blind chance, or — as the Christian poet's audience might hear it — Providence wearing the old world's name? The poem does not say, and cannot be made to say. The translator must decide at every occurrence: render it fate and the poem darkens toward paganism; render it Providence or God's will and the seam is stitched shut by dictionary. Most modern versions keep Fate, capitalised or not, and let the ambiguity stand in English as it stands in the original — an honesty available only because English fate is nearly as double-natured as the Old English word. This brain files wyrd beside hwæt as the crossings' twin exhibits: the first word tests the translator's ear for the poem's voice, and this one tests their theology — or their tact in refusing to have one on the poem's behalf."
+  },
+  {
+   "id": "xing-heaney",
+   "ring": "the-crossings",
+   "title": "Heaney: 'So.' — the poem naturalised",
+   "date": "2000",
+   "text": "Seamus Heaney's verse translation, published at the turn of 2000, is the crossings' widest water. Heaney — Nobel laureate, and the poem's translator as a poet's act of ancestry: he had come to Beowulf as a student and returned to it as an elder, claiming kinship between its world and the Ireland of his own formation. His version opens with the famous settling word — So. — and runs in a four-beat line salted with the Hiberno-English of his childhood speech, words like bawn and thole, defended in his introduction as the poem's rightful register: the language of a people for whom the heroic world was not yet archaeology. The translation won the Whitbread Book of the Year award and carried the poem to the largest readership of its modern life — the Beowulf of the general reader for a generation. Scholars argued its licences then and argue them still; the record this brain files is the event itself: a translation that became a cultural fact, and reset the terms — as the next point shows — for every crossing after it."
+  },
+  {
+   "id": "xing-headley",
+   "ring": "the-crossings",
+   "title": "Headley: 'Bro!' — the poem reclaimed",
+   "date": "2020",
+   "text": "Twenty years after Heaney, Maria Dahvana Headley's Beowulf: A New Translation (2020) announced its difference in its first word: Bro! — the scop's shout re-heard as the opening of a story told among companions, in a diction that runs from the street to the liturgy and back. Headley's is a feminist translation by design: it examines the poem's masculinities in the diction itself, gives Grendel's mother her full stature as a warrior and avenger — the readings ring's re-reading made into English verse — and renders the poem's world of boast and brotherhood in a voice that loves it and audits it at once. The version's reception divided along the crossings' permanent fault line: praised as the poem made electrically present, questioned where its freedoms outrun the text. This brain files Headley as the record presents her: the current front of the translation flood, and the proof of the census point — the poem is re-made by each generation in its own image, and the re-making, not any single version, is the poem's modern life."
+  },
+  {
+   "id": "xing-fidelity",
+   "ring": "the-crossings",
+   "title": "The fidelity wars: every version an argument",
+   "date": "the debate",
+   "text": "Beneath the famous versions runs the crossings' permanent argument, and this brain files it as an argument, not a problem awaiting solution. What does a Beowulf translation owe? The literalists' answer: the text — its words, its metre's ghost, its difficulties unsmoothed; the prose crib tradition, from the nineteenth century's cribs to the modern facing-page editions, serves this honesty, giving students the poem's matter with its strangeness footnoted rather than performed. The poets' answer: the effect — a poem must be re-made as a poem or it has not been translated at all, only transcribed; on this view a literal Beowulf in flat English is the deepest infidelity, betraying the original's nature to keep its words. Every version in the census stands somewhere on this line, and the field's reviews re-fight the war at each new crossing. The sphere takes no side. It notes only that the war is structural — it cannot be won, because the poem's two natures, document and song, are both real — and that its continuation is the surest sign of the poem's health."
+  },
+  {
+   "id": "xing-stage",
+   "ring": "the-crossings",
+   "title": "The poem performed: the scop's revenge",
+   "date": "1990s–present",
+   "text": "One crossing leads not into another language but back into the voice. The performer Benjamin Bagby, co-founder of the ensemble Sequentia, has since the 1990s performed Beowulf as a sung epic — accompanying himself on a reconstructed six-string lyre of the kind the Sutton Hoo burial preserved, delivering the poem in Old English, in the dark, for the length of an evening, before audiences who understand almost none of the words and sit spellbound anyway. Bagby's performance is scholarship by other means: it tests, nightly, the oral-formulaic question of the dating ring — whether this text was built to be heard, carried by a singer's memory and a harp's patterns — and the audiences' testimony is uniform that something in the poem wakes when it is sung that silent reading does not reach. Other performers and recordings have followed. This brain files the performances among the crossings because they are translations in the strict sense: the poem carried across, from page to breath, and the crossing that claims to be no crossing at all — the poem going home."
+  },
+  {
+   "id": "xing-screen",
+   "ring": "the-crossings",
+   "title": "Screen Beowulfs: the story in every medium",
+   "date": "20th–21st c.",
+   "text": "The poem's shapes have crossed into the media that need no translation at all. Film has returned to it repeatedly: an animated Beowulf of 1998, the Icelandic-shot Beowulf & Grendel of 2005, Robert Zemeckis's motion-capture Beowulf of 2007 — written by Neil Gaiman and Roger Avary, and notable for re-reading the poem's silences as lies the hero tells — and a shelf of games, comics, novels, and retellings besides, down to picture-books. The screen versions keep the skeleton — the hall, the two descents, the dragon — and change everything else, freely and by design; fidelity is not their currency. This brain files them as the flood at its widest, by the same principle it applied elsewhere: the acreage is the datum. A poem in a dead language, surviving in one scorched copy, has become a story the world's children meet before they can read — the crossing farthest from the manuscript and, by the manuscript's own arithmetic of survival, the least likely of all."
+  },
+  {
+   "id": "xing-electronic",
+   "ring": "the-crossings",
+   "title": "Electronic Beowulf: the newest form is the oldest object",
+   "date": "the digital age",
+   "text": "The crossings end where the fire ring ended: with the manuscript itself, in its newest incarnation. The Electronic Beowulf — Kevin Kiernan's digital edition, built with the British Library and now in successive editions — assembles the whole evidentiary chain in one archive: fibre-optic and ultraviolet images of every leaf, the Thorkelin transcripts, Wanley's specimens, the early collations, and an edited text in which every restored letter can be traced to its witness. A student anywhere can now examine the poem's object more closely than a scholar at the British Museum's desk could a generation ago — can summon the backlit image of a covered letter at midnight, on another continent. The digital edition is a crossing like the others: the poem carried into a new medium, with the medium's own gains and arguments. But it is also the chain's completion: the rescue that began with a volume thrown from a window ends, for now, with the volume's light shining through screens worldwide. The poem's oldest object is its newest form."
+  },
+  {
+   "id": "xing-open-date",
+   "ring": "the-crossings",
+   "title": "OPEN: the date, the place, the author",
+   "date": "open",
+   "text": "The crossings close, as this project's discipline requires, with the questions the record leaves genuinely open — and Beowulf's are the most famous open file in English studies. The date: three centuries of range, the field leaning early, the question one datable fragment could still overturn. The place: Mercia, Northumbria, East Anglia, Wessex — each with its evidence, none with a proof. The author: a name no source gives, a maker inferred from his work — lettered, Christian, steeped in the northern legends — and beyond that, silence. And under them all, the making: one shaping mind or a tradition's sediment, a poem composed at a desk or a song caught in writing. These are not rhetorical openings. Each is a live question with named positions, argued in print within the last decade, and each could be moved by evidence of kinds that exist: a second manuscript fragment in a binding somewhere, a datable quotation, a new imaging of the seam. The file is open because the ground and the libraries have not finished answering."
+  },
+  {
+   "id": "xing-open",
+   "ring": "the-crossings",
+   "title": "The open file: a poem still being rescued",
+   "date": "open",
+   "text": "The sphere's last point is the sum of its rings, stated as the record supports it. Beowulf has never been finished being rescued. The scribes rescued it from oblivion into a copy; Nowell's circle rescued the copy from the monastic wreckage; Casley's men rescued it from the fire by throwing it from a window; a copyist who could not read it rescued two thousand of its letters; Grundtvig and Kemble rescued it from a catalogue's misdescription; Klaeber rescued it into an edition; Tolkien rescued it from its admirers; the fibre-optic lamp is rescuing it still, letter by letter, from under the paper frames of 1845. And its central questions — when, where, by whom, out of what — stand open after two centuries of the best attention English scholarship can give, which is not the record's failure but its nature: the evidence is one scorched book, and the book has told us everything it can except that. This brain therefore ends where the poem's own record ends: with the work complete, the witness composite, the questions labelled open, and the next rescue — a fragment, an image, a reading — not yet arrived. Filed OPEN."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "poe-hwaet",
+   "why": "Threshold: the sphere enters where the poem does — the shout for attention and the funeral that precedes the hero."
+  },
+  {
+   "from": "poe-hwaet",
+   "to": "poe-heorot",
+   "why": "Sequence: the founding funeral descends through the Danish line to Hrothgar and his hall."
+  },
+  {
+   "from": "poe-heorot",
+   "to": "poe-grendel",
+   "why": "Provocation: the hall's song is what the darkness cannot bear — the first fight follows from the music."
+  },
+  {
+   "from": "poe-grendel",
+   "to": "poe-mother",
+   "why": "Law: the mother's vengeance is the feud's own logic — the second fight is the first fight's consequence."
+  },
+  {
+   "from": "poe-mother",
+   "to": "poe-fifty",
+   "why": "Hinge: after the mere, the poem ages its hero fifty years in a breath — the two halves join here."
+  },
+  {
+   "from": "poe-fifty",
+   "to": "poe-dragon",
+   "why": "Resumption: the old king's peace ends with the stolen cup — the third fight begins in the hero's own land."
+  },
+  {
+   "from": "poe-dragon",
+   "to": "poe-wiglaf",
+   "why": "Judgment: the dragon fight is where the war-band is weighed — ten flee, one stays."
+  },
+  {
+   "from": "poe-wiglaf",
+   "to": "poe-funeral",
+   "why": "Completion: the dying king's two requests — the treasure shown, the barrow raised — are fulfilled by the funeral."
+  },
+  {
+   "from": "poe-funeral",
+   "to": "poe-finn",
+   "why": "Mirror: the closing funeral answers the Finnsburg pyre at the poem's centre — the frame the episode point reads."
+  },
+  {
+   "from": "poe-finn",
+   "to": "poe-digressions",
+   "why": "Generalisation: the quoted lay is the greatest of the poem's turns aside — the digressions point takes up the class."
+  },
+  {
+   "from": "poe-digressions",
+   "to": "poe-architecture",
+   "why": "System: the digressions' web and the fights-and-funerals pattern are the same architecture read at two scales."
+  },
+  {
+   "from": "poe-architecture",
+   "to": "poe-language",
+   "why": "Instrument: the counted patterns are carried in the alliterative line — structure in the verse's own material."
+  },
+  {
+   "from": "poe-language",
+   "to": "poe-world",
+   "why": "Register: the kennings and formulas name the heroic world — the language point hands over to the world it names."
+  },
+  {
+   "from": "poe-world",
+   "to": "poe-hwaet",
+   "why": "Return: the world stated, the opening shout can be heard in it — the ring closes on its threshold."
+  },
+  {
+   "from": "core",
+   "to": "poe-funeral",
+   "why": "Emblem: the poem ends on its last word, lofgeornost — the sphere keeps the ending at the centre beside the opening."
+  },
+  {
+   "from": "core",
+   "to": "codx-one-copy",
+   "why": "Ground: everything in this sphere stands on this fact — one copy, and no second witness anywhere on earth."
+  },
+  {
+   "from": "codx-one-copy",
+   "to": "codx-shelfmark",
+   "why": "Address: the one copy's modern location, in a shelfmark that preserves a Jacobean library's furniture."
+  },
+  {
+   "from": "codx-shelfmark",
+   "to": "codx-nowell",
+   "why": "Name: the volume's second book has its own name, from the antiquary who signed it in 1563."
+  },
+  {
+   "from": "codx-nowell",
+   "to": "codx-companions",
+   "why": "Contents: the signed book's five works — the company of monsters and marvels the poem keeps."
+  },
+  {
+   "from": "codx-companions",
+   "to": "codx-scribes",
+   "why": "Hands: the anthology was written by two men, distinguishable at a glance."
+  },
+  {
+   "from": "codx-scribes",
+   "to": "codx-seam",
+   "why": "Join: where the two hands meet — mid-word, at line 1939 — is the codex's most examined inch."
+  },
+  {
+   "from": "codx-seam",
+   "to": "codx-date",
+   "why": "Dating: the seam's language differences feed the question this point brackets — the copy's own date, c. 1000."
+  },
+  {
+   "from": "codx-date",
+   "to": "codx-notitle",
+   "why": "Editorial frame: the dated copy carries no title — the poem's very name is a later addition, like its line numbers."
+  },
+  {
+   "from": "codx-notitle",
+   "to": "codx-southwick",
+   "why": "Volume: the untitled poem's book is bound behind an unrelated twelfth-century codex — the composite the shelfmark names."
+  },
+  {
+   "from": "codx-southwick",
+   "to": "codx-journey",
+   "why": "Provenance: the composite's road to Cotton runs through five centuries with no record at all."
+  },
+  {
+   "from": "codx-journey",
+   "to": "codx-zupitza",
+   "why": "Afterlife: the rescued book becomes visible to the world in Zupitza's facsimile — the manuscript ring's closing act."
+  },
+  {
+   "from": "codx-zupitza",
+   "to": "codx-one-copy",
+   "why": "Return: the facsimile multiplied the one copy's readers without multiplying the copy — the ring closes on its ground fact."
+  },
+  {
+   "from": "codx-scribes",
+   "to": "codx-date",
+   "why": "Instrument: it is the two hands' letter-forms that palaeography dates — the scribes point and the date point are one evidence."
+  },
+  {
+   "from": "core",
+   "to": "codx-seam",
+   "why": "Emblem: the change of hands mid-word — the sphere keeps the seam at the centre as the object's signature."
+  },
+  {
+   "from": "core",
+   "to": "fir-night",
+   "why": "Pivot: the best-documented night of the poem's life is the one that nearly ended it — the sphere keeps the fire at the centre."
+  },
+  {
+   "from": "fir-night",
+   "to": "fir-rescue",
+   "why": "Sequence: the report that dates the fire also records the rescue — Alexandrinus first, then the windows."
+  },
+  {
+   "from": "fir-rescue",
+   "to": "fir-edges",
+   "why": "Cost: the thrown volume survived, but its margins took the heat — the scorching this point measures."
+  },
+  {
+   "from": "fir-edges",
+   "to": "fir-crumble",
+   "why": "Process: scorched parchment kept failing for a century — the fire's damage was a half-life, not a moment."
+  },
+  {
+   "from": "fir-crumble",
+   "to": "fir-frames",
+   "why": "Remedy: the 1845 frames stopped the crumbling — and covered hundreds of the letters they saved."
+  },
+  {
+   "from": "fir-frames",
+   "to": "fir-wanley-letters",
+   "why": "Counterpoint: against the frames' concealment stands the accidental witness — a 1705 catalogue's few lines, copied before any damage."
+  },
+  {
+   "from": "fir-wanley-letters",
+   "to": "fir-thorkelin-a",
+   "why": "Scale: Wanley saved letters by the handful before the fire; Matthews saved them by the thousand after it."
+  },
+  {
+   "from": "fir-thorkelin-a",
+   "to": "fir-thorkelin-b",
+   "why": "Pair: the ignorant copyist's fidelity and the scholar's interested copy — the two transcripts must be read against each other."
+  },
+  {
+   "from": "fir-thorkelin-b",
+   "to": "fir-2000",
+   "why": "Sum: between them, two thousand letters that no longer exist on parchment — the transcripts' joint account."
+  },
+  {
+   "from": "fir-2000",
+   "to": "fir-light",
+   "why": "Continuation: the recovery the transcripts began, fibre-optic light continues — covered letters read through the leaf."
+  },
+  {
+   "from": "fir-light",
+   "to": "fir-lesson",
+   "why": "Verdict: the ring's arithmetic — the poem as a composite witness, assembled by a relay of named rescuers."
+  },
+  {
+   "from": "fir-lesson",
+   "to": "fir-night",
+   "why": "Return: the relay began on the night of the fire — the ring closes where the Commons report opens."
+  },
+  {
+   "from": "fir-frames",
+   "to": "fir-light",
+   "why": "Problem and instrument: the frames covered the letters; backlighting is the tool that reads them through the covering."
+  },
+  {
+   "from": "core",
+   "to": "sil-why",
+   "why": "Pivot: the sphere keeps the silence's explanation at the centre — survival is custody, and reading waits on an age that wants the text."
+  },
+  {
+   "from": "sil-centuries",
+   "to": "sil-nowell",
+   "why": "Break: five centuries of no readers end with one antiquary's signature on the first leaf."
+  },
+  {
+   "from": "sil-nowell",
+   "to": "sil-wanley",
+   "why": "Print: Nowell's reader-successors catalogue the book — and the catalogue's error becomes the poem's advertisement."
+  },
+  {
+   "from": "sil-wanley",
+   "to": "sil-turner",
+   "why": "Lag: a century after the catalogue, the first English account still gropes — the silence ending by degrees."
+  },
+  {
+   "from": "sil-turner",
+   "to": "sil-1815",
+   "why": "Threshold: Turner's fog lifts with the first edition — printed in Copenhagen, framed as Danish deeds."
+  },
+  {
+   "from": "sil-1815",
+   "to": "sil-thorkelin-claim",
+   "why": "Framing examined: the edition's own preface theory — the first published reading of the poem, and a refuted one."
+  },
+  {
+   "from": "sil-thorkelin-claim",
+   "to": "sil-grundtvig",
+   "why": "Answer: against the editor's theory stands the poet's hearing — Grundtvig reads it as a poem and translates it whole."
+  },
+  {
+   "from": "sil-grundtvig",
+   "to": "sil-kemble",
+   "why": "Homecoming: the Danish poet's challenge is answered by England's editor — text 1833, translation 1837."
+  },
+  {
+   "from": "sil-kemble",
+   "to": "sil-nations",
+   "why": "Contest: with editions in three countries, the claiming begins — the poem as a theatre of nationalism."
+  },
+  {
+   "from": "sil-nations",
+   "to": "sil-quarry",
+   "why": "Use: the nations that claimed the poem mined it — the quarry age is the claiming's scholarly form."
+  },
+  {
+   "from": "sil-quarry",
+   "to": "sil-why",
+   "why": "Explanation: the quarry age's limits were the silence's conditions persisting — the ring closes with why it slept."
+  },
+  {
+   "from": "sil-why",
+   "to": "sil-centuries",
+   "why": "Return: the explanation stated, the five empty centuries can be read as what they were — the ring closes on its absence."
+  },
+  {
+   "from": "sil-wanley",
+   "to": "fir-wanley-letters",
+   "why": "Same man, two rings: Wanley's error woke the poem, and Wanley's specimen lines preserved its letters — catalogue and witness in one."
+  },
+  {
+   "from": "core",
+   "to": "dat-layering",
+   "why": "Pivot: the sphere keeps the seam at the centre — two ages of belief in one text, the fact every dating argument is really about."
+  },
+  {
+   "from": "dat-range",
+   "to": "dat-metre",
+   "why": "First instrument: the three-century range is what the metrical clock was built to narrow."
+  },
+  {
+   "from": "dat-metre",
+   "to": "dat-palaeography",
+   "why": "Reply: the metrists read the language; the palaeographers read the book — the war's two fronts."
+  },
+  {
+   "from": "dat-palaeography",
+   "to": "dat-toronto",
+   "why": "Set-piece: Toronto gathered both fronts and returned a range with error bars — the war professionalised."
+  },
+  {
+   "from": "dat-toronto",
+   "to": "dat-kiernan",
+   "why": "Extremity: Kiernan's late date, argued from the manuscript itself, is the position Toronto's caution made necessary to answer."
+  },
+  {
+   "from": "dat-kiernan",
+   "to": "dat-neidorf",
+   "why": "Current front: the reassessment re-argues the early date against the late — the field leaning, not settled."
+  },
+  {
+   "from": "dat-neidorf",
+   "to": "dat-author",
+   "why": "Companion unknown: the date's uncertainty and the author's anonymity are the same gap in the record."
+  },
+  {
+   "from": "dat-author",
+   "to": "dat-oral",
+   "why": "Method: who the maker was decides how he made it — the formulaic war is the authorship question in technical dress."
+  },
+  {
+   "from": "dat-oral",
+   "to": "dat-layering",
+   "why": "Depth: beneath the making lies the seam — the Christian voice over pagan heroes that every theory of making must explain."
+  },
+  {
+   "from": "dat-layering",
+   "to": "dat-cain",
+   "why": "Exhibit: the seam in a single genealogy — Cain's kin and the Flood on the sword hilt."
+  },
+  {
+   "from": "dat-cain",
+   "to": "dat-heathen",
+   "why": "Exposure: the genealogy fuses the worlds; the heathen passage judges them — the seam shown, then spoken."
+  },
+  {
+   "from": "dat-heathen",
+   "to": "dat-where",
+   "why": "Last coordinate: the seam's poem cannot be placed — the ring's final unknown is its map."
+  },
+  {
+   "from": "dat-where",
+   "to": "dat-range",
+   "why": "Return: place unknown, date a range — the ring closes on the three centuries it opened with."
+  },
+  {
+   "from": "codx-seam",
+   "to": "dat-kiernan",
+   "why": "Same evidence, two rings: the seam in the manuscript is the foundation of Kiernan's late-date argument."
+  },
+  {
+   "from": "codx-date",
+   "to": "dat-range",
+   "why": "Bound: the copy's palaeographical date is the one hard point the whole dating range hangs from."
+  },
+  {
+   "from": "core",
+   "to": "rea-tolkien",
+   "why": "Pivot: the sphere keeps the 1936 lecture at the centre — the documented hinge between the poem mined and the poem read."
+  },
+  {
+   "from": "rea-klaeber",
+   "to": "rea-klaeber4",
+   "why": "Continuity: the 1922 frame renewed in 2008 — the edition as the discipline's constitution, amended."
+  },
+  {
+   "from": "rea-klaeber4",
+   "to": "rea-tolkien",
+   "why": "Setting: the lecture's revolution happened inside Klaeber's house — the apparatus and the aesthetics are different revolutions."
+  },
+  {
+   "from": "rea-tolkien",
+   "to": "rea-tolkien-claim",
+   "why": "Content: the lecture's claim stated in its own terms — the monsters as the poem's centre and meaning."
+  },
+  {
+   "from": "rea-tolkien-claim",
+   "to": "rea-before",
+   "why": "Contrast: the claim reads sharpest against what it answered — the quarry age's apology for the monsters."
+  },
+  {
+   "from": "rea-before",
+   "to": "rea-after",
+   "why": "Turn: before and after the lecture, the field's questions themselves changed — the settlement this point describes."
+  },
+  {
+   "from": "rea-after",
+   "to": "rea-sutton",
+   "why": "Corroboration: three years after the poem was re-read, its world was excavated — the settlement given a material echo."
+  },
+  {
+   "from": "rea-sutton",
+   "to": "rea-resonance",
+   "why": "Discipline: the echo's limits stated — resonance is not proof, and the dating war may not conscript the spade."
+  },
+  {
+   "from": "rea-resonance",
+   "to": "rea-elegy",
+   "why": "Kindred readings: the elegiac reading and Sutton Hoo both concern the poem's relation to a vanished world — mood and matter."
+  },
+  {
+   "from": "rea-elegy",
+   "to": "rea-women",
+   "why": "Extension: the elegy's backward look re-read the poem's margins — the women the quarry age had filed as decoration."
+  },
+  {
+   "from": "rea-women",
+   "to": "rea-monsters-now",
+   "why": "Turn of the eye: from the women at the hall's centre to the monsters outside its door — the newest readings complete the circuit."
+  },
+  {
+   "from": "rea-monsters-now",
+   "to": "rea-hygelac",
+   "why": "Counterweight: after the newest readings, the oldest quarry's best find — one datable event, and its careful limits."
+  },
+  {
+   "from": "rea-hygelac",
+   "to": "rea-klaeber",
+   "why": "Return: the datable raid is read in Klaeber's text and notes — the ring closes on its infrastructure."
+  },
+  {
+   "from": "sil-quarry",
+   "to": "rea-before",
+   "why": "Same age, two rings: the silence ring's quarry is the readings ring's before — the century Tolkien answered."
+  },
+  {
+   "from": "core",
+   "to": "xing-open",
+   "why": "Honesty at the rim: the sphere ends where the record ends — the rescue unfinished, the questions labelled open."
+  },
+  {
+   "from": "xing-census",
+   "to": "xing-hwaet",
+   "why": "Threshold: the census of versions can be read in miniature in their first words — the untranslatable syllable."
+  },
+  {
+   "from": "xing-hwaet",
+   "to": "xing-kennings",
+   "why": "Device: the first word's problem is the kennings' problem at scale — the world inside the word."
+  },
+  {
+   "from": "xing-kennings",
+   "to": "xing-wyrd",
+   "why": "Depth: the kennings tax the ear; wyrd taxes the theology — the seam as a single recurring word."
+  },
+  {
+   "from": "xing-wyrd",
+   "to": "xing-heaney",
+   "why": "Practice: Heaney's version is where these decisions meet their widest public — So., and a register chosen like an argument."
+  },
+  {
+   "from": "xing-heaney",
+   "to": "xing-headley",
+   "why": "Succession: Heaney's naturalisation reset the terms; Headley's reclamation is the next generation's answer, Bro! to So."
+  },
+  {
+   "from": "xing-headley",
+   "to": "xing-fidelity",
+   "why": "Frame: the Heaney-Headley line is the fidelity war's current front — the argument this point states in general form."
+  },
+  {
+   "from": "xing-fidelity",
+   "to": "xing-stage",
+   "why": "Embodiment: the stage crossings take the poets' side by existing — the poem re-made as breath, not print."
+  },
+  {
+   "from": "xing-stage",
+   "to": "xing-screen",
+   "why": "Widening: from the lyre in a dark hall to the motion-capture screen — the same skeleton in every medium."
+  },
+  {
+   "from": "xing-screen",
+   "to": "xing-electronic",
+   "why": "Return: after the widest crossings, the archive — the newest form of the poem is its oldest object."
+  },
+  {
+   "from": "xing-electronic",
+   "to": "xing-open-date",
+   "why": "Ground of openness: the digital archive perfects our view of the one witness — and the one witness cannot answer the open questions."
+  },
+  {
+   "from": "xing-open-date",
+   "to": "xing-open",
+   "why": "Sum: the open questions are the rescue's unfinished half — the ring closes on the file left open."
+  },
+  {
+   "from": "xing-open",
+   "to": "xing-census",
+   "why": "Return: the questions were open when the first translation crossed, and the crossings have multiplied without closing them."
+  },
+  {
+   "from": "poe-grendel",
+   "to": "dat-cain",
+   "why": "Genealogy: the poem ring's monster is the dating ring's exhibit — Cain's kin, the layering in one descent."
+  },
+  {
+   "from": "poe-mother",
+   "to": "rea-women",
+   "why": "Re-reading: the mother's vengeance, stated in the poem ring as the text's law, is the feminist re-readings' foundation."
+  },
+  {
+   "from": "poe-dragon",
+   "to": "rea-sutton",
+   "why": "Echo: the barrow and its hoard in the poem, and the ship's hoard in the Suffolk ground — text and earth."
+  },
+  {
+   "from": "poe-funeral",
+   "to": "rea-elegy",
+   "why": "Mood: the closing funeral and its prophecy are the elegiac reading's chief evidence."
+  },
+  {
+   "from": "poe-finn",
+   "to": "sil-quarry",
+   "why": "Use and reading: the Finn matter was the quarry age's favourite seam of history — the lay mined before it was read."
+  },
+  {
+   "from": "poe-language",
+   "to": "dat-oral",
+   "why": "Same fact, two rings: the formulaic diction stated as instrument here is the oral war's evidence there."
+  },
+  {
+   "from": "poe-language",
+   "to": "xing-kennings",
+   "why": "Device carried over: the kennings named in the poem ring are the crossings ring's standing tax."
+  },
+  {
+   "from": "poe-world",
+   "to": "dat-layering",
+   "why": "Statement to seam: the poem's world as the text states it is the dating ring's layered object — the two registers named in both."
+  },
+  {
+   "from": "poe-hwaet",
+   "to": "xing-hwaet",
+   "why": "First word twice: the poem's opening shout and the translators' opening problem are the same syllable."
+  },
+  {
+   "from": "codx-companions",
+   "to": "rea-monsters-now",
+   "why": "Company kept: the codex of monsters frames the poem's own monsters — the newest readings begin from the shelving."
+  },
+  {
+   "from": "codx-date",
+   "to": "dat-palaeography",
+   "why": "Shared instrument: the copy's date is palaeography's contribution to the war — read here as object, there as argument."
+  },
+  {
+   "from": "fir-night",
+   "to": "codx-shelfmark",
+   "why": "Address in peril: the fire happened to the presses arranged by emperors — Vitellius among them."
+  },
+  {
+   "from": "fir-2000",
+   "to": "codx-one-copy",
+   "why": "Arithmetic of the one copy: two thousand letters exist only in transcripts because there was never a second manuscript to check."
+  },
+  {
+   "from": "fir-light",
+   "to": "xing-electronic",
+   "why": "Instrument and edition: the backlighting described as rescue in the fire ring is the crossings ring's digital archive."
+  },
+  {
+   "from": "sil-wanley",
+   "to": "dat-toronto",
+   "why": "Catalogue to conference: Wanley's misdescription began the public record that Toronto's conference brought to its modern form."
+  },
+  {
+   "from": "sil-1815",
+   "to": "xing-census",
+   "why": "First fruits: the 1815 edition is the crossings' precondition — no text, no translations."
+  },
+  {
+   "from": "sil-grundtvig",
+   "to": "xing-census",
+   "why": "First translation: Grundtvig's 1820 Danish version opens the census the crossings ring counts."
+  },
+  {
+   "from": "sil-kemble",
+   "to": "rea-klaeber",
+   "why": "Line of editions: Kemble's scholar's instrument is Klaeber's direct ancestor — the editions descend in order."
+  },
+  {
+   "from": "dat-metre",
+   "to": "rea-klaeber4",
+   "why": "Instrument renewed: Fulk, the metrical case's author, is also the fourth edition's reviser — the war and the constitution share a hand."
+  },
+  {
+   "from": "dat-heathen",
+   "to": "rea-tolkien-claim",
+   "why": "Shared passage: the heathen aside is Tolkien's miniature too — the dating exhibit and the reading's centre."
+  },
+  {
+   "from": "rea-sutton",
+   "to": "dat-where",
+   "why": "Temptation named: Sutton Hoo is East Anglia's candidacy in the place question — filed there as temptation, here as resonance."
+  },
+  {
+   "from": "rea-hygelac",
+   "to": "poe-fifty",
+   "why": "Anchor: Hygelac's independently recorded death is the hinge the poem ring's fifty years turns on."
+  },
+  {
+   "from": "xing-heaney",
+   "to": "poe-world",
+   "why": "Claim of kinship: Heaney's register rests on the heroic world's continuity with his own — the world point is his warrant."
+  },
+  {
+   "from": "xing-stage",
+   "to": "dat-oral",
+   "why": "The war made audible: Bagby's lyre is the oral theory's living experiment, filed in both rings."
+  },
+  {
+   "from": "codx-nowell",
+   "to": "sil-nowell",
+   "why": "Same signature, two rings: the codex's name in the manuscript ring is the silence ring's first reader."
+  },
+  {
+   "from": "poe-heorot",
+   "to": "poe-mother",
+   "why": "Hall to mere: the mother comes for the hall's victory — Heorot's joy and the mere's vengeance are one story."
+  },
+  {
+   "from": "poe-heorot",
+   "to": "poe-finn",
+   "why": "Song in the hall: the Finn lay is sung in Heorot itself — the hall point and the episode share a room."
+  },
+  {
+   "from": "poe-wiglaf",
+   "to": "poe-dragon",
+   "why": "Loyalty at the barrow: Wiglaf's stand is the dragon fight's moral content — the two points are one scene read twice."
+  },
+  {
+   "from": "poe-wiglaf",
+   "to": "dat-layering",
+   "why": "Judgment and frame: the comitatus loyalty Wiglaf embodies is the pagan ethic the Christian narrator honours — the seam in a single act."
+  },
+  {
+   "from": "poe-digressions",
+   "to": "poe-finn",
+   "why": "Class and member: the Finn episode is the digressions' largest member — the general point and its chief exhibit."
+  },
+  {
+   "from": "poe-digressions",
+   "to": "dat-where",
+   "why": "Geography of memory: the digressions carry the poem's map of peoples — the place question works from their evidence."
+  },
+  {
+   "from": "poe-architecture",
+   "to": "poe-fifty",
+   "why": "Pattern and hinge: the three-fights architecture turns on the fifty-year hinge — structure and pivot in one."
+  },
+  {
+   "from": "poe-architecture",
+   "to": "rea-after",
+   "why": "Design recognised: the architecture stated here is what the post-Tolkien structural readings mapped."
+  },
+  {
+   "from": "codx-notitle",
+   "to": "sil-1815",
+   "why": "Naming: the untitled poem received its first title page in 1815 — the manuscript's fact and the edition's act."
+  },
+  {
+   "from": "codx-notitle",
+   "to": "xing-census",
+   "why": "Identity: a poem named by its editors is re-named by every translator — the census inherits the editors' act."
+  },
+  {
+   "from": "codx-southwick",
+   "to": "fir-rescue",
+   "why": "One cover, two books: the composite volume was thrown from the window whole — Southwick and Nowell shared the fall."
+  },
+  {
+   "from": "codx-southwick",
+   "to": "codx-companions",
+   "why": "Two anthologies: the Southwick prose collection and the Nowell marvels are the volume's two gatherings, bound as one."
+  },
+  {
+   "from": "codx-journey",
+   "to": "sil-centuries",
+   "why": "Same gap, two rings: the provenance's missing centuries are the silence ring's subject exactly."
+  },
+  {
+   "from": "codx-journey",
+   "to": "codx-nowell",
+   "why": "Endpoints: the journey point's two fixed points are Cotton and this signature — the ring's name point."
+  },
+  {
+   "from": "codx-zupitza",
+   "to": "fir-light",
+   "why": "Two visibilities: Zupitza's autotypes and the fibre-optic archive are the same impulse a century apart."
+  },
+  {
+   "from": "codx-zupitza",
+   "to": "rea-klaeber",
+   "why": "Facsimile to edition: Klaeber's text rests on the access Zupitza created — the reading age stands on the visible page."
+  },
+  {
+   "from": "fir-rescue",
+   "to": "fir-night",
+   "why": "Report's two halves: the Commons report records the fire and the rescue in one account — night and deliverance."
+  },
+  {
+   "from": "fir-rescue",
+   "to": "sil-nowell",
+   "why": "Custody's chain: the antiquaries' network that carried the book to Cotton is why it stood in that house to be rescued."
+  },
+  {
+   "from": "fir-edges",
+   "to": "fir-2000",
+   "why": "Measure: the scorched band at the leaves' rims is exactly where the two thousand letters stood."
+  },
+  {
+   "from": "fir-edges",
+   "to": "codx-zupitza",
+   "why": "Damage displayed: Zupitza's facsimile is where most readers first see the scorching this point describes."
+  },
+  {
+   "from": "fir-crumble",
+   "to": "fir-wanley-letters",
+   "why": "Loss dated by witnesses: the crumbling is measured by comparing Wanley's 1705 lines with the leaves that followed."
+  },
+  {
+   "from": "fir-crumble",
+   "to": "fir-thorkelin-b",
+   "why": "Race: B was copied while the edges still fell — the transcript's date is the crumbling's deadline."
+  },
+  {
+   "from": "fir-thorkelin-a",
+   "to": "fir-2000",
+   "why": "Share of the sum: A's letter-by-letter fidelity is the larger half of the two thousand — the apparatus says so."
+  },
+  {
+   "from": "fir-thorkelin-a",
+   "to": "sil-thorkelin-claim",
+   "why": "Copyist and editor: Matthews copied the poem; his employer's theory misread it — the transcripts and the claim divide the legacy."
+  },
+  {
+   "from": "fir-thorkelin-b",
+   "to": "sil-1815",
+   "why": "From transcript to edition: the 1815 text was made from B and A — the silence ring's threshold is the fire ring's copies."
+  },
+  {
+   "from": "fir-lesson",
+   "to": "codx-one-copy",
+   "why": "Verdict's ground: the composite witness exists because the copy was one — the fire ring's sum is the manuscript ring's premise."
+  },
+  {
+   "from": "fir-lesson",
+   "to": "xing-open",
+   "why": "Relay unfinished: the fire ring's relay of rescuers is the crossings ring's closing image — the same chain, viewed from its end."
+  },
+  {
+   "from": "sil-centuries",
+   "to": "dat-author",
+   "why": "Twin silences: no readers for five centuries, and no author's name at all — the record's two great absences."
+  },
+  {
+   "from": "sil-centuries",
+   "to": "codx-journey",
+   "why": "Absence documented: the silence is the provenance gap read from the readers' side."
+  },
+  {
+   "from": "sil-turner",
+   "to": "sil-wanley",
+   "why": "Correction attempted: Turner corrected Wanley's description and still groped — the century between them measured in one point."
+  },
+  {
+   "from": "sil-turner",
+   "to": "xing-census",
+   "why": "First English renderings: Turner's excerpts are the census's English prehistory — translation begins as quotation."
+  },
+  {
+   "from": "sil-thorkelin-claim",
+   "to": "dat-range",
+   "why": "First date proposed: Thorkelin's eyewitness of 340 is the dating war's prehistory — a date asserted before dates were argued."
+  },
+  {
+   "from": "sil-thorkelin-claim",
+   "to": "rea-before",
+   "why": "Quarry's founder: the editor who read the poem as annals founded the reading the readings ring calls before-Tolkien."
+  },
+  {
+   "from": "sil-nations",
+   "to": "dat-where",
+   "why": "Claims and candidacies: the nations' contest over the poem mirrors the kingdoms' contest over its composition."
+  },
+  {
+   "from": "sil-nations",
+   "to": "xing-headley",
+   "why": "Claiming continues: the national tug-of-war's modern form is the translator's — every age claims the poem in its own voice."
+  },
+  {
+   "from": "dat-neidorf",
+   "to": "dat-metre",
+   "why": "Same instruments, new hands: the reassessment re-runs Fulk's metrical tests with refined statistics."
+  },
+  {
+   "from": "dat-neidorf",
+   "to": "dat-toronto",
+   "why": "Successor volume: the 2014 reassessment is Toronto's heir — the debate's map redrawn a generation on."
+  },
+  {
+   "from": "dat-author",
+   "to": "dat-kiernan",
+   "why": "Candidate maker: Kiernan's scribe-as-maker is the authorship question's boldest answer — a named role if not a name."
+  },
+  {
+   "from": "dat-author",
+   "to": "poe-world",
+   "why": "Maker's double knowledge: the unknown author's two worlds — heroic legend and Christian letters — are the world point's two registers."
+  },
+  {
+   "from": "rea-after",
+   "to": "rea-elegy",
+   "why": "Centre of gravity: the elegiac reading is the after-age's most durable product — paradigm and mood."
+  },
+  {
+   "from": "rea-after",
+   "to": "dat-layering",
+   "why": "Settlement's premise: reading the poem as a poem made the seam a meaning instead of a defect — the dating question aestheticised."
+  },
+  {
+   "from": "rea-resonance",
+   "to": "poe-architecture",
+   "why": "Echo's limit: the burial corroborates the poem's world of funerals and hoards, not its counted architecture — resonance stops where structure begins."
+  },
+  {
+   "from": "rea-resonance",
+   "to": "dat-where",
+   "why": "Temptation resisted twice: the place candidacy and the resonance discipline are stated in both rings, on purpose."
+  },
+  {
+   "from": "xing-wyrd",
+   "to": "dat-layering",
+   "why": "Word and seam: wyrd is the layering question at the scale of a dictionary entry — the two points are one."
+  },
+  {
+   "from": "xing-wyrd",
+   "to": "poe-world",
+   "why": "Power named: the world point's pagan register has wyrd at its centre — the crossings word is the poem's presiding power."
+  },
+  {
+   "from": "xing-headley",
+   "to": "rea-women",
+   "why": "Reading made verse: Headley's Grendel's mother is the feminist re-reading enacted as translation."
+  },
+  {
+   "from": "xing-headley",
+   "to": "xing-hwaet",
+   "why": "First word as manifesto: Bro! is the hwaet point's latest exhibit — the syllable where the version declares itself."
+  },
+  {
+   "from": "xing-fidelity",
+   "to": "xing-heaney",
+   "why": "Exhibit A: Heaney's licences are the fidelity war's most argued case — the general debate and its famous instance."
+  },
+  {
+   "from": "xing-fidelity",
+   "to": "codx-notitle",
+   "why": "Editors and translators: both supply what the manuscript withholds — titles from the one, first words from the other."
+  },
+  {
+   "from": "xing-screen",
+   "to": "xing-census",
+   "why": "Flood's widest water: the screen versions are the census continued by other means — versions that are not translations."
+  },
+  {
+   "from": "xing-screen",
+   "to": "rea-monsters-now",
+   "why": "Sympathy on screen: the Zemeckis film's lying hero and humanised monsters are the newest readings in popular form."
+  },
+  {
+   "from": "xing-open-date",
+   "to": "dat-range",
+   "why": "Open by reference: the crossings' open file is the dating ring's range, restated at the sphere's rim."
+  },
+  {
+   "from": "xing-open-date",
+   "to": "dat-author",
+   "why": "Open by reference: the author question is filed open in both rings — the crossings close where the dating ring could not."
+  }
+ ]
+}
