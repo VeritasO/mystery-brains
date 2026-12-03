@@ -657,11 +657,14 @@ window.NYX_BRAIN={ meta:{ title:BRAIN.title, author:BRAIN.author, authored:BRAIN
 //                    toggleable, off for prefers-reduced-motion)
 //   · share/export   Copy link · the brain's data as JSON · Print
 //   · accessibility  text-size and high-contrast toggles (page memory)
-//   · audio reader   v3.1 · tour-advance fix v3.3 — a Read button in
-//                    the card + an Auto-read toggle, on the browser's
-//                    own speech synthesis; the tour follows the voice
-//                    (advance on utterance end; a watchdog steps only
-//                    when the end event is lost, never mid-speech).
+//   · audio reader   v3.1 · tour-advance fix v3.3 · fallback pace
+//                    v3.3.1 — a Read button in the card + an Auto-read
+//                    toggle, on the browser's own speech synthesis;
+//                    the tour follows the voice (advance on utterance
+//                    end; a watchdog steps only when the end event is
+//                    lost, never mid-speech); where synthesis has no
+//                    voice to speak with, the tour dwells at reading
+//                    pace instead of racing on empty utterances.
 //                    No audio files, no network.
 // ============================================================================
 const V3={ tour:{ seq:[], idx:-1, playing:false, last:0 }, focus:false,
@@ -716,11 +719,12 @@ function v3Tick(now){ requestAnimationFrame(v3Tick);
     if(V3A.speaking){ const syn=v3Synth();
       if(now-(V3A.lastResume||0)>=5000){ V3A.lastResume=now;
         if(syn){ try{ syn.resume(); }catch(_){ } } }
-      if(syn&&!syn.speaking&&!syn.pending&&now-V3A.startedAt>3000) v3UtterEnd(V3A.uttId);
-      if(now-V3A.startedAt>V3A.expectMs*2.5+60000) v3UtterEnd(V3A.uttId); }
+      if(syn&&!syn.speaking&&!syn.pending&&now-V3A.startedAt>3000) v3UtterEnd(V3A.uttId,1);
+      if(now-V3A.startedAt>V3A.expectMs*2.5+60000) v3UtterEnd(V3A.uttId,1); }
+    else if(V3A.fbUntil&&now<V3A.fbUntil){ /* no-voice fallback (v3.3.1): dwell at reading pace */ }
     else if(now-V3.tour.last>=3000) v3TourStep(1); }
   else if(now-V3.tour.last>=6000) v3TourStep(1); }
-// ---------- audio reader (v3.1 · tour-advance fix v3.3) ----------
+// ---------- audio reader (v3.1 · tour-advance fix v3.3 · fallback pace v3.3.1) ----------
 // Read-aloud on the browser's own speech synthesis — no audio files, no
 // network, no library: the one-file invariant holds. Feature-detected:
 // where speechSynthesis is absent the controls never appear and every
@@ -728,8 +732,11 @@ function v3Tick(now){ requestAnimationFrame(v3Tick);
 // before speech (a click on Read, Auto-read or Play is that gesture);
 // a blocked or failed utterance fails silent — it never throws into
 // the page; the tour advances on utterance end, and its watchdog
-// steps only when that end event is lost, never mid-speech.
-const V3A={ on:false, speaking:false, uttId:0, startedAt:0, expectMs:0, lastResume:0 };
+// steps only when that end event is lost, never mid-speech. Where
+// synthesis exists but has no voice to speak with (v3.3.1), utterances
+// end empty and at once; the tour then falls back to a reading pace —
+// it dwells for the stamped reading time per stop instead of racing.
+const V3A={ on:false, speaking:false, uttId:0, startedAt:0, expectMs:0, lastResume:0, fbUntil:0, voiceCount:-1 };
 function v3Synth(){ try{
   if(typeof window!=="undefined"&&window.speechSynthesis) return window.speechSynthesis;
   if(typeof speechSynthesis!=="undefined") return speechSynthesis; }catch(_){ }
@@ -738,6 +745,12 @@ function v3AudioAvail(){ if(!v3Synth()) return false;
   try{ return typeof SpeechSynthesisUtterance!=="undefined"||
     (typeof window!=="undefined"&&typeof window.SpeechSynthesisUtterance==="function");
   }catch(_){ return false; } }
+function v3VoiceCount(){ const syn=v3Synth(); if(!syn||typeof syn.getVoices!=="function") return -1;
+  try{ const vs=syn.getVoices(); return vs?vs.length:-1; }catch(_){ return -1; } }
+function v3FbDwellMs(){ return Math.min(120000,Math.max(5000,V3A.expectMs||0)); }
+function v3NoSpeech(elapsed,wd){ if(V3A.voiceCount===0) return true;
+  if(wd) return false;
+  return V3A.expectMs>=10000&&elapsed<V3A.expectMs*0.2; }
 function v3Utt(text){ const syn=v3Synth();
   const Ctor=typeof SpeechSynthesisUtterance!=="undefined"?SpeechSynthesisUtterance:window.SpeechSynthesisUtterance;
   const u=new Ctor(text); u.rate=1.0;
@@ -754,15 +767,18 @@ function v3ReadBtnSync(){ try{
   document.querySelectorAll("[data-v3='read']").forEach(b=>{
     b.textContent=V3A.speaking?"⏹ Stop reading":"🔊 Read aloud";
     b.setAttribute("aria-pressed",V3A.speaking?"true":"false"); }); }catch(_){ } }
-function v3UtterEnd(id){ if(id!==V3A.uttId||!V3A.speaking) return;
+function v3UtterEnd(id,wd){ if(id!==V3A.uttId||!V3A.speaking) return;
   V3A.speaking=false; v3ReadBtnSync();
-  if(V3.tour.playing&&V3A.on) v3TourStep(1); }
-function v3StopSpeak(){ V3A.uttId++;
+  if(V3.tour.playing&&V3A.on){ const nowE=performance.now(); V3A.voiceCount=v3VoiceCount();
+    if(v3NoSpeech(nowE-V3A.startedAt,wd)){ V3A.fbUntil=V3A.startedAt+v3FbDwellMs();
+      if(nowE<V3A.fbUntil) return; }
+    v3TourStep(1); } }
+function v3StopSpeak(){ V3A.uttId++; V3A.fbUntil=0;
   if(V3A.speaking){ const syn=v3Synth(); if(syn){ try{ syn.cancel(); }catch(_){ } } }
   V3A.speaking=false; v3ReadBtnSync(); }
 function v3Speak(text){ const syn=v3Synth(); if(!syn||!text) return;
   v3StopSpeak(); const id=++V3A.uttId;
-  try{ const u=v3Utt(text); V3A.speaking=true; V3A.startedAt=performance.now(); V3A.expectMs=Math.max(4000,(text||"").length*100); V3A.lastResume=0; v3ReadBtnSync();
+  try{ const u=v3Utt(text); V3A.speaking=true; V3A.startedAt=performance.now(); V3A.expectMs=Math.max(4000,(text||"").length*100); V3A.lastResume=0; V3A.voiceCount=v3VoiceCount(); v3ReadBtnSync();
     u.onend=()=>v3UtterEnd(id); u.onerror=()=>v3UtterEnd(id);
     syn.speak(u); }catch(_){ V3A.speaking=false; v3ReadBtnSync(); } }
 function v3ReadCurrent(){ const r=v3ReadText();
@@ -819,6 +835,8 @@ function v3Init(){ V3.bootT=performance.now();
   on("v3IndexBtn",()=>{ const el=$("v3Index"); v3Drawer(!(el&&el.classList.contains("open"))); });
   on("v3CopyBtn",v3CopyLink); on("v3JsonBtn",v3DownloadJSON); on("v3PrintBtn",v3Print);
   on("v3AudioBtn",()=>v3SetAudio(!V3A.on));
+  try{ const synV=v3Synth(); if(synV&&typeof synV.addEventListener==="function")
+    synV.addEventListener("voiceschanged",()=>{ V3A.voiceCount=v3VoiceCount(); }); }catch(_){ }
   if(!v3AudioAvail()){ const ab=$("v3AudioBtn"); if(ab) ab.style.display="none";
     const ac=$("v3AudioChip"); if(ac) ac.style.display="none"; }
   on("v3SpinBtn",()=>{ V3.spin.on=!V3.spin.on; const b=$("v3SpinBtn");
