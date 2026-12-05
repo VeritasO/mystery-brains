@@ -1,0 +1,1501 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "art",
+ "title": "THE GIRL WITH A PEARL EARRING BRAIN — Vermeer's tronie, the pearl that is not there, and the girl nobody can name, as one map",
+ "authored": "2026-12-05",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of Johannes Vermeer's Girl with a Pearl Earring (c. 1665) — a small oil on canvas in the Mauritshuis, The Hague, and by wide agreement the most famous Dutch painting after the Mona Lisa comparisons it keeps attracting. It maps the picture itself, element by element; the Delft painter who made it and died at forty-three leaving debts; the tronie — the seventeenth-century Dutch study of a head, an expression, a costume — that explains why the picture is not a portrait and why its sitter has no name to find; the making, including the 2018–2020 Girl in the Spotlight examination that found her eyelashes, her lost green curtain, and a pearl made of two touches of paint; the journey from a probable 1696 auction lot to a two-guilder rescue in 1881 and a bequest in 1903; the fame a 1999 novel and a 2003 film built; and the questions that remain open. Where the record is a claim, a theory, or a debate, the point says so in its first lines, with claimant and disputant named. The brain organises evidence; it settles nothing the evidence has not settled.",
+ "core": {
+  "id": "core",
+  "title": "Two touches of white paint",
+  "date": "1665-01-01",
+  "text": "Around 1665, in Delft, Johannes Vermeer painted a young woman turning over her shoulder toward the viewer, lips parted, a blue-and-yellow headscarf on her head and an improbably large drop of light at her ear. The canvas is small — 44.5 by 39 centimetres, oil on canvas, signed with his monogram and undated. It is not a portrait. It is a tronie: a study of an expression and a costume, made to be sold, not to record a sitter — which is why three and a half centuries of asking who she was have produced candidates, novels, and arguments, but no name. Almost everything the modern world believes about the picture has been revised by looking closer. The pearl is not modelled at all: the Mauritshuis's Girl in the Spotlight research (2018–2020) showed it is an illusion — a teardrop of thick white paint and a soft scumble of reflected light, with no outline and no hook. The black void behind her was a dark green curtain, its folded glazes faded to near-black. She had eyelashes, painted in brown, too fine to see across a room. She spent two centuries lost, surfaced at a Hague auction in 1881 priced at two guilders, and was bequeathed to the Mauritshuis in 1903. A novel in 1999 and a film in 2003 made her, in the phrase attached to her ever since, the Dutch Mona Lisa. This sphere maps the whole file: the painting, the maker, the tronie, the making, the journey, the fame, and the questions still open — beginning with the one the picture was never designed to answer."
+ },
+ "rings": [
+  {
+   "id": "painting",
+   "name": "THE PAINTING",
+   "title": "THE PAINTING"
+  },
+  {
+   "id": "maker",
+   "name": "THE MAKER",
+   "title": "THE MAKER"
+  },
+  {
+   "id": "tronie",
+   "name": "THE TRONIE",
+   "title": "THE TRONIE"
+  },
+  {
+   "id": "making",
+   "name": "THE MAKING",
+   "title": "THE MAKING"
+  },
+  {
+   "id": "journey",
+   "name": "THE JOURNEY",
+   "title": "THE JOURNEY"
+  },
+  {
+   "id": "fame",
+   "name": "THE FAME",
+   "title": "THE FAME"
+  },
+  {
+   "id": "questions",
+   "name": "THE OPEN QUESTIONS",
+   "title": "THE OPEN QUESTIONS"
+  }
+ ],
+ "memories": [
+  {
+   "id": "p-canvas",
+   "ring": "painting",
+   "title": "The canvas itself — inventory 670",
+   "date": "1665-01-01",
+   "text": "Oil on canvas, 44.5 by 39 centimetres — smaller than most visitors expect, closer to a sheet of writing paper than to a state portrait. The Mauritshuis, The Hague, catalogues it as inventory number 670 and dates it circa 1665. Vermeer signed it at upper left with his joined monogram, IVMeer, painted in a lighter pigment over the dark ground so faintly that most reproductions lose it; he did not date it. The smallness is part of the effect: this is a picture built for one viewer at arm's length, and its fame at billboard scale is a modern enlargement of an intimate object."
+  },
+  {
+   "id": "p-turn",
+   "ring": "painting",
+   "title": "The turn",
+   "date": "1665-01-01",
+   "text": "She is caught mid-turn: body angled away, head rotated over her shoulder to face the viewer, the movement arrested at the moment of eye contact. The device is the picture's engine. A frontal portrait presents; this figure arrives — she seems to have just noticed you, and the slight temporal fiction, that something has just happened and something is about to, is what viewers have responded to for three centuries. The turn also displays the costume in depth: the headscarf's hanging tail, the jacket's shoulder, and the earring swinging free of the neck, lit against shadow."
+  },
+  {
+   "id": "p-lips",
+   "ring": "painting",
+   "title": "The parted lips",
+   "date": "1665-01-01",
+   "text": "Her lips are slightly parted, with a highlight of moisture on the lower lip and the mouth held at the threshold of speech. Generations of writers have read the moment the same way: she is about to say something. Andrew Graham-Dixon, arguing his identification of the model (filed as a claim on the Tronie ring), gives the reading its strongest form — the air of someone about to say the most urgent thing she has ever said. The brain files the observation, which anyone can verify against the canvas, separately from the identification built on it, which no document verifies."
+  },
+  {
+   "id": "p-turban",
+   "ring": "painting",
+   "title": "The blue-and-yellow headscarf",
+   "date": "1665-01-01",
+   "text": "What the picture's early titles called a turban is a headscarf of two cloths: a deep blue wrap over the crown and a yellow length whose end falls behind her shoulder like a tail. The blue is natural ultramarine — ground lapis lazuli, the costliest pigment on Vermeer's palette — used in quantity a study of this size did not require, and the yellow passages include lead-tin yellow, identified in the border of the headscarf for the first time by the Girl in the Spotlight research. The scarf is costume, not Delft street dress: it is the exotic note that marks the picture as a tronie."
+  },
+  {
+   "id": "p-pearl",
+   "ring": "painting",
+   "title": "The pearl",
+   "date": "1665-01-01",
+   "text": "At her ear hangs the drop that names the picture: a large, soft, tear-shaped gleam, brighter at its top-left highlight, dissolving at its lower edge into the reflected light of her white collar. A real pearl of that size would have been a princely object, and the Mauritshuis notes it may be an imitation — varnished glass of the kind Venetian glassblowers sold — or simply the painter's invention. What it is made of in paint is stranger than any of those answers, and the Making ring carries it: up close, there is no pearl there at all."
+  },
+  {
+   "id": "p-jacket",
+   "ring": "painting",
+   "title": "The ochre jacket and white collar",
+   "date": "1665-01-01",
+   "text": "She wears a warm yellow-ochre jacket over a white collar or chemise whose edge catches the light at her neck — the same white that reflects up into the pearl's underside and ties the costume to the jewel. The handling is summary where the face is fine: broad, economical strokes that resolve into cloth only at viewing distance. That contrast — a face modelled to the last eyelash, a jacket sketched in a dozen touches — is Vermeer's economy on display, and it is why the picture dissolves into paint marks at close range and assembles into presence across the room."
+  },
+  {
+   "id": "p-gaze",
+   "ring": "painting",
+   "title": "The gaze",
+   "date": "1665-01-01",
+   "text": "Both eyes meet the viewer's, with white catchlights that give the gaze its wet, living quality, and soft shadows that keep it from staring. For centuries viewers also registered, without quite seeing, what was missing: no eyelashes are visible at normal distance, and the face's smoothness fed the idea that Vermeer had painted an ideal rather than a person. The 2018–2020 research reversed that reading — the lashes are there, painted in brown around both eyes, simply too fine and too faded to read across a gallery. The Making ring carries the finding; the point here is what the gaze does before any of that is known."
+  },
+  {
+   "id": "p-background",
+   "ring": "painting",
+   "title": "The dark ground",
+   "date": "1665-01-01",
+   "text": "Behind her, nothing: a near-black field that throws face, scarf, and pearl forward and gives the picture its poster-like immediacy. It was not painted as nothing. Technical study found the remains of a dark green curtain — translucent green glazes of indigo and weld over a black underlayer, with diagonal folds still detectable at the upper right — whose organic colourants faded over centuries until the curtain collapsed into a void. The void the world loves is partly Vermeer's design and partly time's edit, and the Making ring files the evidence in full."
+  },
+  {
+   "id": "p-light",
+   "ring": "painting",
+   "title": "The light",
+   "date": "1665-01-01",
+   "text": "The light falls softly from the upper left, modelling the forehead, the bridge of the nose, and the near cheek, and leaving the far side of the face in a shadow so gradual it has no edge. Across the collar and the jacket Vermeer scattered his characteristic points of light — tiny distinct touches that sparkle at distance. It is the handling contemporaries prized and the handling the camera-obscura debate (filed as a debate on the Making ring) tries to explain: a softness that behaves like optics and a precision that behaves like observation, in the same square of canvas."
+  },
+  {
+   "id": "p-scale",
+   "ring": "painting",
+   "title": "Small picture, monumental presence",
+   "date": "1665-01-01",
+   "text": "The painting's second life is a life of enlargement: reproduced at metres high on museum walls, book covers, and merchandise, a 44.5-centimetre canvas has become a public monument. The Mauritshuis itself leaned into the scale shift in its 2023 presentation Who's that Girl?, which displayed a four-metre, ten-times-life 3D print of the Girl that visitors could touch. The brain keeps the true dimensions at the head of this ring because the record's recurring surprise — first-time visitors saying 'it's so small' — is a fact about the fame, not about the picture."
+  },
+  {
+   "id": "p-signature",
+   "ring": "painting",
+   "title": "The monogram — IVMeer",
+   "date": "1665-01-01",
+   "text": "At the upper left, Vermeer set his monogram — the letters IVM joined, followed by 'eer' — in a lighter-toned pigment over the dark background. It is a signature designed to be found rather than read at distance, and its faintness is original, not damage: the museum's documentation notes it is usually invisible in reproductions. No date accompanies it. The c. 1665 dating of the picture rests on style, costume, and technique — which is why the Open Questions ring keeps a point for the date itself."
+  },
+  {
+   "id": "p-title",
+   "ring": "painting",
+   "title": "The name she acquired late",
+   "date": "1665-01-01",
+   "text": "Girl with a Pearl Earring is a modern title. Across the centuries the picture went by descriptions — a tronie in antique dress in the 1696 sale catalogue's probable wording, a girl with a turban in later usage — and the Mauritshuis records that it acquired its present title only toward the end of the twentieth century; reporting on the 1995–96 Vermeer exhibition in Washington and The Hague credits the adoption to that moment, when the pearl, not the turban, became the picture's public name. The renaming matters: the novel and film that made her famous both took the new title, and the pearl — two touches of paint — became the brand."
+  },
+  {
+   "id": "m-delft",
+   "ring": "maker",
+   "title": "Delft, 1632–1675",
+   "date": "1632-10-31",
+   "text": "Johannes Vermeer was baptised in Delft's Reformed Church on 31 October 1632 and buried in Delft on 15 December 1675, aged forty-three. Between those two register entries lies almost the whole documentary life: no letters, no diaries, no self-portrait beyond argument — a painter reconstructed from guild records, debts, inventories, and some three dozen paintings. The thinness of the paper trail is why his biographer John Michael Montias's archival work in Delft mattered so much, and why Thoré-Bürger, who revived him in the nineteenth century, called him the Sphinx of Delft."
+  },
+  {
+   "id": "m-family",
+   "ring": "maker",
+   "title": "The innkeeper's son",
+   "date": "1632-10-31",
+   "text": "His father, Reijnier Janszoon, worked in silk and caffa cloth and kept the Mechelen inn on Delft's Voldersgracht; his mother, Digna Baltens, came from Antwerp, as the family itself had, part of the Flemish migration north during the Eighty Years' War. Vermeer grew up between the loom trades and the inn — a house where pictures were part of the furniture of business, since his father also dealt in art. The double inheritance, craft and dealing, became the son's double career."
+  },
+  {
+   "id": "m-marriage",
+   "ring": "maker",
+   "title": "Catharina Bolnes and the Catholic marriage",
+   "date": "1653-04-05",
+   "text": "In April 1653 Vermeer married Catharina Bolnes, a Catholic, and — on the usual reading of the record — converted to Catholicism around the marriage, against the initial resistance of her wealthier mother, Maria Thins, with whom the couple lived for most of their married life in Delft's Catholic quarter. The household grew large: by the usual count ten of their children survived infancy. The marriage placed a Reformed-born painter inside a Catholic patronage world — including, on the standard account, the Remonstrant-leaning Van Ruijven household that bought so much of his work."
+  },
+  {
+   "id": "m-guild",
+   "ring": "maker",
+   "title": "Master of the Guild of St Luke",
+   "date": "1653-12-29",
+   "text": "Vermeer entered Delft's Guild of St Luke as a master painter on 29 December 1653 — the same year as his marriage — and later served twice as its headman. He also worked as an art dealer, the trade that supplemented a famously slow output and that, in the disaster year 1672, turned from supplement to liability. The guild record is one of the few fixed points of the life: it proves professional standing in his own city, at twenty-one, and nothing about whose pupil he had been — a gap in the record that remains open."
+  },
+  {
+   "id": "m-patron",
+   "ring": "maker",
+   "title": "The patrons — Van Ruijven and De Knuijt",
+   "date": "1657-01-01",
+   "text": "Pieter Claesz van Ruijven, a wealthy Delft burger, and his wife Maria de Knuijt were, on the standard reconstruction, Vermeer's principal patrons, acquiring a large share of his small output across his career. The connection explains the Girl's probable first home: the pictures passed at Van Ruijven's death in 1674 to Maria, then to their daughter Magdalena and her husband Jacob Dissius, the Delft printer whose 1696 sale dispersed twenty-one Vermeers at once. The patronage is a reconstruction from inventories and the sale, not a surviving contract — this brain files it as the record's best-supported account, not as a document."
+  },
+  {
+   "id": "m-slow",
+   "ring": "maker",
+   "title": "The slow hand — some three dozen pictures",
+   "date": "1665-01-01",
+   "text": "Vermeer painted slowly — two or three pictures a year on the usual estimate — and used costly pigments freely, a combination that made mastery and poverty compatible. The surviving oeuvre is correspondingly small, and its exact size is a scholarly variable: thirty-four paintings are universally attributed to him today, with the attributed total commonly given around thirty-seven as disputed works move in and out of the canon. The Girl belongs to the secure core of that oeuvre; the Open Questions ring keeps the count itself as a question."
+  },
+  {
+   "id": "m-interiors",
+   "ring": "maker",
+   "title": "The interiors painter",
+   "date": "1660-01-01",
+   "text": "Most of the oeuvre is domestic interiors — women reading, pouring milk, weighing gold, playing instruments — set, as the standard observation runs, in what look like two small rooms of one Delft house, with the same furniture, maps, and pictures rearranged, lit from windows at the left. The Girl is the exception that proves the practice: no room, no props, no narrative — just the head, the costume, and the light, the interior painter's whole art concentrated on a face. That concentration is why a tronie, a minor genre, became his most famous picture."
+  },
+  {
+   "id": "m-1672",
+   "ring": "maker",
+   "title": "1672 — the disaster year",
+   "date": "1672-01-01",
+   "text": "The Rampjaar of 1672 — French invasion, war, and economic collapse — destroyed the Dutch art market. Vermeer, holding stock as a dealer and selling slowly as a painter, was ruined with it; his own later testimony in a legal matter described a household that had gone from comfort to debt as pictures became unsaleable. The last three years of his life were lived under that pressure, and the small late output is read against it. The Girl predates the collapse by some seven years: she is a product of the good years, which is part of why her materials are so lavish."
+  },
+  {
+   "id": "m-death",
+   "ring": "maker",
+   "title": "Death at forty-three, debts behind him",
+   "date": "1675-12-15",
+   "text": "Vermeer died in December 1675, aged forty-three, and was buried on 15 December in the Oude Kerk, Delft. He left Catharina with a large family and substantial debts — including, famously, a baker's bill run up over years — and she petitioned for protection from creditors and assigned paintings in settlement. The speed of the end has attracted the usual retrospective diagnoses, none provable; the record supports only the fact and the finances. The painter of the most serene pictures in Dutch art died, by his widow's account, broken by the strain of providing."
+  },
+  {
+   "id": "m-obscurity",
+   "ring": "maker",
+   "title": "Two centuries of obscurity",
+   "date": "1718-01-01",
+   "text": "After 1675 Vermeer nearly vanished. Arnold Houbraken's great survey of Dutch painters (1718–21) barely mentions him, and survey after survey followed Houbraken's omission: the Sphinx of Delft dropped out of the canon his pictures had helped define. The Girl shared the eclipse — unrecorded between 1696 and 1881, her painter's name detached from his work in the market's memory. The obscurity is not a footnote to the fame; it is the fame's precondition, since the nineteenth-century rediscovery could present Vermeer as a lost master precisely because he had been lost."
+  },
+  {
+   "id": "m-rediscovery",
+   "ring": "maker",
+   "title": "The rediscovery — Waagen and Thoré-Bürger",
+   "date": "1866-01-01",
+   "text": "The revival came from two men: Gustav Friedrich Waagen, who identified Vermeers in collections, and the French critic Théophile Thoré-Bürger, whose 1866 essays attributed sixty-six works to Vermeer — nearly double the number scholarship accepts today — and argued him back into the first rank. The over-attribution was the revival's engine and its correction took a century, but the direction held: by 1900 Vermeer was a master again, and the Mauritshuis picture, rescued in 1881 by a collector acting inside this new climate of attention, rose with the tide. The Girl's fame begins here, not in 1665."
+  },
+  {
+   "id": "t-what",
+   "ring": "tronie",
+   "title": "What a tronie is",
+   "date": "1650-01-01",
+   "text": "Tronie is Dutch for a face or head. In seventeenth-century Dutch practice it named a category of picture: a study of a head or bust valued for an expression, a character type, or a costume, painted from a model but not intended as that model's portrait, and made for the open market rather than on commission. Rembrandt, Frans Hals, and Jan Lievens all painted tronies; the form let a painter advertise exactly the skills the Girl displays — flesh, cloth, jewellery, light — in a single small canvas. The Mauritshuis classifies the Girl squarely in the category."
+  },
+  {
+   "id": "t-notportrait",
+   "ring": "tronie",
+   "title": "Not a portrait — the museum's word",
+   "date": "1665-01-01",
+   "text": "The Mauritshuis states the distinction without hedging: the Girl 'is not a portrait, but a tronie — a painting of an imaginary figure,' depicting 'a certain type or character; in this case a girl in exotic dress, wearing an oriental turban and an improbably large pearl in her ear.' The sentence does real work. It means the picture was never designed to answer the question visitors bring to it; the absence of a sitter's name is not a lost document but the genre's normal condition. Everything on this ring is a consequence of that sentence."
+  },
+  {
+   "id": "t-costume",
+   "ring": "tronie",
+   "title": "The exotic costume",
+   "date": "1665-01-01",
+   "text": "The dress is studio costume: an 'oriental' turban, an antique air, a pearl no Delft girl wore to market. The 1696 Dissius catalogue's probable entry for this very picture — 'a tronie in antique dress, exceptionally artful' — shows the costume was the selling point in Vermeer's own century: antique, foreign, timeless dress freed the head from fashion and from likeness alike. Scholars have suggested Vermeer took the headdress idea from figure studies by painters such as Michael Sweerts; the brain files that as a suggestion in the literature, not a documented borrowing."
+  },
+  {
+   "id": "t-market",
+   "ring": "tronie",
+   "title": "Made for the market",
+   "date": "1650-01-01",
+   "text": "A tronie was a shop window. Sold speculatively, it demonstrated what a painter could do and caught a buyer's eye across a dealer's room — which is why tronies so often carry a master's most virtuoso passage: a jewel, a fur, a feather, a gleam. The Girl's pearl is that passage raised to the picture's whole subject. Read this way, the painting's famous directness is commercial as well as artistic: she turns to catch you because catching you was her function. The Journey ring shows what the market in fact paid for her: thirty-six guilders, probably, in 1696; two guilders in 1881."
+  },
+  {
+   "id": "t-model",
+   "ring": "tronie",
+   "title": "A model still sat",
+   "date": "1665-01-01",
+   "text": "Tronie does not mean invented from nothing. A real young woman almost certainly sat in Vermeer's studio — the modelling is too observed, the catchlights too exact, for pure invention — and the Girl in the Spotlight findings strengthened the point: painted eyelashes and a specific, revised physiognomy (ear, scarf-top, and neck all moved during painting) are the traces of a painter adjusting to a face in front of him. The genre's contract is the subtle part: she sat, but the picture does not portray her. Her name was never the picture's content, so no record kept it."
+  },
+  {
+   "id": "t-maria",
+   "ring": "tronie",
+   "title": "Candidate I — Maria Vermeer (contested)",
+   "date": "1665-01-01",
+   "text": "Claim: the model was Vermeer's eldest daughter, Maria. The proposal is associated with Jean-Louis Vaudoyer and was taken up by Lawrence Weschler; the writer Anthony Bailey floated the related fancy that the model's name might have been Margriet — Dutch for Margaret, from margarita, pearl. Dispute: other art historians dismiss the Maria identification as anachronism — on the usual family chronology she would have been a small child at the picture's date — and the Mauritshuis identifies no sitter at all. Filed as a contested claim: named claimant, named objection, no document on either side."
+  },
+  {
+   "id": "t-magdalena",
+   "ring": "tronie",
+   "title": "Candidate II — Magdalena van Ruijven (contested)",
+   "date": "1667-01-01",
+   "text": "Claim: the model was Magdalena van Ruijven, daughter of Vermeer's patrons Pieter van Ruijven and Maria de Knuijt, painted — in Andrew Graham-Dixon's argument, set out in his Vermeer biography — as Mary Magdalene, a figure of special weight for the family's Remonstrant and Collegiant faith, around the age of her religious profession. The claim is the most fully argued identification ever offered for the Girl, and it is new and contested: it rests on the patronage reconstruction and on readings of the picture, not on any document naming a model, and the Mauritshuis continues to catalogue the work as a tronie with no identified sitter. Filed as a claim, with its claimant named."
+  },
+  {
+   "id": "t-griet",
+   "ring": "tronie",
+   "title": "Griet — the fictional sitter",
+   "date": "1999-01-01",
+   "text": "The most famous candidate never existed. Griet, the servant who narrates Tracy Chevalier's 1999 novel and sits for the picture wearing the mistress's pearl earrings, is the novelist's invention — Chevalier has never claimed otherwise, and no historical servant by that description has been tied to the painting. The brain files her on the Tronie ring rather than only on the Fame ring because she now does the genre's opposite work: millions arrive at the Mauritshuis believing the picture is Griet's portrait, and the correction — the picture is a tronie; the maid is fiction — is the first thing the record has to say to them."
+  },
+  {
+   "id": "t-sibyl",
+   "ring": "tronie",
+   "title": "The Sibyl suggestion (filed as speculation)",
+   "date": "1665-01-01",
+   "text": "A further line in the literature proposes that the figure represents not a person but a personage — a Sibyl, or a biblical woman — in line with tronies that dressed models as classical or scriptural types. The suggestion is filed here as speculation: it is a reading of the costume and expression offered by some authors, the encyclopaedic summaries record it without endorsing it, and no seventeenth-century title or document attaches such an identity to this canvas. Graham-Dixon's Mary Magdalene argument is its most developed modern form and is filed separately, as a claim, beside it."
+  },
+  {
+   "id": "t-others",
+   "ring": "tronie",
+   "title": "Vermeer's other tronies",
+   "date": "1665-01-01",
+   "text": "The Girl was not Vermeer's only essay in the form. The Dissius sale listed three tronies by his hand, and the surviving oeuvre includes the Girl with the Red Hat and the Girl with a Flute — small heads in striking costume, their attributions debated at the margins in the National Gallery of Art, Washington's, long scholarly argument over the Flute. The comparisons discipline the fame: Vermeer painted the type more than once, at the same scale, with the same economy. Posterity chose one of them to be the icon, and the Open Questions ring asks why."
+  },
+  {
+   "id": "k-spotlight",
+   "ring": "making",
+   "title": "The Girl in the Spotlight, 2018–2020",
+   "date": "2018-02-26",
+   "text": "In late February and early March 2018 the painting came off the wall into a glass-walled enclosure in the Mauritshuis's Golden Room, where for two weeks an international team examined it in public view — cameras, scanners, and microscopes, none of them touching the paint. The project, The Girl in the Spotlight, was led by Mauritshuis conservator Abbie Vandivere under the Netherlands Institute for Conservation, Art and Science (NICAS), with partners including the Rijksmuseum, TU Delft, the Cultural Heritage Agency, and the National Gallery of Art, Washington. Results were published across Heritage Science in 2019–2020. Most of this ring is its findings."
+  },
+  {
+   "id": "k-toolkit",
+   "ring": "making",
+   "title": "The toolkit — seeing without touching",
+   "date": "2018-02-26",
+   "text": "The examination's premise was that a painting can now be read without being sampled. The team combined macro X-ray fluorescence scanning (MA-XRF), which maps chemical elements — and so pigments — across the surface; X-radiography and infrared reflectography for what lies beneath; hyperspectral and fluorescence imaging; optical coherence tomography, reading the layers in cross-section like a medical scan; and 3D digital microscopy at magnifications up to 140 times. Alongside the imaging they re-analysed micro-samples from Hermann Kühn's 1968 work and the 1994 restoration, and took four tiny new ones. The methods list matters: every finding on this ring names the instrument that produced it."
+  },
+  {
+   "id": "k-pearl-illusion",
+   "ring": "making",
+   "title": "The pearl is an illusion",
+   "date": "2020-04-28",
+   "text": "The project's most quoted finding concerns the pearl. Under the microscope it dissolves: there is no modelled sphere, no drawn contour, and no hook attaching it to the ear. What exists is a soft scumble near the bottom — the counter-reflection of her white collar — and above it a teardrop-shaped highlight laid on in thick impasto white. 'It has no contour and also no hook to hang it from the girl's ear,' Vandivere said at the 2020 announcement. Two touches of paint, and the viewer's eye does the rest: the most famous pearl in art is an event in the beholder, not an object on the canvas."
+  },
+  {
+   "id": "k-pearl-material",
+   "ring": "making",
+   "title": "Pearl, glass, or tin? (contested)",
+   "date": "2014-01-01",
+   "text": "What the painted drop represents is a separate, contested question. The Mauritshuis notes a pearl of that size would be implausibly large and suggests it could be a varnished glass imitation — Venetian glassblowers sold such false pearls — or the painter's invention. In 2014 the Dutch astrophysicist Vincent Icke argued from the reflection, the teardrop shape, and the size that the object is polished tin, not pearl at all; the 2023 Rijksmuseum exhibition catalogue in turn called imitation glass the probable answer. Three materials, three arguments, no surviving object to test: filed as contested, claimants named."
+  },
+  {
+   "id": "k-eyelashes",
+   "ring": "making",
+   "title": "The eyelashes, found",
+   "date": "2020-04-28",
+   "text": "She has eyelashes. MA-XRF mapping and microscopy showed fine brown strokes around both eyes — lashes Vermeer painted and time faded past visibility — and the museum's presentation of the findings adds faint eyebrows to the recovered face. The finding reversed a longstanding reading: the lashless, browless smoothness had been taken as evidence that the face was idealised, an invention rather than a person. Vandivere's conclusion ran the other way — the details 'put the girl in a defined space and bring us a lot closer to her.' The face was observed, then softened by age, not simplified by design."
+  },
+  {
+   "id": "k-curtain",
+   "ring": "making",
+   "title": "The green curtain",
+   "date": "2020-04-28",
+   "text": "The background was a curtain. Imaging found faint diagonal lines and colour variations down the right side — the soft geometry of hanging folds — and cross-sections explained the colour: a translucent green glaze, mixed from blue indigo and the yellow plant dyestuff weld, laid over a black underlayer. Both colourants are organic and fade with light; over three and a half centuries the green collapsed, the folds vanished with it, and the curtain became the famous void. The finding is the project's emblem: the picture the world knows is partly the picture time has made, and the 1665 original stood its girl in a defined, draped space."
+  },
+  {
+   "id": "k-ultramarine",
+   "ring": "making",
+   "title": "Ultramarine — more valuable than gold",
+   "date": "2020-04-28",
+   "text": "The headscarf's blue is natural ultramarine, ground from lapis lazuli mined in what is now Afghanistan, layered over itself in the transparent blues the museum's presentation invites visitors to inspect. 'It's surprising how much high-quality ultramarine Vermeer used in the girl's headscarf,' Vandivere said. 'This blue pigment was more valuable than gold in the seventeenth century.' The lavishness is diagnostic as well as beautiful: a speculative market piece, painted to sell, carries a small fortune in blue — either a patron's commission justified it, or Vermeer was investing his best materials in his shop window."
+  },
+  {
+   "id": "k-pigments",
+   "ring": "making",
+   "title": "Ten pigments, one trade map",
+   "date": "2020-04-28",
+   "text": "The project's pigment work turned the small canvas into a map of seventeenth-century trade. Lead-isotope analysis traced the lead white to ore from England's Peak District. The ultramarine came from Afghan lapis. The red lake in her lips and clothing derives from cochineal — insects harvested from cacti in Mexico and South America. Vermilion, almost certainly made in the Netherlands, warms the skin; lead-tin yellow, found for the first time in the headscarf's border, gives the yellow cloth its body; the curtain's weld grew close to home. The museum displays the ten pigments as a set: a Delft interior's worth of the whole world, ground into paint."
+  },
+  {
+   "id": "k-changes",
+   "ring": "making",
+   "title": "Changes while painting",
+   "date": "2020-04-28",
+   "text": "The scans caught Vermeer revising. During painting he shifted the position of the girl's ear, the top of her headscarf, and the back of her neck — pentimenti, changes of mind preserved under the surface and recovered by the imaging. The ear's move is the telling one: the pearl's placement depends on it, and the final arrangement — ear, drop, and highlight in their famous alignment — was arrived at, not given. The changes also serve the Tronie ring's argument: a painter copying a formula does not nudge an ear; a painter looking at a sitter does."
+  },
+  {
+   "id": "k-surface",
+   "ring": "making",
+   "title": "Brush hairs in the paint",
+   "date": "2020-04-28",
+   "text": "At microscopic magnification the face's soft transitions resolved into workmanship: Vermeer kept the modelling free of sharp lines on purpose, blending wet into wet — and left brush hairs caught in the paint where light passes into shadow. The Girl in the Spotlight's concluding paper (Vandivere, Wadum, and Leonhardt, Heritage Science, 2020) drew the moral: what reads across the room as a deliberate, almost photographic blur is partly his hand and partly four centuries of ageing paint. The surface is a document of decisions at the scale of a hair."
+  },
+  {
+   "id": "k-skin",
+   "ring": "making",
+   "title": "Skin, built in layers",
+   "date": "2019-01-01",
+   "text": "The study of the flesh tones — published as 'Beauty is skin deep' (Van Loon and colleagues, Heritage Science, 2019) — reconstructed how the face was built: lead white, vermilion, and earth pigments combined and layered so that warm and cool passages model the turning head without drawn outlines. It is the technical substrate of the gaze on the Painting ring: the cheeks' flush, the shadow under the scarf, and the wet highlight on the lip are layer decisions, each now attributable to a pigment and a sequence. The science does not explain the effect away; it prices it, layer by layer."
+  },
+  {
+   "id": "k-1994",
+   "ring": "making",
+   "title": "1994 — Vermeer Illuminated",
+   "date": "1994-01-01",
+   "text": "The last full treatment before the Spotlight was the 1994 restoration, known as Vermeer Illuminated, led by Jørgen Wadum with Nicola Costaras. Cleaning removed yellowed varnish and recovered the colour balance the modern world now takes for the picture; the treatment also removed a small white spot on the pearl that research showed was not Vermeer's — a flake of paint that had fallen and reattached itself, masquerading for decades as a second highlight. The 2018 project was deliberately not a second cleaning: its methods were chosen so none of them touched the paint."
+  },
+  {
+   "id": "k-camera",
+   "ring": "making",
+   "title": "The camera obscura debate (labelled debate)",
+   "date": "2001-01-01",
+   "text": "Did Vermeer paint with optics? The debate's modern form: Philip Steadman's Vermeer's Camera (2001) reconstructed the interiors' geometry and argued for a camera obscura; David Hockney's Secret Knowledge (2001), with Charles Falco, made the broader Hockney–Falco case that Old Masters used optical aids; Tim Jenison's experiments, filmed as Tim's Vermeer (2013), showed a non-painter could replicate a Vermeer-like image with a mirror device. The other side is equally plain: no camera obscura appears in Vermeer's estate inventory, no document mentions one, and many specialists hold the paintings' effects achievable by eye and craft. The Girl — soft focus, sparkling light-points, photographic immediacy — is routinely Exhibit A for the optical side. Filed as a debate: claimants and disputants named, verdict open."
+  },
+  {
+   "id": "j-ruijven",
+   "ring": "journey",
+   "title": "First home — the Van Ruijven household (probable)",
+   "date": "1674-01-01",
+   "text": "The painting's early provenance is a reconstruction, and the museum's own listing marks its first entries with question marks: probably Pieter Claesz van Ruijven of Delft, before 1674; then his widow Maria de Knuijt (1674–1681); then their daughter Magdalena van Ruijven and her husband Jacob Dissius (1681–1682). The chain is the standard one — Vermeer's patrons, then their heirs — and it is probable rather than documented for this canvas, because the one sale that might name it describes it only by costume. The brain files the chain with its question marks intact."
+  },
+  {
+   "id": "j-dissius",
+   "ring": "journey",
+   "title": "16 May 1696 — the Dissius sale",
+   "date": "1696-05-16",
+   "text": "On 16 May 1696, in Amsterdam, the estate of Jacob Dissius — Delft printer, Vermeer's patrons' son-in-law — was sold, including twenty-one paintings by Vermeer: more than half of everything he is now known to have painted. Among them were three tronies, catalogued as lots 38, 39, and 40. Lot 38 was described as 'a tronie in antique dress, exceptionally artful' and made 36 guilders; lots 39 and 40 made 17 each. The Girl is generally identified with one of these lots — most often lot 38 — but the descriptions fit more than one lost picture, and the identification, however probable, is not proven. The Open Questions ring keeps the point."
+  },
+  {
+   "id": "j-silence",
+   "ring": "journey",
+   "title": "1696–1881 — the silent centuries",
+   "date": "1696-05-16",
+   "text": "After the Dissius sale the record stops. For one hundred and eighty-five years no document that scholarship has found mentions this painting: no inventory, no sale, no copy, no description. She hung somewhere — in rooms, in store, perhaps reattributed, perhaps simply unregarded — while her painter's reputation collapsed into the same silence. The gap is itself the evidence for how completely Vermeer was forgotten: his most famous picture could pass two centuries without leaving a trace in the written record, and resurface in 1881 as an unattributed canvas in poor condition."
+  },
+  {
+   "id": "j-1881",
+   "ring": "journey",
+   "title": "1881 — two guilders",
+   "date": "1881-01-01",
+   "text": "At the Braams sale in The Hague in 1881, the canvas — dirty, its paint layer in places detaching — was bought by the collector Arnoldus Andries des Tombe for two guilders plus thirty cents buyer's premium: roughly a day-labourer's wage at the time, and equivalent to roughly €24 in 2015 terms on the commonly cited conversion. He was bidding on the advice of Victor de Stuers. It is the most famous bargain in Dutch art: the price of the picture at the exact moment before the world remembered who Vermeer was. Des Tombe lent it to the Mauritshuis the same year — the museum had her on its walls two decades before it owned her."
+  },
+  {
+   "id": "j-destombe",
+   "ring": "journey",
+   "title": "Arnoldus Andries des Tombe",
+   "date": "1881-01-01",
+   "text": "Des Tombe (1836–1902), a Hague collector of independent means, bought the picture as an act of rescue as much as acquisition: he had the fragile canvas restored, lent it to the Mauritshuis from 1881, and — having no heirs — bequeathed it with the rest of his collection to the museum at his death in 1902. The bequest took effect in the collection in 1903, with the Girl catalogued as inventory 670. Every account of the painting's survival runs through this one buyer's eye: in a sale room full of people, he was the one who acted on good advice."
+  },
+  {
+   "id": "j-destuers",
+   "ring": "journey",
+   "title": "Victor de Stuers — the adviser",
+   "date": "1881-01-01",
+   "text": "The advice was Victor de Stuers's — the art historian and senior civil servant who had spent years trying to prevent Vermeer's rare works from being sold abroad, and who made the protection of Dutch art a matter of state policy. His part in the story is the institutional twin of des Tombe's: the collector supplied the bid, the official supplied the conviction that this dirty, unattributed canvas was a Vermeer worth saving for the Netherlands. Between them, the 1881 rescue is the moment the Dutch state and a private citizen jointly reversed two centuries of neglect."
+  },
+  {
+   "id": "j-ww2",
+   "ring": "journey",
+   "title": "Hiding from the war, 1940–1945",
+   "date": "1940-01-01",
+   "text": "During the Nazi occupation of the Netherlands the painting was hidden: kept for two years in a bombproof bunker just below the Mauritshuis, then moved to the St Pietersberg caves near Maastricht, where it remained until the liberation in May 1945. The episode is the Girl's share in the general wartime history of Dutch collections — masterpieces in caves and bunkers, waiting out the occupation. She emerged undamaged, and the post-war decades rebuilt her public life from the museum outward: first as a jewel of the national collection, then, increasingly, as a world picture."
+  },
+  {
+   "id": "j-tours",
+   "ring": "journey",
+   "title": "The travelling years",
+   "date": "1995-11-12",
+   "text": "For two decades the Girl travelled like a head of state. The 1995–96 Johannes Vermeer exhibition in Washington and The Hague — the show at which her modern title settled — began the era; she appeared in Osaka in 2000, and in the great loan years of 2012–2014 she drew crowds in São Paulo, at the Frick Collection in New York (Vermeer, Rembrandt, and Hals, 2013–14), and in Bologna. The Frick's presentation of her, effectively as a solo star in a small room, became a byword for the blockbuster loan of a single small picture. The tours made the fame physical: queues, timed tickets, and a face the whole world now expected to be able to visit."
+  },
+  {
+   "id": "j-home",
+   "ring": "journey",
+   "title": "2014 — home for good",
+   "date": "2014-06-27",
+   "text": "When the Mauritshuis reopened on 27 June 2014 after its two-year renovation, the Girl came home — and the museum announced she would stay: the painting would no longer be lent, its place in the renovated galleries permanent. The decision closed the travelling years on conservation and institutional grounds alike: the picture was too fragile, and too central to the museum's identity, to keep crossing oceans. It has been kept almost absolutely — the single great exception, the Rijksmuseum's 2023 retrospective, is its own point on this ring, and even that loan was to Amsterdam, an hour away, on terms that brought her home early."
+  },
+  {
+   "id": "j-rijks",
+   "ring": "journey",
+   "title": "2023 — the Amsterdam exception",
+   "date": "2023-02-10",
+   "text": "The Rijksmuseum's Vermeer retrospective of 10 February to 4 June 2023 gathered twenty-eight of the roughly thirty-seven attributed paintings — the largest Vermeer exhibition ever held — and the Girl was its most publicised loan, breaking the Mauritshuis's no-loans rule exactly once. Her stay was shortened by the loan's own terms: she returned to The Hague on 30 March 2023, while the exhibition ran on without her, and the Mauritshuis filled her frame in her absence with versions sent in by the public (the Fame ring carries that story). The exception proved the rule's terms: even the greatest Vermeer show ever staged borrowed her for seven weeks, not four months."
+  },
+  {
+   "id": "j-mauritshuis",
+   "ring": "journey",
+   "title": "The Mauritshuis",
+   "date": "1822-01-01",
+   "text": "Her home is a seventeenth-century city palace on the Hofvijver pond in The Hague, built for Count Johan Maurits of Nassau-Siegen and a museum — the Royal Cabinet of Paintings — since 1822. The Girl hangs in Room 15, the museum's most visited room, under the protection of glazing that in 2022 proved its worth (the Fame ring carries the incident). The museum's identity and the picture's have merged: she is its emblem, its queue, and its name in the world's press. A brain of the painting is also, in the end, a brain of the small museum that rescued, kept, and finally refused to part with her."
+  },
+  {
+   "id": "j-condition",
+   "ring": "journey",
+   "title": "Condition — a fragile survivor",
+   "date": "1881-01-01",
+   "text": "The object that reached 1881 was in poor condition, parts of its paint layer detaching, and it was restored under des Tombe in 1882; the Spotlight project mapped its present state in unprecedented detail partly so that any future change can be measured against the 2018 record. The fragility is structural to the fame: the no-loans decision of 2014, the glazing, the climate-controlled room, and the in-public-but-untouchable examination of 2018 are all the same policy at different scales — the most reproduced face in Dutch art survives as one small, ageing, carefully watched piece of linen and paint."
+  },
+  {
+   "id": "f-dutch-mona",
+   "ring": "fame",
+   "title": "'The Dutch Mona Lisa'",
+   "date": "1995-01-01",
+   "text": "The nickname is twentieth-century and journalistic — the Mona Lisa of the North, the Dutch Mona Lisa — and it is imprecise in an instructive way: Leonardo's sitter is identified and Vermeer's is not, so the comparison really measures fame, not resemblance. What the two pictures share is the mechanics of celebrity: a turning head, an ambiguous mouth, a dark ground, and a theft-free but novel-driven modern fame in the Girl's case that made her, like the Mona Lisa, a face people recognise before they know anything else about it. The brain files the nickname as a fact about reception, not about the painting."
+  },
+  {
+   "id": "f-chevalier",
+   "ring": "fame",
+   "title": "1999 — Chevalier's novel",
+   "date": "1999-01-01",
+   "text": "Tracy Chevalier's historical novel Girl with a Pearl Earring (1999) fictionalised the painting's making: Griet, a Protestant servant in the Vermeer household, becomes the painter's assistant and model, and sits for the picture wearing her mistress's pearl earrings. The novel was an international bestseller and did what three centuries of scholarship had not — it gave the anonymous girl a name, a voice, and a story, and sent a mass readership to The Hague to meet her. Chevalier's own framing has always been plain: Griet is imagined. The Tronie ring files her as fiction; this ring files what the fiction did."
+  },
+  {
+   "id": "f-film",
+   "ring": "fame",
+   "title": "2003 — the film",
+   "date": "2003-01-01",
+   "text": "Peter Webber's film of the novel (2003), with Scarlett Johansson as Griet and Colin Firth as Vermeer, translated the book's Delft into light — Eduardo Serra's cinematography explicitly channelling Vermeer's interiors — and was nominated for three Academy Awards (cinematography, art direction–set decoration, costume design) and ten BAFTAs. Museum reporting of the period credited the film with a marked rise in Mauritshuis visitors the following year. The film fixed the modern image of the picture's origin — a maid, a studio, an earring borrowed in secret — more firmly than any catalogue essay, which is why the brain keeps correcting it, kindly and on the record."
+  },
+  {
+   "id": "f-earlier",
+   "ring": "fame",
+   "title": "Before Chevalier — poems and Morazzoni",
+   "date": "1986-01-01",
+   "text": "Chevalier was not the first writer to the picture. The Girl had drawn poems earlier in the twentieth century, and in 1986 Marta Morazzoni's collection La ragazza col turbante (Girl with a Turban) took its title and its title story from her — a Dutch art dealer selling Vermeer's painting to an eccentric Dane in 1658, two men who can respond to the feminine only as idealised in art. The sequence matters to the fame's shape: the picture's literary life began under the turban's name, in the years just before the pearl's name — and the mass audience — arrived."
+  },
+  {
+   "id": "f-stage",
+   "ring": "fame",
+   "title": "2008 — the stage play",
+   "date": "2008-01-01",
+   "text": "Chevalier's novel was adapted for the stage by David Joss Buckley, premiering in 2008 at Cambridge Arts Theatre before a London run. The play completes the novel's migration across media — book, film, stage — each version re-staging the same invented studio and the same borrowed earrings. The brain files the adaptation briefly and for a reason: the fame's mechanism is repetition across forms, and by 2008 the fictional Griet had a decade's head start on any fact the museum could publish."
+  },
+  {
+   "id": "f-banksy",
+   "ring": "fame",
+   "title": "2014 — Banksy's pierced eardrum",
+   "date": "2014-10-20",
+   "text": "On the night of 20 October 2014 a Banksy appeared on a wall in Hanover Place, Bristol: the Girl at full scale, her pearl replaced by the yellow alarm box already bolted to the wall — Girl with a Pierced Eardrum. The mural was splashed with black paint within two days, and in April 2020 someone fitted her image with a surgical mask, the pandemic's signature. The episode is the fame in its street form: the pose so universally known that swapping one detail makes the joke, and the picture's meaning now maintained by anonymous editors as much as by museums."
+  },
+  {
+   "id": "f-erizku",
+   "ring": "fame",
+   "title": "Erizku's answer, 2009",
+   "date": "2009-01-01",
+   "text": "In 2009 the Ethiopian-American artist Awol Erizku recreated the painting as a photographic print with a young Black woman in the Girl's pose, the pearl replaced by bamboo earrings — a commentary, widely read as such, on the absence of Black figures from museum walls. The brain files the work as the fame's critical turn: by 2009 the image was so canonical that restaging it with a different face had become a way of arguing with the canon itself, in the canon's own visual language."
+  },
+  {
+   "id": "f-my-girl",
+   "ring": "fame",
+   "title": "2023 — My Girl with a Pearl",
+   "date": "2023-02-01",
+   "text": "While the original hung in Amsterdam in early 2023, the Mauritshuis invited the public to send in their own versions of her — the My Girl with a Pearl open call — and displayed a rotating selection of submissions in her empty frame in Room 15. Thousands of versions arrived, from paintings and photographs to digital and AI-assisted images, and the museum later carried the project into an exhibition of its own. The gesture inverted the loan economy: the masterpiece absent, the copies present, and the copies — for seven weeks — were the attraction."
+  },
+  {
+   "id": "f-brain",
+   "ring": "fame",
+   "title": "2024 — the brain-response study",
+   "date": "2024-01-01",
+   "text": "In 2024 the Mauritshuis publicised a museum-commissioned neuroscience study reporting that looking at real paintings in the museum produced an emotional brain response some ten times stronger than looking at reproductions — with the Girl, held in what researchers described as a sustained attentional loop of gaze between her eyes, mouth, and the pearl, as the study's star case. The brain files the finding as the museum reported it — a commissioned study, announced by the institution it flatters — and notes its fit with the record: the picture's whole modern history is a contest between the small original and its infinite reproductions, and the original keeps winning on measurement as on testimony."
+  },
+  {
+   "id": "f-glue",
+   "ring": "fame",
+   "title": "27 October 2022 — the glue protest",
+   "date": "2022-10-27",
+   "text": "On 27 October 2022, at about 2 p.m., climate activists targeted the painting: one man glued his head to the glazing that protects it, a second glued his hand to the wall beside it, and a liquid — tomato soup, in the reporting — was thrown over the first protester. Three people were arrested. Mauritshuis conservators examined the painting and confirmed it was undamaged: the glazing had taken the protest, exactly as designed, and the Girl returned to view as soon as the room could reopen. The museum's statement was categorical — 'Art is defenceless, and the Mauritshuis firmly rejects attempts to damage it for any purpose whatsoever.' Filed factually: target, method, arrests, no damage."
+  },
+  {
+   "id": "f-icon",
+   "ring": "fame",
+   "title": "The icon — merchandise and shorthand",
+   "date": "2000-01-01",
+   "text": "Beyond the museum, the face functions as shorthand: for Delft, for Dutch painting, for 'masterpiece' itself. She fronts the Mauritshuis's identity, anchors its shop, and reproduces across every merchandise category the museum trade knows — while art-historical publishing uses her, with the Milkmaid and the View of Delft, as one of the three Vermeers a general reader is assumed to know. The brain closes the Fame ring on the mechanism rather than any single product: a tronie built to catch a buyer's eye in a Delft dealer's room now catches the world's, at scales and in media its maker could not have imagined, for reasons the Open Questions ring takes up."
+  },
+  {
+   "id": "q-who",
+   "ring": "questions",
+   "title": "Who was she?",
+   "date": "1665-01-01",
+   "text": "Open. The Mauritshuis catalogues a tronie with no identified sitter, and after the most intensive technical examination in the picture's history Vandivere's team stated the limit plainly: 'We were able to find out so much about Vermeer's materials and techniques, but we still don't know exactly who the girl is.' The candidates — Maria Vermeer, Magdalena van Ruijven, a Sibyl or biblical type, Chevalier's fictional Griet — are filed on the Tronie ring with claimants and disputants named. What would settle it is a document: a commission, an inventory description that fits no other picture, a name in a hand of the time. None has surfaced in three and a half centuries."
+  },
+  {
+   "id": "q-pearl",
+   "ring": "questions",
+   "title": "What is the earring?",
+   "date": "2014-01-01",
+   "text": "Open. As paint, the question is settled — two touches, no contour, no hook. As an object, it is not: a real pearl of that size strains belief, the Mauritshuis proposes varnished glass or invention, Vincent Icke argued polished tin in 2014, and the 2023 Rijksmuseum catalogue called imitation glass probable. The candidates cannot be tested against a surviving jewel, because no jewel was ever catalogued — the earring exists only as Vermeer's rendering of it. The question stays open in the precise sense that its evidence is a picture of the thing, not the thing."
+  },
+  {
+   "id": "q-date",
+   "ring": "questions",
+   "title": "When exactly was she painted?",
+   "date": "1665-01-01",
+   "text": "Open, within bounds. The canvas is signed but undated, and c. 1665 is a scholarly dating from style, costume, and technique — the museum's dating, not an inscription's. The Spotlight research refined the picture's materials without narrowing the year. A firmer date would come from documents (the patronage chain's papers are lost) or from a dated companion piece, and neither is expected; the honest form of the fact is the one on the Painting ring: circa 1665, the circa doing real work."
+  },
+  {
+   "id": "q-dissius",
+   "ring": "questions",
+   "title": "Is she lot 38?",
+   "date": "1696-05-16",
+   "text": "Open, leaning probable. The Dissius sale of 16 May 1696 lists three Vermeer tronies — lots 38 ('in antique dress, exceptionally artful', 36 guilders), 39, and 40 (17 guilders each) — and the Girl is generally identified with one of them, most often lot 38. But at least one other tronie by Vermeer survives to compete for the descriptions, others are lost, and the catalogue's phrases fit costume rather than identity. The identification organises the provenance — it is the best available account of where she was in 1696 — and it remains an inference, filed as one."
+  },
+  {
+   "id": "q-camera",
+   "ring": "questions",
+   "title": "Did Vermeer use a camera obscura?",
+   "date": "2001-01-01",
+   "text": "Open — a debate, filed as one. For: Steadman's geometric reconstructions (2001), the Hockney–Falco optical thesis (2001), and Jenison's mirror experiments showed the effects are optically producible. Against: no device in the estate inventory, no documentary mention, and the considered view of many specialists that a supreme craftsman needed no machine. The Girl's soft focus and light-points are cited by the optical side; her pentimenti — an ear moved by eye and judgment — are cited by the other. The brain holds both cases and no verdict."
+  },
+  {
+   "id": "q-curtain",
+   "ring": "questions",
+   "title": "What did the room of the picture look like?",
+   "date": "2023-06-08",
+   "text": "Open, and newly askable. The curtain's recovery raises a question imaging alone cannot close: how green, how folded, how present was the space behind her in 1665? The Mauritshuis's 2023 presentation Who's that Girl? attempted the reconstruction publicly — a digital visualisation of the painting as it may have looked new, beside a four-metre 3D print at ten times life size. Reconstructions are arguments, not recoveries: the folds' traces are measured, their original saturation is inferred from faded chemistry, and the line between the two is exactly where this question lives."
+  },
+  {
+   "id": "q-count",
+   "ring": "questions",
+   "title": "How many Vermeers are there?",
+   "date": "2023-02-10",
+   "text": "Open at the margins. Thirty-four paintings are universally attributed; totals around thirty-seven circulate as disputed works — the Girl with a Flute among them — are argued in and out. The Rijksmuseum's 2023 retrospective, the largest ever, showed twenty-eight. The Girl's own attribution is not among the doubts — monogram, technique, and the Spotlight's material profile all agree — but the size of the family she belongs to remains a live scholarly variable, and with it the meaning of 'a Vermeer' at the canon's edge."
+  },
+  {
+   "id": "q-why",
+   "ring": "questions",
+   "title": "Why her?",
+   "date": "1999-01-01",
+   "text": "Open. Of Vermeer's three tronies in the Dissius sale, of all the small heads Dutch painting produced, this one became the icon — carried by a two-guilder rescue, a bequest, a century of rising Vermeer stock, a renamed title, a bestselling novel, and a film, into a fame her maker's most ambitious interiors never reached. Each cause on the Fame ring is documented; their combination is not explained by any of them singly. The question is the brain's honest remainder: the record shows how she became famous, step by step, and still cannot say why the world chose this face. The file, like the Mauritshuis's, stays open."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "p-pearl",
+   "why": "The Core is named for the pearl: two touches of white paint are the whole brain in miniature."
+  },
+  {
+   "from": "core",
+   "to": "m-slow",
+   "why": "The slow hand made her: two or three pictures a year, and this one built to last centuries."
+  },
+  {
+   "from": "core",
+   "to": "t-notportrait",
+   "why": "Not a portrait is the Core's first clause: the genre explains the missing name."
+  },
+  {
+   "from": "core",
+   "to": "k-pearl-illusion",
+   "why": "The Spotlight's pearl finding is the Core's evidence: the illusion, demonstrated at 140 magnifications."
+  },
+  {
+   "from": "core",
+   "to": "j-1881",
+   "why": "Two guilders is the Core's price tag: the rescue on which everything after depends."
+  },
+  {
+   "from": "core",
+   "to": "f-chevalier",
+   "why": "The novel is the Core's amplifier: fiction gave the anonymous girl her mass audience."
+  },
+  {
+   "from": "core",
+   "to": "q-who",
+   "why": "Who was she is the Core's open centre: the question the picture was never designed to answer."
+  },
+  {
+   "from": "p-canvas",
+   "to": "p-turn",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The canvas itself — inventory 670' leads to 'The turn'."
+  },
+  {
+   "from": "p-turn",
+   "to": "p-lips",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The turn' leads to 'The parted lips'."
+  },
+  {
+   "from": "p-lips",
+   "to": "p-turban",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The parted lips' leads to 'The blue-and-yellow headscarf'."
+  },
+  {
+   "from": "p-turban",
+   "to": "p-pearl",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The blue-and-yellow headscarf' leads to 'The pearl'."
+  },
+  {
+   "from": "p-pearl",
+   "to": "p-jacket",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The pearl' leads to 'The ochre jacket and white collar'."
+  },
+  {
+   "from": "p-jacket",
+   "to": "p-gaze",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The ochre jacket and white collar' leads to 'The gaze'."
+  },
+  {
+   "from": "p-gaze",
+   "to": "p-background",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The gaze' leads to 'The dark ground'."
+  },
+  {
+   "from": "p-background",
+   "to": "p-light",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The dark ground' leads to 'The light'."
+  },
+  {
+   "from": "p-light",
+   "to": "p-scale",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The light' leads to 'Small picture, monumental presence'."
+  },
+  {
+   "from": "p-scale",
+   "to": "p-signature",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'Small picture, monumental presence' leads to 'The monogram — IVMeer'."
+  },
+  {
+   "from": "p-signature",
+   "to": "p-title",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The monogram — IVMeer' leads to 'The name she acquired late'."
+  },
+  {
+   "from": "p-canvas",
+   "to": "p-lips",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The canvas itself — inventory 670' also bears on 'The parted lips'."
+  },
+  {
+   "from": "p-turn",
+   "to": "p-turban",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The turn' also bears on 'The blue-and-yellow headscarf'."
+  },
+  {
+   "from": "p-lips",
+   "to": "p-pearl",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The parted lips' also bears on 'The pearl'."
+  },
+  {
+   "from": "p-turban",
+   "to": "p-jacket",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The blue-and-yellow headscarf' also bears on 'The ochre jacket and white collar'."
+  },
+  {
+   "from": "p-pearl",
+   "to": "p-gaze",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The pearl' also bears on 'The gaze'."
+  },
+  {
+   "from": "p-jacket",
+   "to": "p-background",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The ochre jacket and white collar' also bears on 'The dark ground'."
+  },
+  {
+   "from": "p-gaze",
+   "to": "p-light",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The gaze' also bears on 'The light'."
+  },
+  {
+   "from": "p-background",
+   "to": "p-scale",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The dark ground' also bears on 'Small picture, monumental presence'."
+  },
+  {
+   "from": "p-light",
+   "to": "p-signature",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'The light' also bears on 'The monogram — IVMeer'."
+  },
+  {
+   "from": "p-scale",
+   "to": "p-title",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. 'Small picture, monumental presence' also bears on 'The name she acquired late'."
+  },
+  {
+   "from": "p-title",
+   "to": "p-canvas",
+   "why": "Neighbours on the Painting ring — the eye's path across one small canvas. The ring closes: 'The name she acquired late' returns to 'The canvas itself — inventory 670'."
+  },
+  {
+   "from": "m-delft",
+   "to": "m-family",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Delft, 1632–1675' leads to 'The innkeeper's son'."
+  },
+  {
+   "from": "m-family",
+   "to": "m-marriage",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The innkeeper's son' leads to 'Catharina Bolnes and the Catholic marriage'."
+  },
+  {
+   "from": "m-marriage",
+   "to": "m-guild",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Catharina Bolnes and the Catholic marriage' leads to 'Master of the Guild of St Luke'."
+  },
+  {
+   "from": "m-guild",
+   "to": "m-patron",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Master of the Guild of St Luke' leads to 'The patrons — Van Ruijven and De Knuijt'."
+  },
+  {
+   "from": "m-patron",
+   "to": "m-slow",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The patrons — Van Ruijven and De Knuijt' leads to 'The slow hand — some three dozen pictures'."
+  },
+  {
+   "from": "m-slow",
+   "to": "m-interiors",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The slow hand — some three dozen pictures' leads to 'The interiors painter'."
+  },
+  {
+   "from": "m-interiors",
+   "to": "m-1672",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The interiors painter' leads to '1672 — the disaster year'."
+  },
+  {
+   "from": "m-1672",
+   "to": "m-death",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. '1672 — the disaster year' leads to 'Death at forty-three, debts behind him'."
+  },
+  {
+   "from": "m-death",
+   "to": "m-obscurity",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Death at forty-three, debts behind him' leads to 'Two centuries of obscurity'."
+  },
+  {
+   "from": "m-obscurity",
+   "to": "m-rediscovery",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Two centuries of obscurity' leads to 'The rediscovery — Waagen and Thoré-Bürger'."
+  },
+  {
+   "from": "m-delft",
+   "to": "m-marriage",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Delft, 1632–1675' also bears on 'Catharina Bolnes and the Catholic marriage'."
+  },
+  {
+   "from": "m-family",
+   "to": "m-guild",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The innkeeper's son' also bears on 'Master of the Guild of St Luke'."
+  },
+  {
+   "from": "m-marriage",
+   "to": "m-patron",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Catharina Bolnes and the Catholic marriage' also bears on 'The patrons — Van Ruijven and De Knuijt'."
+  },
+  {
+   "from": "m-guild",
+   "to": "m-slow",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Master of the Guild of St Luke' also bears on 'The slow hand — some three dozen pictures'."
+  },
+  {
+   "from": "m-patron",
+   "to": "m-interiors",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The patrons — Van Ruijven and De Knuijt' also bears on 'The interiors painter'."
+  },
+  {
+   "from": "m-slow",
+   "to": "m-1672",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The slow hand — some three dozen pictures' also bears on '1672 — the disaster year'."
+  },
+  {
+   "from": "m-interiors",
+   "to": "m-death",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'The interiors painter' also bears on 'Death at forty-three, debts behind him'."
+  },
+  {
+   "from": "m-1672",
+   "to": "m-obscurity",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. '1672 — the disaster year' also bears on 'Two centuries of obscurity'."
+  },
+  {
+   "from": "m-death",
+   "to": "m-rediscovery",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. 'Death at forty-three, debts behind him' also bears on 'The rediscovery — Waagen and Thoré-Bürger'."
+  },
+  {
+   "from": "m-rediscovery",
+   "to": "m-delft",
+   "why": "Neighbours on the Maker ring — one short Delft life, in the record's order. The ring closes: 'The rediscovery — Waagen and Thoré-Bürger' returns to 'Delft, 1632–1675'."
+  },
+  {
+   "from": "t-what",
+   "to": "t-notportrait",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'What a tronie is' leads to 'Not a portrait — the museum's word'."
+  },
+  {
+   "from": "t-notportrait",
+   "to": "t-costume",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Not a portrait — the museum's word' leads to 'The exotic costume'."
+  },
+  {
+   "from": "t-costume",
+   "to": "t-market",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'The exotic costume' leads to 'Made for the market'."
+  },
+  {
+   "from": "t-market",
+   "to": "t-model",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Made for the market' leads to 'A model still sat'."
+  },
+  {
+   "from": "t-model",
+   "to": "t-maria",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'A model still sat' leads to 'Candidate I — Maria Vermeer (contested)'."
+  },
+  {
+   "from": "t-maria",
+   "to": "t-magdalena",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Candidate I — Maria Vermeer (contested)' leads to 'Candidate II — Magdalena van Ruijven (contested)'."
+  },
+  {
+   "from": "t-magdalena",
+   "to": "t-griet",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Candidate II — Magdalena van Ruijven (contested)' leads to 'Griet — the fictional sitter'."
+  },
+  {
+   "from": "t-griet",
+   "to": "t-sibyl",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Griet — the fictional sitter' leads to 'The Sibyl suggestion (filed as speculation)'."
+  },
+  {
+   "from": "t-sibyl",
+   "to": "t-others",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'The Sibyl suggestion (filed as speculation)' leads to 'Vermeer's other tronies'."
+  },
+  {
+   "from": "t-what",
+   "to": "t-costume",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'What a tronie is' also bears on 'The exotic costume'."
+  },
+  {
+   "from": "t-notportrait",
+   "to": "t-market",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Not a portrait — the museum's word' also bears on 'Made for the market'."
+  },
+  {
+   "from": "t-costume",
+   "to": "t-model",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'The exotic costume' also bears on 'A model still sat'."
+  },
+  {
+   "from": "t-market",
+   "to": "t-maria",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Made for the market' also bears on 'Candidate I — Maria Vermeer (contested)'."
+  },
+  {
+   "from": "t-model",
+   "to": "t-magdalena",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'A model still sat' also bears on 'Candidate II — Magdalena van Ruijven (contested)'."
+  },
+  {
+   "from": "t-maria",
+   "to": "t-griet",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Candidate I — Maria Vermeer (contested)' also bears on 'Griet — the fictional sitter'."
+  },
+  {
+   "from": "t-magdalena",
+   "to": "t-sibyl",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Candidate II — Magdalena van Ruijven (contested)' also bears on 'The Sibyl suggestion (filed as speculation)'."
+  },
+  {
+   "from": "t-griet",
+   "to": "t-others",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. 'Griet — the fictional sitter' also bears on 'Vermeer's other tronies'."
+  },
+  {
+   "from": "t-others",
+   "to": "t-what",
+   "why": "Neighbours on the Tronie ring — the genre's logic, step by step. The ring closes: 'Vermeer's other tronies' returns to 'What a tronie is'."
+  },
+  {
+   "from": "k-spotlight",
+   "to": "k-toolkit",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The Girl in the Spotlight, 2018–2020' leads to 'The toolkit — seeing without touching'."
+  },
+  {
+   "from": "k-toolkit",
+   "to": "k-pearl-illusion",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The toolkit — seeing without touching' leads to 'The pearl is an illusion'."
+  },
+  {
+   "from": "k-pearl-illusion",
+   "to": "k-pearl-material",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The pearl is an illusion' leads to 'Pearl, glass, or tin? (contested)'."
+  },
+  {
+   "from": "k-pearl-material",
+   "to": "k-eyelashes",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Pearl, glass, or tin? (contested)' leads to 'The eyelashes, found'."
+  },
+  {
+   "from": "k-eyelashes",
+   "to": "k-curtain",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The eyelashes, found' leads to 'The green curtain'."
+  },
+  {
+   "from": "k-curtain",
+   "to": "k-ultramarine",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The green curtain' leads to 'Ultramarine — more valuable than gold'."
+  },
+  {
+   "from": "k-ultramarine",
+   "to": "k-pigments",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Ultramarine — more valuable than gold' leads to 'Ten pigments, one trade map'."
+  },
+  {
+   "from": "k-pigments",
+   "to": "k-changes",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Ten pigments, one trade map' leads to 'Changes while painting'."
+  },
+  {
+   "from": "k-changes",
+   "to": "k-surface",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Changes while painting' leads to 'Brush hairs in the paint'."
+  },
+  {
+   "from": "k-surface",
+   "to": "k-skin",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Brush hairs in the paint' leads to 'Skin, built in layers'."
+  },
+  {
+   "from": "k-skin",
+   "to": "k-1994",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Skin, built in layers' leads to '1994 — Vermeer Illuminated'."
+  },
+  {
+   "from": "k-1994",
+   "to": "k-camera",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. '1994 — Vermeer Illuminated' leads to 'The camera obscura debate (labelled debate)'."
+  },
+  {
+   "from": "k-spotlight",
+   "to": "k-pearl-illusion",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The Girl in the Spotlight, 2018–2020' also bears on 'The pearl is an illusion'."
+  },
+  {
+   "from": "k-toolkit",
+   "to": "k-pearl-material",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The toolkit — seeing without touching' also bears on 'Pearl, glass, or tin? (contested)'."
+  },
+  {
+   "from": "k-pearl-illusion",
+   "to": "k-eyelashes",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The pearl is an illusion' also bears on 'The eyelashes, found'."
+  },
+  {
+   "from": "k-pearl-material",
+   "to": "k-curtain",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Pearl, glass, or tin? (contested)' also bears on 'The green curtain'."
+  },
+  {
+   "from": "k-eyelashes",
+   "to": "k-ultramarine",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The eyelashes, found' also bears on 'Ultramarine — more valuable than gold'."
+  },
+  {
+   "from": "k-curtain",
+   "to": "k-pigments",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'The green curtain' also bears on 'Ten pigments, one trade map'."
+  },
+  {
+   "from": "k-ultramarine",
+   "to": "k-changes",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Ultramarine — more valuable than gold' also bears on 'Changes while painting'."
+  },
+  {
+   "from": "k-pigments",
+   "to": "k-surface",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Ten pigments, one trade map' also bears on 'Brush hairs in the paint'."
+  },
+  {
+   "from": "k-changes",
+   "to": "k-skin",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Changes while painting' also bears on 'Skin, built in layers'."
+  },
+  {
+   "from": "k-surface",
+   "to": "k-1994",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Brush hairs in the paint' also bears on '1994 — Vermeer Illuminated'."
+  },
+  {
+   "from": "k-skin",
+   "to": "k-camera",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. 'Skin, built in layers' also bears on 'The camera obscura debate (labelled debate)'."
+  },
+  {
+   "from": "k-camera",
+   "to": "k-spotlight",
+   "why": "Neighbours on the Making ring — the examination's evidence, instrument by instrument. The ring closes: 'The camera obscura debate (labelled debate)' returns to 'The Girl in the Spotlight, 2018–2020'."
+  },
+  {
+   "from": "j-ruijven",
+   "to": "j-dissius",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'First home — the Van Ruijven household (probable)' leads to '16 May 1696 — the Dissius sale'."
+  },
+  {
+   "from": "j-dissius",
+   "to": "j-silence",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '16 May 1696 — the Dissius sale' leads to '1696–1881 — the silent centuries'."
+  },
+  {
+   "from": "j-silence",
+   "to": "j-1881",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '1696–1881 — the silent centuries' leads to '1881 — two guilders'."
+  },
+  {
+   "from": "j-1881",
+   "to": "j-destombe",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '1881 — two guilders' leads to 'Arnoldus Andries des Tombe'."
+  },
+  {
+   "from": "j-destombe",
+   "to": "j-destuers",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'Arnoldus Andries des Tombe' leads to 'Victor de Stuers — the adviser'."
+  },
+  {
+   "from": "j-destuers",
+   "to": "j-ww2",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'Victor de Stuers — the adviser' leads to 'Hiding from the war, 1940–1945'."
+  },
+  {
+   "from": "j-ww2",
+   "to": "j-tours",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'Hiding from the war, 1940–1945' leads to 'The travelling years'."
+  },
+  {
+   "from": "j-tours",
+   "to": "j-home",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'The travelling years' leads to '2014 — home for good'."
+  },
+  {
+   "from": "j-home",
+   "to": "j-rijks",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '2014 — home for good' leads to '2023 — the Amsterdam exception'."
+  },
+  {
+   "from": "j-rijks",
+   "to": "j-mauritshuis",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '2023 — the Amsterdam exception' leads to 'The Mauritshuis'."
+  },
+  {
+   "from": "j-mauritshuis",
+   "to": "j-condition",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'The Mauritshuis' leads to 'Condition — a fragile survivor'."
+  },
+  {
+   "from": "j-ruijven",
+   "to": "j-silence",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'First home — the Van Ruijven household (probable)' also bears on '1696–1881 — the silent centuries'."
+  },
+  {
+   "from": "j-dissius",
+   "to": "j-1881",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '16 May 1696 — the Dissius sale' also bears on '1881 — two guilders'."
+  },
+  {
+   "from": "j-silence",
+   "to": "j-destombe",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '1696–1881 — the silent centuries' also bears on 'Arnoldus Andries des Tombe'."
+  },
+  {
+   "from": "j-1881",
+   "to": "j-destuers",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '1881 — two guilders' also bears on 'Victor de Stuers — the adviser'."
+  },
+  {
+   "from": "j-destombe",
+   "to": "j-ww2",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'Arnoldus Andries des Tombe' also bears on 'Hiding from the war, 1940–1945'."
+  },
+  {
+   "from": "j-destuers",
+   "to": "j-tours",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'Victor de Stuers — the adviser' also bears on 'The travelling years'."
+  },
+  {
+   "from": "j-ww2",
+   "to": "j-home",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'Hiding from the war, 1940–1945' also bears on '2014 — home for good'."
+  },
+  {
+   "from": "j-tours",
+   "to": "j-rijks",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. 'The travelling years' also bears on '2023 — the Amsterdam exception'."
+  },
+  {
+   "from": "j-home",
+   "to": "j-mauritshuis",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '2014 — home for good' also bears on 'The Mauritshuis'."
+  },
+  {
+   "from": "j-rijks",
+   "to": "j-condition",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. '2023 — the Amsterdam exception' also bears on 'Condition — a fragile survivor'."
+  },
+  {
+   "from": "j-condition",
+   "to": "j-ruijven",
+   "why": "Neighbours on the Journey ring — the provenance chain, link by link. The ring closes: 'Condition — a fragile survivor' returns to 'First home — the Van Ruijven household (probable)'."
+  },
+  {
+   "from": "f-dutch-mona",
+   "to": "f-chevalier",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. ''The Dutch Mona Lisa'' leads to '1999 — Chevalier's novel'."
+  },
+  {
+   "from": "f-chevalier",
+   "to": "f-film",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '1999 — Chevalier's novel' leads to '2003 — the film'."
+  },
+  {
+   "from": "f-film",
+   "to": "f-earlier",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2003 — the film' leads to 'Before Chevalier — poems and Morazzoni'."
+  },
+  {
+   "from": "f-earlier",
+   "to": "f-stage",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. 'Before Chevalier — poems and Morazzoni' leads to '2008 — the stage play'."
+  },
+  {
+   "from": "f-stage",
+   "to": "f-banksy",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2008 — the stage play' leads to '2014 — Banksy's pierced eardrum'."
+  },
+  {
+   "from": "f-banksy",
+   "to": "f-erizku",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2014 — Banksy's pierced eardrum' leads to 'Erizku's answer, 2009'."
+  },
+  {
+   "from": "f-erizku",
+   "to": "f-my-girl",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. 'Erizku's answer, 2009' leads to '2023 — My Girl with a Pearl'."
+  },
+  {
+   "from": "f-my-girl",
+   "to": "f-brain",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2023 — My Girl with a Pearl' leads to '2024 — the brain-response study'."
+  },
+  {
+   "from": "f-brain",
+   "to": "f-glue",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2024 — the brain-response study' leads to '27 October 2022 — the glue protest'."
+  },
+  {
+   "from": "f-glue",
+   "to": "f-icon",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '27 October 2022 — the glue protest' leads to 'The icon — merchandise and shorthand'."
+  },
+  {
+   "from": "f-dutch-mona",
+   "to": "f-film",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. ''The Dutch Mona Lisa'' also bears on '2003 — the film'."
+  },
+  {
+   "from": "f-chevalier",
+   "to": "f-earlier",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '1999 — Chevalier's novel' also bears on 'Before Chevalier — poems and Morazzoni'."
+  },
+  {
+   "from": "f-film",
+   "to": "f-stage",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2003 — the film' also bears on '2008 — the stage play'."
+  },
+  {
+   "from": "f-earlier",
+   "to": "f-banksy",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. 'Before Chevalier — poems and Morazzoni' also bears on '2014 — Banksy's pierced eardrum'."
+  },
+  {
+   "from": "f-stage",
+   "to": "f-erizku",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2008 — the stage play' also bears on 'Erizku's answer, 2009'."
+  },
+  {
+   "from": "f-banksy",
+   "to": "f-my-girl",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2014 — Banksy's pierced eardrum' also bears on '2023 — My Girl with a Pearl'."
+  },
+  {
+   "from": "f-erizku",
+   "to": "f-brain",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. 'Erizku's answer, 2009' also bears on '2024 — the brain-response study'."
+  },
+  {
+   "from": "f-my-girl",
+   "to": "f-glue",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2023 — My Girl with a Pearl' also bears on '27 October 2022 — the glue protest'."
+  },
+  {
+   "from": "f-brain",
+   "to": "f-icon",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. '2024 — the brain-response study' also bears on 'The icon — merchandise and shorthand'."
+  },
+  {
+   "from": "f-icon",
+   "to": "f-dutch-mona",
+   "why": "Neighbours on the Fame ring — the celebrity's chronology. The ring closes: 'The icon — merchandise and shorthand' returns to ''The Dutch Mona Lisa''."
+  },
+  {
+   "from": "q-who",
+   "to": "q-pearl",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'Who was she?' leads to 'What is the earring?'."
+  },
+  {
+   "from": "q-pearl",
+   "to": "q-date",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'What is the earring?' leads to 'When exactly was she painted?'."
+  },
+  {
+   "from": "q-date",
+   "to": "q-dissius",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'When exactly was she painted?' leads to 'Is she lot 38?'."
+  },
+  {
+   "from": "q-dissius",
+   "to": "q-camera",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'Is she lot 38?' leads to 'Did Vermeer use a camera obscura?'."
+  },
+  {
+   "from": "q-camera",
+   "to": "q-curtain",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'Did Vermeer use a camera obscura?' leads to 'What did the room of the picture look like?'."
+  },
+  {
+   "from": "q-curtain",
+   "to": "q-count",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'What did the room of the picture look like?' leads to 'How many Vermeers are there?'."
+  },
+  {
+   "from": "q-count",
+   "to": "q-why",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'How many Vermeers are there?' leads to 'Why her?'."
+  },
+  {
+   "from": "q-who",
+   "to": "q-date",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'Who was she?' also bears on 'When exactly was she painted?'."
+  },
+  {
+   "from": "q-pearl",
+   "to": "q-dissius",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'What is the earring?' also bears on 'Is she lot 38?'."
+  },
+  {
+   "from": "q-date",
+   "to": "q-camera",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'When exactly was she painted?' also bears on 'Did Vermeer use a camera obscura?'."
+  },
+  {
+   "from": "q-dissius",
+   "to": "q-curtain",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'Is she lot 38?' also bears on 'What did the room of the picture look like?'."
+  },
+  {
+   "from": "q-camera",
+   "to": "q-count",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'Did Vermeer use a camera obscura?' also bears on 'How many Vermeers are there?'."
+  },
+  {
+   "from": "q-curtain",
+   "to": "q-why",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. 'What did the room of the picture look like?' also bears on 'Why her?'."
+  },
+  {
+   "from": "q-why",
+   "to": "q-who",
+   "why": "Neighbours on the Open Questions ring — the file that stays open. The ring closes: 'Why her?' returns to 'Who was she?'."
+  },
+  {
+   "from": "p-gaze",
+   "to": "k-eyelashes",
+   "why": "The gaze's missing lashes are the Making ring's finding: painted in brown, faded past sight."
+  },
+  {
+   "from": "p-background",
+   "to": "k-curtain",
+   "why": "The dark ground is the curtain, aged: the Painting ring shows the void, the Making ring recovers the cloth."
+  },
+  {
+   "from": "p-pearl",
+   "to": "k-pearl-illusion",
+   "why": "The pearl as seen and the pearl as painted are two different objects; the Spotlight joins them."
+  },
+  {
+   "from": "p-pearl",
+   "to": "k-pearl-material",
+   "why": "What the drop looks like raises what it was: pearl, glass, or tin — the material argument starts here."
+  },
+  {
+   "from": "p-pearl",
+   "to": "q-pearl",
+   "why": "The painting's namesake is an open question: the earring's substance cannot be tested, only argued."
+  },
+  {
+   "from": "p-turban",
+   "to": "k-ultramarine",
+   "why": "The scarf's blue is the pigment story: Afghan lapis, ground and layered, more valuable than gold."
+  },
+  {
+   "from": "p-light",
+   "to": "k-camera",
+   "why": "The light's photographic softness is the camera-obscura debate's Exhibit A."
+  },
+  {
+   "from": "p-signature",
+   "to": "q-date",
+   "why": "A monogram without a date: the signature authenticates the hand and leaves the year to argument."
+  },
+  {
+   "from": "p-title",
+   "to": "f-chevalier",
+   "why": "The modern title named the novel: Chevalier's book took the pearl's name the 1990s had settled."
+  },
+  {
+   "from": "p-scale",
+   "to": "f-icon",
+   "why": "Enlargement is the fame's medium: a 44.5-centimetre canvas living at billboard scale."
+  },
+  {
+   "from": "m-patron",
+   "to": "j-ruijven",
+   "why": "The patrons are the provenance: the Girl's probable first home is the Van Ruijven household."
+  },
+  {
+   "from": "m-patron",
+   "to": "t-magdalena",
+   "why": "The patronage reconstruction carries the Magdalena claim: no Van Ruijven household, no candidate."
+  },
+  {
+   "from": "m-rediscovery",
+   "to": "j-1881",
+   "why": "The rediscovery made the rescue possible: des Tombe bid in the climate Waagen and Thoré-Bürger created."
+  },
+  {
+   "from": "m-obscurity",
+   "to": "j-silence",
+   "why": "The painter's eclipse and the picture's silence are the same two centuries, told from two sides."
+  },
+  {
+   "from": "m-slow",
+   "to": "q-count",
+   "why": "The slow output is why the count is arguable: three dozen pictures leave room for a disputed margin."
+  },
+  {
+   "from": "t-model",
+   "to": "k-eyelashes",
+   "why": "A model sat: the recovered lashes are the studio evidence — an observed face, not a formula."
+  },
+  {
+   "from": "t-model",
+   "to": "k-changes",
+   "why": "The moved ear is the sitting's other trace: Vermeer adjusted the picture to the face in front of him."
+  },
+  {
+   "from": "t-griet",
+   "to": "f-chevalier",
+   "why": "Griet belongs to both rings: the novel invented her, and the invention now haunts the genre's correction."
+  },
+  {
+   "from": "t-maria",
+   "to": "q-who",
+   "why": "Maria is the master question's oldest candidate: proposed, disputed as anachronism, unproven."
+  },
+  {
+   "from": "t-magdalena",
+   "to": "q-who",
+   "why": "Magdalena is the master question's newest candidate: fully argued, document-free, contested."
+  },
+  {
+   "from": "t-costume",
+   "to": "j-dissius",
+   "why": "'Antique dress' is the costume's documentary echo: the 1696 catalogue sold her by her clothes."
+  },
+  {
+   "from": "t-others",
+   "to": "q-dissius",
+   "why": "The sibling tronies compete for the sale's descriptions: lot 38 cannot be assigned by costume alone."
+  },
+  {
+   "from": "t-others",
+   "to": "q-count",
+   "why": "The Flute's disputed attribution is the count question wearing a tronie's face."
+  },
+  {
+   "from": "k-spotlight",
+   "to": "j-condition",
+   "why": "The Spotlight doubled as a condition census: the fragile survivor, mapped for future comparison."
+  },
+  {
+   "from": "k-1994",
+   "to": "k-spotlight",
+   "why": "1994 cleaned her; 2018 read her without touching her: the two campaigns are one conservation story."
+  },
+  {
+   "from": "k-curtain",
+   "to": "q-curtain",
+   "why": "The curtain's recovery poses the reconstruction question: how green was the room of the picture?"
+  },
+  {
+   "from": "k-camera",
+   "to": "q-camera",
+   "why": "The Making ring files the debate's evidence; the Questions ring keeps its verdict open."
+  },
+  {
+   "from": "j-destombe",
+   "to": "j-home",
+   "why": "The bequest's logic completes in 2014: the museum that received her by gift finally refused to lend her."
+  },
+  {
+   "from": "j-rijks",
+   "to": "f-my-girl",
+   "why": "Her Amsterdam absence created the My Girl moment: the public's versions held her frame."
+  },
+  {
+   "from": "j-mauritshuis",
+   "to": "f-glue",
+   "why": "The glazing that the glue protest tested is the Mauritshuis's keeping made visible."
+  },
+  {
+   "from": "f-banksy",
+   "to": "f-icon",
+   "why": "The pierced eardrum is the icon at street scale: one swapped detail, and the whole world reads it."
+  },
+  {
+   "from": "f-brain",
+   "to": "p-gaze",
+   "why": "The 2024 study measured the gaze's loop — eyes, mouth, pearl — that the Painting ring describes."
+  },
+  {
+   "from": "f-dutch-mona",
+   "to": "q-why",
+   "why": "The nickname is the why-question in shorthand: fame measured against the one more famous face."
+  },
+  {
+   "from": "q-who",
+   "to": "t-notportrait",
+   "why": "The question and its correction face each other: she has no name because the genre kept none."
+  }
+ ]
+}
