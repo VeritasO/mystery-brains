@@ -1,0 +1,1280 @@
+{
+ "format": "sphere-brain",
+ "sbf": "1.0",
+ "category": "art",
+ "title": "THE KISS BRAIN — Gustav Klimt's golden embrace: the painting, the maker, the gold, the couple, and the questions that will not close, as one map",
+ "authored": "2026-12-05",
+ "author": "Nyx (Muse Spark)",
+ "directed_by": "Adrian '80' Gibson",
+ "preamble": "This brain organises the documented record of The Kiss (Der Kuss, first shown as Liebespaar — Lovers), painted by Gustav Klimt in 1908–09 at the height of his Golden Phase and held since its purchase — before it was even finished — by the gallery now called the Österreichische Galerie Belvedere in Vienna. It maps the painting itself, the maker, the gold and where it came from, the couple in the picture and the couple they are said to be, the painting's short journey from exhibition wall to national shrine, its enormous fame, and the questions that remain open. Where the record is a claim, a reading, or a debate, the point says so in its first lines, and names who claims and who disputes. Klimt never named his models and never explained his painting; this brain files that silence as a fact, not a gap to be filled by invention.",
+ "core": {
+  "id": "core",
+  "title": "The embrace the state bought unfinished",
+  "date": "1908-07-10",
+  "text": "In the summer of 1908, at the Vienna Kunstschau, a square canvas of gold hung at the best place in Gustav Klimt's room, facing the door. It showed a man and a woman kneeling in a flower meadow at the edge of a drop, wrapped in a single golden aureole, his cheek pressed to hers — and its lower left corner was not yet painted. On 10 July 1908, while the exhibition still ran, the committee of Vienna's Moderne Galerie voted to buy it for 25,000 crowns, the highest price the gallery had ever paid a living artist. Klimt took it back to his studio, repainted more than the unfinished corner — the X-rays show a beard painted out, legs lengthened, a cloak's hem reworked — and delivered the finished picture on 22 July 1909, by then renamed: Lovers had become The Kiss. It has never had a private owner. It is Austria's most famous painting, reproduced beyond counting, and it still hangs in the Belvedere in Vienna, inventory number 912. Almost everything about it that matters most is contested or unexplained: who the lovers are, whether the man is Klimt himself, what the embrace means — surrender, union, or farewell — and what its patterns say. Klimt, who kept no diary of his work and explained nothing, left the gold to speak. This sphere maps the whole file: the painting, the maker, the gold, the couple, the journey, the fame, and the open questions."
+ },
+ "rings": [
+  {
+   "id": "painting",
+   "name": "The Painting",
+   "title": "The Painting"
+  },
+  {
+   "id": "maker",
+   "name": "The Maker",
+   "title": "The Maker"
+  },
+  {
+   "id": "gold",
+   "name": "The Gold",
+   "title": "The Gold"
+  },
+  {
+   "id": "couple",
+   "name": "The Couple",
+   "title": "The Couple"
+  },
+  {
+   "id": "journey",
+   "name": "The Journey",
+   "title": "The Journey"
+  },
+  {
+   "id": "fame",
+   "name": "The Fame",
+   "title": "The Fame"
+  },
+  {
+   "id": "questions",
+   "name": "The Open Questions",
+   "title": "The Open Questions"
+  }
+ ],
+ "memories": [
+  {
+   "id": "pnt-square",
+   "ring": "painting",
+   "title": "The square itself — 180 by 180",
+   "date": "1908-06-01",
+   "text": "The Kiss is an exact square: 180 by 180 centimetres of primed canvas, oil paint and metal leaf, held by the Österreichische Galerie Belvedere in Vienna as inventory number 912. The square is not a neutral choice. It refuses the landscape's horizon and the portrait's upright; there is no direction in the picture except inward, toward the embrace at its centre. Klimt used the square format across his landscapes of the same years, and here it makes the canvas read as an object — an icon panel, a plaque, a shrine — before it reads as a window. Everything the painting is famous for happens inside that uncompromising geometry: two figures, one field of gold, a strip of flowers, and nowhere else for the eye to go."
+  },
+  {
+   "id": "pnt-embrace",
+   "ring": "painting",
+   "title": "The embrace",
+   "date": "1908-06-01",
+   "text": "A man and a woman kneel together, their bodies entwined inside elaborate robes, against a flat golden ground. The man's face is turned away from us, bent down to press a kiss to the woman's cheek; his hands cradle her face. Her eyes are closed, her face turned up toward the kiss, one arm draped around his neck, her other hand resting over his. The Belvedere's own description, carried by Google Arts & Culture, states the choreography plainly, and the painting states nothing else: no setting, no story, no witnesses. What the embrace means — union, surrender, a last moment before loss — has been argued ever since, and the arguments are filed on the Open Questions ring as readings, not findings."
+  },
+  {
+   "id": "pnt-mans-pattern",
+   "ring": "painting",
+   "title": "The man's rectangles",
+   "date": "1908-06-01",
+   "text": "The man's half of the shared golden garment is covered in hard-edged rectangles and bars in black, white and grey — a severe, architectural ornament laid over gold leaf, the pattern painted on top of the metal. The contrast with the woman's side is systematic and cannot be accidental: where the figures meet, two vocabularies of decoration run up against each other along a visible seam. The standard reading takes the rectangles as masculine — order, structure, the made world — against her circles and flowers. That reading is an interpretation, and this brain files it as one: Klimt never wrote down what either pattern meant, and the Open Questions ring keeps the point open."
+  },
+  {
+   "id": "pnt-womans-pattern",
+   "ring": "painting",
+   "title": "The woman's circles and flowers",
+   "date": "1908-06-01",
+   "text": "The woman's dress blooms: circles, ovals, spirals and flower forms in warmer colours, her garment continuous with the meadow she kneels in, as if the flowers had climbed onto her body. Set against the man's black-and-white rectangles, her ornament is organic where his is geometric — the contrast on which the painting's most repeated interpretation rests, the masculine and the feminine told apart by pattern alone while the bodies merge into one silhouette. Some recent readings have gone further, comparing her concentric red discs to red blood cells; that is filed here as a reading in the literature, not a documented intention. Klimt left no key to his ornament. The patterns are facts; their meanings are arguments."
+  },
+  {
+   "id": "pnt-meadow",
+   "ring": "painting",
+   "title": "The flower meadow",
+   "date": "1908-06-01",
+   "text": "Beneath the couple runs a dense carpet of small flowers — violet, blue, yellow and white blooms on green stems, painted with a naturalist's care that sets them apart from the flat gold around them. The meadow occupies only part of the canvas's foot and breaks off at a sharp edge; green tendrils trail down the woman's legs, tying her body to the ground she kneels on. The flowers are among the passages Klimt reworked after the 1908 exhibition: in Moriz Nähr's photograph of the unfinished canvas they grow in separate clumps; in the finished painting they have merged into one continuous carpet. The meadow is the painting's only piece of earth — everything else is gold, cloth, and skin."
+  },
+  {
+   "id": "pnt-cliff",
+   "ring": "painting",
+   "title": "The edge — her toes curl over it",
+   "date": "1908-06-01",
+   "text": "The meadow does not fade out; it stops. At its right-hand edge the ground falls away into the golden void, and the woman's bare feet stand exactly on that edge, her toes curled downward over it. It is the painting's quietest and most unsettling detail: the lovers kneel on a ledge, and beyond the ledge there is nothing — no landscape, no depth, only gold. Readings of the picture divide on this edge. For the union reading it is a flowered pedestal, the world reduced to a stage for love; for the farewell reading it is a precipice, and the embrace happens at the brink of a fall. Both are interpretations. The toes, and the drop, are facts of the paint."
+  },
+  {
+   "id": "pnt-flesh",
+   "ring": "painting",
+   "title": "Faces and hands — the painted flesh",
+   "date": "1908-06-01",
+   "text": "Amid all the metal, the living passages are oil paint handled in the academic manner Klimt never abandoned: the woman's face in profile with closed eyes, the man's hands cupping her jaw, her hand over his, hair bound with flowers and vines. The Belvedere's technical account describes the method — the couple and the meadow drawn in graphite on the pale ground, the metal leaf laid everywhere except the skin, the hair, the coloured flowers and the meadow. The effect is the painting's engine: real flesh, modelled and warm, emerging from a field that is not flesh at all but hammered metal and pattern. The contrast is why reproductions fail it — print flattens the gold, and the faces lose the foil that makes them glow."
+  },
+  {
+   "id": "pnt-aureole",
+   "ring": "painting",
+   "title": "One silhouette — the golden aureole",
+   "date": "1908-06-01",
+   "text": "The couple share a single enveloping form: a golden aureole or cloak that wraps both bodies into one silhouette, so that ornament, not outline, tells you where one figure ends and the other begins. Against the darker, flake-scattered gold of the background, the aureole reads as a halo enlarged to hold two people — the visual source of the painting's most durable description, a secular icon: the forms of sacred art, the gold ground and the frontal stillness of a Byzantine panel, put to the service of earthly love. Whether Klimt intended that sacrilege or that sanctification is not recorded. What is visible is the borrowing, and the borrowing is the picture's central device."
+  },
+  {
+   "id": "pnt-titles",
+   "ring": "painting",
+   "title": "Two titles — Lovers, then The Kiss",
+   "date": "1909-10-01",
+   "text": "The painting has had two names. At the Kunstschau of 1908 it was exhibited as Liebespaar — Lovers, or The Lovers — a generic title that names a subject, not a moment. It was delivered to the Moderne Galerie in July 1909 still under that title; the name Der Kuss, The Kiss, appears for the first time in a supplement to the gallery's catalogue in the autumn of 1909. The Belvedere's collection record carries both: The Kiss (Lovers). The renaming matters to the record because it fixed the picture's reading at its most specific point — not the couple, but the act, the instant of the kiss itself — and it is under the second name that the painting conquered the world. The first name survives in the scholarship, a reminder that the icon was once just a pair of lovers."
+  },
+  {
+   "id": "pnt-unfinished",
+   "ring": "painting",
+   "title": "The unfinished canvas of 1908",
+   "date": "1908-06-01",
+   "text": "The Kiss was first shown unfinished, and the evidence survives. A photograph taken during the Kunstschau by Moriz Nähr — Klimt's friend and the era's great photographer of Viennese art — records the canvas with unpainted patches, above all in the lower left corner. A note in the state's purchase file says the same in words: the lower left corner was not yet complete. The unfinished state is not an embarrassment in the record but a hinge of it: the Austrian state bought the picture in that condition, at a record price, on the strength of what was already there. Everything about the painting's later perfection — its air of inevitability — was achieved after it had already been sold."
+  },
+  {
+   "id": "pnt-revisions",
+   "ring": "painting",
+   "title": "The revisions of 1908–09 — what the X-rays show",
+   "date": "1909-07-22",
+   "text": "Between the exhibition and the delivery, Klimt changed more than the unfinished corner. The Belvedere's comparison of Nähr's photograph with the finished canvas, supported by X-radiography, lists the revisions: the meadow's separate flower clumps evened into a continuous carpet; the zigzag pattern at the hem of the man's cloak reworked; the woman's outline strengthened against the aureole; and her lower legs lengthened by several centimetres — a correction the X-rays make plain, and one you can still catch with the naked eye, where her toes push past the aureole's wavy border onto ground already gilded, the meadow extended to meet them. The first version's man, the Belvedere's account notes, had a beard, as Klimt did; the finished man is clean-shaven. Why Klimt made each change is nowhere recorded. In 2018 the Belvedere's conservators published a digital reconstruction of the first version from the X-ray and infrared evidence."
+  },
+  {
+   "id": "pnt-motif",
+   "ring": "painting",
+   "title": "The motif before the painting",
+   "date": "1905-01-01",
+   "text": "The embracing couple was not invented for this canvas. Klimt had been working the motif for years: in the Beethoven Frieze of 1902 an embracing pair closes the frieze's journey — 'this kiss to the whole world' — and in Fulfilment, his design of about 1905–09 for the Stoclet Frieze in Brussels, a couple locks in the same enveloping embrace beneath the Tree of Life. The Kiss takes that recurring figure off the wall and out of the programme, strips away the allegory around it, and gives it a whole square canvas of gold to itself. The Gold ring carries the friezes in their places; the point here is the genealogy: the most famous embrace in modern art was a motif its maker had already used twice, at architectural scale, before he made it a painting."
+  },
+  {
+   "id": "mkr-birth",
+   "ring": "maker",
+   "title": "Born 1862 — the gold engraver's son",
+   "date": "1862-07-14",
+   "text": "Gustav Klimt was born on 14 July 1862 in Baumgarten, then a village outside Vienna, the second of seven children of Ernst Klimt, a gold engraver who had come from Bohemia, and Anna Klimt, née Finster, who had hoped for a life in music. The family was poor and remained so; the father struggled for work. The facts of the cradle matter to this brain for one documented reason: the most famous user of gold leaf in modern painting grew up in a house where precious metal was a trade, not a metaphor. His younger brother Georg became a metalworker; the craft knowledge behind the Golden Phase was, in part, a family inheritance."
+  },
+  {
+   "id": "mkr-school",
+   "ring": "maker",
+   "title": "The Kunstgewerbeschule, 1876–1883",
+   "date": "1876-01-01",
+   "text": "At fourteen, Klimt won a place at Vienna's Kunstgewerbeschule, the School of Applied Arts attached to the Austrian Museum of Art and Industry, and studied there from 1876 to 1883, trained as an architectural and decorative painter. The school was a craftsman's academy, not a fine-art one: its business was design for buildings, objects and industry. Klimt's whole later career is legible in that training — the fusion of painting with ornament, the comfort with goldsmith's and mosaicist's techniques, the refusal to separate 'art' from 'craft' that the Secession would make a programme. His brother Ernst followed him to the school in 1877, and there Klimt met Franz Matsch, the third member of the partnership that launched him."
+  },
+  {
+   "id": "mkr-company",
+   "ring": "maker",
+   "title": "The Künstler-Compagnie — ceilings for the empire",
+   "date": "1888-01-01",
+   "text": "Before he was a rebel, Klimt was an establishment success. With his brother Ernst and Franz Matsch he formed the Künstler-Compagnie, the Artists' Company, which through the 1880s won commissions to decorate the great new buildings of imperial Vienna — murals and ceilings for theatres in the provinces and, in the capital, work in the Burgtheater and the Kunsthistorisches Museum, executed in the approved academic manner. In 1888 the Emperor Franz Joseph awarded Klimt the Golden Order of Merit for his Burgtheater work. The point is filed because the later scandal needs its contrast: the painter the university professors would denounce as a pornographer had been, a decade earlier, the state's own decorated decorator."
+  },
+  {
+   "id": "mkr-1892",
+   "ring": "maker",
+   "title": "1892 — the year of two deaths",
+   "date": "1892-12-01",
+   "text": "In 1892 Klimt's father died, and in December of the same year his brother Ernst died too, leaving a young widow, Helene — born a Flöge — and a baby daughter, for whom Klimt became guardian. The Artists' Company dissolved. Klimt, thirty years old, was now financially responsible for two households, and biographers have long read the double blow as the hinge of his life: the conventional career cracks, the personal style begins. The family consequence matters as much to this brain as the artistic one — it was Ernst's marriage that had bound the Klimts to the Flöges, and Ernst's death that made Gustav a permanent presence in the Flöge house, where Emilie, Helene's younger sister, was eighteen. The Couple ring picks the thread up there."
+  },
+  {
+   "id": "mkr-secession",
+   "ring": "maker",
+   "title": "1897 — the Secession",
+   "date": "1897-04-03",
+   "text": "In 1897 Klimt led the breakaway that remade Viennese art. He and a circle of fellow artists resigned from the conservative Association of Austrian Artists and founded the Vienna Secession, with Klimt as its first president. The Secession's programme — its own exhibition building, Joseph Maria Olbrich's white temple crowned with a golden laurel dome, its journal Ver Sacrum, its motto 'to every age its art, to art its freedom' — was to open Vienna to modern art from abroad and free young artists from the official salon. Its first exhibition in 1898 drew tens of thousands. Klimt soon resigned the presidency to concentrate on painting, but the Secession remained the frame of his public life until he broke with it, too, in 1905."
+  },
+  {
+   "id": "mkr-faculty",
+   "ring": "maker",
+   "title": "The Faculty Paintings — the commission",
+   "date": "1900-01-01",
+   "text": "In 1894 the state commissioned Klimt and Matsch to paint the ceiling of the Great Hall of the University of Vienna; Klimt's share was three allegories — Philosophy, Medicine and Jurisprudence. What he delivered, beginning with Philosophy in 1900, was nothing the university expected: drifting, entangled naked humanity, ageing and pregnant bodies suspended in void, allegory turned pessimistic and erotic. Professors petitioned against the paintings; critics called them indecent and ugly; others defended them as daring — Philosophy took a gold medal at the Paris World Exhibition of 1900. The university never installed them. The scandal is the making of the modern Klimt in the standard account: after it, the state's decorator became its problem, and then its exile."
+  },
+  {
+   "id": "mkr-faculty-end",
+   "ring": "maker",
+   "title": "The fee returned — and the fire of 1945",
+   "date": "1945-05-08",
+   "text": "Klimt ended the Faculty affair on his own terms: he returned the commission fee, kept the three paintings, and accepted no more public commissions. Philosophy, Medicine and Jurisprudence passed through private hands and exhibitions, and in the Second World War were stored, with other Klimt works, at Schloss Immendorf in Lower Austria for safety. In May 1945, in the war's last days, the castle burned — retreating German forces set it alight, in the standard account — and the Faculty Paintings were destroyed with the other works stored there. They survive only in black-and-white photographs and preparatory studies. The loss frames The Kiss by contrast: the painting the state bought in 1908 sat out the same war evacuated from Vienna, in state custody, and survived. One Klimt was burned as a refugee; the other came home to a shrine."
+  },
+  {
+   "id": "mkr-split",
+   "ring": "maker",
+   "title": "1905 — leaving the Secession; the road to the Kunstschau",
+   "date": "1905-01-01",
+   "text": "In 1905 the Secession split over money and the place of a commercial gallery, and Klimt left with his closest allies — the so-called Klimt Group — resigning from the movement he had founded eight years earlier. The break freed and exposed him: no institution, no salon, only patrons and his own exhibitions. Three years later he and Josef Hoffmann organised the Kunstschau Wien of 1908, a vast temporary exhibition on the site where the Konzerthaus now stands, built in record time as the Klimt Group's answer to Vienna. Klimt's room at the Kunstschau was the show's centre of gravity — and at its end wall, facing the entrance, hung the unfinished Lovers. The Journey ring tells what the state did next; the point here is the road: without the split of 1905 there is no Kunstschau, and without the Kunstschau no purchase."
+  },
+  {
+   "id": "mkr-patrons",
+   "ring": "maker",
+   "title": "The patrons — society portraits and private money",
+   "date": "1907-01-01",
+   "text": "After the Faculty scandal, Klimt's living came from private patrons — above all the wealthy, largely Jewish industrial families of Vienna, who commissioned the portraits of women that became his signature: Adele Bloch-Bauer, painted twice for her husband Ferdinand; Serena Lederer; Elisabeth Bachofen-Echt; Eugenia Primavesi. The Belvedere's purchase note for The Kiss gives the market's scale from the buyer's side: Klimt's celebrated portraits of women fetched around 15,000 crowns, his landscapes up to 9,000 — and the unfinished Lovers was priced at 25,000. The portraits were not a sideline to the 'real' work. In the Golden Phase the portrait and the allegory are the same painting wearing different names, and Adele Bloch-Bauer I, finished in 1907, is The Kiss's only true sibling."
+  },
+  {
+   "id": "mkr-landscapes",
+   "ring": "maker",
+   "title": "The Attersee summers — the landscapes",
+   "date": "1900-01-01",
+   "text": "From 1900 to 1916 Klimt spent his summers with the Flöge family on the Attersee in the Salzkammergut, and there, away from the studio and the patrons, he painted the lake and its shores — the square-format landscapes that form a second, quieter oeuvre beside the portraits and allegories. The routine is documented in his correspondence: early painting, meals, walking, rowing. The landscapes matter to this brain twice over. They are where the square canvas became his habit — The Kiss's format is a landscape painter's format — and they are the ground of the Attersee reading of The Kiss itself: the Belvedere's own storytelling has wondered whether the painting's flower meadow is the Attersee shore. That suggestion is filed, labelled, on the Open Questions ring."
+  },
+  {
+   "id": "mkr-late",
+   "ring": "maker",
+   "title": "The late work — after the gold",
+   "date": "1913-01-01",
+   "text": "The Golden Phase closed around 1909–10, and Klimt's last decade loosened its grip: the ornament thins, the colour cools and brightens by turns, and the subjects turn toward landscape, gardens, and women painted with a new directness — The Three Ages of Woman had already won him first prize at Rome in 1911, and works like The Maiden (1913) and the unfinished Bride and Adam and Eve of 1917–18 show a painter still changing at fifty-five. He was made an honorary member of the academies of Vienna and Munich in 1917. The late work was long overshadowed by the gold; the modern revival of his reputation has restored it to view. But it is the measure of The Kiss's gravity that even a full late oeuvre orbits it: the world knows one Klimt painting first, and it is the golden one."
+  },
+  {
+   "id": "mkr-death",
+   "ring": "maker",
+   "title": "Death — 6 February 1918",
+   "date": "1918-02-06",
+   "text": "In January 1918 Klimt suffered a stroke that left him partly paralysed; in hospital he contracted pneumonia, in the season of the influenza pandemic, and died in Vienna on 6 February 1918, aged fifty-five, leaving several works unfinished on their easels. He never married. He was buried in the Hietzing cemetery; Egon Schiele, his protégé, who would die the same year, drew him on his deathbed. Klimt left no diary of his art, almost no statements about his paintings, and no explanation of The Kiss — the silence that the Open Questions ring is built on. What he is reported to have asked for at the end belongs to the Couple ring: Emilie."
+  },
+  {
+   "id": "gld-phase",
+   "ring": "gold",
+   "title": "The Golden Phase, c. 1899–1910",
+   "date": "1907-01-01",
+   "text": "The Kiss is the crowning work of the period Klimt scholarship calls the Golden Phase — roughly 1899 to 1910, the years in which he set naturalistically painted faces and bodies against flat grounds of real gold and silver leaf, dense with pattern. It produced the Beethoven Frieze, Danaë, Hope II, the Portrait of Adele Bloch-Bauer I and The Kiss itself. The phase was not a gimmick laid over his painting; it was the resolution of everything his training held — the goldsmith's craft of his father's house, the decorative programme of the Kunstgewerbeschule, the Secession's union of the arts — into a single surface. When it ended, around Judith II in 1909, the gold left his work as suddenly as it had come. The Kiss stands at the phase's exact summit: begun probably in 1907, sold in 1908, finished in 1909."
+  },
+  {
+   "id": "gld-craft",
+   "ring": "gold",
+   "title": "The goldsmith's inheritance",
+   "date": "1898-01-01",
+   "text": "Klimt's gold began at home. His father Ernst was a gold engraver; his brother Georg became a metalworker who made frames and mounts for Gustav's pictures; and the Kunstgewerbeschule trained its students across the crafts — drawing, painting, metalwork, mosaic. The early gold pictures announce the inheritance: Pallas Athene (1898) sets its goddess in a gold ground with a jewelled breastplate, and Judith I (1901) — the first of the great gold-leaf paintings — frames its sitter's ecstatic face in a choker of gold and a field of patterned metal. The craft point disciplines the symbolism: before gold meant anything in Klimt, it was a material he knew how to work, from a family that worked it. The Byzantine revelation of 1903 gave the craft its cathedral; it did not give him the craft."
+  },
+  {
+   "id": "gld-ravenna",
+   "ring": "gold",
+   "title": "Ravenna, 1903 — the Byzantine revelation",
+   "date": "1903-01-01",
+   "text": "In 1903 Klimt travelled to Ravenna, in Italy, and saw the sixth-century Byzantine mosaics of the basilica of San Vitale: the Emperor Justinian and the Empress Theodora with their courts, figures standing frontal and jewelled against solid gold fields, in a space with no depth at all. The Belvedere traces Klimt's gold to this encounter, and the mechanism is visible in everything he painted afterwards. The mosaics taught the lesson his mature work is built on: abolish the space behind a figure and the figure stops being a person in a room and becomes an icon — present, frontal, outside time. The Kiss's golden void, in which two lovers kneel nowhere, is San Vitale's gold translated from tesserae to leaf. Japanese prints and lacquer, Egyptian and Mycenaean ornament, and the patterned textiles of the Wiener Werkstätte fed the same style; Ravenna gave it its ground."
+  },
+  {
+   "id": "gld-materials",
+   "ring": "gold",
+   "title": "Real metal — gold, silver, platinum, brass",
+   "date": "1908-06-01",
+   "text": "The gold in The Kiss is not paint. The Belvedere's catalogue lists the figures' materials as gold leaf, silver leaf and platinum leaf with resin oil colours on primed canvas — real metal, hammered to sheets thinner than paper, the cool greys in the man's robe being different metals, not grey pigment. The background is humbler and cleverer: composition gold — brass leaf — glazed and scattered with flakes of metal. The distinction matters to the record and to the eye: in the room, the picture's surface is a piece of metalwork that answers the light as you move, which is why the painting must be met in Vienna and why every reproduction, however fine, is a translation into a poorer language. The Fame ring carries what that untranslatability did to its legend."
+  },
+  {
+   "id": "gld-technique",
+   "ring": "gold",
+   "title": "How it was built — leaf, glaze, and scattered flakes",
+   "date": "1909-07-22",
+   "text": "The Belvedere's conservator Stefanie Jahn has described the build-up layer by layer. Klimt drew the couple and the meadow in graphite on the pale primed canvas and fixed the drawing with a thin glaze. He then covered the canvas with wafer-thin brass leaf, leaving out only the skin, the hair, the coloured flowers of the woman's dress and the meadow. Over the brass went individual leaves of gold and platinum; over all the metal, a dark brown oil-resin glaze; and into that wet glaze he scattered countless tiny flakes of gold, platinum and brass — a method the Belvedere compares to maki-e, the Japanese lacquer technique of sprinkling metal powder onto a damp ground. Some ornament is built in low relief, so the surface catches light physically, not by illusion. The picture was not painted so much as manufactured — drawing, gilding, glazing — by a craftsman-painter working a process his father's trade would have recognised."
+  },
+  {
+   "id": "gld-judith",
+   "ring": "gold",
+   "title": "Judith I (1901) — the first gold icon",
+   "date": "1901-01-01",
+   "text": "Judith I, painted in 1901, is where the gold manner declares itself: the biblical heroine shown not with Holofernes' sword in triumph but in a trance of sensuality, her face modelled in soft oil paint against a gold field worked with archaic ornament, a heavy gold choker at her throat. Contemporaries were unsettled — some took her for Salome — and the picture announced the programme the decade would follow: sacred or mythic women remade as modern Viennese, flesh against metal, desire against decoration. The Kiss inherits the device whole and turns it from one figure to two: what Judith does alone against the gold, the lovers do together inside it."
+  },
+  {
+   "id": "gld-adele",
+   "ring": "gold",
+   "title": "Adele Bloch-Bauer I (1907) — the other golden icon",
+   "date": "1907-01-01",
+   "text": "Finished in 1907, the year The Kiss was probably begun, the Portrait of Adele Bloch-Bauer I is the Golden Phase's other summit: Adele seated, her face and hands emerging from a sea of golden ornament — spirals, triangles, Egyptian eyes — her dress and chair and ground dissolving into one patterned field, in oil, silver and gold on a 140-centimetre square. Commissioned by her husband Ferdinand, it took some three years and hundreds of preparatory drawings. The two paintings are siblings in every technical particular, and their fates divide the century between them: The Kiss stayed in Vienna and became a shrine; Adele was stolen by the Nazis, fought over in court for seven years, and sold in 2006 for the highest price ever then paid for a painting. The Fame ring carries that story; this point files the kinship."
+  },
+  {
+   "id": "gld-beethoven",
+   "ring": "gold",
+   "title": "The Beethoven Frieze (1902)",
+   "date": "1902-04-01",
+   "text": "For the Secession's Beethoven exhibition of 1902, Klimt painted a frieze around three walls of Olbrich's building: humanity's suffering, the hostile forces, and at the end, joy — an embracing couple beneath a choir of angels, illustrating the 'kiss to the whole world' of Schiller's ode as Beethoven set it. The frieze is the Golden Phase learning its language in public — gold, pattern, allegory at architectural scale — and it holds the first full statement of the embrace motif that The Kiss would later isolate. It was meant to be temporary and was preserved; removed, stored, restored, it is now on permanent view in the Secession building. The frieze's couple is a prophecy: six years later the same embrace, alone on a square of canvas, became the most famous painting in Austria."
+  },
+  {
+   "id": "gld-stoclet",
+   "ring": "gold",
+   "title": "The Stoclet Frieze — Fulfilment",
+   "date": "1905-01-01",
+   "text": "In 1905 the Belgian industrialist Adolphe Stoclet commissioned Klimt to design a mosaic frieze for the dining room of his Brussels palace, to be executed by the Wiener Werkstätte. The central panels — Expectation, a dancer, and Fulfilment, an embracing couple beneath the Tree of Life — carry the embrace motif to its most decorative extreme: the lovers entirely dissolved into pattern, two silhouettes in a garden of spirals and eyes. The designs were drawn across the same years as The Kiss, and the comparison is the point: in Brussels the embrace is one episode in a programme; in Vienna, on the Kunstschau wall, Klimt asked what happened if the episode was the whole picture. The Kiss is Fulfilment with the palace removed."
+  },
+  {
+   "id": "gld-flatness",
+   "ring": "gold",
+   "title": "Flatness — the icon's logic",
+   "date": "1908-06-01",
+   "text": "The Golden Phase's deepest device is not the gold but the flatness the gold enforces. A Byzantine mosaic has no perspective; its figures stand on the surface, frontal and weightless, and its gold ground is not a place but a condition — eternity, rendered as metal. Klimt imported the whole logic. In The Kiss there is no horizon, no recession, no air: the couple is pressed against the picture plane inside their aureole, and the only depth in the painting is the shallow ledge of the meadow. Critics of the Secession era attacked such flatness as decoration, a failure of painting; the century reversed the verdict. The flatness is what makes the image survive reproduction, poster and postage stamp — an icon is a picture designed, in effect, to be copied — and it is why the lovers read at a glance across a crowded room, or a crowded century."
+  },
+  {
+   "id": "gld-end",
+   "ring": "gold",
+   "title": "Judith II (1909) — the phase closes",
+   "date": "1909-01-01",
+   "text": "Judith II, painted in 1909 — the year The Kiss was delivered — is generally taken as the Golden Phase's closing act: the gold still present but the manner already turning, the figure elongated and claw-handed, the ornament hardening toward the expressionism of the next decade. After it, Klimt's work changes key — the landscapes deepen, the portraits loosen, and gold recedes to an accent. The phase had lasted about a decade and produced the works by which the world knows him. Its chronology gives The Kiss its precise historical position: not an early experiment and not a late summary, but the phase's final, fullest statement, finished in the same season the phase itself ended."
+  },
+  {
+   "id": "cpl-emilie",
+   "ring": "couple",
+   "title": "Emilie Flöge — the companion",
+   "date": "1904-01-01",
+   "text": "Emilie Louise Flöge (1874–1952) was a Viennese fashion designer and businesswoman, and Gustav Klimt's life companion — the closest relationship of his adult life, sustained from the early 1890s until his death in 1918. With her sisters Pauline and Helene she ran Schwestern Flöge, the Flöge Sisters' salon in the Casa Piccola on Mariahilfer Strasse, fitted out by the Wiener Werkstätte — a showcase for reform dress, the loose, uncorseted clothing that matched the Secession's design ideals, and a business she travelled to Paris and London to stock and study. Klimt introduced her to wealthy clients; she was at his side at official occasions; photographs show them together across twenty years. She never married. Whether she is also the woman in The Kiss is the question this ring circles — and does not close."
+  },
+  {
+   "id": "cpl-meeting",
+   "ring": "couple",
+   "title": "How they met — a marriage and a death",
+   "date": "1891-01-01",
+   "text": "The connection was made by family, not by art. In 1891 Emilie's elder sister Helene married Klimt's younger brother Ernst; the two families were joined. When Ernst died suddenly in December 1892, Gustav became guardian to Helene's baby daughter and a constant guest in the Flöge parents' house. Emilie was eighteen. From then on the record is continuous: summers with the Flöge family at the Attersee, Klimt designing dresses Emilie modelled, hundreds of postcards and letters, her presence beside him at the theatre and the opera. No document records a beginning to anything else. The relationship's exact nature is one of the genuine open questions of Klimt biography — filed as open on the Questions ring — but its duration and centrality are not in dispute: twenty-five years, until his death."
+  },
+  {
+   "id": "cpl-salon",
+   "ring": "couple",
+   "title": "Schwestern Flöge — the salon and reform dress",
+   "date": "1904-01-01",
+   "text": "In 1904 the three Flöge sisters opened their salon — an unusual enterprise for women of their class, undertaken as the family's pipe-making fortune declined. The salon sold conventional fashion to live, and championed reform dress as a cause: flowing, uncorseted garments, some designed by Klimt himself, photographed on Emilie at the Attersee in the summer of 1906. The collaboration cuts both ways in the record: Klimt the painter of ornamented women was also, through Emilie, a working fashion designer, and the patterned, enveloping garments of the Golden Phase portraits have a real address in Vienna where such dresses were cut and sold. The salon survived until 1938, when the Anschluss forced its closure. What Emilie kept of Klimt's — furniture, papers, keepsakes — was largely lost when her apartment burned in the last days of the Second World War, a loss the Open Questions ring counts."
+  },
+  {
+   "id": "cpl-letters",
+   "ring": "couple",
+   "title": "The correspondence — some 400 postcards and letters",
+   "date": "1909-02-27",
+   "text": "The paper trail of the relationship is large and, on its surface, unromantic. Nearly four hundred written documents from Klimt to Emilie survive — many of them postcards, brief notes about weather, health, travel and plans, the traffic of habitual intimacy rather than of passion. His last surviving letter to her dates from December 1917, weeks before his stroke. Scholars who have worked the correspondence note what it does not contain: no declaration, no description of a romantic relationship. Defenders of the lovers' reading answer that a correspondence conducted inside two watchful families would look exactly like this. Both observations are in the record; the letters support each side's prior, which is why they settle nothing. They are filed here as the relationship's chief document — voluminous, daily, and silent at the centre."
+  },
+  {
+   "id": "cpl-attersee",
+   "ring": "couple",
+   "title": "Summers at the Attersee",
+   "date": "1906-01-01",
+   "text": "From 1900 Klimt spent his summers with the Flöge family on the Attersee in the Salzkammergut — the long, documented idyll at the centre of their life together. Photographs from those summers show them boating, walking, and Emilie modelling the reform dresses in the garden; Klimt painted the lake's shores in his square landscapes, rows of poplars, gardens, the water's stillness. The Belvedere's own storytelling about The Kiss has reached for these summers: the flower meadow where the couple kneels might be the Attersee shore, the museum suggests, which would explain why the meadow ends so abruptly — a shoreline, not a cliff — and the trailing green stems might be water plants. The suggestion is attractive and unproven, and the Belvedere presents it as a possibility, not a finding. It is filed as a suggestion here, and as a question on the Questions ring."
+  },
+  {
+   "id": "cpl-brooch",
+   "ring": "couple",
+   "title": "The brooch of 1908 — 'Gustav' and 'Emilie'",
+   "date": "1908-08-01",
+   "text": "In the summer of 1908, while the unfinished Lovers hung at the Kunstschau, Klimt painted the embracing motif again in miniature — as a small brooch, inscribed with the names 'Gustav' and 'Emilie'. The Belvedere's digital catalogue reporting singles the brooch out as an intriguing clue about the personal significance of the motif: at the very moment the embrace became a state purchase, its maker was also giving it, in tiny form, to the woman he is said to have painted — signed with both their names. The brooch is the strongest single object in the identification debate, and its exact weight is still only a clue: it proves the motif was bound up with Emilie in Klimt's own gift-giving that summer. It does not state that the canvas's figures are portraits. Both halves of that sentence belong in the record."
+  },
+  {
+   "id": "cpl-identification",
+   "ring": "couple",
+   "title": "The leading identification — Klimt and Flöge (a claim)",
+   "date": "1908-06-01",
+   "text": "The most repeated identification of the lovers in The Kiss holds that the man is Klimt himself and the woman is Emilie Flöge. It is filed here as a CLAIM — the leading one, and unproven. The case for it: their twenty-five-year companionship; her presence throughout his work, with confirmed portraits of her from 1891 onward; the 1908 brooch binding the motif to her name; the man's dark hair and, in the first version, his beard — painted out before delivery — matching Klimt's own. The case is circumstantial throughout: no sitting, no letter, no statement by Klimt names either figure. Popular accounts often state the identification as fact. The Belvedere does not: its published position treats the question as open, and its Arts & Culture essay notes there is no evidence in any biographical source that Klimt intended to depict himself and his partner. Claimant and disputant are both named here, as the house discipline requires."
+  },
+  {
+   "id": "cpl-redhilda",
+   "ring": "couple",
+   "title": "The rival — 'Red Hilda'",
+   "date": "1907-01-01",
+   "text": "The chief alternative candidate for the woman is a professional model known only by her nickname, 'Red Hilda'. The argument rests on resemblance: the face in The Kiss is compared with the model of Klimt's Goldfish (1901–02), Danaë (1907–08) and Woman with Hat and Feather Boa (1909), works for which Red Hilda is held to have sat. The identification has its own weakness — it is built on likeness across idealised faces, the same kind of evidence that supports the Flöge claim, and Klimt's studio practice with models is thinly documented. The Alma Mahler suggestion, also in the literature, rests on still less and is noted by the standard references as unsupported by any evidence. The honest summary is the Belvedere's: the figures may not be portraits of anyone at all, but a general allegory of love — the title he gave it, Lovers, names no one."
+  },
+  {
+   "id": "cpl-nevermarried",
+   "ring": "couple",
+   "title": "Never married — the shape of the life",
+   "date": "1918-02-06",
+   "text": "Klimt never married and never lived with Emilie; he lived with his mother until her death in 1915, kept his own household, and fathered children — at least fourteen are credited to him in the biographical literature — with several other women, models among them. Emilie never married either. When Klimt died in 1918, Emilie was among his heirs, inheriting a share of his estate, and he is reported to have called for her after his stroke — 'Get Emilie', in the frequently retold account, which this brain files as reported, not documented. The arrangement baffled Vienna and still organises the argument: to one reading, a grand passion conducted in plain sight under the cover of family; to another, the deepest platonic partnership of his life. The documents support the partnership beyond doubt. The passion is the part they do not reach."
+  },
+  {
+   "id": "cpl-reexamined",
+   "ring": "couple",
+   "title": "The identification re-examined — modern scholarship",
+   "date": "2016-01-01",
+   "text": "Modern scholarship has not closed the identification; it has professionalised the doubt. The 2016 monograph on Klimt and Flöge by Sandra Tretter, Peter Weinhäupl and colleagues assembled the correspondence and the fashion record and left the relationship's nature open. Belvedere curator Alfred Weidinger argued in broadcast interviews against a simple portrait reading. And the Belvedere's own recent digital catalogue of its twenty-four Klimts — essays, conservation findings and archive material published openly — emphasises that no definitive evidence identifies the couple, and that the composition's symbolic nature argues against reading the figures as portraits of specific individuals, while still presenting the inscribed brooch as a genuine clue. The museum that owns the painting thus holds both ends of the argument at once: the object that most suggests Flöge, and the position that the question stays open. This brain follows the museum: leading identification, not a settled one."
+  },
+  {
+   "id": "jrn-nocommission",
+   "ring": "journey",
+   "title": "Painted without a commission",
+   "date": "1907-01-01",
+   "text": "The Kiss began as no one's order. The Belvedere records that Klimt painted it without a commission and probably began it in 1907 — a large, expensive, labour-heavy canvas undertaken on his own account, in a studio at Josefstädter Strasse 21 in Vienna's eighth district. That origin explains the painting's freedom: no patron's programme, no ceiling's architecture, no sitter to please. It also explains its risk. When it went to the Kunstschau in 1908 it was a speculation — the most ambitious statement of the Golden Phase, offered to the public unfinished, with its maker's reputation as its only collateral. What happened next converted the speculation into the safest asset in Austrian art."
+  },
+  {
+   "id": "jrn-kunstschau",
+   "ring": "journey",
+   "title": "The Kunstschau, 1908 — the best place in the room",
+   "date": "1908-06-01",
+   "text": "The Kunstschau Wien opened on 1 June 1908 and ran into November — a huge exhibition organised by Klimt, Josef Hoffmann and their circle on an empty lot where the Konzerthaus stands today, mounted at speed after the Secession split. The Belvedere records that Lovers hung in the place of honour in Klimt's room: at the centre of the end wall, facing the entrance, with The Three Ages of Woman opposite. It drew the room's attention from the first day, unfinished lower-left corner and all — the picture the show is remembered by. The exhibition was the Klimt Group's proof that it could out-stage the institution it had left; the painting was the proof's centrepiece."
+  },
+  {
+   "id": "jrn-purchase",
+   "ring": "journey",
+   "title": "10 July 1908 — bought before it was finished",
+   "date": "1908-07-10",
+   "text": "On 10 July 1908, while the Kunstschau still ran, the acquisition committee of the Moderne Galerie — the state gallery that is today's Belvedere — voted to buy Lovers, and the Ministry of Culture and Education paid: 25,000 crowns. The purchase file itself notes that the lower left corner was not yet complete. The price was the highest the gallery had ever paid for a work by a living artist. The transaction is the hinge of the painting's whole biography: a state museum buying an unfinished modern canvas off an exhibition wall, from an artist the state's own university had spent a decade denouncing. In one vote, the scandal of 1900 was answered by the purchase of 1908 — official Austria adopted the picture that became Austria's emblem, before the paint was dry."
+  },
+  {
+   "id": "jrn-price",
+   "ring": "journey",
+   "title": "What 25,000 crowns meant",
+   "date": "1908-07-10",
+   "text": "The Belvedere itself supplies the comparisons that make the price legible. For less than twice the sum, it notes, you could buy a furnished villa in the Salzkammergut, the empire's summer country; a cycling clubhouse built in the Prater in 1898 to Joseph Maria Olbrich's designs had cost 20,000 crowns. Against Klimt's own market the figure is starker: his celebrated portraits of women fetched around 15,000 crowns, his landscapes up to 9,000 — the unfinished Lovers stood well above both. Popular accounts add that the previous highest price paid for a painting in Austria was a small fraction of it. The number was a statement as much as a payment: the gallery was not merely acquiring a picture but crowning a painter, in public, at a record."
+  },
+  {
+   "id": "jrn-prague",
+   "ring": "journey",
+   "title": "The Prague hurry",
+   "date": "1908-07-10",
+   "text": "Why did Vienna move so fast on an unfinished picture? The Belvedere thinks it knows: the German section of the Moderne Galerie in Prague showed interest in the painting at almost the same moment, and the museum believes the rival claim is why the Vienna committee hurried its decision to 10 July. The detail is filed as the museum's own account of its motives — a 'thinks', not a document — but it is a revealing one. In 1908 the empire's galleries competed for its modern art across its crown lands, and The Kiss was nearly a Prague picture. The counterfactual is unprovable and irresistible: had the Prague interest landed first, Austria's national painting might have begun its life in Bohemia."
+  },
+  {
+   "id": "jrn-letter",
+   "ring": "journey",
+   "title": "The Attersee letter — a promise to finish",
+   "date": "1908-07-16",
+   "text": "Six days after the purchase, on 16 July 1908, Klimt wrote to the gallery from his summer holiday on the Attersee, promising to complete the painting as soon as the exhibition closed. The letter is a small, perfect document of the transaction's oddity: the state owned a picture its maker had taken on holiday from, and the completion of a record purchase waited on a summer at the lake. The ministry's file, meanwhile, carried its reminder that the lower left corner still needed work. When the Kunstschau closed in November, Klimt took the canvas back to his studio — and kept it for eight more months, changing, as the X-rays show, far more than the corner anyone had noted."
+  },
+  {
+   "id": "jrn-delivery",
+   "ring": "journey",
+   "title": "Delivered finished — 22 July 1909",
+   "date": "1909-07-22",
+   "text": "The Moderne Galerie received the finished painting on 22 July 1909, a year and twelve days after it had bought it unfinished. It arrived still titled Liebespaar; the new name, Der Kuss, followed in the gallery catalogue's supplement that autumn. With delivery, the painting's wandering effectively ended at the start of its life: from Klimt's studio to the state's gallery in one move, with no dealer, no private owner, no sale room in between — a provenance of two addresses. The revisions were inside it, invisible: the painted-out beard, the lengthened legs, the evened flowers. The most scrutinised surface in Austrian art entered its museum already carrying a first version beneath its skin, which only the X-rays of a later century would read."
+  },
+  {
+   "id": "jrn-home",
+   "ring": "journey",
+   "title": "The home — Moderne Galerie to the Belvedere",
+   "date": "1954-01-01",
+   "text": "The gallery that bought The Kiss was the Moderne Galerie, founded in 1903 and housed from 1911 in the Lower Belvedere; it became the Österreichische Galerie, and in time took the Belvedere's name itself. The painting's display history follows the institution's: moved within the palace complex as galleries were rebuilt, evacuated during the Second World War, and — after the Belvedere reopened — installed permanently in the Upper Belvedere in 1954, where it hangs today, the summit of the museum's Klimt rooms and the most visited object in the building. The palace is an eighteenth-century summer residence of Prince Eugene of Savoy; the painting a twentieth-century icon. Between them they form the standard image of Viennese art for the world: baroque stone outside, golden modernism within."
+  },
+  {
+   "id": "jrn-war",
+   "ring": "journey",
+   "title": "The war years — evacuated, and spared",
+   "date": "1945-01-01",
+   "text": "During the Second World War The Kiss was evacuated to a shelter outside Vienna, in the standard protection given to the state's greatest treasures, and it survived undamaged. The point earns its place by contrast. Other Klimts were not spared: the Faculty Paintings, stored at Schloss Immendorf, burned in May 1945 with the other works kept there — the Belvedere's own visitor literature counts the lost Klimts of that era in double figures — and Adele Bloch-Bauer I spent the war confiscated, hanging in the Belvedere itself under a false provenance. The Kiss's war was the quiet one of crates and country storage. It returned when the Belvedere reopened, and in 1954 took the permanent place it has held since. Survival, in this oeuvre, was partly custody: the state's painting was guarded as the state's treasure."
+  },
+  {
+   "id": "jrn-loans",
+   "ring": "journey",
+   "title": "The rare loans — and the door closing",
+   "date": "1997-01-01",
+   "text": "For a painting of its fame, The Kiss has barely travelled. The documented loans are few and famous: New York in 1986, Japan in 1989, Zurich in 1992, and Rome in 1997, for one week. It has not left Vienna since. The reasons are conservation's, not policy's alone: the surface is a skin of metal leaf and glaze, fragile under movement, vibration and changing air, and the institution treats the risk as unjustifiable — the most valuable object in its care is also among the most delicate. The consequence shapes the fame: unlike the Mona Lisa's century of touring copies and the original's rare processions, The Kiss waits, and the world must come to it. The pilgrimage is part of the cult — to see the gold, you go to Vienna."
+  },
+  {
+   "id": "jrn-noprivate",
+   "ring": "journey",
+   "title": "Never a private owner",
+   "date": "1909-07-22",
+   "text": "The Kiss has the shortest provenance in the history of famous paintings: painted without commission, exhibited once, bought by the state from the exhibition, delivered to the state gallery, held by its successor ever since. No private owner, no inheritance, no auction, no theft, no restitution claim — in an oeuvre, and an era, where Klimt's other masterpieces passed through confiscation, litigation and record sales, The Kiss's file is a single line. Inventory number 912. The simplicity is itself a fact of the fame: the painting belongs, in the plain legal sense it never left, to the public that queues to see it, and the question of what it would fetch — asked constantly — is the one question its biography makes meaningless. It is not for sale, at any price, because there is no seller. The Fame ring takes up what the world did with an image it could see everywhere and own nowhere."
+  },
+  {
+   "id": "fam-austria",
+   "ring": "fame",
+   "title": "Austria's most famous painting",
+   "date": "2000-01-01",
+   "text": "The Kiss is routinely described — by its own museum, by Austria's cultural institutions, and by the international press — as Austria's most famous painting, and as a national treasure. The status is institutional as well as popular: it is the centrepiece of the national gallery's Klimt collection, the image on the country's cultural self-presentation, the painting a state visit to Vienna is expected to include. The trajectory is the remarkable part. The picture was bought in 1908 by a state whose professoriate had spent years attacking its maker; within a century it had become the state's own face. National treasures are usually inherited. This one was adopted, at a record price, off an exhibition wall, unfinished — and the adoption is now the most famous fact about it after the gold."
+  },
+  {
+   "id": "fam-monalisa",
+   "ring": "fame",
+   "title": "Austria's Mona Lisa — a shared crown",
+   "date": "2006-01-01",
+   "text": "The Kiss is often called the Austrian Mona Lisa — the one painting a whole country's art is summed up by, recognised by millions who know nothing else of its maker. The label is filed here with a complication the record insists on: the same epithet is also, and frequently, applied to Adele Bloch-Bauer I, Klimt's other golden icon, especially since its 2006 sale made it briefly the most expensive painting in the world. Two paintings, one crown — the sharing is itself diagnostic. Austria's claim on world art runs through Klimt's gold, and the gold has two summits: the portrait that left, and the embrace that stayed. When the phrase is used of The Kiss, it means the resident icon, the one you must come to Vienna to stand before. When it is used of Adele, it means the exiled one, in New York. The Fame ring keeps both usages, labelled."
+  },
+  {
+   "id": "fam-reproductions",
+   "ring": "fame",
+   "title": "Reproductions everywhere",
+   "date": "1950-01-01",
+   "text": "The Kiss is among the most reproduced paintings of the twentieth century — by many accounts the most reproduced of its decade. The image is on posters, postcards, mugs, umbrellas, phone cases, jigsaws, student walls and café menus on every continent; the Belvedere's own shop sells a mountain of it. The flatness filed on the Gold ring is the mechanism: an icon designed without depth survives every transfer, shrinking to a postage stamp or swelling to a billboard without losing its legibility — the aureole, the two profiles, the rectangles against the circles. The paradox is equally documented: the reproduction can carry everything except the thing itself, the metal's answer to light. The most copied Klimt is also, in the original, the least copyable. Both halves of that sentence built the fame."
+  },
+  {
+   "id": "fam-crowds",
+   "ring": "fame",
+   "title": "The crowds at the Belvedere",
+   "date": "2024-01-01",
+   "text": "In the Upper Belvedere, The Kiss draws the building's densest crowd — the knot of raised phones before a single canvas that every account of the museum describes. It hangs as the climax of the Klimt galleries, in a palace that also holds the world's largest Klimt collection, twenty-four of his works catalogued in the museum's open digital catalogue. The crowd is a mixed fact: devotion and tourism in one body, the painting functioning simultaneously as masterpiece, photo opportunity and proof of presence — 'I stood before it.' The museum manages the flow as it manages a shrine's. What the crowd certifies, beyond dispute, is the painting's singularity in the building and in the city: Vienna has many masterpieces; it has one painting that visitors cross oceans principally to see."
+  },
+  {
+   "id": "fam-adele-shadow",
+   "ring": "fame",
+   "title": "2006 — the Adele sale overshadows",
+   "date": "2006-06-19",
+   "text": "In June 2006 the art world's Klimt headlines belonged to the other golden painting. Maria Altmann, niece and heir of Adele and Ferdinand Bloch-Bauer, had won back five Klimts from the Belvedere in a Viennese arbitration that January, after a seven-year legal campaign that reached the United States Supreme Court; in June she sold Adele Bloch-Bauer I to Ronald Lauder for the Neue Galerie in New York for a reported 135 million dollars — at the time the highest price ever paid for a painting. The Kiss was not involved, was not movable, was not news. And yet the sale re-priced its fame: overnight, the resident icon's exiled sibling was the world's most valuable painting, and The Kiss stood in the coverage as the priceless counterpart — the one Austria kept. The episode fixed the pairing permanently: Adele the record price, The Kiss the national treasure, each defining the other by what it is not."
+  },
+  {
+   "id": "fam-restitution",
+   "ring": "fame",
+   "title": "The restitution story — Klimt in the world's courts",
+   "date": "2015-01-01",
+   "text": "The Adele case did more than set a price; it made Klimt a protagonist of the century's great art story — Nazi loot and its return. Hubertus Czernin's 1998 journalism exposed the Belvedere's retention of stolen works; Austria's Art Restitution Act followed; Altmann's claim, her lawyer E. Randol Schoenberg, the Supreme Court's 2004 ruling that she could sue Austria in an American court, and the 2006 arbitration became a book, documentaries, and the 2015 film Woman in Gold. The Kiss has no part in the litigation — it was never stolen, never claimed — but the fame is indivisible: the global Klimt revival of those years, the queues and the prices, ran on the restitution story's current. The painting that stayed home became more famous because of the paintings that had to be fought for. The record is filed plainly: the credit for the revival belongs substantially to a legal battle over other pictures."
+  },
+  {
+   "id": "fam-priceless",
+   "ring": "fame",
+   "title": "Priceless — the unanswerable question",
+   "date": "2006-06-19",
+   "text": "What is The Kiss worth? The honest answer, given in the museum's own spirit, is that no reliable number exists, because the painting is not and will not be for sale. The comparisons circle it without landing: 25,000 crowns in 1908, then a record; 135 million dollars for its sibling in 2006, then a record; insurance figures are occasionally guessed at in the press and are filed here as guesses. The pricelessness is not a marketing pose but a legal and institutional fact — a state treasure in a public collection, deaccession unthinkable. And it completes the painting's strange economics: the most commercially reproduced image in Austrian art, generating merchandise without end, is itself the one object in the story that money has not moved since 1908 — when money moved it once, before it was finished, for a record price."
+  },
+  {
+   "id": "fam-icon",
+   "ring": "fame",
+   "title": "A secular icon",
+   "date": "1909-10-01",
+   "text": "The deepest account of the fame is formal. The Kiss was built like an icon — gold ground, frontal stillness, figures lifted out of time and place — for a subject icons never carried: an erotic embrace. The twentieth century, which reproduced images as no century before it, found in the painting an image engineered by its Byzantine logic to be reproduced: flat, frontal, instantly legible, glowing. It became what its form predicted — an object of devotion outside any church, carried on bedroom walls and book covers like a saint's image in a missal. Scholars of its reception note the inversion: the gold that in Ravenna signified heaven here signifies love, and the crowd before the canvas in Vienna behaves, in the neutral language of every museum account, like pilgrims. The brain files the reading as a reading; the behaviour is a fact anyone can watch."
+  },
+  {
+   "id": "fam-survival",
+   "ring": "fame",
+   "title": "Survival — the one that came through",
+   "date": "1945-05-08",
+   "text": "Part of the painting's aura is actuarial. Of the works that define the Golden Phase and its circle, the losses were heavy: the Faculty Paintings burned at Immendorf in 1945; other Klimts were confiscated, scattered, or destroyed in the war; Adele Bloch-Bauer I survived only through theft, litigation and exile. The Kiss, evacuated as state treasure, came through untouched, its surface never restored by war damage, its custody never broken. Fame loves a survivor, and the painting's unbroken century — one owner, one city, one wall after 1954 — gives its legend a continuity none of its siblings can match. The icon is intact because the institution never let it go. Austria's most famous painting is also its most carefully kept one, and the keeping is part of the fame."
+  },
+  {
+   "id": "qst-woman",
+   "ring": "questions",
+   "title": "Who is the woman?",
+   "date": "1908-06-01",
+   "text": "OPEN. The leading identification is Emilie Flöge — Klimt's companion of twenty-five years, a documented sitter for his portraits, and the named recipient of the 1908 brooch that binds the embrace motif to her. Against it: no document connects her to this canvas; Klimt made no statement; the Belvedere's published position is that there is no biographical evidence for the identification and that the figures may be no one — a general allegory of love under the generic title Lovers. The Red Hilda claim rests on resemblance to the model of Goldfish, Danaë and the Woman with Hat and Feather Boa; the Alma Mahler claim is recorded as unsupported. What would settle it: a document — a letter, a sitting record, a statement — and none is known to exist. The museum that owns the painting keeps the question open, and so does this brain."
+  },
+  {
+   "id": "qst-man",
+   "ring": "questions",
+   "title": "Is the man Klimt himself?",
+   "date": "1909-07-22",
+   "text": "OPEN — and sharpened by the X-rays. The self-portrait claim holds that Klimt painted himself as the lover, as he is held to have painted Flöge as the beloved. For it: the dark hair; the brooch's pairing of the names; and the Belvedere's finding that the first version's man had a beard, as Klimt did — a beard painted out before delivery, as if an identification were being withdrawn. Against it: Klimt painted no confirmed self-portraits at all — the Belvedere notes he did not create portraits of himself in general — and the finished face is turned away and idealised, the least portrait-like passage in the picture. The painted-out beard is the debate in miniature: evidence that he was there, and evidence that he chose not to be. Both readings stand; the file stays open."
+  },
+  {
+   "id": "qst-meaning",
+   "ring": "questions",
+   "title": "Embrace or farewell — what the moment is",
+   "date": "1908-06-01",
+   "text": "OPEN. The painting's instant has two standing readings. The union reading: a moment of perfected love, the couple sealed in gold outside time, the fulfilment of the Beethoven Frieze's 'kiss to the whole world' — the most reproduced embrace in art because it is the happiest. The farewell reading: the woman's translucency and surrender, the man's urgency, the ledge beneath her feet read as a brink — a last kiss, not an eternal one, love at the edge of loss. Klimt left no word between them. The readings divide along the picture's own tensions — her closed eyes read as bliss or as vanishing, his hands as tenderness or as holding on — and the division has proved permanent. This brain files both, as readings, and notes that the painting's fame may rest precisely on sustaining the two at once."
+  },
+  {
+   "id": "qst-myths",
+   "ring": "questions",
+   "title": "Apollo and Daphne? Orpheus and Eurydice? (readings)",
+   "date": "1908-06-01",
+   "text": "OPEN — two mythological readings circulate in the literature, both filed as interpretations without documentary support. The Apollo and Daphne reading, following Ovid's Metamorphoses, casts the kiss as Apollo's embrace of Daphne at the moment she escapes him into laurel — the woman's flower-covered body and rooted feet offered as the transformation beginning. The Orpheus and Eurydice reading holds that Klimt shows the exact moment Orpheus turns to caress Eurydice and loses her forever, citing the woman's slight translucence as her fading back into death. Neither myth is named by Klimt, referenced in any document, or required by anything in the picture that the love-allegory reading does not explain. They persist because the painting's silence invites narrative the way a gold ground invites projection. Filed as readings; the claimant in each case is 'art historians have suggested', and the disputant is the documentary record, which is empty."
+  },
+  {
+   "id": "qst-patterns",
+   "ring": "questions",
+   "title": "What do the patterns mean?",
+   "date": "1908-06-01",
+   "text": "OPEN. The contrast is certain — his black-and-white rectangles, her circles and flowers — and the standard interpretation is confident: masculine geometry against feminine organic form, structure against growth, resolved in union. But the interpretation is exactly that. Klimt never wrote down what either pattern meant; no letter, no statement, no contemporary report records an intention. Further readings multiply in the literature — the concentric red discs on her dress compared to red blood cells under a microscope, the ornament referred to Egyptian, Mycenaean and Japanese sources — each plausible as influence, none provable as meaning. The question stays open for a principled reason: the only person who could have closed it made a lifelong practice of not explaining his pictures, and died in 1918 without explaining this one."
+  },
+  {
+   "id": "qst-relationship",
+   "ring": "questions",
+   "title": "What were Klimt and Flöge to each other?",
+   "date": "1918-02-06",
+   "text": "OPEN. The documented facts: a companionship of some twenty-five years, begun through a family marriage; summers together at the Attersee; nearly four hundred postcards and letters from him to her, none describing a romance; her salon's success partly built on his designs and his client introductions; no marriage, no shared household; his children by other women; her inheritance from his estate; his reported deathbed call for her; her lifelong unmarried guardianship of his memory, until her own archive of him burned in 1945. The interpretations divide the biographers: grand passion in plain sight, or the era's deepest platonic partnership. The 2016 scholarly monograph on the pair assembled the evidence and left the nature of the bond open. So does this brain: the relationship is the best-documented unknown in Klimt's life, and The Kiss is either its portrait or its most famous red herring."
+  },
+  {
+   "id": "qst-place",
+   "ring": "questions",
+   "title": "Is the meadow the Attersee shore? (a suggestion)",
+   "date": "1908-06-01",
+   "text": "OPEN — a suggestion, labelled as such by its own source. The Belvedere's storytelling about the painting wonders whether the flower meadow is the shore of the Attersee, where Klimt and Emilie spent their summers: the meadow's abrupt end would then be a shoreline, not a precipice; the trailing green stems over the lovers' legs, water plants and algae; even the golden background, the lake's surface splitting sunlight into glimmers. For the suggestion: the summers are documented, the lake was Klimt's great landscape subject, and the reading softens the picture's most anxious detail — the drop — into a water's edge. Against it: no document, and the same museum's technical account treats the ground simply as a flower meadow that Klimt reworked. Filed as the museum files it: a possibility that explains much and proves nothing."
+  },
+  {
+   "id": "qst-dating",
+   "ring": "questions",
+   "title": "When was it begun — 1907 or 1908?",
+   "date": "1908-06-01",
+   "text": "OPEN in the catalogues, minor but real. The Belvedere dates the painting 1908–09 and says Klimt probably began it in 1907; reference works divide between 1907–08, 1907–09 and 1908–09 for the same canvas. The hard points are fixed — exhibited, unfinished, in June 1908; bought that July; finished and delivered in July 1909 — but the start floats a year on either side, because no dated document records the first work on it, and Klimt's hundreds of preparatory drawings for the period are not a dated sequence for this picture. The uncertainty is filed because it disciplines everything else: arguments about what The Kiss responds to — the Secession split, the Adele portrait's completion, the Stoclet designs — shift with the start date, and the record does not currently choose."
+  },
+  {
+   "id": "qst-why-changed",
+   "ring": "questions",
+   "title": "Why did he change it?",
+   "date": "1909-07-22",
+   "text": "OPEN. The revisions of 1908–09 are documented to the centimetre — the beard painted out, the woman's legs lengthened past the aureole's border, the cloak's hem re-patterned, the flowers evened into a carpet — and not one of them is explained. The purchase file explains only the unfinished corner: it had to be finished. The rest was elective, done in the eight months when the picture was already sold, already famous, already the state's. Lengthening her legs changed the picture's balance and broke its own golden border; removing the beard removed the strongest hint that the man was Klimt. Were the changes corrections, second thoughts, or a deliberate withdrawal of the personal from a picture becoming public property? The X-rays give the what with beautiful precision. The why died with the painter, nine years later, unexplained — the fitting last entry in a file whose central figure explained nothing."
+  }
+ ],
+ "edges": [
+  {
+   "from": "core",
+   "to": "pnt-embrace",
+   "why": "The Core is the purchase story; the embrace is what was purchased — the picture's whole file opens from this image."
+  },
+  {
+   "from": "core",
+   "to": "jrn-purchase",
+   "why": "10 July 1908 is the Core's date: the vote that bought the unfinished canvas at a record price."
+  },
+  {
+   "from": "core",
+   "to": "gld-phase",
+   "why": "The Core names the Golden Phase; this point defines the period the painting crowns."
+  },
+  {
+   "from": "core",
+   "to": "cpl-identification",
+   "why": "The Core states the identification is contested; this point files the leading claim with its disputant."
+  },
+  {
+   "from": "core",
+   "to": "fam-austria",
+   "why": "The Core calls it Austria's most famous painting; this point files that status and how it was adopted."
+  },
+  {
+   "from": "core",
+   "to": "qst-meaning",
+   "why": "The Core leaves the embrace's meaning open; this point holds the two standing readings."
+  },
+  {
+   "from": "core",
+   "to": "mkr-death",
+   "why": "The Core rests on Klimt's silence about his work; his death in 1918 sealed that silence."
+  },
+  {
+   "from": "core",
+   "to": "pnt-revisions",
+   "why": "The Core's finished picture of 1909 exists because of these revisions; the X-ray record is the Core's evidence."
+  },
+  {
+   "from": "pnt-square",
+   "to": "pnt-aureole",
+   "why": "The square format makes the canvas an icon panel; the aureole is the icon's halo, enlarged to hold two."
+  },
+  {
+   "from": "pnt-square",
+   "to": "pnt-embrace",
+   "why": "The square refuses horizon and upright alike; everything inside it is organised inward, toward the embrace."
+  },
+  {
+   "from": "pnt-embrace",
+   "to": "pnt-flesh",
+   "why": "The embrace is choreographed through the flesh passages — his hands cradling her face, her hand over his."
+  },
+  {
+   "from": "pnt-embrace",
+   "to": "pnt-mans-pattern",
+   "why": "The bodies merge into one silhouette; the man's rectangles are how ornament tells his half from hers."
+  },
+  {
+   "from": "pnt-embrace",
+   "to": "pnt-womans-pattern",
+   "why": "Her circles and flowers are the other half of the same seam — the embrace read as two vocabularies meeting."
+  },
+  {
+   "from": "pnt-mans-pattern",
+   "to": "pnt-womans-pattern",
+   "why": "The painting's most repeated interpretation rests entirely on this contrast: rectangles against circles."
+  },
+  {
+   "from": "pnt-womans-pattern",
+   "to": "pnt-meadow",
+   "why": "Her dress is continuous with the meadow — the flowers climb from the ground onto her body."
+  },
+  {
+   "from": "pnt-meadow",
+   "to": "pnt-cliff",
+   "why": "The meadow's meaning turns on its edge: the carpet of flowers stops, and the ground falls into gold."
+  },
+  {
+   "from": "pnt-cliff",
+   "to": "pnt-embrace",
+   "why": "The ledge beneath her toes is the farewell reading's chief evidence against the union reading of the embrace."
+  },
+  {
+   "from": "pnt-flesh",
+   "to": "pnt-aureole",
+   "why": "Real flesh against hammered metal: the aureole is the foil that makes the painted faces glow."
+  },
+  {
+   "from": "pnt-titles",
+   "to": "pnt-unfinished",
+   "why": "It was as Lovers, unfinished, that the canvas was exhibited and bought; the second title came after delivery."
+  },
+  {
+   "from": "pnt-unfinished",
+   "to": "pnt-revisions",
+   "why": "Nähr's photograph of the unfinished canvas is the baseline from which every revision is measured."
+  },
+  {
+   "from": "pnt-revisions",
+   "to": "pnt-meadow",
+   "why": "The meadow was reworked after the sale — separate clumps of flowers evened into one continuous carpet."
+  },
+  {
+   "from": "pnt-revisions",
+   "to": "pnt-mans-pattern",
+   "why": "The zigzag at the hem of the man's cloak was reworked in the same studio months — pattern revised, not just completed."
+  },
+  {
+   "from": "pnt-motif",
+   "to": "pnt-embrace",
+   "why": "The embrace had already closed the Beethoven Frieze and filled Fulfilment; here the motif becomes the whole picture."
+  },
+  {
+   "from": "pnt-motif",
+   "to": "pnt-square",
+   "why": "The motif's earlier lives were architectural — friezes on walls; the square canvas is where it became a portable icon."
+  },
+  {
+   "from": "mkr-birth",
+   "to": "mkr-school",
+   "why": "The gold engraver's son took his craft to the Kunstgewerbeschule at fourteen — inheritance, then training."
+  },
+  {
+   "from": "mkr-school",
+   "to": "mkr-company",
+   "why": "The school gave him Ernst and Matsch as well as a trade; the Artists' Company was the three of them at work."
+  },
+  {
+   "from": "mkr-company",
+   "to": "mkr-1892",
+   "why": "The Company dissolved in the year of two deaths — Ernst's death ended the partnership that made the ceilings."
+  },
+  {
+   "from": "mkr-1892",
+   "to": "mkr-secession",
+   "why": "The double blow of 1892 precedes the break of 1897 in every biography: the conventional career cracks first."
+  },
+  {
+   "from": "mkr-secession",
+   "to": "mkr-faculty",
+   "why": "Secession fame and the Faculty scandal ran together — the rebel of 1897 was denounced by the professors of 1900."
+  },
+  {
+   "from": "mkr-faculty",
+   "to": "mkr-faculty-end",
+   "why": "The scandal's end is this point: the fee returned, the paintings kept, and their destruction in 1945."
+  },
+  {
+   "from": "mkr-faculty-end",
+   "to": "mkr-patrons",
+   "why": "No more public commissions meant private money: the patrons' portraits replaced the state's ceilings."
+  },
+  {
+   "from": "mkr-secession",
+   "to": "mkr-split",
+   "why": "He founded the Secession in 1897 and left it in 1905 — the second break made the Kunstschau possible."
+  },
+  {
+   "from": "mkr-split",
+   "to": "mkr-patrons",
+   "why": "After 1905 there was no institution between Klimt and his buyers; the patron portraits are the split's economics."
+  },
+  {
+   "from": "mkr-patrons",
+   "to": "mkr-landscapes",
+   "why": "Portraits paid for Vienna; the Attersee summers, away from the patrons, produced the landscapes."
+  },
+  {
+   "from": "mkr-landscapes",
+   "to": "mkr-late",
+   "why": "The landscape habit of the summers runs into the late work's gardens and loosened colour."
+  },
+  {
+   "from": "mkr-late",
+   "to": "mkr-death",
+   "why": "The late works were still on their easels, unfinished, when the stroke of January 1918 ended the career."
+  },
+  {
+   "from": "mkr-birth",
+   "to": "mkr-death",
+   "why": "1862 to 1918: the gold engraver's son and the death that left his most famous picture unexplained — the life in one span."
+  },
+  {
+   "from": "gld-phase",
+   "to": "gld-adele",
+   "why": "Adele Bloch-Bauer I is the phase's other summit, finished the year The Kiss was probably begun."
+  },
+  {
+   "from": "gld-phase",
+   "to": "gld-end",
+   "why": "Judith II closes the phase in 1909 — the same year The Kiss, its fullest statement, was delivered."
+  },
+  {
+   "from": "gld-craft",
+   "to": "gld-ravenna",
+   "why": "The craft came from home; Ravenna gave it its cathedral — family metalwork first, Byzantine revelation second."
+  },
+  {
+   "from": "gld-craft",
+   "to": "gld-judith",
+   "why": "Judith I is the inheritance declaring itself: the goldsmith's son framing a face in worked gold."
+  },
+  {
+   "from": "gld-ravenna",
+   "to": "gld-flatness",
+   "why": "San Vitale's lesson was flatness itself — no depth behind the figure, and the figure becomes an icon."
+  },
+  {
+   "from": "gld-ravenna",
+   "to": "gld-materials",
+   "why": "The mosaics' gold tesserae became, in Klimt's hands, real leaf — gold, silver, platinum, brass."
+  },
+  {
+   "from": "gld-materials",
+   "to": "gld-technique",
+   "why": "The catalogue's metals are this process: brass leaf first, gold and platinum over it, glaze and scattered flakes last."
+  },
+  {
+   "from": "gld-technique",
+   "to": "gld-flatness",
+   "why": "A manufactured surface — drawn, gilded, glazed — is what enforces the flatness; there is no painted depth to fall into."
+  },
+  {
+   "from": "gld-judith",
+   "to": "gld-adele",
+   "why": "From Judith's choker to Adele's sea of ornament: the single gold icon of 1901 becomes the enveloped portrait of 1907."
+  },
+  {
+   "from": "gld-beethoven",
+   "to": "gld-stoclet",
+   "why": "The friezes bookend the motif's public life — Beethoven's wall of 1902, Stoclet's palace designs from 1905."
+  },
+  {
+   "from": "gld-beethoven",
+   "to": "gld-phase",
+   "why": "The Beethoven Frieze is the phase learning its language in public, two years into the golden decade."
+  },
+  {
+   "from": "gld-stoclet",
+   "to": "gld-end",
+   "why": "The Stoclet designs and Judith II share the phase's last years — the embrace at its most decorative as the manner turns."
+  },
+  {
+   "from": "cpl-emilie",
+   "to": "cpl-meeting",
+   "why": "Her biography starts with the family marriage of 1891 that bound the Flöges to the Klimts."
+  },
+  {
+   "from": "cpl-meeting",
+   "to": "cpl-attersee",
+   "why": "The guardianship made him a permanent guest; the Attersee summers are where that permanence was lived."
+  },
+  {
+   "from": "cpl-emilie",
+   "to": "cpl-salon",
+   "why": "The salon is her own achievement in the record — designer and businesswoman, not only a painter's companion."
+  },
+  {
+   "from": "cpl-salon",
+   "to": "cpl-attersee",
+   "why": "The reform dresses the salon championed were photographed on Emilie at the Attersee, some to Klimt's designs."
+  },
+  {
+   "from": "cpl-letters",
+   "to": "cpl-attersee",
+   "why": "The postcards' traffic — weather, health, plans — is the summers' paperwork: habitual intimacy, documented daily."
+  },
+  {
+   "from": "cpl-letters",
+   "to": "cpl-nevermarried",
+   "why": "The correspondence's silence about romance is the chief document for the shape of the life: no marriage, no household."
+  },
+  {
+   "from": "cpl-brooch",
+   "to": "cpl-identification",
+   "why": "The brooch is the identification's strongest object: the motif, in miniature, inscribed with both names in 1908."
+  },
+  {
+   "from": "cpl-identification",
+   "to": "cpl-redhilda",
+   "why": "Red Hilda is the rival claim the Flöge identification must beat — resemblance against companionship."
+  },
+  {
+   "from": "cpl-identification",
+   "to": "cpl-reexamined",
+   "why": "Modern scholarship re-examined the claim and professionalised the doubt; the Belvedere keeps the question open."
+  },
+  {
+   "from": "cpl-redhilda",
+   "to": "cpl-reexamined",
+   "why": "The museum's open position covers both rivals — neither resemblance nor companionship is allowed to close the file."
+  },
+  {
+   "from": "cpl-nevermarried",
+   "to": "cpl-emilie",
+   "why": "She never married either, and guarded his memory to 1952 — the companion outlived the painter by thirty-four years."
+  },
+  {
+   "from": "cpl-brooch",
+   "to": "cpl-letters",
+   "why": "Object against paper: the brooch says the motif was hers; the letters never say she was the model."
+  },
+  {
+   "from": "jrn-nocommission",
+   "to": "jrn-kunstschau",
+   "why": "Painted on speculation, the canvas was offered to the public at the Kunstschau — its maker's reputation as collateral."
+  },
+  {
+   "from": "jrn-kunstschau",
+   "to": "jrn-purchase",
+   "why": "The best place in the room did its work: the state voted to buy while the show still ran."
+  },
+  {
+   "from": "jrn-purchase",
+   "to": "jrn-price",
+   "why": "The vote's meaning is in the number — 25,000 crowns against villas, clubhouses and his own portrait prices."
+  },
+  {
+   "from": "jrn-purchase",
+   "to": "jrn-prague",
+   "why": "The hurry has a suspected cause: Prague's rival interest, in the Belvedere's own account of its motives."
+  },
+  {
+   "from": "jrn-purchase",
+   "to": "jrn-letter",
+   "why": "Six days after the vote, the painter wrote from his holiday promising to finish what the state had bought."
+  },
+  {
+   "from": "jrn-letter",
+   "to": "jrn-delivery",
+   "why": "The promise took a year: delivery on 22 July 1909, with far more changed than the noted corner."
+  },
+  {
+   "from": "jrn-delivery",
+   "to": "jrn-noprivate",
+   "why": "Delivery began the shortest provenance in famous painting: studio to state gallery, and never anywhere else."
+  },
+  {
+   "from": "jrn-delivery",
+   "to": "jrn-home",
+   "why": "The gallery that received it became the Belvedere; the painting's home and its owner's name grew up together."
+  },
+  {
+   "from": "jrn-home",
+   "to": "jrn-war",
+   "why": "The home was interrupted once: evacuation in the war, then the return and the permanent place of 1954."
+  },
+  {
+   "from": "jrn-war",
+   "to": "jrn-loans",
+   "why": "Survival made the later regime possible — a treasure too fragile to lend, guarded as it had been guarded in war."
+  },
+  {
+   "from": "jrn-loans",
+   "to": "jrn-noprivate",
+   "why": "The door closed after 1997: no loans, no sales, no movement — the two-address provenance made permanent."
+  },
+  {
+   "from": "jrn-kunstschau",
+   "to": "jrn-home",
+   "why": "From the Kunstschau's temporary wall to the Upper Belvedere's permanent one: the journey is between two hangings in one city."
+  },
+  {
+   "from": "fam-austria",
+   "to": "fam-monalisa",
+   "why": "The national-treasure status is what the 'Austrian Mona Lisa' label measures — one painting summing up a country's art."
+  },
+  {
+   "from": "fam-monalisa",
+   "to": "fam-adele-shadow",
+   "why": "The crown is shared because of 2006: the exiled Adele's record price made her the rival for the resident icon's title."
+  },
+  {
+   "from": "fam-reproductions",
+   "to": "fam-crowds",
+   "why": "Reproduction made the fame; the crowds are the fame coming home to the one place the original can be seen."
+  },
+  {
+   "from": "fam-reproductions",
+   "to": "fam-priceless",
+   "why": "The most copied image in Austrian art is itself unbuyable — reproduction everywhere, the object nowhere for sale."
+  },
+  {
+   "from": "fam-crowds",
+   "to": "fam-icon",
+   "why": "The knot of visitors before the canvas behaves as pilgrims behave; the icon reading starts in that room."
+  },
+  {
+   "from": "fam-adele-shadow",
+   "to": "fam-restitution",
+   "why": "The sale was the restitution story's climax — the price cannot be told without the seven-year legal battle."
+  },
+  {
+   "from": "fam-restitution",
+   "to": "fam-austria",
+   "why": "The restitution revival re-priced all of Klimt — and the national treasure in Vienna rose with the pictures fought over elsewhere."
+  },
+  {
+   "from": "fam-priceless",
+   "to": "fam-austria",
+   "why": "Pricelessness is the national treasure's legal form: a state collection, a single owner since 1908, no seller."
+  },
+  {
+   "from": "fam-icon",
+   "to": "fam-survival",
+   "why": "An icon's aura is completed by survival: unbroken custody, an untouched surface, one wall since 1954."
+  },
+  {
+   "from": "fam-survival",
+   "to": "fam-crowds",
+   "why": "The survivor draws the crowd the lost paintings cannot — the Faculty Paintings' public is a photograph album now."
+  },
+  {
+   "from": "qst-woman",
+   "to": "qst-man",
+   "why": "The two identity questions are one question: if she is Flöge, he is Klimt; if he is not Klimt, she is probably no one."
+  },
+  {
+   "from": "qst-woman",
+   "to": "qst-relationship",
+   "why": "Whether she sat for the picture depends on what they were to each other — the two open files hold each other open."
+  },
+  {
+   "from": "qst-man",
+   "to": "qst-why-changed",
+   "why": "The painted-out beard is both questions at once: the self-portrait's best evidence, removed by an unexplained revision."
+  },
+  {
+   "from": "qst-meaning",
+   "to": "qst-myths",
+   "why": "The myth readings are the farewell reading in costume — Orpheus losing Eurydice is the brink, narrated."
+  },
+  {
+   "from": "qst-meaning",
+   "to": "qst-place",
+   "why": "The Attersee suggestion softens the farewell reading: a shoreline instead of a precipice under her feet."
+  },
+  {
+   "from": "qst-myths",
+   "to": "qst-patterns",
+   "why": "Both files are interpretation without documents — myths projected on the gold, meanings projected on the ornament."
+  },
+  {
+   "from": "qst-patterns",
+   "to": "qst-dating",
+   "why": "The pattern readings shift with the start date — what the ornament answers depends on when the canvas was begun."
+  },
+  {
+   "from": "qst-relationship",
+   "to": "qst-why-changed",
+   "why": "If the picture was personal, the revisions were a withdrawal of the personal; the why of the changes is the relationship question in paint."
+  },
+  {
+   "from": "qst-place",
+   "to": "qst-dating",
+   "why": "The Attersee reading needs the summers' chronology; the floating start date leaves even the suggestion's timing loose."
+  },
+  {
+   "from": "pnt-unfinished",
+   "to": "jrn-purchase",
+   "why": "The purchase file itself notes the unfinished corner: the state bought the canvas in the state Nähr photographed."
+  },
+  {
+   "from": "pnt-revisions",
+   "to": "jrn-delivery",
+   "why": "The revisions happened in the eight months between exhibition and delivery — the painting the state received was not the one it bought."
+  },
+  {
+   "from": "gld-ravenna",
+   "to": "pnt-aureole",
+   "why": "The aureole is Ravenna translated: the mosaics' gold ground, wrapped around two lovers instead of two emperors."
+  },
+  {
+   "from": "gld-materials",
+   "to": "pnt-flesh",
+   "why": "The technique reserves oil paint for flesh and lays metal everywhere else — the materials list is the flesh's foil."
+  },
+  {
+   "from": "gld-adele",
+   "to": "mkr-patrons",
+   "why": "Adele was a patron's commission — Ferdinand Bloch-Bauer's — in the portrait economy that replaced the state's ceilings."
+  },
+  {
+   "from": "gld-adele",
+   "to": "fam-adele-shadow",
+   "why": "The sibling's fate is the fame's counterweight: stolen, litigated, sold for a record — everything The Kiss never underwent."
+  },
+  {
+   "from": "gld-beethoven",
+   "to": "pnt-motif",
+   "why": "The frieze's closing embrace is the motif's first full statement; the painting ring files the genealogy."
+  },
+  {
+   "from": "gld-stoclet",
+   "to": "pnt-motif",
+   "why": "Fulfilment is the motif at its most decorative, drawn in the same years the canvas isolated it."
+  },
+  {
+   "from": "mkr-faculty-end",
+   "to": "jrn-war",
+   "why": "Two wartime fates: the Faculty Paintings burned in storage at Immendorf; The Kiss, evacuated by the state, survived."
+  },
+  {
+   "from": "mkr-split",
+   "to": "jrn-kunstschau",
+   "why": "No split in 1905, no Kunstschau in 1908: the break with the Secession built the room where the state bought the picture."
+  },
+  {
+   "from": "mkr-landscapes",
+   "to": "qst-place",
+   "why": "The Attersee landscapes are the suggestion's foundation — the lake he painted every summer is the meadow's candidate."
+  },
+  {
+   "from": "mkr-1892",
+   "to": "cpl-meeting",
+   "why": "Ernst's death in 1892 made Gustav guardian in the Flöge house — the meeting's mechanism is a bereavement."
+  },
+  {
+   "from": "cpl-attersee",
+   "to": "mkr-landscapes",
+   "why": "The same summers produced both records: her photographs in reform dress, his square landscapes of the lake."
+  },
+  {
+   "from": "cpl-brooch",
+   "to": "pnt-motif",
+   "why": "In the Kunstschau summer the motif shrank to a brooch — the public emblem and the private gift are one image."
+  },
+  {
+   "from": "cpl-identification",
+   "to": "qst-woman",
+   "why": "The claim in its full form lives here; the Questions ring holds it open with its disputants named."
+  },
+  {
+   "from": "cpl-nevermarried",
+   "to": "mkr-death",
+   "why": "The reported deathbed call — 'Get Emilie' — belongs to his death's record; the Couple ring files its weight."
+  },
+  {
+   "from": "pnt-cliff",
+   "to": "qst-meaning",
+   "why": "Her toes over the edge are the farewell reading's exhibit A; the union reading must explain the drop away."
+  },
+  {
+   "from": "pnt-mans-pattern",
+   "to": "qst-patterns",
+   "why": "The rectangles are a fact of paint; what they mean is the Questions ring's open file."
+  },
+  {
+   "from": "jrn-noprivate",
+   "to": "fam-priceless",
+   "why": "Never a private owner, never for sale: the two-address provenance is the pricelessness, stated as a file."
+  },
+  {
+   "from": "jrn-loans",
+   "to": "fam-crowds",
+   "why": "Because the original does not travel, the world travels to it — the loans' refusal manufactures the pilgrimage."
+  },
+  {
+   "from": "gld-flatness",
+   "to": "fam-reproductions",
+   "why": "Flatness is the reproduction's friend: an image with no depth to lose survives every poster, mug and stamp."
+  },
+  {
+   "from": "gld-flatness",
+   "to": "fam-icon",
+   "why": "The icon's logic is the fame's mechanism — frontal, flat, legible at a glance, built to be copied and venerated."
+  },
+  {
+   "from": "mkr-faculty",
+   "to": "jrn-purchase",
+   "why": "The purchase answers the scandal: the state that denounced him in 1900 crowned him in 1908, at a record price."
+  },
+  {
+   "from": "pnt-titles",
+   "to": "fam-austria",
+   "why": "Under its second name the picture became the national emblem; as Lovers it was only an exhibition piece."
+  },
+  {
+   "from": "pnt-titles",
+   "to": "jrn-delivery",
+   "why": "It arrived at the gallery still titled Liebespaar; The Kiss is a catalogue name of autumn 1909, after delivery."
+  },
+  {
+   "from": "mkr-birth",
+   "to": "gld-craft",
+   "why": "The gold engraver's son is the Gold ring's first fact: the craft inheritance begins at this cradle."
+  },
+  {
+   "from": "mkr-school",
+   "to": "gld-craft",
+   "why": "The Kunstgewerbeschule trained him across the crafts — the school is where the family metalwork became a method."
+  },
+  {
+   "from": "mkr-company",
+   "to": "mkr-faculty",
+   "why": "The decorated decorator of the 1880s is the scandal's necessary contrast: the same hand, the state's ceilings, then its denunciation."
+  },
+  {
+   "from": "mkr-late",
+   "to": "gld-end",
+   "why": "Judith II closes the gold in 1909; the late work is everything after — the loosened decade the phase's end released."
+  },
+  {
+   "from": "gld-technique",
+   "to": "pnt-revisions",
+   "why": "The layered build is what the X-rays read: leaf, glaze and repaint are legible because the process was stratified."
+  },
+  {
+   "from": "gld-judith",
+   "to": "gld-phase",
+   "why": "Judith I (1901) stands inside the phase's first years — the early experiment the phase's definition is measured from."
+  },
+  {
+   "from": "gld-end",
+   "to": "pnt-titles",
+   "why": "Judith II and the delivered Kiss share 1909: the phase closed in the same season the picture got its famous name."
+  },
+  {
+   "from": "cpl-salon",
+   "to": "mkr-patrons",
+   "why": "The salon lived partly on his introductions: Klimt steered his wealthy portrait clients to the Flöge sisters' dresses."
+  },
+  {
+   "from": "cpl-redhilda",
+   "to": "qst-woman",
+   "why": "The Red Hilda claim is one of the Questions ring's standing alternatives — resemblance filed against companionship."
+  },
+  {
+   "from": "cpl-reexamined",
+   "to": "qst-woman",
+   "why": "The re-examination's conclusion is the Questions ring's position: leading identification, not a settled one."
+  },
+  {
+   "from": "jrn-nocommission",
+   "to": "mkr-patrons",
+   "why": "No commission and no patron: the canvas was painted in the gap the patron economy left — on his own account and risk."
+  },
+  {
+   "from": "jrn-price",
+   "to": "fam-priceless",
+   "why": "25,000 crowns then, unpriceable now: the two ends of the painting's economics meet in these two points."
+  },
+  {
+   "from": "jrn-prague",
+   "to": "jrn-kunstschau",
+   "why": "The rival interest formed at the exhibition itself — Prague wanted the picture off the Kunstschau wall Vienna was showing it on."
+  },
+  {
+   "from": "jrn-letter",
+   "to": "cpl-attersee",
+   "why": "He wrote the promise from the Attersee holiday — the Flöge summers are the purchase story's unlikely postmark."
+  },
+  {
+   "from": "fam-monalisa",
+   "to": "fam-reproductions",
+   "why": "The Mona Lisa comparison is a reproduction contest: both crowns were made by copies, posters and postcards."
+  },
+  {
+   "from": "fam-restitution",
+   "to": "gld-adele",
+   "why": "The restitution story is Adele's biography — confiscation, the Czernin exposure, the Act, the arbitration, the sale."
+  },
+  {
+   "from": "fam-survival",
+   "to": "jrn-war",
+   "why": "Survival was custody: evacuated as state treasure in the war, while the Immendorf store burned."
+  },
+  {
+   "from": "qst-man",
+   "to": "cpl-identification",
+   "why": "The self-portrait half of the leading claim lives in the Couple ring; this point holds the doubt open."
+  },
+  {
+   "from": "qst-myths",
+   "to": "pnt-cliff",
+   "why": "The Daphne reading leans on her rooted, flower-covered feet at the meadow's edge — the cliff detail conscripted into myth."
+  },
+  {
+   "from": "qst-relationship",
+   "to": "cpl-letters",
+   "why": "The letters are the relationship question's chief evidence — four hundred documents that describe everything except it."
+  },
+  {
+   "from": "qst-dating",
+   "to": "jrn-nocommission",
+   "why": "The floating start date hangs on the uncommissioned beginning: no patron's paperwork ever dated the first work."
+  },
+  {
+   "from": "qst-why-changed",
+   "to": "pnt-revisions",
+   "why": "The revisions are documented to the centimetre; this question is the why that the X-rays cannot reach."
+  },
+  {
+   "from": "jrn-price",
+   "to": "mkr-patrons",
+   "why": "The price is legible only against his market: 25,000 crowns against 15,000 for a celebrated portrait and 9,000 for a landscape."
+  },
+  {
+   "from": "jrn-prague",
+   "to": "fam-austria",
+   "why": "The near-miss is the national story's shadow: Austria's emblem was within one committee vote of beginning life in Prague."
+  }
+ ]
+}
