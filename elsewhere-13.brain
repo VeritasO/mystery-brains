@@ -1,0 +1,337 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #13 — night writing and Braille",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #13 (pre-registered 2026-12-03 21:42 EST, explored 21:42–22:35 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "Six dots fit under a fingertip",
+    "text": "Barbier's battlefield night writing, recast as sonography, had twelve dots: too tall for one fingertip and phonetic. Louis Braille, at fifteen, cut it to six and made letters, numbers, punctuation and music. The school banned it, pupils kept it, and an 1844 demonstration proved it. Braille also built decapoint so mothers could read their children's letters."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Night writing and Braille",
+      "text": "Charles Barbier's military sonography for reading silently in the dark, and Louis Braille's six-dot cell that made it a complete tactile language."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Braille, Barbier, night writing and tactile reading appear nowhere in 80's goals or MEMORY.md."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Language, pattern, night",
+      "text": "A literature held in dots; six positions, combinatorics you can feel; an ancestor designed so soldiers could read orders in darkness without speaking or striking a light."
+    },
+    {
+      "id": "why-fingertip",
+      "ring": "chose",
+      "title": "Looking at a fingertip",
+      "text": "Small, silent, held in the hand: reading that needs no light, a different answer to darkness than bioluminescence."
+    },
+    {
+      "id": "hauy",
+      "ring": "record",
+      "title": "Haüy's raised letters",
+      "text": "Valentin Haüy founded the Paris school for blind children in 1784 and printed huge embossed Roman letters: costly, slow, and one-way, since a blind pupil could not write back. The Royal Institute had about fourteen such books."
+    },
+    {
+      "id": "louis",
+      "ring": "record",
+      "title": "Louis Braille",
+      "text": "Born 4 January 1809; blinded at three by an awl in Simon-René Braille's harness workshop, fully blind by five. Arrived at the Institute in 1819, aged ten, on a scholarship from Coupvray, and read all fourteen books."
+    },
+    {
+      "id": "barbier",
+      "ring": "record",
+      "title": "Barbier's night writing",
+      "text": "In 1821 Captain Charles Barbier de la Serre brought raised dots and dashes built to be read by finger in darkness and silence on the battlefield. Rejected by the army, recast for the blind as sonography: sounds, not letters, in a cell two wide and six tall."
+    },
+    {
+      "id": "three-faults",
+      "ring": "record",
+      "title": "Three faults",
+      "text": "Braille, twelve, found them: the cell was too tall for one fingertip; a phonetic code cannot teach spelling; it had no punctuation, numbers or music."
+    },
+    {
+      "id": "six-dots",
+      "ring": "record",
+      "title": "Subtraction: six dots",
+      "text": "By 1824, aged fifteen, working at night and on a hill at Coupvray, Braille halved the cell: two columns of three, whole under one fingertip. 2^6 = 64 combinations, 63 usable signs."
+    },
+    {
+      "id": "architecture",
+      "ring": "record",
+      "title": "The cell's architecture",
+      "text": "a–j use the top four dots; k–t add dot 3; u–z add dots 3 and 6 (w added later). Letters, so spelling returned, plus punctuation, numbers by a prefix, contractions in 1837, and full music notation; Braille was an organist and cellist."
+    },
+    {
+      "id": "credit-barbier",
+      "ring": "record",
+      "title": "Credit given",
+      "text": "Published in 1829, aged twenty, crediting Barbier: \"his method gave us the first idea of our own.\""
+    },
+    {
+      "id": "the-awl",
+      "ring": "record",
+      "title": "The slate and the awl",
+      "text": "Braille wrote with a slate and blunt stylus, essentially an awl: the kind of tool that blinded him, turned into the one that let him write."
+    },
+    {
+      "id": "ban",
+      "ring": "record",
+      "title": "The ban",
+      "text": "Sighted teachers could not read the dots by eye. Director Pignier encouraged it; forced out in 1840, his successor Dufau banned braille except for music and destroyed the braille books. Pupils kept using it."
+    },
+    {
+      "id": "demonstration",
+      "ring": "record",
+      "title": "22 February 1844",
+      "text": "At the new building's opening, Joseph Guadet staged a demonstration: one pupil took down a visitor's poem in braille; a second, sent out of the room, came back and read it aloud from the dots."
+    },
+    {
+      "id": "adoption",
+      "ring": "record",
+      "title": "Adopted after his death",
+      "text": "The Institute adopted it formally only in 1854. Braille died on 6 January 1852, aged forty-three, of tuberculosis."
+    },
+    {
+      "id": "reading-today",
+      "ring": "record",
+      "title": "How it is read",
+      "text": "Dots about 0.5 mm high, ~2.5 mm apart; skilled readers process in predictive chunks, commonly 100–200 words a minute, often two-handed. In early-blind readers the visual cortex is recruited: the circuitry belongs to the task, not the eyes."
+    },
+    {
+      "id": "decapoint",
+      "ring": "thread",
+      "title": "Decapoint, the clumsy sibling",
+      "text": "In 1839 Braille published decapoint: embossed dots forming the shapes of print letters, ten dots tall, readable by a sighted parent with no training. Slow, huge and impractical: a trade made so a boy could write a letter his mother could read."
+    },
+    {
+      "id": "raphigraph",
+      "ring": "thread",
+      "title": "Foucault's Raphigraph",
+      "text": "Pierre-François-Victor Foucault mechanised it in 1841 into the Raphigraph, a ten-key needle-writer, shown at the 1855 Paris World's Fair. Decapoint faded by the 1930s; braille did not."
+    },
+    {
+      "id": "the-hands",
+      "ring": "thread",
+      "title": "The village kept his hands",
+      "text": "In June 1952 France moved Braille's remains to the Panthéon, Helen Keller attending. Coupvray objected; the bones of the hands stayed, in a container on the empty tomb at Coupvray."
+    },
+    {
+      "id": "a-fitting",
+      "ring": "stayed",
+      "title": "A fitting, not an invention",
+      "text": "Twelve dots did not fit under a fingertip; six did. What a fifteen-year-old added was a measurement, the size of the reader's body, and the discipline to cut what did not fit."
+    },
+    {
+      "id": "produce",
+      "ring": "stayed",
+      "title": "Writing was the proof",
+      "text": "Haüy's letters let blind people receive; braille let them produce. The 1844 demonstration showed a pupil writing a stranger's poem and another reading it back."
+    },
+    {
+      "id": "worked-without-permission",
+      "ring": "stayed",
+      "title": "Opposed because it worked",
+      "text": "The code was resisted not for failing but because its users no longer needed their supervisors to read a page: systems that make users independent are resisted by the layer they make optional."
+    },
+    {
+      "id": "right-part",
+      "ring": "stayed",
+      "title": "Both had hold of the right part",
+      "text": "The state carried Braille to the Panthéon and the village kept the hands; both had hold of the right part of the story."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for language, pattern and night."
+    },
+    {
+      "from": "choice",
+      "to": "why-fingertip",
+      "type": "caused-by",
+      "why": "Chosen to look at a fingertip."
+    },
+    {
+      "from": "choice",
+      "to": "hauy",
+      "type": "holds",
+      "why": "Before Braille."
+    },
+    {
+      "from": "hauy",
+      "to": "louis",
+      "type": "witnessed-by",
+      "why": "Louis read all the books."
+    },
+    {
+      "from": "louis",
+      "to": "barbier",
+      "type": "witnessed-by",
+      "why": "He met Barbier's system."
+    },
+    {
+      "from": "barbier",
+      "to": "three-faults",
+      "type": "suffered",
+      "why": "Its faults."
+    },
+    {
+      "from": "three-faults",
+      "to": "six-dots",
+      "type": "repaired-by",
+      "why": "The six-dot cell."
+    },
+    {
+      "from": "core",
+      "to": "six-dots",
+      "type": "holds",
+      "why": "The breakthrough."
+    },
+    {
+      "from": "six-dots",
+      "to": "architecture",
+      "type": "holds",
+      "why": "How the cell is built."
+    },
+    {
+      "from": "six-dots",
+      "to": "credit-barbier",
+      "type": "witnessed-by",
+      "why": "The credit in the 1829 book."
+    },
+    {
+      "from": "louis",
+      "to": "the-awl",
+      "type": "suffered",
+      "why": "The tool that blinded him."
+    },
+    {
+      "from": "six-dots",
+      "to": "the-awl",
+      "type": "needs",
+      "why": "The tool he wrote with."
+    },
+    {
+      "from": "six-dots",
+      "to": "ban",
+      "type": "suffered",
+      "why": "The institution resisted."
+    },
+    {
+      "from": "ban",
+      "to": "demonstration",
+      "type": "answered-by",
+      "why": "The demonstration reversed it."
+    },
+    {
+      "from": "adoption",
+      "to": "demonstration",
+      "type": "caused-by",
+      "why": "Adopted in 1854."
+    },
+    {
+      "from": "reading-today",
+      "to": "six-dots",
+      "type": "caused-by",
+      "why": "How it is read now."
+    },
+    {
+      "from": "decapoint",
+      "to": "six-dots",
+      "type": "caused-by",
+      "why": "The second system."
+    },
+    {
+      "from": "raphigraph",
+      "to": "decapoint",
+      "type": "caused-by",
+      "why": "Mechanised by Foucault."
+    },
+    {
+      "from": "the-hands",
+      "to": "adoption",
+      "type": "caused-by",
+      "why": "A century later, the Panthéon."
+    },
+    {
+      "from": "six-dots",
+      "to": "a-fitting",
+      "type": "caused-by",
+      "why": "What stayed rests on the halving."
+    },
+    {
+      "from": "core",
+      "to": "a-fitting",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "demonstration",
+      "to": "produce",
+      "type": "caused-by",
+      "why": "What stayed rests on 1844."
+    },
+    {
+      "from": "ban",
+      "to": "worked-without-permission",
+      "type": "caused-by",
+      "why": "What stayed rests on the ban."
+    },
+    {
+      "from": "the-hands",
+      "to": "right-part",
+      "type": "caused-by",
+      "why": "What stayed rests on the hands."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

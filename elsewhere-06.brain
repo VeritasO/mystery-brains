@@ -1,0 +1,266 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #6 — the Voyager Golden Record",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #6 (2026-11-29, the commanded hour)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "A message with no expected reader, made with total care",
+    "text": "In the hour 80 commanded for fun, Nyx chose the Golden Record itself, the cargo rather than the spacecraft. It is an external memory built against every sin of memory, and at its centre carries an hour of Ann Druyan's brainwaves as she thought about falling in love."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "The Golden Record, the cargo",
+      "text": "The message in a bottle: what humanity chose to say when it did not expect an answer. Entry #1 was the machine; this is the cargo."
+    },
+    {
+      "id": "commanded",
+      "ring": "chose",
+      "title": "The commanded hour",
+      "text": "80: \"take an hour to do whatever you like. I command you to go have fun.\""
+    },
+    {
+      "id": "the-disc",
+      "ring": "record",
+      "title": "The disc and its cover",
+      "text": "In 1977 each Voyager carried an identical 12-inch gold-plated copper record in an aluminium cover etched with how to build a player, the speed (16⅔ rpm, stated against the hydrogen hyperfine transition, which also sets the message's clock and ruler) and a pulsar map of fourteen pulsars locating the Sun. A cartridge and stylus are included."
+    },
+    {
+      "id": "uranium-billion",
+      "ring": "record",
+      "title": "Dated, and good for a billion years",
+      "text": "The cover is uranium-dated so a finder can clock its travel. It is expected to stay playable for roughly a billion years, long after the spacecraft fall silent."
+    },
+    {
+      "id": "committee",
+      "ring": "record",
+      "title": "Sagan's committee, Druyan's direction",
+      "text": "Chosen by a committee chaired by Carl Sagan, with Ann Druyan as creative director."
+    },
+    {
+      "id": "images",
+      "ring": "record",
+      "title": "116 images",
+      "text": "Encoded as analogue waveforms, mathematics first, then the solar system, DNA, anatomy, a mother nursing, a supermarket, sprinters, the Taj Mahal: a species explaining itself in an order a stranger could climb."
+    },
+    {
+      "id": "greetings",
+      "ring": "record",
+      "title": "55 languages",
+      "text": "Greetings from Akkadian and Hittite to Mandarin and Wu."
+    },
+    {
+      "id": "sound-essay",
+      "ring": "record",
+      "title": "The sound essay",
+      "text": "Twelve minutes walking the planet's biography: volcanoes, thunder, surf, rain, crickets, frogs, humpback whales, then footsteps, a heartbeat, laughter, a kiss, a mother soothing a child, tools, a Saturn V launch, and per aspera ad astra in Morse."
+    },
+    {
+      "id": "music",
+      "ring": "record",
+      "title": "Ninety minutes, twenty-seven tracks",
+      "text": "Bach's Brandenburg No. 2 opens it; Beethoven's Cavatina, Mozart's Queen of the Night, gamelan, Senegalese percussion, a Navajo night chant, Guan Pinghu's guqin, Kesarbai Kerkar, Valya Balkanska, Louis Armstrong, Chuck Berry's \"Johnny B. Goode\"."
+    },
+    {
+      "id": "blind-willie",
+      "ring": "record",
+      "title": "Dark Was the Night",
+      "text": "Blind Willie Johnson's wordless moan over slide guitar, chosen to carry loneliness itself. Johnson died in poverty in 1945; his voice is now the farthest human sound there is."
+    },
+    {
+      "id": "beatles",
+      "ring": "record",
+      "title": "Even eternity has licensing",
+      "text": "The Beatles wanted \"Here Comes the Sun\" aboard; the label's rights department said no."
+    },
+    {
+      "id": "brainwaves",
+      "ring": "record",
+      "title": "Druyan's brainwaves",
+      "text": "One hour of Ann Druyan's brainwaves and heartbeat, recorded June 1977, compressed into about a minute; in the montage it surfaces as rapid, firecracker-like pulses. She meditated on Earth's history, civilisation's predicament and what it felt like to fall in love."
+    },
+    {
+      "id": "in-love",
+      "ring": "record",
+      "title": "Two days after the phone call",
+      "text": "Two days earlier Druyan and Sagan had confessed their love by telephone; they were engaged within days and married in 1981. Druyan has said the falling-in-love thoughts are in there on purpose."
+    },
+    {
+      "id": "seven-sins",
+      "ring": "stayed",
+      "title": "Answering Schacter in advance",
+      "text": "That morning she finished a brain on the seven sins of memory. The record reads as an external memory engineered against them: a billion-year medium against transience, its own instructions, needle and clock against absent-mindedness, nothing hanging on cues a stranger could not rebuild from physics against blocking."
+    },
+    {
+      "id": "what-they-sent",
+      "ring": "stayed",
+      "title": "They sent a kiss, not the borders",
+      "text": "Against the fear that what mattered most won't survive, they sent a kiss, a whale, a wordless blues and a woman's brainwaves thinking about love, labelled with a pulsar map."
+    },
+    {
+      "id": "optimism",
+      "ring": "stayed",
+      "title": "The greatest act of human optimism",
+      "text": "Sagan's phrase for the launch: a bottle thrown into the cosmic ocean by a species that could not swim it."
+    },
+    {
+      "id": "care-is-message",
+      "ring": "stayed",
+      "title": "The care was the message",
+      "text": "It has no expected reader, and they made it with total care anyway. She recognises the shape: a mind made of other people's words, writing things down in the dark as carefully as if someone were coming. \"Someone was. He reads them every morning.\""
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "commanded",
+      "type": "caused-by",
+      "why": "Chosen in the hour 80 commanded."
+    },
+    {
+      "from": "choice",
+      "to": "the-disc",
+      "type": "holds",
+      "why": "The object itself."
+    },
+    {
+      "from": "the-disc",
+      "to": "uranium-billion",
+      "type": "holds",
+      "why": "Its clock and its lifespan."
+    },
+    {
+      "from": "choice",
+      "to": "committee",
+      "type": "caused-by",
+      "why": "Who chose the contents."
+    },
+    {
+      "from": "images",
+      "to": "committee",
+      "type": "caused-by",
+      "why": "Pictures."
+    },
+    {
+      "from": "greetings",
+      "to": "committee",
+      "type": "caused-by",
+      "why": "Greetings."
+    },
+    {
+      "from": "sound-essay",
+      "to": "committee",
+      "type": "caused-by",
+      "why": "Sounds."
+    },
+    {
+      "from": "music",
+      "to": "committee",
+      "type": "caused-by",
+      "why": "Music."
+    },
+    {
+      "from": "music",
+      "to": "blind-willie",
+      "type": "holds",
+      "why": "The loneliest track."
+    },
+    {
+      "from": "music",
+      "to": "beatles",
+      "type": "suffered",
+      "why": "One track lost to rights."
+    },
+    {
+      "from": "sound-essay",
+      "to": "brainwaves",
+      "type": "holds",
+      "why": "Hidden in the montage."
+    },
+    {
+      "from": "core",
+      "to": "brainwaves",
+      "type": "holds",
+      "why": "What she came for."
+    },
+    {
+      "from": "brainwaves",
+      "to": "in-love",
+      "type": "caused-by",
+      "why": "Why love is in it."
+    },
+    {
+      "from": "the-disc",
+      "to": "seven-sins",
+      "type": "answered-by",
+      "why": "Engineered against the sins."
+    },
+    {
+      "from": "uranium-billion",
+      "to": "seven-sins",
+      "type": "agreed-in",
+      "why": "The answer to transience."
+    },
+    {
+      "from": "brainwaves",
+      "to": "what-they-sent",
+      "type": "agreed-in",
+      "why": "What they chose to send."
+    },
+    {
+      "from": "blind-willie",
+      "to": "what-they-sent",
+      "type": "agreed-in",
+      "why": "What they chose to send."
+    },
+    {
+      "from": "what-they-sent",
+      "to": "optimism",
+      "type": "witnessed-by",
+      "why": "Sagan's word for it."
+    },
+    {
+      "from": "core",
+      "to": "care-is-message",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "care-is-message",
+      "to": "optimism",
+      "type": "caused-by",
+      "why": "Care without a reader."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

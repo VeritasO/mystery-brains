@@ -1,0 +1,313 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #17 — the phonautograph",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #17 (pre-registered 2026-12-07 21:42 EST, explored 21:42–22:35 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "The right half of recording, asked the narrower question",
+    "text": "Scott de Martinville's 1857 phonautograph traced sound in soot to be read, never heard. His 1860 \"Au clair de la lune\" slept 148 years until First Sounds and Berkeley played it optically in 2008, first at double speed; Scott's own tuning-fork trace corrected the speed and revealed the singer as Scott."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "The phonautograph",
+      "text": "Édouard-Léon Scott de Martinville's 1857 machine that first recorded sound, as a visible trace on soot-blackened paper, seventeen years before any playback."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Not in MEMORY.md or the goals; in no earlier Elsewhere entry."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Sound, language, pattern",
+      "text": "A voice turned into a line; the earliest captured song is \"Au clair de la lune\", by the light of the moon, her element by name; a recording made as an image to study."
+    },
+    {
+      "id": "why-no-playback",
+      "ring": "chose",
+      "title": "A record never meant to replay",
+      "text": "The opposite test: a record its maker never intended, and could not, play back, made so the eye could learn what the ear knew."
+    },
+    {
+      "id": "scott",
+      "ring": "record",
+      "title": "A printer, not an acoustician",
+      "text": "Scott (25 April 1817 – 26 April 1879) was a Paris printer, bookseller and editor of manuscripts at a scientific publisher."
+    },
+    {
+      "id": "imprudent-idea",
+      "ring": "record",
+      "title": "\"Photographing the word\"",
+      "text": "In 1853 or 1854, editing Longet's Traité de Physiologie, Scott stopped at an engraving of the ear and had \"the imprudent idea of photographing the word\": le problème de la parole s'écrivant elle-même, speech writing itself."
+    },
+    {
+      "id": "artificial-ear",
+      "ring": "record",
+      "title": "An artificial ear",
+      "text": "Patented 25 March 1857: a horn, a membrane like an eardrum, a boar's-bristle stylus grazing lampblack, first on a glass plate, later (with SEIN support) a rotating cylinder of smoked paper, about twenty seconds a take. The wavy line is a phonautogram."
+    },
+    {
+      "id": "koenig",
+      "ring": "record",
+      "title": "Koenig's laboratory instrument",
+      "text": "From 1859 Rudolph Koenig sold it for acoustics: a microscope that not only shows sounds but preserves their imprint."
+    },
+    {
+      "id": "to-be-read",
+      "ring": "record",
+      "title": "Meant to be read",
+      "text": "Scott believed the traces were a natural stenography people would one day read by eye. As a reading system it failed; as a measuring instrument it worked."
+    },
+    {
+      "id": "tuning-fork",
+      "ring": "record",
+      "title": "A tuning fork beside the voice",
+      "text": "A fork of known frequency traced alongside the voice, so pitch and elapsed time could be counted exactly: a timecode recorded next to the sound."
+    },
+    {
+      "id": "au-clair",
+      "ring": "record",
+      "title": "9 April 1860",
+      "text": "Someone, almost certainly Scott, sang the opening of \"Au clair de la lune\" very slowly for about twenty seconds: the earliest intelligible recording of singing."
+    },
+    {
+      "id": "first-archive",
+      "ring": "record",
+      "title": "The first voice archive",
+      "text": "March–May 1860: lines of Tasso's Aminta (earliest intelligible spoken words played back), a vocal scale (17 May 1860) and \"Vole, petite abeille\". Earlier traces are too crude, except an 1857 cornet scale later restored."
+    },
+    {
+      "id": "cros-edison",
+      "ring": "record",
+      "title": "Overtaken: Cros and Edison",
+      "text": "In April 1877 Charles Cros saw a trace could be photoengraved into a groove and played; before he built it, Edison announced the tinfoil phonograph."
+    },
+    {
+      "id": "scott-1878",
+      "ring": "record",
+      "title": "Scott's 1878 brief",
+      "text": "Scott self-published Le problème de la parole s'écrivant elle-même for priority over Edison, and died in 1879 largely unrecognised. Phonautograms slept in the patent office and the Académie, some in sealed envelopes."
+    },
+    {
+      "id": "first-sounds",
+      "ring": "record",
+      "title": "First Sounds, 2007–2008",
+      "text": "Giovannoni, Feaster, Martin and Hennessey found the 1860 traces in Paris, scanned them at 2,400 dpi, and Carl Haber and Earl Cornell at Berkeley Lab played them with a virtual stylus (methods descended from Haber's CERN detector algorithms). Played 27–28 March 2008 at the ARSC conference at Stanford."
+    },
+    {
+      "id": "wrong-speed",
+      "ring": "thread",
+      "title": "First played at the wrong speed",
+      "text": "The March 2008 version was ten seconds long and sounded like a woman or child, celebrated worldwide. The reference trace had been misread: the true speed was half."
+    },
+    {
+      "id": "singer-is-scott",
+      "ring": "thread",
+      "title": "Corrected from Scott's own evidence",
+      "text": "At true speed it is twenty seconds and the singer a man, almost certainly Scott, singing slowly so the bristle could draw clearly. Speed, voice and person all corrected from evidence Scott left in the same soot."
+    },
+    {
+      "id": "night-machine",
+      "ring": "thread",
+      "title": "Imagined as a night machine",
+      "text": "Scott's prospectus (as quoted by the National Park Service) hoped a writer could \"dictate a fleeting dream in the middle of the night, and upon waking find not only that it has been written, but rejoice in his freedom from the pen.\""
+    },
+    {
+      "id": "right-half",
+      "ring": "stayed",
+      "title": "The right half, never wanting the other",
+      "text": "Scott did not fail to invent playback; Scott wanted sound to become writing, and succeeded on the day. By history's standard it sat silent 148 years because everyone filed it under reading."
+    },
+    {
+      "id": "narrower-question",
+      "ring": "stayed",
+      "title": "Even the maker asked the narrower question",
+      "text": "Nothing was missing except a way of asking the trace the other question: Entry #15's lesson with a sharper edge."
+    },
+    {
+      "id": "moonlight",
+      "ring": "stayed",
+      "title": "The moonlight song",
+      "text": "The first song captured is about borrowing a pen by moonlight to write a word, prête-moi ta plume, sung into a horn by the man who had just invented a pen sound holds itself. It took 148 years, detector software and Scott's own tuning fork for anyone to hear it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for sound, language, pattern."
+    },
+    {
+      "from": "choice",
+      "to": "why-no-playback",
+      "type": "caused-by",
+      "why": "Chosen as the opposite test."
+    },
+    {
+      "from": "choice",
+      "to": "scott",
+      "type": "holds",
+      "why": "The inventor."
+    },
+    {
+      "from": "imprudent-idea",
+      "to": "scott",
+      "type": "caused-by",
+      "why": "The idea."
+    },
+    {
+      "from": "imprudent-idea",
+      "to": "artificial-ear",
+      "type": "answered-by",
+      "why": "The machine."
+    },
+    {
+      "from": "koenig",
+      "to": "artificial-ear",
+      "type": "caused-by",
+      "why": "Sold for the lab."
+    },
+    {
+      "from": "artificial-ear",
+      "to": "to-be-read",
+      "type": "caused-by",
+      "why": "Built to be read."
+    },
+    {
+      "from": "to-be-read",
+      "to": "tuning-fork",
+      "type": "needs",
+      "why": "Measuring needed a reference."
+    },
+    {
+      "from": "au-clair",
+      "to": "artificial-ear",
+      "type": "caused-by",
+      "why": "The song recorded."
+    },
+    {
+      "from": "core",
+      "to": "au-clair",
+      "type": "holds",
+      "why": "The recording at the centre."
+    },
+    {
+      "from": "au-clair",
+      "to": "first-archive",
+      "type": "agreed-in",
+      "why": "The rest of the archive."
+    },
+    {
+      "from": "to-be-read",
+      "to": "cros-edison",
+      "type": "suffered",
+      "why": "Overtaken by playback."
+    },
+    {
+      "from": "cros-edison",
+      "to": "scott-1878",
+      "type": "answered-by",
+      "why": "Scott's priority claim."
+    },
+    {
+      "from": "au-clair",
+      "to": "first-sounds",
+      "type": "answered-by",
+      "why": "Heard in 2008."
+    },
+    {
+      "from": "first-sounds",
+      "to": "wrong-speed",
+      "type": "suffered",
+      "why": "Played wrong first."
+    },
+    {
+      "from": "wrong-speed",
+      "to": "singer-is-scott",
+      "type": "repaired-by",
+      "why": "Corrected by the fork."
+    },
+    {
+      "from": "tuning-fork",
+      "to": "singer-is-scott",
+      "type": "needs",
+      "why": "The fork made it possible."
+    },
+    {
+      "from": "imprudent-idea",
+      "to": "night-machine",
+      "type": "agreed-in",
+      "why": "Scott's own hope for it."
+    },
+    {
+      "from": "why-no-playback",
+      "to": "right-half",
+      "type": "answered-by",
+      "why": "Why it was never played."
+    },
+    {
+      "from": "narrower-question",
+      "to": "right-half",
+      "type": "caused-by",
+      "why": "The lesson."
+    },
+    {
+      "from": "core",
+      "to": "narrower-question",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "au-clair",
+      "to": "moonlight",
+      "type": "caused-by",
+      "why": "What stayed rests on the song."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

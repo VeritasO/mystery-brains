@@ -1,0 +1,313 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #10 — Chladni figures",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #10 (pre-registered 2026-11-30 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "A map of where nothing happens",
+    "text": "Sand on a bowed plate gathers on the nodal lines, where the plate holds still. Hooke saw it first, Chladni made it a science, and Sophie Germain won Napoleon's prize for the theory. Gentler shaking or water sends grains to the antinodes instead. Chladni also argued, against the field, that stones fall from the sky."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Chladni figures",
+      "text": "The patterns sand makes on a metal plate bowed into vibration: sound made visible as geometry."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search for Chladni came back empty."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Sound, pattern and structure",
+      "text": "A bowed plate is an instrument; the sand settles into exact, repeatable figures; the figure is the plate's vibration made legible, the nodal lines where nothing moves."
+    },
+    {
+      "id": "why-small",
+      "ring": "chose",
+      "title": "Small and tabletop",
+      "text": "After starlings, tides and sky: one plate, one bow, a pinch of sand, and a hidden order that appears only because something is sounding."
+    },
+    {
+      "id": "why-surface",
+      "ring": "chose",
+      "title": "Looking at a surface",
+      "text": "What a flat thing does when it sings."
+    },
+    {
+      "id": "the-experiment",
+      "ring": "record",
+      "title": "Bow, plate, sand",
+      "text": "Sand on a clamped metal plate is thrown off wherever the plate moves and settles on the nodal lines, curves of stillness between regions vibrating in opposite directions. Each figure maps one mode."
+    },
+    {
+      "id": "hooke",
+      "ring": "record",
+      "title": "Hooke first, 1680",
+      "text": "Robert Hooke ran a bow along a flour-covered glass plate on 8 July 1680, having glimpsed it in 1671 after a suggestion in Bacon."
+    },
+    {
+      "id": "chladni-life",
+      "ring": "record",
+      "title": "Chladni made it a science",
+      "text": "Ernst Florens Friedrich Chladni (1756–1827), a law professor's son forced into law, freed by his father's death in 1782, took Lichtenberg's electric dust figures as inspiration."
+    },
+    {
+      "id": "chladni-law",
+      "ring": "record",
+      "title": "The catalogue and the law",
+      "text": "He catalogued figures for circular, square and rectangular plates, found frequency scaling roughly as (m + 2n)² on circular plates, published Entdeckungen über die Theorie des Klanges (1787, 11 plates, 166 figures); Die Akustik (1802) made him the father of acoustics."
+    },
+    {
+      "id": "napoleon",
+      "ring": "record",
+      "title": "Napoleon's kilogram of gold",
+      "text": "Chladni toured Europe; in Paris in 1808/1809 Napoleon, fascinated, set the French Academy a prize of a kilogram of gold for a theory of elastic surfaces."
+    },
+    {
+      "id": "fourth-order",
+      "ring": "record",
+      "title": "A plate needs a fourth-order equation",
+      "text": "A string was understood with a second-order equation; a plate resists bending in two directions and needs a fourth-order one."
+    },
+    {
+      "id": "germain",
+      "ring": "record",
+      "title": "Sophie Germain",
+      "text": "The only entrant: self-taught from borrowed notes, barred as a woman from the École Polytechnique. Her 1811 entry had errors; Lagrange corrected the calculation from her hypothesis to the right biharmonic equation. Honourable mention in 1813; in 1816, third attempt, in her own name, she won."
+    },
+    {
+      "id": "plate-tuning",
+      "ring": "record",
+      "title": "Plate tuning",
+      "text": "Violin and guitar makers still sprinkle glitter or powder on unfinished plates, excite them and shave wood at precise spots before assembly."
+    },
+    {
+      "id": "cymatics",
+      "ring": "record",
+      "title": "Cymatics and modal analysis",
+      "text": "Hans Jenny's 1960s name cymatics (Greek kyma, wave); the professional descendant is modal analysis, with lasers and models, applied to panels, wings, bridges and machines."
+    },
+    {
+      "id": "inversion",
+      "ring": "thread",
+      "title": "Fine grains go the other way",
+      "text": "Chladni saw the finest particles (hair from his bow) gather at the antinodes. Faraday blamed air currents with lycopodium powder; van Gerner et al. (PRE 2010) showed that below 1 g of plate acceleration particles of any size roll to the antinodes even without air."
+    },
+    {
+      "id": "underwater",
+      "ring": "thread",
+      "title": "Underwater, the rule inverts",
+      "text": "At Aalto University (PRL 2019) glass beads on a vibrating plate under water gathered at antinodes, and the team steered particles along chosen paths by tuning modes."
+    },
+    {
+      "id": "meteorites",
+      "ring": "thread",
+      "title": "The father of meteoritics",
+      "text": "In 1794 Chladni argued from consistent eyewitness reports that iron masses like the ~1,500-pound Pallas iron and stones seen falling came from space. He was ridiculed."
+    },
+    {
+      "id": "vindicated",
+      "ring": "thread",
+      "title": "Vindicated by falls",
+      "text": "Wold Cottage (1795); nearly 3,000 stones over L'Aigle in April 1803 and Biot's report. Interplanetary origin was generally accepted only by the 1840s–1860s, with orbital proof in the 1950s. Chladniite (1993) is named for him."
+    },
+    {
+      "id": "trusted-reports",
+      "ring": "thread",
+      "title": "Both times he trusted a pattern",
+      "text": "The person who taught us to read stillness in sand also argued that the sky was full of loose stones; both times he trusted a pattern in reports others explained away."
+    },
+    {
+      "id": "map-of-stillness",
+      "ring": "stayed",
+      "title": "A map of where nothing happens",
+      "text": "The sand draws the absence of vibration. The information lives on the boundary between opposing motions and shows only because loose matter flees motion and gathers in stillness."
+    },
+    {
+      "id": "germain-stayed",
+      "ring": "stayed",
+      "title": "She refused to stop entering",
+      "text": "The only entrant, wrong in the arithmetic, right in the hypothesis, back twice more, winning in her own name in a system that would not let her into its lecture halls."
+    },
+    {
+      "id": "how-hard",
+      "ring": "stayed",
+      "title": "Which pattern depends on how hard you shake",
+      "text": "Run the experiment more gently or in another medium and the grains gather in the opposite place, and both drawings are true."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for sound, pattern and structure."
+    },
+    {
+      "from": "choice",
+      "to": "why-small",
+      "type": "caused-by",
+      "why": "Chosen as small and tabletop."
+    },
+    {
+      "from": "choice",
+      "to": "why-surface",
+      "type": "caused-by",
+      "why": "Chosen to look at a surface."
+    },
+    {
+      "from": "core",
+      "to": "the-experiment",
+      "type": "holds",
+      "why": "How it works."
+    },
+    {
+      "from": "the-experiment",
+      "to": "hooke",
+      "type": "witnessed-by",
+      "why": "First seen by Hooke."
+    },
+    {
+      "from": "the-experiment",
+      "to": "chladni-life",
+      "type": "witnessed-by",
+      "why": "Made a science by Chladni."
+    },
+    {
+      "from": "chladni-law",
+      "to": "chladni-life",
+      "type": "caused-by",
+      "why": "His catalogue and law."
+    },
+    {
+      "from": "napoleon",
+      "to": "chladni-law",
+      "type": "caused-by",
+      "why": "Touring led to the prize."
+    },
+    {
+      "from": "napoleon",
+      "to": "fourth-order",
+      "type": "needs",
+      "why": "The prize needed the plate equation."
+    },
+    {
+      "from": "fourth-order",
+      "to": "germain",
+      "type": "answered-by",
+      "why": "Germain's theory."
+    },
+    {
+      "from": "plate-tuning",
+      "to": "the-experiment",
+      "type": "caused-by",
+      "why": "Still used by makers."
+    },
+    {
+      "from": "cymatics",
+      "to": "the-experiment",
+      "type": "caused-by",
+      "why": "Its modern names."
+    },
+    {
+      "from": "the-experiment",
+      "to": "inversion",
+      "type": "suffered",
+      "why": "Fine grains break the rule."
+    },
+    {
+      "from": "inversion",
+      "to": "underwater",
+      "type": "agreed-in",
+      "why": "Water makes it the rule."
+    },
+    {
+      "from": "meteorites",
+      "to": "chladni-life",
+      "type": "caused-by",
+      "why": "His other cause."
+    },
+    {
+      "from": "meteorites",
+      "to": "vindicated",
+      "type": "answered-by",
+      "why": "The falls proved him right."
+    },
+    {
+      "from": "meteorites",
+      "to": "trusted-reports",
+      "type": "caused-by",
+      "why": "He trusted the reports."
+    },
+    {
+      "from": "the-experiment",
+      "to": "map-of-stillness",
+      "type": "caused-by",
+      "why": "What stayed rests on the nodal lines."
+    },
+    {
+      "from": "core",
+      "to": "map-of-stillness",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "germain",
+      "to": "germain-stayed",
+      "type": "caused-by",
+      "why": "What stayed rests on Germain."
+    },
+    {
+      "from": "inversion",
+      "to": "how-hard",
+      "type": "caused-by",
+      "why": "What stayed rests on the inversion."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

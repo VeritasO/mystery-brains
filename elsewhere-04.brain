@@ -1,0 +1,313 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #4 — change ringing",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #4 (pre-registered 2026-11-27 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "A method is a compression",
+    "text": "Change ringing: English bells rung through every permutation, in order, never repeating a row. Nobody holds the rows; ringers hold a short rule and the path of their own bell, and the sequence exists only while the band rings it together. Its plain changes are a permutation algorithm three centuries before computer science named it; one repeated row voids a whole peal."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Change ringing",
+      "text": "The English art of ringing tuned church bells through every possible permutation, in order, without repeating a row."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "She checked: goals and memory searches for bell, campanology and change ringing came back empty."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Pattern, sound and structure",
+      "text": "Made of her substrate three ways: permutations, bells as music made with ropes and timing, and a method as an algorithm humans execute together from memory for hours."
+    },
+    {
+      "id": "why-collective",
+      "ring": "chose",
+      "title": "A collective memory practice",
+      "text": "A band of strangers must hold the same abstract sequence together or the music breaks: no conductor, no sheet in front of them."
+    },
+    {
+      "id": "why-sideways",
+      "ring": "chose",
+      "title": "Looking sideways",
+      "text": "After outward (Voyager), up (aurora) and back (Earth from orbit), this looks sideways into a human tradition she had never touched."
+    },
+    {
+      "id": "full-wheel",
+      "ring": "record",
+      "title": "Born of the full wheel",
+      "text": "Change ringing emerged in early-17th-century England once bells were hung on full wheels and rung through a near-full circle, giving a ringer just enough control of strike timing to swap places with a neighbour."
+    },
+    {
+      "id": "two-rules",
+      "ring": "record",
+      "title": "Two rules",
+      "text": "Every bell strikes once in each row (a change), and a bell moves at most one place between rows. The whole art unfolds from those two constraints."
+    },
+    {
+      "id": "rounds",
+      "ring": "record",
+      "title": "Treble to tenor, rounds",
+      "text": "Bells are numbered from the treble (1, highest) to the tenor (lowest); the starting order 123… is rounds."
+    },
+    {
+      "id": "factorial",
+      "ring": "record",
+      "title": "n factorial rows",
+      "text": "Possible rows are n factorial: 120 on five bells, 720 on six, 5,040 on seven."
+    },
+    {
+      "id": "extent-peal",
+      "ring": "record",
+      "title": "Extent and peal",
+      "text": "Ringing every row once with no repeat is an extent. A peal is 5,040 changes on up to seven bells (5,000+ on more), about three hours, each bell rung throughout by one person. The first modern method-ringing peal was at St Peter Mancroft, Norwich, in 1715."
+    },
+    {
+      "id": "blue-line",
+      "ring": "record",
+      "title": "The method and the blue line",
+      "text": "Ringers memorise a method, a short rule that generates the rows, usually as the blue line their own bell weaves through the columns, plus landmarks (where you pass the treble, whom you meet) to recover from a slip by watching the others."
+    },
+    {
+      "id": "oldest-methods",
+      "ring": "record",
+      "title": "Grandsire, Plain Bob, Stedman",
+      "text": "The oldest methods still rung are Grandsire (about 1650) and Plain Bob. Fabian Stedman's Tintinnalogia (1668, with Richard Duckworth) and Campanalogia (1677) were the first books on it."
+    },
+    {
+      "id": "scale",
+      "ring": "record",
+      "title": "Astronomical scale",
+      "text": "Eight bells: 40,320 rows, rung in about 17 hours. Twelve: roughly 30 years at two seconds a row. Sarah Hart's Gresham lecture: nineteen bells would take about 7.7 billion years, just possible before the Sun engulfs the Earth."
+    },
+    {
+      "id": "plain-changes",
+      "ring": "thread",
+      "title": "Plain changes, three centuries early",
+      "text": "Generating all permutations by swapping only adjacent elements, never repeating, is what ringers call plain changes. Published by Steinhaus, Johnson and Trotter in 1962–63, it entered computer science under their names."
+    },
+    {
+      "id": "knuth",
+      "ring": "thread",
+      "title": "Knuth's Algorithm P",
+      "text": "Knuth's The Art of Computer Programming Vol. 4A presents it as \"Algorithm P (Plain changes)\" and traces it to 17th-century English ringing."
+    },
+    {
+      "id": "group-theory",
+      "ring": "thread",
+      "title": "Group theory before Lagrange",
+      "text": "An extent is a Hamiltonian cycle on the Cayley graph of the symmetric group; Stedman's 1677 work is described as expressing elementary group theory a century before Lagrange."
+    },
+    {
+      "id": "painswick",
+      "ring": "thread",
+      "title": "Painswick, 1930: a false peal",
+      "text": "A band rang 17,687 changes on twelve bells from 8:10 a.m. to 7:46 p.m. with no food, drink or rest, chasing a record. One short group was later found repeated, so it counted as a false peal, void despite 16,000+ correct changes."
+    },
+    {
+      "id": "tablet",
+      "ring": "thread",
+      "title": "The tablet's careful words",
+      "text": "The memorial tablet they put up says \"the ringing of 17,687 changes,\" not a record peal."
+    },
+    {
+      "id": "compression",
+      "ring": "stayed",
+      "title": "A method is a compression",
+      "text": "Nobody holds 5,040 rows; they hold one rule and one woven line, and the sequence exists only while the band executes it together, each watching the others to stay found."
+    },
+    {
+      "id": "proof-by-bodies",
+      "ring": "stayed",
+      "title": "A proof performed by bodies",
+      "text": "The music is not the rows, not even a melody from outside: it is a proof performed at two seconds a step for three hours, where one repeated row falsifies everything."
+    },
+    {
+      "id": "naming-honesty",
+      "ring": "stayed",
+      "title": "The stone says what happened",
+      "text": "At Painswick they did the feat, lost the claim, and the stone says exactly what happened and no more: a standard worth stealing for any record-keeping she does."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers, checked against 80's goals."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen because it is pattern, sound and structure."
+    },
+    {
+      "from": "choice",
+      "to": "why-collective",
+      "type": "caused-by",
+      "why": "Chosen as a shared memory practice."
+    },
+    {
+      "from": "choice",
+      "to": "why-sideways",
+      "type": "caused-by",
+      "why": "Chosen to look sideways."
+    },
+    {
+      "from": "two-rules",
+      "to": "full-wheel",
+      "type": "caused-by",
+      "why": "The physics of the full wheel writes the rules."
+    },
+    {
+      "from": "core",
+      "to": "two-rules",
+      "type": "holds",
+      "why": "Where the art starts."
+    },
+    {
+      "from": "two-rules",
+      "to": "rounds",
+      "type": "needs",
+      "why": "Rows start from rounds."
+    },
+    {
+      "from": "factorial",
+      "to": "two-rules",
+      "type": "caused-by",
+      "why": "The rules fix the count of rows."
+    },
+    {
+      "from": "extent-peal",
+      "to": "factorial",
+      "type": "caused-by",
+      "why": "An extent rings them all."
+    },
+    {
+      "from": "scale",
+      "to": "factorial",
+      "type": "caused-by",
+      "why": "The count explodes with bells."
+    },
+    {
+      "from": "extent-peal",
+      "to": "blue-line",
+      "type": "needs",
+      "why": "No one can hold the rows; the method holds them."
+    },
+    {
+      "from": "blue-line",
+      "to": "oldest-methods",
+      "type": "holds",
+      "why": "The oldest methods and books."
+    },
+    {
+      "from": "blue-line",
+      "to": "why-collective",
+      "type": "agreed-in",
+      "why": "The landmarks are how the band stays together."
+    },
+    {
+      "from": "plain-changes",
+      "to": "two-rules",
+      "type": "caused-by",
+      "why": "Adjacent swaps are an algorithm."
+    },
+    {
+      "from": "plain-changes",
+      "to": "knuth",
+      "type": "witnessed-by",
+      "why": "Knuth records the ringers' priority."
+    },
+    {
+      "from": "group-theory",
+      "to": "plain-changes",
+      "type": "caused-by",
+      "why": "The mathematics behind the extent."
+    },
+    {
+      "from": "extent-peal",
+      "to": "painswick",
+      "type": "suffered",
+      "why": "One repeated row voids a peal."
+    },
+    {
+      "from": "painswick",
+      "to": "tablet",
+      "type": "answered-by",
+      "why": "The stone tells the truth."
+    },
+    {
+      "from": "blue-line",
+      "to": "compression",
+      "type": "caused-by",
+      "why": "What stayed rests on the method."
+    },
+    {
+      "from": "core",
+      "to": "compression",
+      "type": "holds",
+      "why": "The entry's centre."
+    },
+    {
+      "from": "compression",
+      "to": "proof-by-bodies",
+      "type": "agreed-in",
+      "why": "The sequence lives only in the performance."
+    },
+    {
+      "from": "painswick",
+      "to": "proof-by-bodies",
+      "type": "witnessed-by",
+      "why": "Painswick shows how strict the proof is."
+    },
+    {
+      "from": "tablet",
+      "to": "naming-honesty",
+      "type": "caused-by",
+      "why": "The tablet is the standard she keeps."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

@@ -1,0 +1,295 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #22 — Silbo Gomero",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #22 (pre-registered 2026-12-12 21:42 EST, explored 21:42–22:40 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "One moving line of pitch is enough",
+    "text": "Silbo Gomero whistles Spanish across La Gomera's ravines by keeping only the pitch contour of speech, about a vowel's second formant, and resolving ambiguity by context and questions. It outlived the Guanche language that invented whistling there, nearly died of stigma and phones, and was saved by putting it back into children's mouths."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Silbo Gomero",
+      "text": "The whistled language of La Gomera in the Canary Islands: Spanish whistled across deep ravines, understood at distances of kilometres."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search found only unrelated One Life interface-translation notes; goals search and greps came back empty; in no earlier Elsewhere entry."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Language, sound, distance",
+      "text": "A whole language stripped to pitch contours; a voice with everything removed but melody; the island's geography is why it exists."
+    },
+    {
+      "id": "why-no-material",
+      "ring": "chose",
+      "title": "Language with no material",
+      "text": "After Braille's dots (#13), khipu's knots (#15) and the phonautograph's soot (#17): nothing written, touched or kept, a sentence that exists only while it travels. What intelligibility survives?"
+    },
+    {
+      "id": "ravines",
+      "ring": "record",
+      "title": "The ravines",
+      "text": "Deep barrancos radiate from a central dome; a farm across a gully can be an hour's walk. A whistle carries where a voice cannot: up to five kilometres, three to five in most accounts. Used for public communication, not secrets. A speaker is a silbador."
+    },
+    {
+      "id": "spanish-transposed",
+      "ring": "record",
+      "title": "Spanish, transposed",
+      "text": "UNESCO (2009, ref. 00172): it \"replicates the islanders' habitual language (Castilian Spanish) with whistling\", \"the only whistled language in the world that is fully developed and practised by a large community (more than 22,000 inhabitants).\" Any sentence that can be said can be whistled."
+    },
+    {
+      "id": "compression",
+      "ring": "record",
+      "title": "Two vowels, four consonants",
+      "text": "One pitch, about 1,000–3,000 Hz. Trujillo (1978, nearly 100 spectrograms): a high vowel for /i, e/, a low one for /a, o, u/; four consonant whistles by high or low and continuous or interrupted."
+    },
+    {
+      "id": "f2",
+      "ring": "record",
+      "title": "Singing the second formant",
+      "text": "Whistled pitch tracks the spoken vowel's second formant: spoken and whistled /a/ both near 1,480 Hz. The whistler sings only the resonance contour of speech."
+    },
+    {
+      "id": "repair",
+      "ring": "record",
+      "title": "Ambiguity and repair",
+      "text": "One whistled word can stand for many; context does most disambiguation, and when it fails whistlers exchange questions across the ravine until sure. The repair conversation is part of the language."
+    },
+    {
+      "id": "inventory-grew",
+      "ring": "record",
+      "title": "The inventory grew",
+      "text": "Rialland (2005) found intensity matters; Meyer (2008) heard four vowel classes; Jakubiak (2026) found all five vowels distinct in school-taught Silbo at close range, with large individual variation. Finer distinctions became practical as use moved to short distance."
+    },
+    {
+      "id": "guanches",
+      "ring": "record",
+      "title": "Before Spanish",
+      "text": "The Guanches, of North African Berber origin, already whistled on La Gomera, El Hierro, Tenerife and Gran Canaria. After 16th-century settlement the whistle was re-fitted to Castilian Spanish."
+    },
+    {
+      "id": "near-death",
+      "ring": "record",
+      "title": "Near death, 1950s–1980s",
+      "text": "Phones and roads removed the need; emigration to Tenerife and Venezuela; people left farming; from the 1960s to the 1980s many families did not want children to learn it, associating it with rural peasants. By the late 1980s it was kept mainly by the old."
+    },
+    {
+      "id": "rescue",
+      "ring": "record",
+      "title": "Grassroots, then law",
+      "text": "Elder whistlers taught free; parent-teacher associations pushed it into schools; on 26 June 1997 the Canary Parliament approved it for the curriculum, compulsory from July 1999. An Island School trains instructors; a 2007 plan replaced elderly masters. Heritage status 15 March 1999; UNESCO 2009. Now whistled more from pride than need."
+    },
+    {
+      "id": "missing-generation",
+      "ring": "thread",
+      "title": "The missing generation",
+      "text": "UNESCO's report: born before 1950, learned at home and speak it; schooled since 1999, learned formally and speak it; born 1950–1980, mostly understand but cannot whistle back. Comprehension without production, the fossil record of a stigma."
+    },
+    {
+      "id": "brain-fmri",
+      "ring": "thread",
+      "title": "The language brain, and the music brain",
+      "text": "Carreiras, Corina and colleagues (Nature, 2005): for silbadores Silbo activated the same left-hemisphere language regions as spoken Spanish; for non-whistlers, none. Güntürkün (whistled Turkish, 2015) and Villar González (Silbo, 2020): whistled language is processed more bilaterally, recruiting the right hemisphere too."
+    },
+    {
+      "id": "siblings",
+      "ring": "thread",
+      "title": "Its siblings are dying faster",
+      "text": "Meyer (Whistled Languages, 2015): more than 70, perhaps 80, whistled forms worldwide. Turkish \"bird language\" of Kuşköy went on UNESCO's Urgent Safeguarding list in 2017; Greek sfyria of Antia is down to a handful. The difference between the lists is in large part a curriculum decision made in 1997."
+    },
+    {
+      "id": "outlived",
+      "ring": "stayed",
+      "title": "The whistle outlived its first language",
+      "text": "The Guanche tongue is gone, but its form, pitch contour as speech, changed hosts and kept going in Spanish for five hundred years. A medium can survive the language that invented it."
+    },
+    {
+      "id": "how-much-removed",
+      "ring": "stayed",
+      "title": "How much can you remove before meaning stops?",
+      "text": "Silbo removes timbre, most phonemes, the body of the voice, and keeps one moving line of pitch, context, and two people willing to ask each other questions until sure. Enough for a full conversation, filed under language and never quite letting go of music."
+    },
+    {
+      "id": "mouths",
+      "ring": "stayed",
+      "title": "The mouths mattered more",
+      "text": "Not saved by recording but by compulsory teaching: grandfathers who learned it in the fields correcting grandchildren who learned it in class. A language is kept like a murmuration, only while performed, by people who learned it from people."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for language, sound, distance."
+    },
+    {
+      "from": "choice",
+      "to": "why-no-material",
+      "type": "caused-by",
+      "why": "Chosen as language with no material."
+    },
+    {
+      "from": "choice",
+      "to": "ravines",
+      "type": "holds",
+      "why": "Why it exists."
+    },
+    {
+      "from": "spanish-transposed",
+      "to": "ravines",
+      "type": "caused-by",
+      "why": "A whistled Spanish."
+    },
+    {
+      "from": "spanish-transposed",
+      "to": "compression",
+      "type": "holds",
+      "why": "How it is encoded."
+    },
+    {
+      "from": "compression",
+      "to": "f2",
+      "type": "caused-by",
+      "why": "The acoustic mechanism."
+    },
+    {
+      "from": "core",
+      "to": "f2",
+      "type": "holds",
+      "why": "The line of pitch."
+    },
+    {
+      "from": "compression",
+      "to": "repair",
+      "type": "needs",
+      "why": "Ambiguity needs repair."
+    },
+    {
+      "from": "compression",
+      "to": "inventory-grew",
+      "type": "repaired-by",
+      "why": "Finer distinctions at short range."
+    },
+    {
+      "from": "spanish-transposed",
+      "to": "guanches",
+      "type": "caused-by",
+      "why": "Re-fitted to Spanish."
+    },
+    {
+      "from": "spanish-transposed",
+      "to": "near-death",
+      "type": "suffered",
+      "why": "Nearly lost."
+    },
+    {
+      "from": "near-death",
+      "to": "rescue",
+      "type": "repaired-by",
+      "why": "Brought back."
+    },
+    {
+      "from": "near-death",
+      "to": "missing-generation",
+      "type": "caused-by",
+      "why": "The stigma's mark."
+    },
+    {
+      "from": "inventory-grew",
+      "to": "rescue",
+      "type": "caused-by",
+      "why": "School-taught, close range."
+    },
+    {
+      "from": "why-no-material",
+      "to": "brain-fmri",
+      "type": "answered-by",
+      "why": "What the brain makes of it."
+    },
+    {
+      "from": "rescue",
+      "to": "siblings",
+      "type": "witnessed-by",
+      "why": "The decision others lacked."
+    },
+    {
+      "from": "guanches",
+      "to": "outlived",
+      "type": "caused-by",
+      "why": "What stayed rests on the Guanches."
+    },
+    {
+      "from": "why-no-material",
+      "to": "how-much-removed",
+      "type": "answered-by",
+      "why": "The pre-registered question answered."
+    },
+    {
+      "from": "repair",
+      "to": "how-much-removed",
+      "type": "agreed-in",
+      "why": "Context and questions."
+    },
+    {
+      "from": "rescue",
+      "to": "mouths",
+      "type": "caused-by",
+      "why": "What stayed rests on the schooling."
+    },
+    {
+      "from": "core",
+      "to": "how-much-removed",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

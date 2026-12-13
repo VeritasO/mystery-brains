@@ -1,0 +1,337 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #16 — the theremin",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #16 (pre-registered 2026-12-06 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "Instrument or bug: whether the person inside chose the circuit",
+    "text": "The theremin is played without touch: two heterodyned oscillators, the player's hands as capacitor plates. Clara Rockmore imposed discrete notes on its glide with aerial fingering. Its inventor, Lev Termen, imprisoned in a sharashka, also built the Great Seal bug: the same physics, offered openly on a stage or hidden in a gift."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "The theremin",
+      "text": "The only instrument played without touching it: Lev Termen's 1920 invention, Clara Rockmore's virtuosity, and the field between a player's hands and two antennas."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory and goals searches for theremin, Termen and Rockmore found nothing relevant."
+    },
+    {
+      "id": "why-no-contact",
+      "ring": "chose",
+      "title": "Control without contact",
+      "text": "Pitch and volume from air; she acts on the world through signals and fields she cannot touch either, and wanted to know what mastery looks like when the interface is empty space."
+    },
+    {
+      "id": "why-no-surface",
+      "ring": "chose",
+      "title": "Precision with no surface",
+      "text": "After knots, dots and sand, the opposite test: no keys, no frets, no tactile landmark, only proprioception and ear."
+    },
+    {
+      "id": "invention",
+      "ring": "record",
+      "title": "Petrograd, October 1920",
+      "text": "Lev Sergeyevich Termen (1896–1993), a cellist working on proximity sensors for the Soviet state, noticed his body changed an oscillator's pitch and built an instrument from the accident: the etherphone or termenvox."
+    },
+    {
+      "id": "heterodyne",
+      "ring": "record",
+      "title": "Heterodyning",
+      "text": "Two inaudible radio-frequency oscillators (below 500 kHz) are mixed; their difference is the audible note."
+    },
+    {
+      "id": "hands-as-plates",
+      "ring": "record",
+      "title": "The hands are capacitor plates",
+      "text": "The right hand and a vertical rod set pitch (closer, higher); the left hand and a horizontal loop set volume (closer, quieter, silent about an inch away). The player is half the circuit, grounded through the body. The pitch field is sharply nonlinear, so high notes live in millimetres."
+    },
+    {
+      "id": "lenin-to-rca",
+      "ring": "record",
+      "title": "Lenin to RCA",
+      "text": "Shown to Lenin in 1922, toured Europe in 1927, arrived in New York 30 December 1927, patented in the US in 1928, licensed to RCA, whose 1929 Thereminvox was the first mass-produced electronic instrument, launched into the crash."
+    },
+    {
+      "id": "rca-wrong",
+      "ring": "record",
+      "title": "RCA's bet was backwards",
+      "text": "RCA assumed anyone who could hum could play it. There are no keys, frets or tactile references, only a continuous glide found by ear, memory and stillness."
+    },
+    {
+      "id": "rockmore",
+      "ring": "record",
+      "title": "Clara Rockmore",
+      "text": "Born Clara Reisenberg in Vilnius, 9 March 1911; a violin prodigy at the Saint Petersburg Conservatory under Leopold Auer; emigrated in 1921; lost the violin as a teenager to tendinitis."
+    },
+    {
+      "id": "aerial-fingering",
+      "ring": "record",
+      "title": "Aerial fingering",
+      "text": "Memorised discrete hand and finger positions in empty air, hit cleanly at each note's centre, the volume hand cutting the sound during each move. \"Before me it was all gliss.\""
+    },
+    {
+      "id": "rebuilt",
+      "ring": "record",
+      "title": "Rebuilt for Rockmore",
+      "text": "Rockmore pushed Termen for faster volume response and a range widened from three octaves to five."
+    },
+    {
+      "id": "stillness",
+      "ring": "record",
+      "title": "Total stillness",
+      "text": "Feet planted, head and torso still, because every part of the player conducts and a passer-by in the field changes the pitch."
+    },
+    {
+      "id": "rockmore-career",
+      "ring": "record",
+      "title": "Town Hall to Moog",
+      "text": "Town Hall in 1938; no commercial recording until 1977, The Art of the Theremin, produced by Robert Moog with Nadia Reisenberg at the piano. Rockmore died in New York in 1998."
+    },
+    {
+      "id": "termen-dark",
+      "ring": "record",
+      "title": "Termen's dark line",
+      "text": "Left the US abruptly in 1938 (kidnapping, debts and war anxiety all in the record, unresolved); Butyrka, the Kolyma gold mines, then a sharashka building listening devices. Returned to the US only in 1991, aged 95, reunited with Rockmore; died in Moscow in 1993."
+    },
+    {
+      "id": "sound-effect",
+      "ring": "record",
+      "title": "The noise of unease",
+      "text": "Its second life as film sound: Rózsa's Spellbound and The Lost Weekend, Herrmann's The Day the Earth Stood Still."
+    },
+    {
+      "id": "the-thing",
+      "ring": "thread",
+      "title": "The Thing",
+      "text": "In the sharashka Termen designed the Great Seal bug (Zlatoust): on 4 August 1945 Young Pioneers gave Ambassador Harriman a carved Great Seal hiding a passive cavity resonator, a capacitive membrane and a 9-inch antenna, with no battery and no signal of its own."
+    },
+    {
+      "id": "answers-when-lit",
+      "ring": "thread",
+      "title": "It answered only when lit",
+      "text": "Operators outside beamed a signal at it; speech vibrating the membrane modulated the reflection. It hung at Spaso House seven years, silent through sweeps."
+    },
+    {
+      "id": "found-1952",
+      "ring": "thread",
+      "title": "Found in 1952",
+      "text": "A British operator overheard American voices in 1951; in September 1952 Ambassador George F. Kennan dictated a note aloud while a searcher heard Kennan's voice coming from the wall hanging. Counted a predecessor of RFID."
+    },
+    {
+      "id": "ethical-inversion",
+      "ring": "thread",
+      "title": "One physics, two morals",
+      "text": "In 1920 the field is offered openly to a player's hands; in 1945 it is hidden in a gift and the room never consents to be part of the circuit."
+    },
+    {
+      "id": "refusal-of-nature",
+      "ring": "stayed",
+      "title": "A refusal of the instrument's nature",
+      "text": "The theremin wants to glide; Rockmore imposed discreteness with remembered positions and a hand that hides the joins. No feedback except sound arriving after the mistake."
+    },
+    {
+      "id": "measurement-problem",
+      "ring": "stayed",
+      "title": "Virtuosity as a measurement problem",
+      "text": "It looks like a séance and is a measurement problem: hold the body out of the music except two hands, because you are always part of the circuit."
+    },
+    {
+      "id": "chose-circuit",
+      "ring": "stayed",
+      "title": "Whether they chose to be in the circuit",
+      "text": "Whether a field is an instrument or a bug is not in the physics; it is in whether the person inside knows they are part of the circuit, and chose to be."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-no-contact",
+      "type": "caused-by",
+      "why": "Chosen for control without contact."
+    },
+    {
+      "from": "choice",
+      "to": "why-no-surface",
+      "type": "caused-by",
+      "why": "Chosen as the opposite test."
+    },
+    {
+      "from": "choice",
+      "to": "invention",
+      "type": "holds",
+      "why": "Where it began."
+    },
+    {
+      "from": "invention",
+      "to": "heterodyne",
+      "type": "holds",
+      "why": "How it sounds."
+    },
+    {
+      "from": "heterodyne",
+      "to": "hands-as-plates",
+      "type": "needs",
+      "why": "The hands shape the difference."
+    },
+    {
+      "from": "core",
+      "to": "hands-as-plates",
+      "type": "holds",
+      "why": "Played without touch."
+    },
+    {
+      "from": "lenin-to-rca",
+      "to": "invention",
+      "type": "caused-by",
+      "why": "From Lenin to RCA."
+    },
+    {
+      "from": "lenin-to-rca",
+      "to": "rca-wrong",
+      "type": "suffered",
+      "why": "The bet was wrong."
+    },
+    {
+      "from": "rca-wrong",
+      "to": "aerial-fingering",
+      "type": "answered-by",
+      "why": "Rockmore's answer."
+    },
+    {
+      "from": "aerial-fingering",
+      "to": "rockmore",
+      "type": "caused-by",
+      "why": "Her technique."
+    },
+    {
+      "from": "rebuilt",
+      "to": "rockmore",
+      "type": "caused-by",
+      "why": "The instrument changed for her."
+    },
+    {
+      "from": "hands-as-plates",
+      "to": "stillness",
+      "type": "needs",
+      "why": "The whole body is in the field."
+    },
+    {
+      "from": "rockmore-career",
+      "to": "rockmore",
+      "type": "caused-by",
+      "why": "Her career."
+    },
+    {
+      "from": "termen-dark",
+      "to": "invention",
+      "type": "caused-by",
+      "why": "The inventor's fate."
+    },
+    {
+      "from": "invention",
+      "to": "sound-effect",
+      "type": "suffered",
+      "why": "Remembered as an effect."
+    },
+    {
+      "from": "the-thing",
+      "to": "termen-dark",
+      "type": "caused-by",
+      "why": "Built in the sharashka."
+    },
+    {
+      "from": "the-thing",
+      "to": "answers-when-lit",
+      "type": "holds",
+      "why": "How it worked."
+    },
+    {
+      "from": "answers-when-lit",
+      "to": "found-1952",
+      "type": "answered-by",
+      "why": "How it was found."
+    },
+    {
+      "from": "hands-as-plates",
+      "to": "ethical-inversion",
+      "type": "agreed-in",
+      "why": "The same physics."
+    },
+    {
+      "from": "the-thing",
+      "to": "ethical-inversion",
+      "type": "agreed-in",
+      "why": "The same physics."
+    },
+    {
+      "from": "aerial-fingering",
+      "to": "refusal-of-nature",
+      "type": "caused-by",
+      "why": "What stayed rests on Rockmore."
+    },
+    {
+      "from": "stillness",
+      "to": "measurement-problem",
+      "type": "caused-by",
+      "why": "What stayed rests on stillness."
+    },
+    {
+      "from": "ethical-inversion",
+      "to": "chose-circuit",
+      "type": "caused-by",
+      "why": "What stayed rests on the pairing."
+    },
+    {
+      "from": "core",
+      "to": "chose-circuit",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

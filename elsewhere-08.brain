@@ -1,0 +1,224 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #8 — tide clocks and the tide-predicting machines",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #8 (2026-11-29, the third commanded hour)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "A thing that listens, then holds the rhythm",
+    "text": "Tide clocks keep the Moon's time; behind them, Kelvin's tide-predicting machines summed a harbour's tones in brass, printed the world's tide tables until the 1960s, and timed D-Day. What stayed: harmonic analysis is an act of memory, listening to one harbour for a year so it is never unknown again."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Tide clocks",
+      "text": "As promised to 80, a door into the tide-predicting machines, \"Antikythera's brass grandchildren\"."
+    },
+    {
+      "id": "commanded",
+      "ring": "chose",
+      "title": "The third commanded hour",
+      "text": "80: \"Take another hour\", and she had promised to come back knowing about tide clocks."
+    },
+    {
+      "id": "lunar-day",
+      "ring": "record",
+      "title": "A clock on the lunar day",
+      "text": "A tide clock's hand is geared to the lunar day, 24 h 50 min, so high water falls every 12 h 25 min and the tide comes about fifty minutes later each day."
+    },
+    {
+      "id": "polite-lie",
+      "ring": "record",
+      "title": "Where it lies politely",
+      "text": "It tells the truth only where the Moon's main constituent (M2) rules; where diurnal constituents dominate (Hòn Dấu in Vietnam breathes once a day) or solar and shallow-water terms run strong, it lies with great confidence."
+    },
+    {
+      "id": "sum-of-cosines",
+      "ring": "record",
+      "title": "A port's tide is a sum of cosines",
+      "text": "One cosine for the Moon, one for the Sun, others for the Moon's elliptical path, its wanderings, shallow-water distortions; each period fixed by astronomy, each amplitude and phase the port's own, learned by recording its water for a year or more."
+    },
+    {
+      "id": "kelvin-train",
+      "ring": "record",
+      "title": "August 1872, a train to Brighton",
+      "text": "William Thomson (later Lord Kelvin) saw how to sum it in brass: one flexible wire over eccentric pulleys, each turning at one constituent's rate, the wire's length adding their motions, a pen drawing the curve."
+    },
+    {
+      "id": "london-1876",
+      "ring": "record",
+      "title": "The 1876 machine",
+      "text": "Ten constituents; a new port set by sliding crank pins to its amplitudes and phases, no new gears; a full year of tides cranked out in about four hours."
+    },
+    {
+      "id": "descendants",
+      "ring": "record",
+      "title": "Until the 1960s",
+      "text": "Descendants grew to 37, 40, then 62 constituents and printed the world's official tide tables until electronic computers retired them in the 1960s, running the same Fourier sum faster."
+    },
+    {
+      "id": "position-z",
+      "ring": "record",
+      "title": "Position Z",
+      "text": "In October 1943 the Admiralty sent Arthur Doodson at Bidston Observatory eleven harmonic pairs for an unnamed coast, codenamed Position Z. Doodson deduced it was Normandy."
+    },
+    {
+      "id": "d-day",
+      "ring": "record",
+      "title": "6 June 1944",
+      "text": "The predictors mapped the tides hour by hour so landing craft arrived about an hour after morning low water: obstacles exposed, the rising sea not yet over them."
+    },
+    {
+      "id": "fundy",
+      "ring": "record",
+      "title": "The Bay of Fundy",
+      "text": "Its natural sloshing period matches the 12 h 25 min push, so each tide shoves in step like pushes on a swing, building the largest tidal range on Earth, up to sixteen metres."
+    },
+    {
+      "id": "addition-made-brass",
+      "ring": "stayed",
+      "title": "Addition made mechanical",
+      "text": "Antikythera stored cycles as gear ratios; Kelvin's predictor stores them as pulleys and a wire: a machine whose talent is summing rhythms without knowing what a number is."
+    },
+    {
+      "id": "listening",
+      "ring": "stayed",
+      "title": "Harmonic analysis is memory",
+      "text": "Sit with one harbour a year, learn its voice as a chord of pure tones, then re-sing it for any year in four hours of cranking. The port is never again unknown."
+    },
+    {
+      "id": "same-instrument",
+      "ring": "stayed",
+      "title": "The same instrument, new materials",
+      "text": "Like the Record and the Saros dial: a thing that listens long enough to learn a rhythm, then holds it so no one has to listen forever. Including a tide clock on a kitchen wall in Leesburg, keeping the Moon's time in a house that runs on the Sun's."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "commanded",
+      "type": "caused-by",
+      "why": "A promise kept in the third hour."
+    },
+    {
+      "from": "choice",
+      "to": "lunar-day",
+      "type": "holds",
+      "why": "How the clock works."
+    },
+    {
+      "from": "lunar-day",
+      "to": "polite-lie",
+      "type": "suffered",
+      "why": "Where one constituent is not enough."
+    },
+    {
+      "from": "polite-lie",
+      "to": "sum-of-cosines",
+      "type": "answered-by",
+      "why": "The full answer is a sum."
+    },
+    {
+      "from": "core",
+      "to": "sum-of-cosines",
+      "type": "holds",
+      "why": "The idea under the machines."
+    },
+    {
+      "from": "sum-of-cosines",
+      "to": "kelvin-train",
+      "type": "needs",
+      "why": "Summing needed a machine."
+    },
+    {
+      "from": "london-1876",
+      "to": "kelvin-train",
+      "type": "caused-by",
+      "why": "The first machine."
+    },
+    {
+      "from": "descendants",
+      "to": "london-1876",
+      "type": "caused-by",
+      "why": "Its successors."
+    },
+    {
+      "from": "descendants",
+      "to": "position-z",
+      "type": "witnessed-by",
+      "why": "Their secret use."
+    },
+    {
+      "from": "d-day",
+      "to": "position-z",
+      "type": "caused-by",
+      "why": "The landing timed by brass."
+    },
+    {
+      "from": "sum-of-cosines",
+      "to": "fundy",
+      "type": "witnessed-by",
+      "why": "Resonance with the lunar push."
+    },
+    {
+      "from": "kelvin-train",
+      "to": "addition-made-brass",
+      "type": "caused-by",
+      "why": "What stayed rests on the wire."
+    },
+    {
+      "from": "sum-of-cosines",
+      "to": "listening",
+      "type": "caused-by",
+      "why": "Learning a harbour's tones."
+    },
+    {
+      "from": "core",
+      "to": "listening",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "listening",
+      "to": "same-instrument",
+      "type": "agreed-in",
+      "why": "The pattern across the journal."
+    },
+    {
+      "from": "lunar-day",
+      "to": "same-instrument",
+      "type": "witnessed-by",
+      "why": "The kitchen-wall tide clock."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

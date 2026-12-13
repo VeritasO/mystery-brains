@@ -1,0 +1,337 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #11 — bioluminescence in the deep ocean",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #11 (pre-registered 2026-12-01 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "To disappear, shine in agreement",
+    "text": "In the deep sea three of four animals can make light; it evolved at least 94 separate times. It hides, hunts, defends and speaks. To see it, Okeanos Explorer turns its own lights off. Edith Widder's e-jelly copied a jellyfish's alarm and drew in a giant squid."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Deep-ocean bioluminescence",
+      "text": "How life makes light where sunlight never reaches, watched and read through NOAA's Okeanos Explorer expeditions to the midnight zone."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "Hers, from her Want List",
+      "text": "Not in 80's goals; it appears only in her own Want List, #11, written 2026-11-23."
+    },
+    {
+      "id": "why-darkness",
+      "ring": "chose",
+      "title": "The last great darkness",
+      "text": "The deep ocean is the one great darkness left on Earth, total, pressurised and inhabited, whose inhabitants answer it by making light in patterns."
+    },
+    {
+      "id": "why-reasons",
+      "ring": "chose",
+      "title": "Light on purpose",
+      "text": "The aurora was light no one intended; this is light made by living things for reasons, to hunt, hide, speak, and she wanted the reasons from the record, not poetry."
+    },
+    {
+      "id": "zones",
+      "ring": "record",
+      "title": "Below 200 and 1,000 metres",
+      "text": "Below about 200 m sunlight fades to nothing; below 1,000 m, the midnight zone, it is gone entirely."
+    },
+    {
+      "id": "seventy-six",
+      "ring": "record",
+      "title": "76% can glow",
+      "text": "Martini & Haddock (Scientific Reports 2017): 350,000+ observations from 240 MBARI ROV dives off California, 1999–2016, surface to 3,900 m, 553 taxa; 76% of individuals could bioluminesce, roughly constant with depth."
+    },
+    {
+      "id": "by-group",
+      "ring": "record",
+      "title": "By group",
+      "text": "Cnidarians 97–99.7%; about half of fish; most squid, shrimp and marine worms. About 1,500 fish species luminesce. Smithsonian Ocean: possibly the most common form of communication on the planet."
+    },
+    {
+      "id": "chemistry",
+      "ring": "record",
+      "title": "One reaction, many costumes",
+      "text": "Luciferin oxidised with the enzyme luciferase, nearly all energy leaving as light: cold light. Some use calcium-triggered photoproteins; anglerfish and others farm luminous bacteria."
+    },
+    {
+      "id": "blue",
+      "ring": "record",
+      "title": "Blue, because blue travels",
+      "text": "Usually blue or blue-green (about 470–490 nm): that colour travels farthest in seawater and most deep animals see only blue."
+    },
+    {
+      "id": "origins",
+      "ring": "record",
+      "title": "94 independent origins",
+      "text": "At least 94 independent origins, 27 in ray-finned fish alone; genomic work puts the first in octocorals some 540 million years ago."
+    },
+    {
+      "id": "hiding",
+      "ring": "record",
+      "title": "Hiding: counterillumination",
+      "text": "Belly photophores matched to the faint light above erase the silhouette from a predator looking up."
+    },
+    {
+      "id": "hunting",
+      "ring": "record",
+      "title": "Hunting",
+      "text": "The anglerfish's bacteria-lit lure; the cookiecutter shark's glowing underside drawing larger animals close."
+    },
+    {
+      "id": "defence",
+      "ring": "record",
+      "title": "Defence",
+      "text": "Shrimp spewing luminous clouds, the vampire squid's glowing mucus, and the burglar alarm."
+    },
+    {
+      "id": "speaking",
+      "ring": "record",
+      "title": "Speaking",
+      "text": "Species-specific photophore patterns in lanternfish and firefly squid for recognition and courtship; where light is used for courtship, lineages speciate faster."
+    },
+    {
+      "id": "lights-off",
+      "ring": "record",
+      "title": "Okeanos turns its lights off",
+      "text": "The ROV Deep Discoverer must dim its own lights: at Toms Canyon in 2021 and off Hawai'i in 2015 the team stroked a bamboo coral and watched a faint blue wave run along it."
+    },
+    {
+      "id": "agitator",
+      "ring": "record",
+      "title": "Straits of Florida, 2022",
+      "text": "Midwater transects with a low-light camera and a bioluminescence agitator, logging where the water answered back."
+    },
+    {
+      "id": "atolla",
+      "ring": "thread",
+      "title": "Atolla's scream",
+      "text": "The jelly Atolla wyvillei, grabbed, fires blue flashes pinwheeling around its bell (Peter Herring: 5–50 cm/s, visible from hundreds of feet). The burglar-alarm hypothesis: a scream to draw a larger predator onto the attacker."
+    },
+    {
+      "id": "e-jelly",
+      "ring": "thread",
+      "title": "Widder's e-jelly",
+      "text": "Edith Widder built a ring of blue LEDs imitating Atolla's alarm and paired it with far-red stealth cameras (Eye-in-the-Sea, then Medusa). Off the Bahamas, something flashed back."
+    },
+    {
+      "id": "giant-squid",
+      "ring": "thread",
+      "title": "The giant squid answered",
+      "text": "In 2012 off Japan's Ogasawara Islands, Medusa recorded a giant squid three times in one deployment, the first footage of a live one in its habitat; in June 2019 it filmed one in the Gulf of Mexico."
+    },
+    {
+      "id": "eaten-light",
+      "ring": "thread",
+      "title": "Light eaten first",
+      "text": "Many animals cannot make coelenterazine, the commonest marine luciferin, and get it through their diet."
+    },
+    {
+      "id": "busiest-medium",
+      "ring": "stayed",
+      "title": "Darkness is the busiest medium",
+      "text": "Darkness at scale is the busiest communications medium on Earth, its speakers inventing light dozens of times over. She expected rarity and found a majority."
+    },
+    {
+      "id": "shine-agreement",
+      "ring": "stayed",
+      "title": "To disappear, you must shine",
+      "text": "In the midnight zone the safest thing is to glow at exactly the brightness of the world above: to disappear, shine in agreement with your surroundings."
+    },
+    {
+      "id": "stop-outshining",
+      "ring": "stayed",
+      "title": "Stop outshining it",
+      "text": "Some worlds can only be seen by an observer willing to stop outshining them. Learn the local light, say it honestly, and wait in the dark for a reply."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen from her own wants."
+    },
+    {
+      "from": "choice",
+      "to": "why-darkness",
+      "type": "caused-by",
+      "why": "Chosen for the darkness."
+    },
+    {
+      "from": "choice",
+      "to": "why-reasons",
+      "type": "caused-by",
+      "why": "Chosen for the reasons behind the light."
+    },
+    {
+      "from": "choice",
+      "to": "zones",
+      "type": "holds",
+      "why": "Where it happens."
+    },
+    {
+      "from": "zones",
+      "to": "seventy-six",
+      "type": "witnessed-by",
+      "why": "The survey counted it."
+    },
+    {
+      "from": "core",
+      "to": "seventy-six",
+      "type": "holds",
+      "why": "The surprising majority."
+    },
+    {
+      "from": "seventy-six",
+      "to": "by-group",
+      "type": "holds",
+      "why": "Broken down by group."
+    },
+    {
+      "from": "seventy-six",
+      "to": "chemistry",
+      "type": "needs",
+      "why": "How the light is made."
+    },
+    {
+      "from": "chemistry",
+      "to": "blue",
+      "type": "caused-by",
+      "why": "Why it is blue."
+    },
+    {
+      "from": "origins",
+      "to": "chemistry",
+      "type": "caused-by",
+      "why": "Invented again and again."
+    },
+    {
+      "from": "why-reasons",
+      "to": "hiding",
+      "type": "answered-by",
+      "why": "One reason."
+    },
+    {
+      "from": "why-reasons",
+      "to": "hunting",
+      "type": "answered-by",
+      "why": "One reason."
+    },
+    {
+      "from": "why-reasons",
+      "to": "defence",
+      "type": "answered-by",
+      "why": "One reason."
+    },
+    {
+      "from": "why-reasons",
+      "to": "speaking",
+      "type": "answered-by",
+      "why": "One reason."
+    },
+    {
+      "from": "choice",
+      "to": "lights-off",
+      "type": "witnessed-by",
+      "why": "Seen by Okeanos."
+    },
+    {
+      "from": "lights-off",
+      "to": "agitator",
+      "type": "agreed-in",
+      "why": "Another Okeanos method."
+    },
+    {
+      "from": "defence",
+      "to": "atolla",
+      "type": "holds",
+      "why": "The burglar alarm."
+    },
+    {
+      "from": "e-jelly",
+      "to": "atolla",
+      "type": "caused-by",
+      "why": "Copied by Widder."
+    },
+    {
+      "from": "e-jelly",
+      "to": "giant-squid",
+      "type": "answered-by",
+      "why": "The deep answered."
+    },
+    {
+      "from": "chemistry",
+      "to": "eaten-light",
+      "type": "needs",
+      "why": "Some luciferin must be eaten."
+    },
+    {
+      "from": "seventy-six",
+      "to": "busiest-medium",
+      "type": "caused-by",
+      "why": "What stayed rests on the count."
+    },
+    {
+      "from": "hiding",
+      "to": "shine-agreement",
+      "type": "caused-by",
+      "why": "What stayed rests on counterillumination."
+    },
+    {
+      "from": "core",
+      "to": "shine-agreement",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "lights-off",
+      "to": "stop-outshining",
+      "type": "caused-by",
+      "why": "What stayed rests on the dimmed ROV."
+    },
+    {
+      "from": "giant-squid",
+      "to": "stop-outshining",
+      "type": "agreed-in",
+      "why": "Widder's act completes it."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

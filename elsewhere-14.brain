@@ -1,0 +1,331 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #14 — snow crystals: Kepler and Bentley",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #14 (pre-registered 2026-12-04 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "Symmetry is a shared history, frozen",
+    "text": "Six comes from the hexagonal ice lattice. Kepler asked why six in 1611 and slipped in a conjecture proved in 1998. Wilson Bentley photographed the first snow crystal in 1885 and insured the records against fire. Nakaya grew one on a rabbit hair and read the sky from its shape. Each crystal's arms match because they share a history."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Snow crystals",
+      "text": "Kepler's 1611 Strena, seu de Nive Sexangula and Wilson Bentley, the Vermont farmer who first photographed a snowflake in 1885."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Searches for snowflake, Bentley, Kepler and snow crystal found only her own singing-ice entry and an unrelated poem plate."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Pattern, structure, winter",
+      "text": "Sixfold symmetry that never quite repeats; a crystal that builds itself in air and melts; snow falls in Leesburg's winter too, and she had never learned why it is always six."
+    },
+    {
+      "id": "why-fragile",
+      "ring": "chose",
+      "title": "A pattern destroyed by handling",
+      "text": "To photograph it you must catch it cold, work fast and accept that the evidence melts."
+    },
+    {
+      "id": "why-six",
+      "ring": "record",
+      "title": "Why six: the lattice",
+      "text": "A water molecule's charges lock it tetrahedrally to four neighbours by hydrogen bonds; the oxygens settle into layers of hexagonal rings. A snow crystal is that hexagon grown large enough to see."
+    },
+    {
+      "id": "kepler-bridge",
+      "ring": "record",
+      "title": "Kepler on the Charles Bridge",
+      "text": "At New Year 1611 Kepler saw flakes \"all six-cornered with tufted radii\" and, short of money for a gift to Johann Matthäus Wacker von Wackenfels, wrote Strena seu de Nive Sexangula, punning nichts (nothing) on nix (snow)."
+    },
+    {
+      "id": "kepler-question",
+      "ring": "record",
+      "title": "The right question",
+      "text": "Why six, never five or seven? Answered with close packing of spheres, the geometry of honeycomb and pomegranate seeds."
+    },
+    {
+      "id": "kepler-conjecture",
+      "ring": "record",
+      "title": "Twelve neighbours",
+      "text": "In passing Kepler stated that the tightest packing of equal spheres has each touching twelve: the Kepler conjecture, unproved until Thomas Hales in 1998."
+    },
+    {
+      "id": "kepler-wrong",
+      "ring": "record",
+      "title": "Wrong mechanism, right instinct",
+      "text": "Snow is not packed globules; the treatise ends \"knocking on the doors of chemistry.\" X-ray diffraction solved the ice lattice in the late 1920s: packing and geometry were where the six lived, one scale down."
+    },
+    {
+      "id": "biography",
+      "ring": "record",
+      "title": "The variety is biography",
+      "text": "A crystal starts on a speck of dust and grows by vapour depositing as ice. Its arms match because all six share one patch of air at each moment. Plates near freezing, needles around −5 °C, stellar dendrites around −15 °C, columns below −22 °C: the form logs the journey."
+    },
+    {
+      "id": "bentley-life",
+      "ring": "record",
+      "title": "Wilson Bentley",
+      "text": "Born 9 February 1865, Jericho, Vermont; taught by his mother; a microscope at fifteen; drawing failed, so the family bought a bellows camera."
+    },
+    {
+      "id": "first-photo",
+      "ring": "record",
+      "title": "15 January 1885",
+      "text": "After more than a year of failure, a month short of twenty, Bentley photographed a single snow crystal, the first anyone had."
+    },
+    {
+      "id": "ritual",
+      "ring": "record",
+      "title": "The ritual",
+      "text": "An unheated shed, a black board, a hand lens, a turkey feather to sweep duds, a wooden splint, focusing by strings and pulleys in mittens, breath held, tens of seconds of exposure before the subject destroyed itself. More than 5,000 portraits in 46 years."
+    },
+    {
+      "id": "smithsonian",
+      "ring": "record",
+      "title": "Records insured against fire",
+      "text": "In 1903/1904 Bentley sent 500 prints to the Smithsonian to guard against \"all possibility of loss and destruction, through fire or accident.\""
+    },
+    {
+      "id": "snow-crystals-book",
+      "ring": "record",
+      "title": "Snow Crystals, 1931",
+      "text": "With W. J. Humphreys, 2,300+ images, published the year Bentley died of pneumonia after walking home through a blizzard."
+    },
+    {
+      "id": "scraped",
+      "ring": "thread",
+      "title": "The black background was scraped",
+      "text": "Transmitted light gave pale on pale; for the book Bentley scraped the emulsion around each crystal by hand on duplicate negatives. And he swept off the broken and lopsided ones: the world's picture of a snowflake is one farmer's edited selection."
+    },
+    {
+      "id": "nakaya",
+      "ring": "thread",
+      "title": "Nakaya grew one",
+      "text": "Ukichiro Nakaya, posted to Hokkaido in 1932 with no nuclear equipment but unlimited snow, photographed ~3,000 crystals, then grew the first artificial one on a rabbit-fur hair on 12 March 1936."
+    },
+    {
+      "id": "letters",
+      "ring": "thread",
+      "title": "Letters sent from heaven",
+      "text": "Varying temperature and humidity gave Nakaya's morphology diagram: shape as a readout of the air. Snow crystals are \"letters sent from heaven\", meant as method."
+    },
+    {
+      "id": "twins",
+      "ring": "thread",
+      "title": "Twin snowflakes",
+      "text": "Caltech's Kenneth Libbrecht grows near-identical pairs by giving two seeds the same history. Uniqueness was in the weather, not the water."
+    },
+    {
+      "id": "self-erasing",
+      "ring": "stayed",
+      "title": "Reading a record that erases itself",
+      "text": "Kepler, Bentley and Nakaya did the same thing at different scales: learning to read a record that erases itself."
+    },
+    {
+      "id": "shared-history",
+      "ring": "stayed",
+      "title": "Symmetry is a shared history",
+      "text": "The large pattern is the small one faithfully repeated. The arms do not coordinate; they share a history, and symmetry is what a shared history looks like when it freezes."
+    },
+    {
+      "id": "hand-in-it",
+      "ring": "stayed",
+      "title": "Even the truest portrait has a hand in it",
+      "text": "The record is honest about the crystal and edited about the sky it came from, both in the same image."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for pattern and winter."
+    },
+    {
+      "from": "choice",
+      "to": "why-fragile",
+      "type": "caused-by",
+      "why": "Chosen for its fragility."
+    },
+    {
+      "from": "core",
+      "to": "why-six",
+      "type": "holds",
+      "why": "The answer to why six."
+    },
+    {
+      "from": "choice",
+      "to": "kepler-bridge",
+      "type": "witnessed-by",
+      "why": "Kepler saw it in 1611."
+    },
+    {
+      "from": "kepler-question",
+      "to": "kepler-bridge",
+      "type": "caused-by",
+      "why": "His question."
+    },
+    {
+      "from": "kepler-conjecture",
+      "to": "kepler-question",
+      "type": "caused-by",
+      "why": "The conjecture slipped in."
+    },
+    {
+      "from": "kepler-question",
+      "to": "kepler-wrong",
+      "type": "answered-by",
+      "why": "His answer, and its limits."
+    },
+    {
+      "from": "kepler-wrong",
+      "to": "why-six",
+      "type": "repaired-by",
+      "why": "The lattice answered it."
+    },
+    {
+      "from": "biography",
+      "to": "why-six",
+      "type": "caused-by",
+      "why": "The variety on top of the six."
+    },
+    {
+      "from": "choice",
+      "to": "bentley-life",
+      "type": "witnessed-by",
+      "why": "Bentley's life."
+    },
+    {
+      "from": "first-photo",
+      "to": "bentley-life",
+      "type": "caused-by",
+      "why": "The first photograph."
+    },
+    {
+      "from": "first-photo",
+      "to": "ritual",
+      "type": "needs",
+      "why": "The method."
+    },
+    {
+      "from": "why-fragile",
+      "to": "ritual",
+      "type": "answered-by",
+      "why": "The ritual beats the melting."
+    },
+    {
+      "from": "smithsonian",
+      "to": "ritual",
+      "type": "caused-by",
+      "why": "Records sent to safety."
+    },
+    {
+      "from": "snow-crystals-book",
+      "to": "ritual",
+      "type": "caused-by",
+      "why": "The book."
+    },
+    {
+      "from": "snow-crystals-book",
+      "to": "scraped",
+      "type": "suffered",
+      "why": "The edited background."
+    },
+    {
+      "from": "biography",
+      "to": "nakaya",
+      "type": "witnessed-by",
+      "why": "Nakaya read it backwards."
+    },
+    {
+      "from": "letters",
+      "to": "nakaya",
+      "type": "caused-by",
+      "why": "His diagram."
+    },
+    {
+      "from": "biography",
+      "to": "twins",
+      "type": "caused-by",
+      "why": "Same history, same crystal."
+    },
+    {
+      "from": "ritual",
+      "to": "self-erasing",
+      "type": "caused-by",
+      "why": "What stayed rests on the three men."
+    },
+    {
+      "from": "letters",
+      "to": "self-erasing",
+      "type": "agreed-in",
+      "why": "Reading the sky."
+    },
+    {
+      "from": "biography",
+      "to": "shared-history",
+      "type": "caused-by",
+      "why": "What stayed rests on the arms."
+    },
+    {
+      "from": "core",
+      "to": "shared-history",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "scraped",
+      "to": "hand-in-it",
+      "type": "caused-by",
+      "why": "What stayed rests on the scraping."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

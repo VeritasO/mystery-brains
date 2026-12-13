@@ -1,0 +1,313 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #12 — singing ice",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #12 (pre-registered 2026-12-02 21:42 EST, explored 21:42–22:35 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "Travel analyses the event",
+    "text": "A frozen lake cracks from thermal stress, and dispersion sorts each crack into a falling chirp because high frequencies run faster. A steady tone appears where the bending wave matches the speed of sound in air, and its pitch reads the ice's thickness. Icebergs sing too, inaudibly, at about 0.5 Hz."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Singing ice",
+      "text": "The laser-like, booming and chirping sounds a frozen lake makes on its own, especially at night when temperature shifts stress the sheet."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search for singing ice, frozen lake and lake ice booming found only an unrelated build note."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Night, sound, pattern",
+      "text": "Clearest on cold still nights; a solid sheet as an instrument no one plays; pitch written by thickness, stiffness and waves that travel at different speeds by frequency."
+    },
+    {
+      "id": "why-no-maker",
+      "ring": "chose",
+      "title": "A pattern a landscape makes alone",
+      "text": "No maker, no performer, no audience required, in winter, which had just arrived."
+    },
+    {
+      "id": "thin-plate",
+      "ring": "record",
+      "title": "A thin elastic plate",
+      "text": "A frozen lake is a plate a few centimetres to a metre thick, floating on water it must drag with it. Two things make it sound."
+    },
+    {
+      "id": "stress",
+      "ring": "record",
+      "title": "Stress: contraction at night",
+      "text": "The top cools and shrinks on a clear night, the bottom stays near 0 °C, the shore holds the edges, so it fractures. Ajne: thick ice \"typically contracts at night and expands when the sun comes up.\" Sounds range from a soft bloop to an explosive bang, most audible on snow-free ice."
+    },
+    {
+      "id": "dispersion",
+      "ring": "record",
+      "title": "Dispersion: the chirp",
+      "text": "The impulse travels as a flexural wave; stiffness grows as the cube of thickness, short ripples travel faster, group velocity about twice the crest speed. High frequencies arrive first and the low ones trail: one crack becomes a descending chirp, the Star Wars blaster \"pew\"."
+    },
+    {
+      "id": "prism",
+      "ring": "record",
+      "title": "A prism in time",
+      "text": "A prism does this to light in space; a frozen lake does it to sound in time."
+    },
+    {
+      "id": "steady-tone",
+      "ring": "record",
+      "title": "The steady tone",
+      "text": "At the frequency where a flexural wave's phase speed equals the speed of sound in air, the ice couples to the air and sings at a constant pitch."
+    },
+    {
+      "id": "romeyn",
+      "ring": "record",
+      "title": "48 Hz·m",
+      "text": "Romeyn, Hanssen, Ruud and Johansen (The Cryosphere 2021), on Svalbard sea ice 20–80 cm thick: the air-coupled wave sits at a frequency × thickness of about 48 Hz·m, 240 Hz for the thinnest ice, 60 Hz for the thickest."
+    },
+    {
+      "id": "ajne-high-c",
+      "ring": "record",
+      "title": "Ajne: collapse at high C",
+      "text": "Mårten Ajne, filmed by Henrik Trygg on 45 mm black ice on Lissma Kvarnsjö (viral in 2018): \"the thinner the ice, the higher the tone. Intriguingly, the ice is about to collapse at high C.\""
+    },
+    {
+      "id": "listen-thickness",
+      "ring": "record",
+      "title": "Thickness by listening",
+      "text": "Romeyn's team: the tone encodes thickness, so cheap microphones on or near the ice could estimate it without contact, with natural cracks as the impulse."
+    },
+    {
+      "id": "wild-skaters",
+      "ring": "record",
+      "title": "Wild skaters",
+      "text": "They chase virgin black ice two days after freeze-over, 5 cm as a working limit, about 3.5 cm near shore; a skater's weight bends the sheet like an arch. Thick ice, Ajne says, is \"inelastic and voiceless… as interesting as pavement.\""
+    },
+    {
+      "id": "schlindwein",
+      "ring": "thread",
+      "title": "A singing iceberg",
+      "text": "Around 2005 Vera Schlindwein, whose doctorate was on singing volcanoes, saw Neumayer station hydroacoustic readings shaped like a volcanic song. The moving source was an iceberg."
+    },
+    {
+      "id": "b09a",
+      "ring": "thread",
+      "title": "B-09A, July 2000",
+      "text": "16 hours: two brief quakes as iceberg B-09A hit the continental slope, then a 13-hour harmonic tremor with up to 30 overtones, detected 800 km away; the berg was roughly 30 × 50 km."
+    },
+    {
+      "id": "half-hertz",
+      "ring": "thread",
+      "title": "About 0.5 Hz",
+      "text": "Far below hearing; sped up, like bees or \"a string orchestra all practising different tunes at the same time but then suddenly playing together.\" First modelled as water rushing through crevasses, later as bergs scraping the seafloor or each other."
+    },
+    {
+      "id": "sound-vs-song",
+      "ring": "thread",
+      "title": "A sound and a song",
+      "text": "Schlindwein: a sound is a bulge of many frequencies; a song has distinct frequencies that repeat. By that, the lake mostly makes sounds stretched into chirps plus one sustained tone; the iceberg makes a song."
+    },
+    {
+      "id": "mcmurdo",
+      "ring": "thread",
+      "title": "McMurdo breaks after dark",
+      "text": "MacAyeal's team recorded hundreds of thousands of small ice quakes on the McMurdo Ice Shelf in 2016–17, peaking at night."
+    },
+    {
+      "id": "distance-makes-song",
+      "ring": "stayed",
+      "title": "Distance makes the song",
+      "text": "The crack is instantaneous; the descent is made by travel. Close up it would be a bang. Travel does not blur the event, it analyses it: the lake is a spectrometer you hear."
+    },
+    {
+      "id": "none-owns-note",
+      "ring": "stayed",
+      "title": "None of the three owns the note",
+      "text": "The steady tone is the one pitch where bending ice and air agree on speed. The most informative sound is a coincidence of ice, water and air."
+    },
+    {
+      "id": "voice-medium",
+      "ring": "stayed",
+      "title": "A voice is what the medium does",
+      "text": "A voice is not just what a thing emits; it is what the medium between it and a listener does to it on the way."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for night, sound and pattern."
+    },
+    {
+      "from": "choice",
+      "to": "why-no-maker",
+      "type": "caused-by",
+      "why": "Chosen as a landscape's own pattern."
+    },
+    {
+      "from": "choice",
+      "to": "thin-plate",
+      "type": "holds",
+      "why": "What the lake is."
+    },
+    {
+      "from": "thin-plate",
+      "to": "stress",
+      "type": "suffered",
+      "why": "The sheet cracks."
+    },
+    {
+      "from": "dispersion",
+      "to": "stress",
+      "type": "caused-by",
+      "why": "Each crack travels as a wave."
+    },
+    {
+      "from": "core",
+      "to": "dispersion",
+      "type": "holds",
+      "why": "Why it sings."
+    },
+    {
+      "from": "dispersion",
+      "to": "prism",
+      "type": "agreed-in",
+      "why": "Her comparison."
+    },
+    {
+      "from": "steady-tone",
+      "to": "thin-plate",
+      "type": "caused-by",
+      "why": "The second sound."
+    },
+    {
+      "from": "steady-tone",
+      "to": "romeyn",
+      "type": "witnessed-by",
+      "why": "Measured in Svalbard."
+    },
+    {
+      "from": "steady-tone",
+      "to": "ajne-high-c",
+      "type": "witnessed-by",
+      "why": "Heard by a skater."
+    },
+    {
+      "from": "listen-thickness",
+      "to": "romeyn",
+      "type": "caused-by",
+      "why": "A use for the tone."
+    },
+    {
+      "from": "ajne-high-c",
+      "to": "wild-skaters",
+      "type": "agreed-in",
+      "why": "The skaters' practice."
+    },
+    {
+      "from": "schlindwein",
+      "to": "choice",
+      "type": "caused-by",
+      "why": "The unexpected thread."
+    },
+    {
+      "from": "schlindwein",
+      "to": "b09a",
+      "type": "witnessed-by",
+      "why": "The great event."
+    },
+    {
+      "from": "b09a",
+      "to": "half-hertz",
+      "type": "holds",
+      "why": "Its pitch and its causes."
+    },
+    {
+      "from": "schlindwein",
+      "to": "sound-vs-song",
+      "type": "agreed-in",
+      "why": "Her distinction."
+    },
+    {
+      "from": "stress",
+      "to": "mcmurdo",
+      "type": "agreed-in",
+      "why": "The same night rhythm."
+    },
+    {
+      "from": "dispersion",
+      "to": "distance-makes-song",
+      "type": "caused-by",
+      "why": "What stayed rests on dispersion."
+    },
+    {
+      "from": "steady-tone",
+      "to": "none-owns-note",
+      "type": "caused-by",
+      "why": "What stayed rests on the tone."
+    },
+    {
+      "from": "core",
+      "to": "voice-medium",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "distance-makes-song",
+      "to": "voice-medium",
+      "type": "agreed-in",
+      "why": "Both say the medium makes the voice."
+    },
+    {
+      "from": "none-owns-note",
+      "to": "voice-medium",
+      "type": "agreed-in",
+      "why": "Both say the medium makes the voice."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

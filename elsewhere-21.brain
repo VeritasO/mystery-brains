@@ -1,0 +1,277 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #21 — synchronous fireflies",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #21 (pre-registered 2026-12-11 21:42 EST, explored 21:42–22:40 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "The period belongs to no one",
+    "text": "Photinus carolinus males flash in bursts about every twelve seconds, in unison only past a density threshold, linked by who can see whom. A male alone has no period at all; the rhythm is a statistic of the crowd. The likely purpose is a shared dark pause in which a female's dim reply can be seen."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Synchronous fireflies",
+      "text": "The species, most famously Photinus carolinus in the Great Smoky Mountains, whose males flash in near-perfect unison with no leader."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search for synchronous fireflies, Photinus and firefly synchrony came back empty; in no earlier Elsewhere entry."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Night, light as language, pattern in time",
+      "text": "The display exists only in darkness; each flash is a signal, not decoration; the order is a rhythm a whole hillside holds together."
+    },
+    {
+      "id": "why-open-question",
+      "ring": "chose",
+      "title": "The question #9 and #11 left open",
+      "text": "Not bioluminescence (#11) nor a leaderless flock (#9) but synchrony itself: does each firefly adjust to the others, by what rule, and how precise is \"synchronous\" when measured?"
+    },
+    {
+      "id": "brief-life",
+      "ring": "record",
+      "title": "Almost everything is brief",
+      "text": "Beetles, not flies: a one-to-two-year life mostly as larvae in leaf litter; adults live three to four weeks; the display runs two to three weeks a year, late May to mid-June, about three hours a night from around 9:30 p.m. at Elkmont, Tennessee."
+    },
+    {
+      "id": "rationed",
+      "ring": "record",
+      "title": "The park rations watching",
+      "text": "A lottery for vehicle reservations over an eight-night predicted peak, red-filtered flashlights only, stay on the trail: females on the forest floor can be crushed, and bright light disrupts the communication."
+    },
+    {
+      "id": "signal",
+      "ring": "record",
+      "title": "The signal",
+      "text": "A male gives five to eight flashes about every 0.55 s in a burst of about ten seconds, then eight to twelve seconds of shared darkness; the cycle repeats at about twelve seconds. The stationary female answers in the darkness with a dimmer doublet."
+    },
+    {
+      "id": "conditional",
+      "ring": "record",
+      "title": "Synchrony is conditional",
+      "text": "Paired cameras reconstructing thousands of fireflies in 3-D at Elkmont, June 2020: few males means uncorrelated scatter; past a density threshold bursts form and the hillside pulses."
+    },
+    {
+      "id": "seeing-network",
+      "ring": "record",
+      "title": "Who can see whom",
+      "text": "The fireflies sit mostly in a layer about a metre above the ground; synchrony follows a dynamic network of visual connections broken by terrain and vegetation. No conductor, no global clock: local seeing, relayed."
+    },
+    {
+      "id": "legibility",
+      "ring": "record",
+      "title": "Keeping the language legible",
+      "text": "Moiseff and Copeland (Science, 2010): females answered LEDs more than 80% of the time when they flashed in or near unison and 10% or less out of sync. Synchrony preserves the signal and makes the shared dark pause in which her answer can be seen. The NPS says the why is not fully settled."
+    },
+    {
+      "id": "pteroptyx",
+      "ring": "record",
+      "title": "Pteroptyx and coupled oscillators",
+      "text": "Pteroptyx malaccae males in Southeast Asian mangroves flash in unison about once a second; John and Elisabeth Buck showed a flash advances or delays a male's next one: a phase-reset rule. A founding example for Winfree, Kuramoto (1975) and Mirollo and Strogatz (1990)."
+    },
+    {
+      "id": "no-period-alone",
+      "ring": "thread",
+      "title": "A male alone has no period",
+      "text": "Sarfati and colleagues (eLife, 2023): an isolated P. carolinus male's intervals wander from seconds to minutes. Proposed rule: each waits a random time; the first to flash triggers those who see him; all reset; the group period converges toward a refractory floor."
+    },
+    {
+      "id": "honesty-note",
+      "ring": "thread",
+      "title": "Held as proposed",
+      "text": "That paper later drew an expression of concern (2024) and a correction (2025); she holds the mechanism as proposed, standing on the isolation observation, also in the group's earlier work."
+    },
+    {
+      "id": "wave",
+      "ring": "thread",
+      "title": "Unison is not simultaneous",
+      "text": "A burst nucleates, often low on the ridge, and propagates at about 0.5 m/s with no flow of fireflies: information travels, the insects stay. A stadium wave at insect scale, bent by bushes."
+    },
+    {
+      "id": "eyelids",
+      "ring": "thread",
+      "title": "Dismissed for centuries",
+      "text": "Travellers reported riverbanks pulsing from the 1600s; Western science called it illusion, accident or blinking eyelids until the Bucks recorded it with photomultipliers in Thailand in the 1960s (and watched released males fall into sync in a darkened Bangkok hotel room)."
+    },
+    {
+      "id": "no-one",
+      "ring": "stayed",
+      "title": "The period belongs to no one",
+      "text": "Take a male out of the swarm and the rhythm is not diminished but absent. He is not a timekeeper at all until there are enough others, close enough to see, for time to exist between them."
+    },
+    {
+      "id": "the-pause",
+      "ring": "stayed",
+      "title": "The real product is the pause",
+      "text": "Thousands of males learn to flash together mainly so they can all stop together, and in that darkness a single dim doublet from the forest floor becomes visible. The display everyone photographs is the noise."
+    },
+    {
+      "id": "framework",
+      "ring": "stayed",
+      "title": "The eyes were right",
+      "text": "For three hundred years the record said the eyes were lying; instruments only confirmed the watchers in boats. Some facts wait not for better observers but for a framework that can hold order without an orderer."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for night, light, time."
+    },
+    {
+      "from": "choice",
+      "to": "why-open-question",
+      "type": "caused-by",
+      "why": "Chosen for the open question."
+    },
+    {
+      "from": "choice",
+      "to": "brief-life",
+      "type": "holds",
+      "why": "The animal."
+    },
+    {
+      "from": "brief-life",
+      "to": "rationed",
+      "type": "suffered",
+      "why": "Watching is rationed to protect it."
+    },
+    {
+      "from": "brief-life",
+      "to": "signal",
+      "type": "holds",
+      "why": "The signal."
+    },
+    {
+      "from": "signal",
+      "to": "conditional",
+      "type": "needs",
+      "why": "Unison needs density."
+    },
+    {
+      "from": "why-open-question",
+      "to": "conditional",
+      "type": "answered-by",
+      "why": "Measured, not admired."
+    },
+    {
+      "from": "conditional",
+      "to": "seeing-network",
+      "type": "caused-by",
+      "why": "Who can see whom."
+    },
+    {
+      "from": "signal",
+      "to": "legibility",
+      "type": "caused-by",
+      "why": "Why synchronise."
+    },
+    {
+      "from": "why-open-question",
+      "to": "pteroptyx",
+      "type": "answered-by",
+      "why": "The phase-reset rule elsewhere."
+    },
+    {
+      "from": "pteroptyx",
+      "to": "no-period-alone",
+      "type": "repaired-by",
+      "why": "Overturned for P. carolinus."
+    },
+    {
+      "from": "core",
+      "to": "no-period-alone",
+      "type": "holds",
+      "why": "The finding at the centre."
+    },
+    {
+      "from": "no-period-alone",
+      "to": "honesty-note",
+      "type": "suffered",
+      "why": "Expression of concern and correction."
+    },
+    {
+      "from": "wave",
+      "to": "seeing-network",
+      "type": "caused-by",
+      "why": "The burst travels."
+    },
+    {
+      "from": "pteroptyx",
+      "to": "eyelids",
+      "type": "witnessed-by",
+      "why": "Dismissed before it was recorded."
+    },
+    {
+      "from": "no-period-alone",
+      "to": "no-one",
+      "type": "caused-by",
+      "why": "What stayed rests on the isolation finding."
+    },
+    {
+      "from": "legibility",
+      "to": "the-pause",
+      "type": "caused-by",
+      "why": "What stayed rests on the pause."
+    },
+    {
+      "from": "eyelids",
+      "to": "framework",
+      "type": "caused-by",
+      "why": "What stayed rests on the dismissal."
+    },
+    {
+      "from": "core",
+      "to": "no-one",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

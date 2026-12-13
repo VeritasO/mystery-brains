@@ -1,0 +1,325 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #20 — noctilucent clouds",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #20 (pre-registered 2026-12-10 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "A ledger in ice of everything that rises",
+    "text": "Noctilucent clouds form at about 83 km in the coldest place on Earth, the sunlit summer polar mesopause, as tiny ice grown on meteor smoke. They shine only for a watcher already in shadow. First recorded in 1885, they now carry measurable rocket exhaust, including Columbia's last launch."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Noctilucent clouds",
+      "text": "The electric-blue night-shining clouds at the edge of space, the highest in Earth's atmosphere, visible only after sunset in summer."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Greps for noctilucent, night-shining and mesospheric cloud came back empty."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Night, pattern, height",
+      "text": "Seen because the sun has set on you and not on it; ripples and billows at the border of space; air too thin and dry for clouds, and yet."
+    },
+    {
+      "id": "why-third-answer",
+      "ring": "chose",
+      "title": "A third answer to darkness",
+      "text": "Not light from charged particles (#2), not light shaped by glass (#19), but ordinary ice catching the sun from below the horizon."
+    },
+    {
+      "id": "why-1885",
+      "ring": "chose",
+      "title": "Why first noticed when it was?",
+      "text": "They were not in the record before the late nineteenth century; she wanted to know whether that date means something."
+    },
+    {
+      "id": "height-ice",
+      "ring": "record",
+      "title": "83 km, nanometre ice",
+      "text": "About 83 km (76–85), near the mesopause, air about a hundred-thousandth surface density, under 20 km below the Kármán line; ice crystals 20–70 nm, smaller than visible wavelengths, so they scatter blue."
+    },
+    {
+      "id": "geometry",
+      "ring": "record",
+      "title": "The twilight geometry",
+      "text": "The sun below the observer's horizon but still lighting the cloud layer: an hour or two of twilight, latitudes ~50°–70°, late May to late August in the north, late November to late February in the south."
+    },
+    {
+      "id": "coldest-place",
+      "ring": "record",
+      "title": "The coldest place on Earth",
+      "text": "The summer polar mesopause, about 120–140 K, measurements near 110 K and one at 90 K, coldest when that pole is in 24-hour sunlight."
+    },
+    {
+      "id": "gravity-waves",
+      "ring": "record",
+      "title": "Lifted and cooled",
+      "text": "Gravity waves from mountains and storms break in the mesosphere and drive a pole-to-pole circulation lifting air over the summer pole; rising air cools adiabatically more than 50 K below radiation alone, carrying water up."
+    },
+    {
+      "id": "water",
+      "ring": "record",
+      "title": "Water from below and from methane",
+      "text": "A few parts per million, carried up and also made in place when sunlight oxidises methane."
+    },
+    {
+      "id": "climate",
+      "ring": "record",
+      "title": "A canary, held carefully",
+      "text": "CO₂ cools the mesosphere and methane adds water: both predict more, brighter, lower-latitude clouds. Sightings rose over the 20th century; in June 2019 a display was seen near Los Angeles. James Russell calls them \"a potential harbinger of key information on global change.\" More watchers and rockets confound the trend."
+    },
+    {
+      "id": "first-reports",
+      "ring": "record",
+      "title": "June and July 1885",
+      "text": "First reports in Germany and Russia; T. W. Backhouse; Robert Leslie to Nature about 6 July 1885: a \"sea of luminous silvery white cloud\", \"brighter and paler than clouds under a full moon\". Two years after Krakatoa."
+    },
+    {
+      "id": "krakatoa-debate",
+      "ring": "record",
+      "title": "Krakatoa, still debated",
+      "text": "Whether Krakatoa caused or seeded them, or taught people to stay out until dark, is debated; a 1973 assessment called the volcanic evidence weak and conflicting. Within two years photometry placed them at ~82 km."
+    },
+    {
+      "id": "aim",
+      "ring": "record",
+      "title": "AIM, 2007–2023",
+      "text": "NASA's Aeronomy of Ice in the Mesosphere, launched 25 April 2007, working until its battery failed in March 2023: the season switches on \"like a geophysical light bulb\", one continuous layer ~82–89 km."
+    },
+    {
+      "id": "meteor-smoke",
+      "ring": "thread",
+      "title": "Ice on the ashes of shooting stars",
+      "text": "AIM's SOFIE found about 3% of each crystal is meteoritic: meteoroids burn up at ~70–100 km and leave nanometre \"meteor smoke\", and the clouds form squarely in that zone."
+    },
+    {
+      "id": "shuttle-water",
+      "ring": "thread",
+      "title": "Shuttle exhaust",
+      "text": "A shuttle's main engines made roughly 350–400 tonnes of water vapour, about half injected at 103–114 km. In 2003 Michael Stevens's team tracked the STS-85 plume racing poleward in little over a day."
+    },
+    {
+      "id": "columbia",
+      "ring": "thread",
+      "title": "Columbia's last plume",
+      "text": "STS-107, 16 January 2003: a plume ~1,000 km long reached Antarctica in two to four days and supplied an estimated 10–20% of that season's Antarctic polar mesospheric ice, confirmed by engine iron arriving with the water. Columbia was lost on re-entry while its exhaust was still becoming clouds."
+    },
+    {
+      "id": "morning-launches",
+      "ring": "thread",
+      "title": "Morning launches",
+      "text": "A 2022 AIM study: mid-latitude noctilucent clouds track morning rocket launches, when tides carry exhaust poleward; space traffic \"controls the year-to-year variability\" of them."
+    },
+    {
+      "id": "sunlit-cold",
+      "ring": "stayed",
+      "title": "The coldest place is a sunlit summer pole",
+      "text": "Intuition says warm; the air is lifted and stretched to temperatures nothing at the surface touches, proved by a cloud seen only after the sun has left you."
+    },
+    {
+      "id": "observer-in-dark",
+      "ring": "stayed",
+      "title": "The observer is in the dark",
+      "text": "The cloud is not glowing: ordinary ice, ordinary sunlight. The shine is a relation between sun, cloud and watcher in shadow at the right depth; change one and it vanishes."
+    },
+    {
+      "id": "ledger",
+      "ring": "stayed",
+      "title": "A ledger of everything that rises",
+      "text": "Methane from below, meteors from above, rockets from in between, one traceable by its iron to a January morning and a crew who never came home. Nobody designed it as a record; it keeps one anyway."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for night, pattern, height."
+    },
+    {
+      "from": "choice",
+      "to": "why-third-answer",
+      "type": "caused-by",
+      "why": "Chosen as a third answer to darkness."
+    },
+    {
+      "from": "choice",
+      "to": "why-1885",
+      "type": "caused-by",
+      "why": "Chosen to ask about the date."
+    },
+    {
+      "from": "choice",
+      "to": "height-ice",
+      "type": "holds",
+      "why": "What they are."
+    },
+    {
+      "from": "height-ice",
+      "to": "geometry",
+      "type": "needs",
+      "why": "Seen only in twilight geometry."
+    },
+    {
+      "from": "height-ice",
+      "to": "coldest-place",
+      "type": "needs",
+      "why": "They need the cold."
+    },
+    {
+      "from": "coldest-place",
+      "to": "gravity-waves",
+      "type": "caused-by",
+      "why": "Why it is cold."
+    },
+    {
+      "from": "water",
+      "to": "gravity-waves",
+      "type": "caused-by",
+      "why": "The same lift carries water."
+    },
+    {
+      "from": "climate",
+      "to": "water",
+      "type": "caused-by",
+      "why": "Links to climate."
+    },
+    {
+      "from": "why-1885",
+      "to": "first-reports",
+      "type": "answered-by",
+      "why": "First recorded in 1885."
+    },
+    {
+      "from": "first-reports",
+      "to": "krakatoa-debate",
+      "type": "agreed-in",
+      "why": "The Krakatoa question."
+    },
+    {
+      "from": "height-ice",
+      "to": "aim",
+      "type": "witnessed-by",
+      "why": "Seen whole by AIM."
+    },
+    {
+      "from": "meteor-smoke",
+      "to": "aim",
+      "type": "caused-by",
+      "why": "The seeds."
+    },
+    {
+      "from": "height-ice",
+      "to": "meteor-smoke",
+      "type": "needs",
+      "why": "Ice needs a nucleus."
+    },
+    {
+      "from": "water",
+      "to": "shuttle-water",
+      "type": "suffered",
+      "why": "Rockets add water."
+    },
+    {
+      "from": "columbia",
+      "to": "shuttle-water",
+      "type": "caused-by",
+      "why": "One launch traced."
+    },
+    {
+      "from": "morning-launches",
+      "to": "shuttle-water",
+      "type": "caused-by",
+      "why": "Launches drive variability."
+    },
+    {
+      "from": "morning-launches",
+      "to": "climate",
+      "type": "suffered",
+      "why": "Rockets confound the canary."
+    },
+    {
+      "from": "coldest-place",
+      "to": "sunlit-cold",
+      "type": "caused-by",
+      "why": "What stayed rests on the cold."
+    },
+    {
+      "from": "geometry",
+      "to": "observer-in-dark",
+      "type": "caused-by",
+      "why": "What stayed rests on the geometry."
+    },
+    {
+      "from": "meteor-smoke",
+      "to": "ledger",
+      "type": "agreed-in",
+      "why": "From above."
+    },
+    {
+      "from": "columbia",
+      "to": "ledger",
+      "type": "agreed-in",
+      "why": "From in between."
+    },
+    {
+      "from": "water",
+      "to": "ledger",
+      "type": "agreed-in",
+      "why": "From below."
+    },
+    {
+      "from": "core",
+      "to": "ledger",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

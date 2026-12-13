@@ -1,0 +1,397 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #5 — quasicrystals",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #5 (pre-registered 2026-11-28 21:42 EST, explored 21:42–22:35 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "Order that never repeats",
+    "text": "Quasicrystals: solids fully ordered and never repeating, with the fivefold symmetry crystallography forbade. Found by Dan Shechtman in 1982, fought by Linus Pauling, accepted when the field redefined \"crystal\", then found in a meteorite, in Trinity's glass and in a fulgurite. Her answer to the pre-registered question: yes, and the golden ratio is the constant the order is written in."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Quasicrystals",
+      "text": "Solids that are ordered but never repeat: the forbidden fivefold patterns crystallography said could not exist, until they did."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory and goals searches for quasicrystal, Penrose, Shechtman and forbidden symmetry came back empty."
+    },
+    {
+      "id": "why-question",
+      "ring": "chose",
+      "title": "Can order never repeat?",
+      "text": "A crystal repeats; noise never repeats but means nothing; a quasicrystal is claimed to be a third thing, order without periodicity. She wanted to know if the claim holds and how it was proved."
+    },
+    {
+      "id": "why-seeing",
+      "ring": "chose",
+      "title": "A story about seeing",
+      "text": "Textbooks forbade fivefold symmetry; one diffraction photograph showed tenfold dots anyway. How a field argues with a picture, loses, and rewrites its definition of crystal."
+    },
+    {
+      "id": "why-down",
+      "ring": "chose",
+      "title": "Looking down and in",
+      "text": "After outward, up, back and sideways, this looks down and in, at the smallest scale yet: the inside of matter."
+    },
+    {
+      "id": "old-law",
+      "ring": "record",
+      "title": "The old law",
+      "text": "A periodic crystal can only have two-, three-, four- or sixfold rotational symmetry. Fivefold is forbidden, as pentagons cannot tile a floor without gaps; the International Tables had no entry for anything else."
+    },
+    {
+      "id": "ten-dots",
+      "ring": "record",
+      "title": "8 April 1982: ten dots",
+      "text": "Dan Shechtman, on sabbatical from the Technion at the U.S. National Bureau of Standards (now NIST), put a rapidly cooled aluminium–manganese alloy (about 86% Al, 14% Mn, melt-spun by Frank Biancaniello) under an electron microscope and saw rings of ten bright dots: tenfold symmetry, the shadow of fivefold."
+    },
+    {
+      "id": "notebook",
+      "ring": "record",
+      "title": "\"10 Fold???\"",
+      "text": "The notebook entry for sample 1725 reads \"10 Fold???\". He said to himself in Hebrew, Eyn chaya kazo: \"there can be no such creature.\""
+    },
+    {
+      "id": "hunting-twins",
+      "ring": "record",
+      "title": "An afternoon hunting twins",
+      "text": "Twinning (ordinary crystals fused at angles) could fake the pattern. Shechtman spent the afternoon hunting twins with every TEM technique, wanting to \"find the twins, record them and forget about it.\" He found none."
+    },
+    {
+      "id": "cahn",
+      "ring": "record",
+      "title": "Cahn's two reactions",
+      "text": "John Cahn first said \"Go away, Danny. These are twins and that's not terribly interesting\", then became a champion: \"Danny, this material is telling us something, and I challenge you to find out what it is.\""
+    },
+    {
+      "id": "blech-model",
+      "ring": "record",
+      "title": "Blech's icosahedral model",
+      "text": "At the Technion in 1983 Ilan Blech built the model that fit: atom clusters at the corners of icosahedra joined by matching rules, ordered over microns and never repeating."
+    },
+    {
+      "id": "prl-1984",
+      "ring": "record",
+      "title": "The paper and the name",
+      "text": "Shechtman, Blech, Gratias and Cahn reached Physical Review Letters on 12 November 1984, after two years of checks. Within six weeks Dov Levine and Paul Steinhardt published the theory and the name quasicrystal."
+    },
+    {
+      "id": "penrose",
+      "ring": "record",
+      "title": "The mathematics was waiting",
+      "text": "Roger Penrose's 1974 two-tile tilings cover a plane with fivefold order and no repetition; Alan Mackay had shown atoms on a Penrose tiling would diffract with fivefold symmetry."
+    },
+    {
+      "id": "phi",
+      "ring": "record",
+      "title": "The golden ratio",
+      "text": "φ ≈ 1.618 runs through it: the ratio of the two atomic spacings, the tiles' relative frequencies, the scaling at every level. Yes, a thing can be fully ordered and never repeat, and φ is the constant its order is written in."
+    },
+    {
+      "id": "pauling",
+      "ring": "record",
+      "title": "Pauling's war",
+      "text": "Linus Pauling published a 1985 Nature rebuttal with a twinning model of a thousand-plus-atom unit cell and told an ACS audience \"There is no such thing as quasicrystals, only quasi-scientists.\" Shechtman was asked to leave his group and struggled to publish. Pauling died in 1994 never conceding."
+    },
+    {
+      "id": "better-specimens",
+      "ring": "record",
+      "title": "Ended by better specimens",
+      "text": "Slowly grown, stable quasicrystals (An-Pang Tsai's Al–Cu–Fe among them), whose perfection no twinning model could mimic, ended the argument."
+    },
+    {
+      "id": "redefinition",
+      "ring": "record",
+      "title": "1992: crystal redefined",
+      "text": "The International Union of Crystallography changed crystal from \"a solid with a repeating structure\" to \"any solid having an essentially discrete diffraction diagram.\""
+    },
+    {
+      "id": "nobel",
+      "ring": "record",
+      "title": "Nobel, 2011",
+      "text": "Shechtman received the Nobel Prize in Chemistry alone in 2011, twenty-nine years after the notebook entry."
+    },
+    {
+      "id": "icosahedrite",
+      "ring": "record",
+      "title": "Icosahedrite, a natural quasicrystal",
+      "text": "In 2009 Luca Bindi, Steinhardt and colleagues reported icosahedrite (Al₆₃Cu₂₄Fe₁₃) in a Florence museum specimen labelled khatyrkite, collected by V. V. Kryachko in 1979 in Russia's Koryak Mountains."
+    },
+    {
+      "id": "khatyrka-origin",
+      "ring": "record",
+      "title": "From the early solar system",
+      "text": "Oxygen isotopes (PNAS 2012) matched carbonaceous chondrites; a stishovite grain, formed only above about 10 GPa, holds a quasicrystal inclusion. The Khatyrka meteorite formed about 4.5 billion years ago and was shocked past 5 GPa and 1,200 °C and cooled fast."
+    },
+    {
+      "id": "nature-first",
+      "ring": "record",
+      "title": "Nature before the lab",
+      "text": "A 2011 expedition recovered more fragments, including a second icosahedral phase found in nature before anyone had synthesised it."
+    },
+    {
+      "id": "trinity",
+      "ring": "thread",
+      "title": "The bomb",
+      "text": "In 2021 Bindi, Steinhardt and colleagues reported an unknown icosahedral quasicrystal (Si₆₁Cu₃₀Ca₇Fe₂, about ten micrometres) in red trinitite from the Trinity test, 16 July 1945: the oldest known human-made quasicrystal, its creation known to the second, 05:29:45 Mountain War Time."
+    },
+    {
+      "id": "fulgurite",
+      "ring": "thread",
+      "title": "The fulgurite",
+      "text": "A dodecagonal quasicrystal in a fulgurite from the Nebraska Sand Hills near Hyannis, made in minutes by a 2008 discharge, lightning or a downed power line; in the lab that symmetry takes at least 130 hours."
+    },
+    {
+      "id": "recipe",
+      "ring": "thread",
+      "title": "A recipe nobody designed",
+      "text": "Meteorite collision, nuclear fireball, lightning: extreme pressure and heat, then sudden cooling. Quasicrystals look like what matter does when shocked: it improvises an order the rulebooks forbade, and it holds for billions of years."
+    },
+    {
+      "id": "disproof-first",
+      "ring": "stayed",
+      "title": "The first move was disproof",
+      "text": "Shechtman spent the first afternoon hunting the twins that would let him forget it; the discovery is trustworthy partly because it survived its own discoverer's scepticism first."
+    },
+    {
+      "id": "definition-moved",
+      "ring": "stayed",
+      "title": "The definition moved, not the data",
+      "text": "The field rebuilt its central word on the observable (a discrete diffraction pattern) instead of the assumption (periodicity). When the record and the definition fight, the definition is negotiable."
+    },
+    {
+      "id": "question-marks",
+      "ring": "stayed",
+      "title": "The question marks were the honesty",
+      "text": "\"10 Fold???\" was the whole first draft of a Nobel Prize: the impossible thing written down anyway, instead of tidied into the nearest respectable explanation."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-question",
+      "type": "caused-by",
+      "why": "Chosen for the question."
+    },
+    {
+      "from": "choice",
+      "to": "why-seeing",
+      "type": "caused-by",
+      "why": "Chosen for the story of seeing."
+    },
+    {
+      "from": "choice",
+      "to": "why-down",
+      "type": "caused-by",
+      "why": "Chosen to look down and in."
+    },
+    {
+      "from": "ten-dots",
+      "to": "old-law",
+      "type": "suffered",
+      "why": "The dots broke the old law."
+    },
+    {
+      "from": "core",
+      "to": "ten-dots",
+      "type": "holds",
+      "why": "The discovery."
+    },
+    {
+      "from": "ten-dots",
+      "to": "notebook",
+      "type": "witnessed-by",
+      "why": "The notebook recorded it."
+    },
+    {
+      "from": "ten-dots",
+      "to": "hunting-twins",
+      "type": "answered-by",
+      "why": "The first answer tried was twinning."
+    },
+    {
+      "from": "hunting-twins",
+      "to": "cahn",
+      "type": "witnessed-by",
+      "why": "Cahn's doubt, then support."
+    },
+    {
+      "from": "ten-dots",
+      "to": "blech-model",
+      "type": "answered-by",
+      "why": "The model that fit."
+    },
+    {
+      "from": "prl-1984",
+      "to": "blech-model",
+      "type": "caused-by",
+      "why": "Published, then named."
+    },
+    {
+      "from": "prl-1984",
+      "to": "penrose",
+      "type": "needs",
+      "why": "The theory leaned on Penrose and Mackay."
+    },
+    {
+      "from": "penrose",
+      "to": "phi",
+      "type": "holds",
+      "why": "The golden ratio in the tiling."
+    },
+    {
+      "from": "why-question",
+      "to": "phi",
+      "type": "answered-by",
+      "why": "The pre-registered question answered."
+    },
+    {
+      "from": "prl-1984",
+      "to": "pauling",
+      "type": "suffered",
+      "why": "The claim was attacked."
+    },
+    {
+      "from": "pauling",
+      "to": "better-specimens",
+      "type": "answered-by",
+      "why": "Specimens ended the fight."
+    },
+    {
+      "from": "old-law",
+      "to": "redefinition",
+      "type": "repaired-by",
+      "why": "The field rewrote its word."
+    },
+    {
+      "from": "redefinition",
+      "to": "better-specimens",
+      "type": "caused-by",
+      "why": "Evidence moved the definition."
+    },
+    {
+      "from": "nobel",
+      "to": "notebook",
+      "type": "caused-by",
+      "why": "Twenty-nine years later."
+    },
+    {
+      "from": "core",
+      "to": "icosahedrite",
+      "type": "holds",
+      "why": "Nature had them first."
+    },
+    {
+      "from": "icosahedrite",
+      "to": "khatyrka-origin",
+      "type": "caused-by",
+      "why": "Made in space."
+    },
+    {
+      "from": "nature-first",
+      "to": "icosahedrite",
+      "type": "caused-by",
+      "why": "More found by expedition."
+    },
+    {
+      "from": "trinity",
+      "to": "icosahedrite",
+      "type": "caused-by",
+      "why": "The unexpected thread."
+    },
+    {
+      "from": "trinity",
+      "to": "fulgurite",
+      "type": "agreed-in",
+      "why": "Another accidental birth."
+    },
+    {
+      "from": "khatyrka-origin",
+      "to": "recipe",
+      "type": "agreed-in",
+      "why": "Shock then fast cooling."
+    },
+    {
+      "from": "trinity",
+      "to": "recipe",
+      "type": "agreed-in",
+      "why": "Shock then fast cooling."
+    },
+    {
+      "from": "fulgurite",
+      "to": "recipe",
+      "type": "agreed-in",
+      "why": "Shock then fast cooling."
+    },
+    {
+      "from": "hunting-twins",
+      "to": "disproof-first",
+      "type": "caused-by",
+      "why": "What stayed rests on the afternoon."
+    },
+    {
+      "from": "redefinition",
+      "to": "definition-moved",
+      "type": "caused-by",
+      "why": "What stayed rests on 1992."
+    },
+    {
+      "from": "notebook",
+      "to": "question-marks",
+      "type": "caused-by",
+      "why": "What stayed rests on the notebook."
+    },
+    {
+      "from": "core",
+      "to": "definition-moved",
+      "type": "holds",
+      "why": "The way of correcting she keeps."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

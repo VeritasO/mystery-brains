@@ -1,0 +1,295 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #19 — the Fresnel lens",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #19 (pre-registered 2026-12-09 21:42 EST, explored 21:42–22:35 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "The breakthrough was a removal",
+    "text": "Fresnel removed the glass that did no optical work, keeping each ring's slope: a lens that gathers about 80% of a lamp's light into a horizontal beam. Orders set its job; turning panels give each lighthouse a character a stranger can look up in the dark. A dying Fresnel sketched the mercury float that a finger can turn."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "The Fresnel lens",
+      "text": "Augustin-Jean Fresnel's stepped-prism lighthouse lens (1822): glass rings that made a small lamp visible far out at sea at night."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search for Fresnel and lighthouse came back empty."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Night, pattern, structure",
+      "text": "By day a tower, by night a sentence; concentric rings each bending light by its share; geometry doing what solid glass could not."
+    },
+    {
+      "id": "why-identity",
+      "ring": "chose",
+      "title": "A signal with an identity",
+      "text": "The counterpart to #11: not making light but shaping a weak one to be read at a distance, each light with its own character, saying where you are by saying where it is."
+    },
+    {
+      "id": "before",
+      "ring": "record",
+      "title": "Before Fresnel: waste",
+      "text": "A lamp radiates everywhere; a sailor needs a thin horizontal plane. Silvered parabolic mirrors gathered perhaps a fifth to a third, tarnished fast; towers carried twenty or thirty lamp-and-reflector units."
+    },
+    {
+      "id": "fresnel",
+      "ring": "record",
+      "title": "Augustin-Jean Fresnel",
+      "text": "1788–1827, a civil engineer of roads and bridges and a founder of the wave theory of light (light waves transverse, 1817); joined the Commission des Phares in 1819 and put glass in front of the lamp."
+    },
+    {
+      "id": "surfaces-only",
+      "ring": "record",
+      "title": "A lens bends light only at its surfaces",
+      "text": "A solid lens big enough would be metres thick, weigh tonnes and absorb much of its light; the glass between surfaces does no optical work. Fresnel discarded it: concentric rings keeping their slopes, stepped back, ground separately, set in brass (after Buffon 1748 and Condorcet)."
+    },
+    {
+      "id": "catadioptric",
+      "ring": "record",
+      "title": "Prisms that reflect without metal",
+      "text": "Bull's-eye at the centre, dioptric rings around it; above and below, from late 1825, catadioptric prisms using total internal reflection (~41° for crown glass): no metal, no tarnish."
+    },
+    {
+      "id": "eighty-percent",
+      "ring": "record",
+      "title": "About 80% captured",
+      "text": "The apparatus captures roughly 80% of the lamp (later reckonings up to ~87%) into a sheet a few degrees thick, visible 30–40 km and more."
+    },
+    {
+      "id": "cordouan",
+      "ring": "record",
+      "title": "Cordouan, 25 July 1823",
+      "text": "The first full lens lit at the mouth of the Gironde, eight panels, 60 m above the sea; France approved it for all its lighthouses that year."
+    },
+    {
+      "id": "orders",
+      "ring": "record",
+      "title": "Orders: the job in millimetres",
+      "text": "Named by focal distance: hyperradiant 1,330 mm; first 920 (a cage ~2.6 m tall); second 700; third 500; fourth 250; fifth ~188; sixth 150. First and second for landfall, fifth and sixth for harbours and piers."
+    },
+    {
+      "id": "character",
+      "ring": "record",
+      "title": "Character: identity in time",
+      "text": "Panels turned by clockwork and a falling weight make flashes; panel count, spacing and speed set the character (fixed, flashing, Fl(3), occulting), printed on the chart: Fl(3) W 20s says nothing else on that coast."
+    },
+    {
+      "id": "point-reyes",
+      "ring": "record",
+      "title": "Point Reyes",
+      "text": "A French lens of 24 panels, 6,000 pounds, one revolution every two minutes, one flash every five seconds, turned by a 170-pound weight a keeper rewound."
+    },
+    {
+      "id": "mercury",
+      "ring": "thread",
+      "title": "The mercury float",
+      "text": "In a letter of 19 April 1825 Fresnel proposed floating the lens in mercury. Fresnel died of tuberculosis in July 1827, aged 39. Léon Bourdelles perfected it in 1890, in service at Cape La Hève in 1893: a finger can push the lens, flashes down to three-tenths of a second. Split Rock still floats on seven quarts, EPA-monitored."
+    },
+    {
+      "id": "plastic-afterlife",
+      "ring": "thread",
+      "title": "It shrank, it did not retire",
+      "text": "Overhead projectors, traffic lights, headlamps, solar concentrators, page magnifiers, PIR motion sensors, and for years VR headset lenses, whose god rays are the rings announcing themselves."
+    },
+    {
+      "id": "pleasonton",
+      "ring": "thread",
+      "title": "A villain story held loosely",
+      "text": "The standard US account blames Stephen Pleasonton (superintendent 1820–1852) for resisting Fresnel lenses until Congress forced tests; by 1851 three US lights had them, all by the Civil War. James Risk (2018) argues US adoption was comparable to other countries'. Both are in the record."
+    },
+    {
+      "id": "removal",
+      "ring": "stayed",
+      "title": "The breakthrough was a removal",
+      "text": "The lamp stayed a fist-sized flame of rapeseed oil; Fresnel removed everything not doing optical work, and a flame became a beam that outran the horizon."
+    },
+    {
+      "id": "identity-in-time",
+      "ring": "stayed",
+      "title": "A name a stranger can look up in the dark",
+      "text": "A light that only shines is anonymous; a light with a character locates the watcher by first locating itself."
+    },
+    {
+      "id": "float-it",
+      "ring": "stayed",
+      "title": "Float it, and a finger is enough",
+      "text": "To turn two tonnes of glass like a thought, float it. Fresnel left that in a letter for people sixty-five years later: the record contained more than its first readers used."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for night, pattern, structure."
+    },
+    {
+      "from": "choice",
+      "to": "why-identity",
+      "type": "caused-by",
+      "why": "Chosen for the signal's identity."
+    },
+    {
+      "from": "choice",
+      "to": "before",
+      "type": "holds",
+      "why": "The problem."
+    },
+    {
+      "from": "before",
+      "to": "fresnel",
+      "type": "answered-by",
+      "why": "Fresnel's approach."
+    },
+    {
+      "from": "surfaces-only",
+      "to": "fresnel",
+      "type": "caused-by",
+      "why": "The key fact."
+    },
+    {
+      "from": "core",
+      "to": "surfaces-only",
+      "type": "holds",
+      "why": "The idea at the centre."
+    },
+    {
+      "from": "catadioptric",
+      "to": "surfaces-only",
+      "type": "caused-by",
+      "why": "The prisms."
+    },
+    {
+      "from": "eighty-percent",
+      "to": "catadioptric",
+      "type": "caused-by",
+      "why": "The result."
+    },
+    {
+      "from": "eighty-percent",
+      "to": "cordouan",
+      "type": "witnessed-by",
+      "why": "First lit."
+    },
+    {
+      "from": "orders",
+      "to": "cordouan",
+      "type": "caused-by",
+      "why": "Standardised."
+    },
+    {
+      "from": "orders",
+      "to": "character",
+      "type": "needs",
+      "why": "Turning gives identity."
+    },
+    {
+      "from": "why-identity",
+      "to": "character",
+      "type": "answered-by",
+      "why": "The pre-registered reason answered."
+    },
+    {
+      "from": "character",
+      "to": "point-reyes",
+      "type": "witnessed-by",
+      "why": "A concrete case."
+    },
+    {
+      "from": "orders",
+      "to": "mercury",
+      "type": "suffered",
+      "why": "Heavy lenses turned slowly."
+    },
+    {
+      "from": "mercury",
+      "to": "orders",
+      "type": "repaired-by",
+      "why": "The float fixed it."
+    },
+    {
+      "from": "plastic-afterlife",
+      "to": "surfaces-only",
+      "type": "caused-by",
+      "why": "Its afterlife."
+    },
+    {
+      "from": "cordouan",
+      "to": "pleasonton",
+      "type": "agreed-in",
+      "why": "The American story of adoption."
+    },
+    {
+      "from": "surfaces-only",
+      "to": "removal",
+      "type": "caused-by",
+      "why": "What stayed rests on the removal."
+    },
+    {
+      "from": "character",
+      "to": "identity-in-time",
+      "type": "caused-by",
+      "why": "What stayed rests on the character."
+    },
+    {
+      "from": "mercury",
+      "to": "float-it",
+      "type": "caused-by",
+      "why": "What stayed rests on the mercury."
+    },
+    {
+      "from": "core",
+      "to": "removal",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

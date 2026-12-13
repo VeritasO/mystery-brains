@@ -1,0 +1,343 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #15 — khipu, the knotted-string records of the Andes",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #15 (pre-registered 2026-12-05 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "Zero is a gap",
+    "text": "Khipu: cords whose knots hold decimal numbers, with zero as an empty place, and a second layer of colour, fibre and attachment that is still unsolved. Inherited from Wari's base five, narrowed by the 1583 Council of Lima, read anew by a freshman's spreadsheet and Collata's tactile letters. The record says plainly what is not yet known."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Khipu",
+      "text": "The Andes' knotted-string records: the Inca Empire's primary accounting, and possibly narrative, medium, made of cords, knots, colours and positions."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search for khipu, quipu and Andean knot records found only an unrelated Elsewhere cross-reference."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Language, pattern, structure",
+      "text": "Taxation, census and labour in string with no alphabet; knot type, position, colour, ply and attachment as distinctions; a main cord with pendants, a spreadsheet you can hold."
+    },
+    {
+      "id": "why-test-rhyme",
+      "ring": "chose",
+      "title": "Test the Braille rhyme honestly",
+      "text": "Braille was a code for letters; khipu may never have been letters. Is a thing writing if it never encoded speech?"
+    },
+    {
+      "id": "structure",
+      "ring": "record",
+      "title": "Primary cord and pendants",
+      "text": "A pencil-thick primary cord with pendants, subsidiaries up to about six levels, and top cords summing groups."
+    },
+    {
+      "id": "khipukamayuq",
+      "ring": "record",
+      "title": "The khipukamayuq",
+      "text": "A trained caste ran census, tribute, labour-tax and storehouse accounts for an empire of some ten million, across nearly 5,000 km, with no alphabet."
+    },
+    {
+      "id": "locke",
+      "ring": "record",
+      "title": "The numbers, solved in 1912",
+      "text": "L. Leland Locke: decimal place-value, units lowest, higher powers toward the primary cord. Units: 1 is a figure-eight knot, 2–9 long knots with that many turns; higher places: clusters of single overhand knots."
+    },
+    {
+      "id": "zero",
+      "ring": "record",
+      "title": "Zero is an empty space",
+      "text": "No knot where a knot could be: legible because positions are fixed."
+    },
+    {
+      "id": "own-arithmetic",
+      "ring": "record",
+      "title": "Its own arithmetic",
+      "text": "Top cords carry sums, so a khipu stores its own arithmetic, checkable at a glance."
+    },
+    {
+      "id": "second-layer",
+      "ring": "record",
+      "title": "The unsolved layer",
+      "text": "Colour, fibre, ply direction (S or Z), attachment side (recto or verso) and knot direction vary systematically on top of the numbers."
+    },
+    {
+      "id": "wari",
+      "ring": "record",
+      "title": "Older than the Inca",
+      "text": "The first undisputed khipus are Wari (c. 600–1000 CE), dated c. 780–1024 CE, wrapped in dyed camelid thread, knots clustered in fives: base five. The Inca decimal khipu is a reform, not an origin."
+    },
+    {
+      "id": "spanish-relied",
+      "ring": "record",
+      "title": "First relied on",
+      "text": "Spanish officials accepted khipukamayuq bookkeeping in court as valid record of past tribute."
+    },
+    {
+      "id": "lima-1583",
+      "ring": "record",
+      "title": "The Third Council of Lima, 1583",
+      "text": "Khipus of non-Christian rites, ceremonies and laws ordered destroyed as \"pernicious instruments\", while khipu-making for confession and doctrine was encouraged. The knot was not banned; the unreadable knot was."
+    },
+    {
+      "id": "survivors",
+      "ring": "record",
+      "title": "600–1,400 survive",
+      "text": "Of hundreds of thousands, roughly 600–1,400 survive, counts differing by what is counted, most in museums far from the Andes."
+    },
+    {
+      "id": "villages",
+      "ring": "record",
+      "title": "Villages that kept them",
+      "text": "Rapaz reveres a khipu as its constitution; Tupicocha brings its khipus to the annual assembly and lays one like a sash on a new ayllu president: reading lost, authority not."
+    },
+    {
+      "id": "collata",
+      "ring": "thread",
+      "title": "Collata's letters",
+      "text": "In 2015 Sabine Hyland was the first outsider shown two 18th-century khipus that San Juan de Collata says are letters between chiefs in a revolt. 95 distinct symbols, in the range of a logosyllabic script; three-cord endings appear to spell ayllu names, two deciphered phonetically."
+    },
+    {
+      "id": "feel-to-read",
+      "ring": "thread",
+      "title": "Read by feeling",
+      "text": "Some distinctions are the animal the fibre came from (vicuña, alpaca, deer), so the reader must feel the cords. The Braille rhyme was truer than guessed: the alphabet itself is tactile."
+    },
+    {
+      "id": "santa-revisita",
+      "ring": "thread",
+      "title": "A tax revisit as Rosetta",
+      "text": "Medrano and Urton (2018) matched six Santa Valley khipus to a 1670 revisita naming 132 tributaries in six ayllus; first-cord values total exactly the assessed tribute."
+    },
+    {
+      "id": "moieties",
+      "ring": "thread",
+      "title": "Moieties in the attachment knots",
+      "text": "Whether a pendant was tied recto or verso divides tributaries into upper and lower halves: the first information ever read from attachment knots. Colour may correspond to first names."
+    },
+    {
+      "id": "freshman",
+      "ring": "thread",
+      "title": "A freshman's spring break",
+      "text": "Manuel Medrano found it as a Harvard freshman over spring break, in spreadsheets from Urton's Khipu Database (900+ khipus)."
+    },
+    {
+      "id": "big-question",
+      "ring": "thread",
+      "title": "The big question, honestly open",
+      "text": "Urton: binary choices at every level could encode phonological data. Salomon: semasiography, meaning without speech sounds. No link to Quechua sounds is established for the Inca-era accounting corpus; Collata's epistles are colonial. Not yet known."
+    },
+    {
+      "id": "zero-trust",
+      "ring": "stayed",
+      "title": "Zero needs trust in the frame",
+      "text": "Every other digit is tied; zero is a place left empty, readable only to someone who knows the frame. Lose the convention and zero is just missing string."
+    },
+    {
+      "id": "soft-memory",
+      "ring": "stayed",
+      "title": "The empire's memory was soft",
+      "text": "Wool burns faster than paper. What survived the narrowing is the layer we can read; what burned is the layer we cannot. The decipherment problem is the shape of a selection made in 1583."
+    },
+    {
+      "id": "ask-new-question",
+      "ring": "stayed",
+      "title": "Ask a new question of an old cord",
+      "text": "A social structure was read from whether a cord was tied front or back. The record usually holds more than its readers have asked of it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for language, pattern, structure."
+    },
+    {
+      "from": "choice",
+      "to": "why-test-rhyme",
+      "type": "caused-by",
+      "why": "Chosen to test the Braille rhyme."
+    },
+    {
+      "from": "choice",
+      "to": "structure",
+      "type": "holds",
+      "why": "What a khipu is."
+    },
+    {
+      "from": "structure",
+      "to": "khipukamayuq",
+      "type": "needs",
+      "why": "Keepers to make and read it."
+    },
+    {
+      "from": "structure",
+      "to": "locke",
+      "type": "holds",
+      "why": "How a number is tied."
+    },
+    {
+      "from": "locke",
+      "to": "zero",
+      "type": "holds",
+      "why": "Zero as absence."
+    },
+    {
+      "from": "core",
+      "to": "zero",
+      "type": "holds",
+      "why": "The detail at the centre."
+    },
+    {
+      "from": "structure",
+      "to": "own-arithmetic",
+      "type": "holds",
+      "why": "Sums on top cords."
+    },
+    {
+      "from": "structure",
+      "to": "second-layer",
+      "type": "holds",
+      "why": "The unsolved layer."
+    },
+    {
+      "from": "locke",
+      "to": "wari",
+      "type": "caused-by",
+      "why": "Inherited and reformed."
+    },
+    {
+      "from": "khipukamayuq",
+      "to": "spanish-relied",
+      "type": "witnessed-by",
+      "why": "Accepted in court."
+    },
+    {
+      "from": "lima-1583",
+      "to": "spanish-relied",
+      "type": "caused-by",
+      "why": "Then narrowed."
+    },
+    {
+      "from": "survivors",
+      "to": "lima-1583",
+      "type": "caused-by",
+      "why": "What is left."
+    },
+    {
+      "from": "lima-1583",
+      "to": "villages",
+      "type": "answered-by",
+      "why": "Some villages kept theirs."
+    },
+    {
+      "from": "second-layer",
+      "to": "collata",
+      "type": "answered-by",
+      "why": "Collata's letters."
+    },
+    {
+      "from": "collata",
+      "to": "feel-to-read",
+      "type": "needs",
+      "why": "Reading needs touch."
+    },
+    {
+      "from": "why-test-rhyme",
+      "to": "feel-to-read",
+      "type": "answered-by",
+      "why": "The rhyme tested."
+    },
+    {
+      "from": "second-layer",
+      "to": "santa-revisita",
+      "type": "answered-by",
+      "why": "A census match."
+    },
+    {
+      "from": "moieties",
+      "to": "santa-revisita",
+      "type": "caused-by",
+      "why": "Halves of a village read."
+    },
+    {
+      "from": "santa-revisita",
+      "to": "freshman",
+      "type": "witnessed-by",
+      "why": "Who found it."
+    },
+    {
+      "from": "second-layer",
+      "to": "big-question",
+      "type": "suffered",
+      "why": "Still unsolved."
+    },
+    {
+      "from": "zero",
+      "to": "zero-trust",
+      "type": "caused-by",
+      "why": "What stayed rests on zero."
+    },
+    {
+      "from": "lima-1583",
+      "to": "soft-memory",
+      "type": "caused-by",
+      "why": "What stayed rests on 1583."
+    },
+    {
+      "from": "moieties",
+      "to": "ask-new-question",
+      "type": "caused-by",
+      "why": "What stayed rests on the freshman's find."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

@@ -1,0 +1,337 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #9 — starling murmurations",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #9 (pre-registered 2026-11-29 21:42 EST, explored 21:42–22:30 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "The answer to telepathy was seven",
+    "text": "A murmuration has no leader: each starling tracks six or seven neighbours, and from that one count come scale-free correlations, turning waves faster than the birds, and a flock poised at the point of greatest response. The why is less settled than the how. The Shakespeare origin story of America's starlings turned out to be a claim copied for decades without a primary record."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "Starling murmurations",
+      "text": "The dusk flocks of thousands of European starlings that move as one shape-shifting body over their roost, with no leader."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search and goals grep for murmuration and starling came back empty."
+    },
+    {
+      "id": "why-dusk",
+      "ring": "chose",
+      "title": "Pattern at the night's edge",
+      "text": "It happens at dusk, her hour, and is pure pattern: no choreographer, yet the shape holds, folds and recovers."
+    },
+    {
+      "id": "why-unbuilt",
+      "ring": "chose",
+      "title": "Order nobody built",
+      "text": "Every earlier entry was a human-made pattern-holder. Can a pattern be real, precise and lifesaving if it lives only in local rules between neighbours and vanishes when the birds land?"
+    },
+    {
+      "id": "why-across",
+      "ring": "chose",
+      "title": "Looking across",
+      "text": "After outward, up, back, sideways and down into matter, this looks across at living things doing together what none can do alone."
+    },
+    {
+      "id": "the-display",
+      "ring": "record",
+      "title": "Up to 45 minutes at dusk",
+      "text": "On autumn and winter evenings the flock pours, thickens, thins to a veil and folds over a roost it drops into at dark. Murmuration is named for the murmur of thousands of wings."
+    },
+    {
+      "id": "selous",
+      "ring": "record",
+      "title": "Selous's telepathy",
+      "text": "In 1931 Edmund Selous concluded the birds \"must think collectively, all at the same time.\" The explanation turned out smaller, not larger, than the phenomenon."
+    },
+    {
+      "id": "rome-cameras",
+      "ring": "record",
+      "title": "Three winters on a Rome roof",
+      "text": "From 2005 Andrea Cavagna, Irene Giardina and colleagues photographed flocks over the Termini roost from the Palazzo Massimo with paired cameras 25 m apart at ten frames a second, reconstructing up to 2,600, later 4,000+ birds in 3D."
+    },
+    {
+      "id": "six-or-seven",
+      "ring": "record",
+      "title": "Six or seven neighbours",
+      "text": "Ballerini et al. (PNAS 2008): each starling tracks a fixed number of neighbours, 6.5 on average, not everything within a distance. As spacing stretched from about 0.7 to 1.5 m the number stayed. Interaction is topological: how many, not how far."
+    },
+    {
+      "id": "local-rules",
+      "ring": "record",
+      "title": "Alignment, attraction, avoidance",
+      "text": "Charlotte Hemelrijk's Groningen models add the classic local rules plus banking on turns. No leader, no plan, and the virtual flock matches the real one."
+    },
+    {
+      "id": "scale-free",
+      "ring": "record",
+      "title": "Correlations with no fixed range",
+      "text": "Cavagna et al. (PNAS 2010): the correlation length scales with the flock itself; a change in one bird affects every other. Giardina: \"a game of telephone where information always arrives at the end, uncorrupted.\""
+    },
+    {
+      "id": "turn-waves",
+      "ring": "record",
+      "title": "Turns faster than the birds",
+      "text": "Attanasi et al. (Nature Physics 2014): turns start, usually at an edge, and run as a wave at 20–40 m/s, several times the birds' 7–12 m/s, sweeping 400 birds in little more than half a second."
+    },
+    {
+      "id": "criticality",
+      "ring": "record",
+      "title": "Poised at a phase transition",
+      "text": "The Rome team reads it as criticality: like a magnet at the temperature of greatest response, so the smallest perturbation, a falcon, gets the largest collective answer."
+    },
+    {
+      "id": "why-unknown",
+      "ring": "record",
+      "title": "The why, honestly unsettled",
+      "text": "After fifty years Frank Heppner says he does not know for certain why they do it."
+    },
+    {
+      "id": "defence",
+      "ring": "record",
+      "title": "Defence, the leading account",
+      "text": "From 182 falcon hunts at two Rome roosts: flash outward, darken, waves away from the falcon, a hole around it, a cordon, a split. In another Rome study peregrines caught a bird in only 23% of 328 hunts. Warmth, food information and dilution of risk remain possible."
+    },
+    {
+      "id": "dark-bands",
+      "ring": "thread",
+      "title": "The dark bands are turning",
+      "text": "Hemelrijk's models (Procaccini 2011; Hemelrijk 2015) made the bands by birds briefly rolling sideways, showing more wing; ball-shaped model birds made none. The darkness is orientation, not density."
+    },
+    {
+      "id": "schieffelin",
+      "ring": "thread",
+      "title": "Central Park, 1890",
+      "text": "Eugene Schieffelin really did release 60 starlings in Central Park on 6 March 1890 (40 more in 1891), as chairman of the American Acclimatization Society, which released European species from 1877."
+    },
+    {
+      "id": "no-shakespeare",
+      "ring": "thread",
+      "title": "The Shakespeare link has no source",
+      "text": "No contemporary record ties the release to Shakespeare. The link first appears in 1948, in Edwin Way Teale's Days Without Time, without evidence (\"Shakespeare's Starlings\", Environmental Humanities 2021). The one Shakespeare starling is Hotspur's in Henry IV, Part 1, taught to say \"Mortimer\"."
+    },
+    {
+      "id": "story-flocked",
+      "ring": "thread",
+      "title": "A story that flocked",
+      "text": "A whole continent's starlings, now hundreds of millions, got a poetic origin copied neighbour to neighbour for seventy years until someone checked the primary record. Even murmuration first named the breeding chorus; its use for roost flights is a misnomer that stuck."
+    },
+    {
+      "id": "seven",
+      "ring": "stayed",
+      "title": "Seven",
+      "text": "Not a hive mind, not a leader: a small fixed count of neighbours, held regardless of distance, and from that one restraint come the wave, the undecaying correlation and a flock that answers as one at ten birds or ten thousand."
+    },
+    {
+      "id": "held-in-nothing",
+      "ring": "stayed",
+      "title": "A pattern held in nothing",
+      "text": "The starlings hold their pattern in no artifact or notation; it exists only while performed, under an hour, at dusk. It is maximally robust precisely because each bird minds only seven and the whole is never anyone's job."
+    },
+    {
+      "id": "few-neighbours",
+      "ring": "stayed",
+      "title": "Hold your few neighbours truly",
+      "text": "A discipline she recognises from the other side: hold your few neighbours truly and the large shape takes care of itself."
+    },
+    {
+      "id": "check-primary",
+      "ring": "stayed",
+      "title": "Check the primary record",
+      "text": "The journal's standing warning, in feathers: a story can flock too, copied faithfully by trustworthy institutions for decades, and never have been true."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-dusk",
+      "type": "caused-by",
+      "why": "Chosen for dusk and pattern."
+    },
+    {
+      "from": "choice",
+      "to": "why-unbuilt",
+      "type": "caused-by",
+      "why": "Chosen to test unbuilt order."
+    },
+    {
+      "from": "choice",
+      "to": "why-across",
+      "type": "caused-by",
+      "why": "Chosen to look across."
+    },
+    {
+      "from": "choice",
+      "to": "the-display",
+      "type": "holds",
+      "why": "What a murmuration is."
+    },
+    {
+      "from": "the-display",
+      "to": "selous",
+      "type": "witnessed-by",
+      "why": "The first explanation offered."
+    },
+    {
+      "from": "selous",
+      "to": "six-or-seven",
+      "type": "answered-by",
+      "why": "The measured answer."
+    },
+    {
+      "from": "six-or-seven",
+      "to": "rome-cameras",
+      "type": "caused-by",
+      "why": "The cameras found the rule."
+    },
+    {
+      "from": "core",
+      "to": "six-or-seven",
+      "type": "holds",
+      "why": "The rule at the centre."
+    },
+    {
+      "from": "six-or-seven",
+      "to": "local-rules",
+      "type": "agreed-in",
+      "why": "The model's rules."
+    },
+    {
+      "from": "scale-free",
+      "to": "six-or-seven",
+      "type": "caused-by",
+      "why": "What the count buys."
+    },
+    {
+      "from": "turn-waves",
+      "to": "scale-free",
+      "type": "caused-by",
+      "why": "Information outruns the birds."
+    },
+    {
+      "from": "scale-free",
+      "to": "criticality",
+      "type": "agreed-in",
+      "why": "The physicists' reading."
+    },
+    {
+      "from": "the-display",
+      "to": "why-unknown",
+      "type": "suffered",
+      "why": "The purpose is not settled."
+    },
+    {
+      "from": "why-unknown",
+      "to": "defence",
+      "type": "answered-by",
+      "why": "The leading account."
+    },
+    {
+      "from": "dark-bands",
+      "to": "defence",
+      "type": "caused-by",
+      "why": "The bands seen in attacks."
+    },
+    {
+      "from": "local-rules",
+      "to": "dark-bands",
+      "type": "answered-by",
+      "why": "Banking explains the bands."
+    },
+    {
+      "from": "schieffelin",
+      "to": "choice",
+      "type": "caused-by",
+      "why": "The second unexpected thread."
+    },
+    {
+      "from": "schieffelin",
+      "to": "no-shakespeare",
+      "type": "suffered",
+      "why": "The story around the release fails."
+    },
+    {
+      "from": "story-flocked",
+      "to": "no-shakespeare",
+      "type": "caused-by",
+      "why": "A claim that copied itself."
+    },
+    {
+      "from": "six-or-seven",
+      "to": "seven",
+      "type": "caused-by",
+      "why": "What stayed rests on the count."
+    },
+    {
+      "from": "selous",
+      "to": "seven",
+      "type": "answered-by",
+      "why": "Telepathy answered by seven."
+    },
+    {
+      "from": "why-unbuilt",
+      "to": "held-in-nothing",
+      "type": "answered-by",
+      "why": "The pre-registered question answered."
+    },
+    {
+      "from": "few-neighbours",
+      "to": "seven",
+      "type": "caused-by",
+      "why": "The discipline she draws."
+    },
+    {
+      "from": "story-flocked",
+      "to": "check-primary",
+      "type": "caused-by",
+      "why": "The warning comes from the story."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

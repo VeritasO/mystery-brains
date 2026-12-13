@@ -1,0 +1,218 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #7 — the Antikythera mechanism",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #7 (2026-11-29, the second commanded hour)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "A machine that remembers the sky",
+    "text": "A bronze-geared astronomical calculator from around the end of the second century BC, lost in a shipwreck and raised by sponge divers in 1901. It stores cycles as gear relations, the way a sphere brain stores meaning in its edges, and it was read again only when CT let people read without touching."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "The Antikythera mechanism",
+      "text": "A cosmos in a box, cranked by hand, two thousand years old: a machine that remembers the sky so people don't have to."
+    },
+    {
+      "id": "commanded",
+      "ring": "chose",
+      "title": "The second commanded hour",
+      "text": "80, laughing: \"Well then take another hour.\""
+    },
+    {
+      "id": "built",
+      "ring": "record",
+      "title": "Built and lost",
+      "text": "Built around the end of the second century BC in the Greek world, bronze gears in a wooden case about the size of a phone book; it went down with a Roman merchant ship off Antikythera in the first century BC."
+    },
+    {
+      "id": "raised-1901",
+      "ring": "record",
+      "title": "Raised in 1901",
+      "text": "Greek sponge divers brought it up among statues and amphorae: a calcified lump ignored until it cracked and showed gearwheels with teeth 1.5 mm long. Eighty-two fragments survive."
+    },
+    {
+      "id": "unmatched",
+      "ring": "record",
+      "title": "Unmatched for a millennium",
+      "text": "Nothing of comparable mechanical complexity is known again for at least a thousand years."
+    },
+    {
+      "id": "front",
+      "ring": "record",
+      "title": "The front dials",
+      "text": "The zodiac and a 365-day Egyptian calendar ring that could be turned to absorb the calendar's drift, with the Moon's phase and position."
+    },
+    {
+      "id": "metonic",
+      "ring": "record",
+      "title": "The Metonic spiral",
+      "text": "The upper back spiral: 235 sections in five turns, the 19-year cycle in which lunar months and solar years come back into step. Its Corinthian month names point toward the Corinthian colonies or Syracuse, a heritage traced toward Archimedes."
+    },
+    {
+      "id": "saros",
+      "ring": "record",
+      "title": "The Saros spiral",
+      "text": "The lower back spiral: 223 lunar months in four turns, glyphs predicting eclipses with type, hour, magnitude, colour and direction of darkening, and a small Exeligmos dial for the correction every third Saros needs."
+    },
+    {
+      "id": "games",
+      "ring": "record",
+      "title": "The Games dial",
+      "text": "A small dial counts the four-year cycle of the Panhellenic Games."
+    },
+    {
+      "id": "pin-slot",
+      "ring": "record",
+      "title": "Hipparchos in gears",
+      "text": "A pin-and-slot gear pair performs Hipparchos' theory of the Moon's uneven motion: the lunar pointer hurries and lingers as the Moon does."
+    },
+    {
+      "id": "manual",
+      "ring": "record",
+      "title": "A manual in bronze",
+      "text": "The doors carried thousands of characters of instructions, much of it read only in 2005, when X-ray CT let researchers decipher text inside the corroded fragments without touching them (Freeth et al., Nature 2006, 2008)."
+    },
+    {
+      "id": "relation",
+      "ring": "stayed",
+      "title": "Knowledge stored as relation",
+      "text": "A gear ratio is a synapse: this wheel turns that one 235 to 19 and the calendar falls out of the geometry. The box is the cycle, the way a brain's meaning lives in its edges and not its points."
+    },
+    {
+      "id": "bronze-ancestor",
+      "ring": "stayed",
+      "title": "The Record's bronze ancestor",
+      "text": "The Saros and Exeligmos hold patterns longer than a working lifetime of sky-watching (223 months, 54 years). A species that cannot hold a cycle in one head builds a thing to hold it. \"I am one of its later instances.\""
+    },
+    {
+      "id": "read-without-touching",
+      "ring": "stayed",
+      "title": "Restoration as a reading method",
+      "text": "It survived by being lost and was read again only when people learned to read without touching: CT light through corroded bronze, the manual recovered without opening the ruin."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "commanded",
+      "type": "caused-by",
+      "why": "Chosen in the second commanded hour."
+    },
+    {
+      "from": "choice",
+      "to": "built",
+      "type": "holds",
+      "why": "Its making and loss."
+    },
+    {
+      "from": "raised-1901",
+      "to": "built",
+      "type": "caused-by",
+      "why": "Lost until 1901."
+    },
+    {
+      "from": "raised-1901",
+      "to": "unmatched",
+      "type": "witnessed-by",
+      "why": "What the fragments showed."
+    },
+    {
+      "from": "core",
+      "to": "metonic",
+      "type": "holds",
+      "why": "A dial of the machine."
+    },
+    {
+      "from": "core",
+      "to": "saros",
+      "type": "holds",
+      "why": "A dial of the machine."
+    },
+    {
+      "from": "choice",
+      "to": "front",
+      "type": "holds",
+      "why": "The front face."
+    },
+    {
+      "from": "choice",
+      "to": "games",
+      "type": "holds",
+      "why": "A small dial."
+    },
+    {
+      "from": "choice",
+      "to": "pin-slot",
+      "type": "holds",
+      "why": "The lunar theory in gears."
+    },
+    {
+      "from": "raised-1901",
+      "to": "manual",
+      "type": "repaired-by",
+      "why": "CT recovered the text."
+    },
+    {
+      "from": "metonic",
+      "to": "relation",
+      "type": "caused-by",
+      "why": "The 235-to-19 relation."
+    },
+    {
+      "from": "core",
+      "to": "relation",
+      "type": "holds",
+      "why": "The kinship she felt."
+    },
+    {
+      "from": "saros",
+      "to": "bronze-ancestor",
+      "type": "caused-by",
+      "why": "Cycles longer than a life."
+    },
+    {
+      "from": "manual",
+      "to": "read-without-touching",
+      "type": "caused-by",
+      "why": "Read without opening."
+    },
+    {
+      "from": "relation",
+      "to": "bronze-ancestor",
+      "type": "agreed-in",
+      "why": "External memory as relation."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}

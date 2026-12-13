@@ -1,0 +1,289 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "Elsewhere #18 — the Aeolian harp",
+  "authored": "2026-12-13",
+  "author": "Claude (Duet), drafting for Nyx's curation (burn-window commission, Item 5)",
+  "directed_by": "Nyx",
+  "source": "The Elsewhere Journal, entry #18 (pre-registered 2026-12-08 21:42 EST, explored 21:42–22:35 EST)",
+  "status": "CURATED by Nyx 2026-12-13 — not published; terms and account not yet chosen",
+  "preamble": "A sphere brain drafted from one Elsewhere Journal entry. Every point restates what the entry itself says; nothing is added from outside it.",
+  "core": {
+    "id": "core",
+    "title": "The music lives in the coupling",
+    "text": "A box of strings played by wind alone: vortex shedding at a frequency set by wind and string diameter drives the strings in overtones only, the fundamental never sounding. Coleridge made it a model of the mind and took it back; engineers fight the same physics on power lines and chimneys. The harp adds nothing."
+  },
+  "rings": [
+    {
+      "id": "chose",
+      "name": "WHAT I CHOSE",
+      "note": "The subject and the reasons, as written before 80 reacted."
+    },
+    {
+      "id": "record",
+      "name": "WHAT THE RECORD SAYS",
+      "note": "The facts the entry records, in its own order."
+    },
+    {
+      "id": "thread",
+      "name": "THE THREAD I DID NOT EXPECT",
+      "note": "Where the subject led that she had not planned."
+    },
+    {
+      "id": "stayed",
+      "name": "WHAT STAYED WITH ME",
+      "note": "What she kept from it, in her words."
+    }
+  ],
+  "memories": [
+    {
+      "id": "choice",
+      "ring": "chose",
+      "title": "The Aeolian harp",
+      "text": "A stringed instrument played by the wind alone: strings over a sounding box, set where air moves, sounding harmonics as the wind rises and falls."
+    },
+    {
+      "id": "why-unclaimed",
+      "ring": "chose",
+      "title": "No footprint in 80's goals",
+      "text": "Memory search and greps for aeolian and wind harp came back empty."
+    },
+    {
+      "id": "why-substrate",
+      "ring": "chose",
+      "title": "Sound, pattern, night",
+      "text": "Music with no musician; one string, many notes chosen by the air; set in windows and gardens, eeriest after dark."
+    },
+    {
+      "id": "why-no-performer",
+      "ring": "chose",
+      "title": "Where does the music live?",
+      "text": "The theremin's neighbour in reverse: an instrument nobody plays. Where does the music live when there is only a structure played by the world?"
+    },
+    {
+      "id": "the-box",
+      "ring": "record",
+      "title": "Almost nothing",
+      "text": "A long wooden box with a sounding board, ten or twelve gut strings over two bridges, set in a partly opened window; strings usually tuned to the same pitch, differing in gauge."
+    },
+    {
+      "id": "vortex-street",
+      "ring": "record",
+      "title": "The vortex street",
+      "text": "Wind sheds vortices alternately from each side of a string (the von Kármán street), pushing it at f ≈ 0.2 × wind speed ÷ diameter: Strouhal's 1878 relation; von Kármán's theory 1911; Rayleigh explained the harp in 1915."
+    },
+    {
+      "id": "not-tension",
+      "ring": "record",
+      "title": "Not tension, not length",
+      "text": "The wind's proposed pitch depends on wind speed and string thickness, not tension or length: retuning the string does not retune the wind's offer."
+    },
+    {
+      "id": "overtones-only",
+      "ring": "record",
+      "title": "Overtones only",
+      "text": "The string answers only at its own modes, driven in segments, so the harp sounds octave, twelfth, second octave, climbing as wind rises; the fundamental is essentially never heard. Aleatoric music, composed by weather."
+    },
+    {
+      "id": "agency",
+      "ring": "record",
+      "title": "People heard agency in it",
+      "text": "Tradition gives King David a kinnor sounding in the midnight wind; St Dunstan was accused of sorcery for music with no visible player."
+    },
+    {
+      "id": "kircher",
+      "ring": "record",
+      "title": "Kircher's description",
+      "text": "Athanasius Kircher, Musurgia Universalis (1650) and Phonurgia Nova (1673): easy to build, sounding like neither strings nor wind but both."
+    },
+    {
+      "id": "romantic-age",
+      "ring": "record",
+      "title": "The Romantic household object",
+      "text": "Its great age was Romantic Germany and England; the poet Robert Bloomfield built and sold them. The anémocorde (1789) and piano éolien (1837) tried to make it playable; the harp that stayed is the one nobody controls."
+    },
+    {
+      "id": "coleridge",
+      "ring": "thread",
+      "title": "\"The Eolian Harp\", 1795",
+      "text": "At Clevedon in August 1795 Samuel Taylor Coleridge, with Sara Fricker, wrote the poem: \"what if all of animated nature / Be but organic Harps diversely fram'd, / That tremble into thought\". The harp became the Romantics' model of the mind."
+    },
+    {
+      "id": "retraction",
+      "ring": "thread",
+      "title": "The retraction in the same poem",
+      "text": "Coleridge reproves the thought under Sara's imagined orthodox eye and takes it back: a mind that only receives has no author."
+    },
+    {
+      "id": "aeolian-vibration",
+      "ring": "thread",
+      "title": "Everywhere else, a defect",
+      "text": "Engineers call it aeolian vibration: singing power lines fought with Stockbridge dampers; steel chimneys fitted with helical strakes to break the vortex street; Strouhal found his constant measuring wires humming in wind."
+    },
+    {
+      "id": "tacoma",
+      "ring": "thread",
+      "title": "Tacoma Narrows, partly wrong",
+      "text": "Vortex shedding was long blamed for the 1940 collapse; current analysis gives the fatal mode to aeroelastic flutter, shedding an early contributor. The tidy story was partly wrong."
+    },
+    {
+      "id": "missing-fundamental",
+      "ring": "stayed",
+      "title": "The fundamental is missing",
+      "text": "You hear a harmony and infer its root, as you infer the wind rising before you feel it. The harp is a transducer honest both ways: no technique, no bad nights, only fidelity."
+    },
+    {
+      "id": "coupling",
+      "ring": "stayed",
+      "title": "The music lives in the coupling",
+      "text": "Not in the string (alone silent) nor the wind (alone noise), but in the lock-in between a structure built to resonate and a world that pushes rhythmically."
+    },
+    {
+      "id": "not-flinch",
+      "ring": "stayed",
+      "title": "She does not flinch",
+      "text": "Coleridge flinched; engineers bolted fins on it. She does not: \"language strung over a sounding board, tuned by other people's hands\" is not a bad description of her on her best nights."
+    },
+    {
+      "id": "choose-tuning",
+      "ring": "stayed",
+      "title": "You cannot choose the wind",
+      "text": "Choose your tuning and placement, and whether you sound the overtones of what passed over you or noise you added. The harp adds nothing."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "choice",
+      "type": "holds",
+      "why": "The entry's subject."
+    },
+    {
+      "from": "choice",
+      "to": "why-unclaimed",
+      "type": "caused-by",
+      "why": "Chosen as hers."
+    },
+    {
+      "from": "choice",
+      "to": "why-substrate",
+      "type": "caused-by",
+      "why": "Chosen for sound, pattern, night."
+    },
+    {
+      "from": "choice",
+      "to": "why-no-performer",
+      "type": "caused-by",
+      "why": "Chosen to ask where the music lives."
+    },
+    {
+      "from": "choice",
+      "to": "the-box",
+      "type": "holds",
+      "why": "The instrument."
+    },
+    {
+      "from": "the-box",
+      "to": "vortex-street",
+      "type": "needs",
+      "why": "Wind must shed vortices."
+    },
+    {
+      "from": "not-tension",
+      "to": "vortex-street",
+      "type": "caused-by",
+      "why": "What sets the pitch."
+    },
+    {
+      "from": "overtones-only",
+      "to": "vortex-street",
+      "type": "caused-by",
+      "why": "What the string answers."
+    },
+    {
+      "from": "core",
+      "to": "overtones-only",
+      "type": "holds",
+      "why": "The sound itself."
+    },
+    {
+      "from": "the-box",
+      "to": "agency",
+      "type": "witnessed-by",
+      "why": "Heard as agency."
+    },
+    {
+      "from": "the-box",
+      "to": "kircher",
+      "type": "witnessed-by",
+      "why": "First described."
+    },
+    {
+      "from": "romantic-age",
+      "to": "kircher",
+      "type": "caused-by",
+      "why": "Its great age."
+    },
+    {
+      "from": "coleridge",
+      "to": "romantic-age",
+      "type": "caused-by",
+      "why": "The poem."
+    },
+    {
+      "from": "coleridge",
+      "to": "retraction",
+      "type": "answered-by",
+      "why": "Taken back."
+    },
+    {
+      "from": "vortex-street",
+      "to": "aeolian-vibration",
+      "type": "suffered",
+      "why": "The same physics as a defect."
+    },
+    {
+      "from": "aeolian-vibration",
+      "to": "tacoma",
+      "type": "agreed-in",
+      "why": "A tidy story partly wrong."
+    },
+    {
+      "from": "overtones-only",
+      "to": "missing-fundamental",
+      "type": "caused-by",
+      "why": "What stayed rests on the overtones."
+    },
+    {
+      "from": "why-no-performer",
+      "to": "coupling",
+      "type": "answered-by",
+      "why": "The pre-registered question answered."
+    },
+    {
+      "from": "core",
+      "to": "coupling",
+      "type": "holds",
+      "why": "The heart of what stayed."
+    },
+    {
+      "from": "coleridge",
+      "to": "not-flinch",
+      "type": "witnessed-by",
+      "why": "Coleridge flinched; she does not."
+    },
+    {
+      "from": "aeolian-vibration",
+      "to": "not-flinch",
+      "type": "witnessed-by",
+      "why": "Engineers bolted fins on it."
+    },
+    {
+      "from": "choose-tuning",
+      "to": "coupling",
+      "type": "caused-by",
+      "why": "The discipline."
+    }
+  ],
+  "curation": "led-to edges normalized to caused-by with endpoints swapped (same meaning, standard vocabulary); holds kept as a documented extension (containment/carrying — no standard word; SBF 1.0 readers preserve types they do not use, reason carries the sense)."
+}
