@@ -169,6 +169,8 @@ In the simplest possible words:
 That's all. Start at the centre point for the whole case in one breath, then wander
 the rings.
 
+**Want to make your own?** Start from the blank: [brain-blank.brain](brain-blank.brain) is a small, conforming SBF 1.0 sphere — a core, one ring, two starter points — with guidance written into every placeholder. Open [brain-blank.html](brain-blank.html) to see it as a sphere, and see the [Brain Kit](brain-kit) for the builder and the checker.
+
 ## Suggest a case
 
 Want a brain for another unsolved case? **Open an Issue** in this repository with:
