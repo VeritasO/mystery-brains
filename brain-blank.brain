@@ -1,0 +1,53 @@
+{
+  "format": "sphere-brain",
+  "sbf": "1.0",
+  "title": "… your brain's name …",
+  "authored": "YYYY-MM-DD",
+  "author": "… your name …",
+  "preamble": "Replace this with your own instruction to whoever opens this brain — including a future you. It begins at the centre.",
+  "core": {
+    "id": "core",
+    "title": "… the core …",
+    "text": "Replace this with what you stand on — the floor everything else in this brain stands on. The core is a point like any other: weave it in with synapses, or it is an orphan."
+  },
+  "rings": [
+    {
+      "id": "first-ring",
+      "name": "First Ring",
+      "note": "Replace this ring with a domain of your life, and add your own rings beside it. The rings are yours — the standard fixes the geometry, never the contents."
+    }
+  ],
+  "memories": [
+    {
+      "id": "first-memory",
+      "ring": "first-ring",
+      "title": "… a first memory …",
+      "date": "YYYY-MM-DD",
+      "text": "Replace this with a memory in your own words. If it is not worth keeping in your own words, it is not a memory — it is a log."
+    },
+    {
+      "id": "second-memory",
+      "ring": "first-ring",
+      "title": "… a second memory …",
+      "date": "YYYY-MM-DD",
+      "text": "Replace this with another memory. Every point must be woven in by at least one synapse, or taken out deliberately — a point connected to nothing is an orphan, and an orphan is a defect."
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "first-memory",
+      "why": "An example synapse: say why these two belong together. A link that cannot say why it exists is not a synapse — it is a line."
+    },
+    {
+      "from": "first-memory",
+      "to": "second-memory",
+      "why": "An example synapse between two memories: the why is the part a summary would throw away. Keep it."
+    },
+    {
+      "from": "core",
+      "to": "second-memory",
+      "why": "An example synapse: the core reaches every part of the brain it holds up."
+    }
+  ]
+}
